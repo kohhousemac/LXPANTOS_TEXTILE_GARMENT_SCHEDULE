@@ -508,6 +508,22 @@
  },
  {
   "carrier": "SITC",
+  "vessel": "SITC RUIDE",
+  "voyage": "2626S",
+  "service": "VTX2",
+  "etd": "12-27 (Sun)",
+  "eta": "01-03 (Sun)",
+  "tt": 7,
+  "prevEtd": "12-28 (Mon)",
+  "prevEta": "01-03 (Sun)",
+  "prevTt": 6,
+  "changedFields": [
+   "etd"
+  ],
+  "status": "changed"
+ },
+ {
+  "carrier": "SITC",
   "vessel": "SITC MACAO",
   "voyage": "2628S",
   "service": "CVS2",
@@ -522,16 +538,79 @@
  },
  {
   "carrier": "SITC",
-  "vessel": "SITC RUIDE",
+  "vessel": "SITC SHANGHAI",
   "voyage": "2626S",
-  "service": "VTX2",
-  "etd": "12-28 (Mon)",
-  "eta": "01-03 (Sun)",
-  "tt": 6,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
+  "etd": "12-30 (Wed)",
+  "eta": "01-04 (Mon)",
+  "tt": 5,
+  "status": "new",
   "changedFields": [],
-  "status": "new"
+  "service": "VTX1"
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "SITC MINGDE",
+  "voyage": "2626S",
+  "etd": "01-01 (Fri)",
+  "eta": "01-08 (Fri)",
+  "tt": 7,
+  "status": "new",
+  "changedFields": [],
+  "service": "VTX2"
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "KOTA NAZAR",
+  "voyage": "2701S",
+  "etd": "01-02 (Sat)",
+  "eta": "01-08 (Fri)",
+  "tt": 6,
+  "status": "new",
+  "changedFields": [],
+  "service": "CVS2"
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "SITC SHENGDE",
+  "voyage": "2702S",
+  "etd": "01-05 (Tue)",
+  "eta": "01-10 (Sun)",
+  "tt": 5,
+  "status": "new",
+  "changedFields": [],
+  "service": "VTX1"
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "SUNRISE DRAGON",
+  "voyage": "2702S",
+  "etd": "01-08 (Fri)",
+  "eta": "01-15 (Fri)",
+  "tt": 7,
+  "status": "new",
+  "changedFields": [],
+  "service": "VTX2"
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "HONG AN",
+  "voyage": "2701S",
+  "etd": "01-09 (Sat)",
+  "eta": "01-15 (Fri)",
+  "tt": 6,
+  "status": "new",
+  "changedFields": [],
+  "service": "CVS2"
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "SITC XINGDE",
+  "voyage": "2702S",
+  "etd": "01-11 (Mon)",
+  "eta": "01-16 (Sat)",
+  "tt": 5,
+  "status": "new",
+  "changedFields": [],
+  "service": "VTX1"
  }
 ]
