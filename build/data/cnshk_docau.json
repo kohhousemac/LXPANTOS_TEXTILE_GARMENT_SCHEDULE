@@ -66,11 +66,8 @@
   "prevEtd": "11-27 (Fri)",
   "prevEta": "01-11 (Mon)",
   "prevTt": 45,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "departed"
  },
  {
   "carrier": "CMA CGM",
@@ -80,14 +77,11 @@
   "etd": "12-01 (Tue)",
   "eta": "01-18 (Mon)",
   "tt": 48,
-  "prevEtd": "11-30 (Mon)",
+  "prevEtd": "12-01 (Tue)",
   "prevEta": "01-18 (Mon)",
-  "prevTt": 49,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 48,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "CMA CGM",
@@ -111,14 +105,11 @@
   "etd": "12-14 (Mon)",
   "eta": "02-01 (Mon)",
   "tt": 49,
-  "prevEtd": "12-15 (Tue)",
+  "prevEtd": "12-14 (Mon)",
   "prevEta": "02-01 (Mon)",
-  "prevTt": 48,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 49,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "CMA CGM",

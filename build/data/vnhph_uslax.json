@@ -75,24 +75,6 @@
   "status": "departed"
  },
  {
-  "carrier": "WHL",
-  "vessel": "WAN HAI A05",
-  "voyage": "E019",
-  "service": "AP1",
-  "etd": "12-01 (Tue)",
-  "eta": "12-24 (Thu)",
-  "tt": 23,
-  "rotation": "Haiphong → Los Angeles (직항)",
-  "prevEtd": "11-30 (Mon)",
-  "prevEta": "12-23 (Wed)",
-  "prevTt": 23,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
- },
- {
   "carrier": "MSC",
   "vessel": "MSC CAROLE",
   "voyage": "GQ648N",
@@ -106,6 +88,24 @@
   "prevTt": 20,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "WHL",
+  "vessel": "WAN HAI A05",
+  "voyage": "E019",
+  "service": "AP1",
+  "etd": "12-02 (Wed)",
+  "eta": "12-25 (Fri)",
+  "tt": 23,
+  "rotation": "Haiphong → Los Angeles (직항)",
+  "prevEtd": "12-01 (Tue)",
+  "prevEta": "12-24 (Thu)",
+  "prevTt": 23,
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "WHL",
@@ -181,6 +181,21 @@
   "prevTt": 19,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "MSC",
+  "vessel": "CONTI CONQUEST",
+  "voyage": "GQ652N",
+  "service": "PEARL",
+  "etd": "12-24 (Thu)",
+  "eta": "01-12 (Tue)",
+  "tt": 19,
+  "rotation": "Haiphong → Hong Kong → Yantian → Los Angeles",
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  },
  {
   "carrier": "WHL",

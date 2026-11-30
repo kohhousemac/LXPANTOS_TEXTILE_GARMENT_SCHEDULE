@@ -101,15 +101,18 @@
   "carrier": "MSK",
   "vessel": "MAERSK VALLVIK",
   "voyage": "648S",
-  "etd": "11-29 (Sun)",
+  "etd": "12-01 (Tue)",
   "eta": "12-26 (Sat)",
-  "tt": 27,
+  "tt": 25,
   "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
   "prevEtd": "11-29 (Sun)",
   "prevEta": "12-26 (Sat)",
   "prevTt": 27,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "MSK",
@@ -208,5 +211,33 @@
   "prevTt": 31,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "MSK",
+  "vessel": "MAERSK VIGO",
+  "voyage": "652S",
+  "etd": "12-26 (Sat)",
+  "eta": "01-21 (Thu)",
+  "tt": 26,
+  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
+  "carrier": "MSK",
+  "vessel": "COLORADO EXPRESS",
+  "voyage": "652E",
+  "etd": "12-28 (Mon)",
+  "eta": "02-04 (Thu)",
+  "tt": 38,
+  "rotation": "Busan → Ningbo (T/S) → Port Said East",
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  }
 ]

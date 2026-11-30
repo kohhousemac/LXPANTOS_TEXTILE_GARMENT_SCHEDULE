@@ -32,12 +32,12 @@
   "vessel": "CSCL LONG BEACH",
   "voyage": "PEX0B0E19",
   "service": "PEX2",
-  "etd": "12-02 (Wed)",
+  "etd": "12-03 (Thu)",
   "eta": "01-11 (Mon)",
-  "tt": 40,
-  "prevEtd": "12-01 (Tue)",
+  "tt": 39,
+  "prevEtd": "12-02 (Wed)",
   "prevEta": "01-11 (Mon)",
-  "prevTt": 41,
+  "prevTt": 40,
   "changedFields": [
    "etd",
    "tt"
@@ -66,14 +66,11 @@
   "etd": "12-13 (Sun)",
   "eta": "01-25 (Mon)",
   "tt": 43,
-  "prevEtd": "12-19 (Sat)",
+  "prevEtd": "12-13 (Sun)",
   "prevEta": "01-25 (Mon)",
-  "prevTt": 37,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 43,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "CMA CGM",
@@ -83,6 +80,20 @@
   "etd": "12-20 (Sun)",
   "eta": "02-01 (Mon)",
   "tt": 43,
+  "prevEtd": "12-20 (Sun)",
+  "prevEta": "02-01 (Mon)",
+  "prevTt": 43,
+  "changedFields": [],
+  "status": "same"
+ },
+ {
+  "carrier": "CMA CGM",
+  "vessel": "CMA CGM CYRANO",
+  "voyage": "PEX0J0E19",
+  "service": "PEX2",
+  "etd": "12-28 (Mon)",
+  "eta": "02-08 (Mon)",
+  "tt": 42,
   "prevEtd": null,
   "prevEta": null,
   "prevTt": null,

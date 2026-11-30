@@ -1,18 +1,5 @@
 [
  {
-  "carrier": "WHL",
-  "vessel": "WAN HAI 283",
-  "voyage": "S123",
-  "etd": "11-12 (Thu)",
-  "eta": "11-14 (Sat)",
-  "tt": 2,
-  "prevEtd": "11-11 (Wed)",
-  "prevEta": "11-13 (Fri)",
-  "prevTt": 2,
-  "changedFields": [],
-  "status": "departed"
- },
- {
   "carrier": "CNC",
   "vessel": "TERATAKI",
   "voyage": "NCX040S89",
@@ -76,7 +63,7 @@
   "prevEta": "12-01 (Tue)",
   "prevTt": 3,
   "changedFields": [],
-  "status": "same"
+  "status": "departed"
  },
  {
   "carrier": "WHL",
@@ -89,11 +76,8 @@
   "prevEtd": "11-28 (Sat)",
   "prevEta": "12-01 (Tue)",
   "prevTt": 3,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "departed"
  },
  {
   "carrier": "CNC",
@@ -102,14 +86,11 @@
   "etd": "12-02 (Wed)",
   "eta": "12-04 (Fri)",
   "tt": 2,
-  "prevEtd": "12-01 (Tue)",
+  "prevEtd": "12-02 (Wed)",
   "prevEta": "12-04 (Fri)",
-  "prevTt": 3,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 2,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "WHL",
@@ -173,14 +154,11 @@
   "etd": "12-14 (Mon)",
   "eta": "12-16 (Wed)",
   "tt": 2,
-  "prevEtd": "12-13 (Sun)",
-  "prevEta": "12-15 (Tue)",
+  "prevEtd": "12-14 (Mon)",
+  "prevEta": "12-16 (Wed)",
   "prevTt": 2,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "WHL",
@@ -214,28 +192,34 @@
   "vessel": "WAN HAI 283",
   "voyage": "S126",
   "service": "CHINA-THAILAND-KAMPUCHEA",
-  "etd": "12-23 (Wed)",
-  "eta": "12-25 (Fri)",
+  "etd": "12-21 (Mon)",
+  "eta": "12-23 (Wed)",
   "tt": 2,
   "prevEtd": "12-23 (Wed)",
   "prevEta": "12-25 (Fri)",
   "prevTt": 2,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "WHL",
   "vessel": "INTERASIA FORWARD",
   "voyage": "S194",
   "service": "China-Vietnam Service",
-  "etd": "12-24 (Thu)",
-  "eta": "12-28 (Mon)",
+  "etd": "12-23 (Wed)",
+  "eta": "12-27 (Sun)",
   "tt": 4,
   "prevEtd": "12-24 (Thu)",
   "prevEta": "12-28 (Mon)",
   "prevTt": 4,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "WHL",
@@ -272,11 +256,28 @@
   "etd": "12-28 (Mon)",
   "eta": "01-01 (Fri)",
   "tt": 4,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
+  "prevEtd": "12-28 (Mon)",
+  "prevEta": "01-01 (Fri)",
+  "prevTt": 4,
   "changedFields": [],
-  "status": "new"
+  "status": "same"
+ },
+ {
+  "carrier": "WHL",
+  "vessel": "WAN HAI 283",
+  "voyage": "S127",
+  "service": "CHINA-THAILAND-KAMPUCHEA",
+  "etd": "01-03 (Sun)",
+  "eta": "01-05 (Tue)",
+  "tt": 2,
+  "prevEtd": "01-05 (Tue)",
+  "prevEta": "01-07 (Thu)",
+  "prevTt": 2,
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "CNC",
@@ -302,20 +303,6 @@
   "prevEtd": "01-04 (Mon)",
   "prevEta": "01-08 (Fri)",
   "prevTt": 4,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "WHL",
-  "vessel": "WAN HAI 283",
-  "voyage": "S127",
-  "service": "CHINA-THAILAND-KAMPUCHEA",
-  "etd": "01-05 (Tue)",
-  "eta": "01-07 (Thu)",
-  "tt": 2,
-  "prevEtd": "01-05 (Tue)",
-  "prevEta": "01-07 (Thu)",
-  "prevTt": 2,
   "changedFields": [],
   "status": "same"
  },
@@ -395,6 +382,20 @@
   "etd": "01-18 (Mon)",
   "eta": "01-22 (Fri)",
   "tt": 4,
+  "prevEtd": "01-18 (Mon)",
+  "prevEta": "01-22 (Fri)",
+  "prevTt": 4,
+  "changedFields": [],
+  "status": "same"
+ },
+ {
+  "carrier": "WHL",
+  "vessel": "WAN HAI 290",
+  "voyage": "S096",
+  "service": "CHINA-THAILAND-KAMPUCHEA",
+  "etd": "01-23 (Sat)",
+  "eta": "01-26 (Tue)",
+  "tt": 3,
   "prevEtd": null,
   "prevEta": null,
   "prevTt": null,

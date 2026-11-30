@@ -1,31 +1,5 @@
 [
  {
-  "carrier": "CMA CGM",
-  "vessel": "ONE PEARL RIVER",
-  "voyage": "JVH000S19",
-  "etd": "11-11 (Wed)",
-  "eta": "11-14 (Sat)",
-  "tt": 3,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "WHL",
-  "vessel": "WAN HAI 105",
-  "voyage": "S468",
-  "etd": "11-12 (Thu)",
-  "eta": "11-14 (Sat)",
-  "tt": 2,
-  "prevEtd": "11-11 (Wed)",
-  "prevEta": "11-14 (Sat)",
-  "prevTt": 3,
-  "changedFields": [],
-  "status": "departed"
- },
- {
   "carrier": "WHL",
   "vessel": "WAN HAI 105",
   "voyage": "S469",
@@ -77,22 +51,7 @@
   "prevEta": "12-01 (Tue)",
   "prevTt": 3,
   "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "WHL",
-  "vessel": "WAN HAI 105",
-  "voyage": "S471",
-  "service": "Taiwan-Haiphong Service",
-  "etd": "12-02 (Wed)",
-  "eta": "12-04 (Fri)",
-  "tt": 2,
-  "rotation": "",
-  "prevEtd": "12-02 (Wed)",
-  "prevEta": "12-04 (Fri)",
-  "prevTt": 2,
-  "changedFields": [],
-  "status": "same"
+  "status": "departed"
  },
  {
   "carrier": "CMA CGM",
@@ -102,15 +61,11 @@
   "eta": "12-06 (Sun)",
   "tt": 3,
   "rotation": "Keelung → Kaohsiung → Haiphong",
-  "prevEtd": "12-01 (Tue)",
-  "prevEta": "12-05 (Sat)",
-  "prevTt": 4,
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEtd": "12-03 (Thu)",
+  "prevEta": "12-06 (Sun)",
+  "prevTt": 3,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "WHL",
@@ -151,13 +106,10 @@
   "tt": 6,
   "rotation": "Keelung → Kaohsiung → Haiphong",
   "prevEtd": "12-16 (Wed)",
-  "prevEta": "12-19 (Sat)",
-  "prevTt": 3,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEta": "12-22 (Tue)",
+  "prevTt": 6,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "CMA CGM",
@@ -167,15 +119,11 @@
   "eta": "12-29 (Tue)",
   "tt": 8,
   "rotation": "Keelung → Kaohsiung → Haiphong",
-  "prevEtd": "12-20 (Sun)",
-  "prevEta": "12-24 (Thu)",
-  "prevTt": 4,
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEtd": "12-21 (Mon)",
+  "prevEta": "12-29 (Tue)",
+  "prevTt": 8,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "WHL",
@@ -200,14 +148,10 @@
   "eta": "01-04 (Mon)",
   "tt": 10,
   "rotation": "Keelung → Kaohsiung → Haiphong",
-  "prevEtd": "12-24 (Thu)",
-  "prevEta": "12-28 (Mon)",
-  "prevTt": 4,
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEtd": "12-25 (Fri)",
+  "prevEta": "01-04 (Mon)",
+  "prevTt": 10,
+  "changedFields": [],
+  "status": "same"
  }
 ]

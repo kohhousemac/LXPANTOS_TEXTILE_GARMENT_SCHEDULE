@@ -172,12 +172,12 @@
  {
   "routeId": "krpus_vnsgn",
   "pod": "Ho Chi Minh",
-  "status": "collecting",
-  "calls": 0,
-  "avg_days": null,
-  "max_days": null,
+  "status": "ok",
+  "calls": 3,
+  "avg_days": 0.4,
+  "max_days": 0.8,
   "windowDays": 60,
-  "asOf": null
+  "asOf": "2026-11-27"
  },
  {
   "routeId": "krpus_idjkt",

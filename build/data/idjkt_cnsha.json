@@ -1,35 +1,5 @@
 [
  {
-  "carrier": "SINOKOR",
-  "vessel": "INCHEON VOYAGER",
-  "voyage": "2608N",
-  "etd": "11-01 (Sun)",
-  "eta": "11-14 (Sat)",
-  "tt": 13,
-  "closedCarriers": "SINOKOR",
-  "bookingClosed": true,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "SINOKOR",
-  "vessel": "HAPPY LUCKY",
-  "voyage": "2641N",
-  "etd": "11-03 (Tue)",
-  "eta": "11-15 (Sun)",
-  "tt": 12,
-  "closedCarriers": "SINOKOR",
-  "bookingClosed": true,
-  "prevEtd": "11-03 (Tue)",
-  "prevEta": "11-14 (Sat)",
-  "prevTt": 11,
-  "changedFields": [],
-  "status": "departed"
- },
- {
   "carrier": "NAMSUNG",
   "vessel": "STARSHIP JUPITER",
   "voyage": "2608N",
@@ -273,7 +243,7 @@
   "prevEta": "12-10 (Thu)",
   "prevTt": 13,
   "changedFields": [],
-  "status": "same"
+  "status": "departed"
  },
  {
   "carrier": "NAMSUNG",
@@ -288,11 +258,8 @@
   "prevEtd": "11-27 (Fri)",
   "prevEta": "12-13 (Sun)",
   "prevTt": 16,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "departed"
  },
  {
   "carrier": "HEUNG-A / NAMSUNG / SINOKOR",
@@ -400,14 +367,11 @@
   "tt": 14,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": "12-10 (Thu)",
-  "prevEta": "12-24 (Thu)",
+  "prevEtd": "12-11 (Fri)",
+  "prevEta": "12-25 (Fri)",
   "prevTt": 14,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "NAMSUNG",
@@ -419,14 +383,11 @@
   "tt": 17,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": "12-14 (Mon)",
-  "prevEta": "12-31 (Thu)",
+  "prevEtd": "12-13 (Sun)",
+  "prevEta": "12-30 (Wed)",
   "prevTt": 17,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "SINOKOR",
@@ -470,14 +431,11 @@
   "tt": 18,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": "12-18 (Fri)",
-  "prevEta": "01-05 (Tue)",
+  "prevEtd": "12-19 (Sat)",
+  "prevEta": "01-06 (Wed)",
   "prevTt": 18,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "NAMSUNG",
@@ -485,29 +443,32 @@
   "voyage": "0383N",
   "service": "KCI",
   "etd": "12-21 (Mon)",
-  "eta": "12-29 (Tue)",
-  "tt": 8,
+  "eta": "01-07 (Thu)",
+  "tt": 17,
   "closedCarriers": "",
   "bookingClosed": false,
   "prevEtd": "12-21 (Mon)",
   "prevEta": "12-29 (Tue)",
   "prevTt": 8,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "NAMSUNG",
   "vessel": "INTERASIA ENGAGE",
   "voyage": "0047N",
   "service": "KCI",
-  "etd": "12-25 (Fri)",
+  "etd": "12-27 (Sun)",
   "eta": "01-06 (Wed)",
-  "tt": 12,
+  "tt": 10,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": "12-23 (Wed)",
+  "prevEtd": "12-25 (Fri)",
   "prevEta": "01-06 (Wed)",
-  "prevTt": 14,
+  "prevTt": 12,
   "changedFields": [
    "etd",
    "tt"

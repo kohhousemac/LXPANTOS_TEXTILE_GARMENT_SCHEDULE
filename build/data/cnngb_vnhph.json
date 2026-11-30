@@ -1,20 +1,6 @@
 [
  {
   "carrier": "SITC",
-  "vessel": "SITC RENHE",
-  "voyage": "2630S",
-  "service": "CJV4",
-  "etd": "11-10 (Tue)",
-  "eta": "11-15 (Sun)",
-  "tt": 5,
-  "prevEtd": "11-10 (Tue)",
-  "prevEta": "11-15 (Sun)",
-  "prevTt": 5,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "SITC",
   "vessel": "SIRI BHUM",
   "voyage": "2645S",
   "service": "CJV5(SNL)",
@@ -61,11 +47,11 @@
   "voyage": "2632S",
   "service": "CJV4",
   "etd": "11-24 (Tue)",
-  "eta": "11-28 (Sat)",
-  "tt": 4,
+  "eta": "11-29 (Sun)",
+  "tt": 5,
   "prevEtd": "11-24 (Tue)",
-  "prevEta": "11-29 (Sun)",
-  "prevTt": 5,
+  "prevEta": "11-28 (Sat)",
+  "prevTt": 4,
   "changedFields": [],
   "status": "departed"
  },
@@ -77,9 +63,9 @@
   "etd": "11-25 (Wed)",
   "eta": "12-02 (Wed)",
   "tt": 7,
-  "prevEtd": "11-26 (Thu)",
+  "prevEtd": "11-25 (Wed)",
   "prevEta": "12-02 (Wed)",
-  "prevTt": 6,
+  "prevTt": 7,
   "changedFields": [],
   "status": "departed"
  },
@@ -116,14 +102,17 @@
   "vessel": "SITC RENHE",
   "voyage": "2632S",
   "service": "CJV4",
-  "etd": "12-08 (Tue)",
+  "etd": "12-09 (Wed)",
   "eta": "12-13 (Sun)",
-  "tt": 5,
+  "tt": 4,
   "prevEtd": "12-08 (Tue)",
   "prevEta": "12-13 (Sun)",
   "prevTt": 5,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",
@@ -131,11 +120,11 @@
   "voyage": "2649S",
   "service": "CJV5(SNL)",
   "etd": "12-10 (Thu)",
-  "eta": "12-16 (Wed)",
-  "tt": 6,
+  "eta": "12-17 (Thu)",
+  "tt": 7,
   "prevEtd": "12-10 (Thu)",
-  "prevEta": "12-17 (Thu)",
-  "prevTt": 7,
+  "prevEta": "12-16 (Wed)",
+  "prevTt": 6,
   "changedFields": [
    "eta",
    "tt"
@@ -150,14 +139,11 @@
   "etd": "12-17 (Thu)",
   "eta": "12-21 (Mon)",
   "tt": 4,
-  "prevEtd": "12-16 (Wed)",
+  "prevEtd": "12-17 (Thu)",
   "prevEta": "12-21 (Mon)",
-  "prevTt": 5,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 4,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "SITC",
@@ -192,12 +178,12 @@
   "vessel": "SIRI BHUM",
   "voyage": "2651S",
   "service": "CJV5(SNL)",
-  "etd": "12-23 (Wed)",
+  "etd": "12-24 (Thu)",
   "eta": "12-29 (Tue)",
-  "tt": 6,
-  "prevEtd": "12-24 (Thu)",
+  "tt": 5,
+  "prevEtd": "12-23 (Wed)",
   "prevEta": "12-29 (Tue)",
-  "prevTt": 5,
+  "prevTt": 6,
   "changedFields": [
    "etd",
    "tt"

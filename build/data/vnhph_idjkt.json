@@ -1,20 +1,6 @@
 [
  {
   "carrier": "SITC",
-  "vessel": "SITC SHIDAO",
-  "voyage": "2630S",
-  "service": "JTH",
-  "etd": "11-05 (Thu)",
-  "eta": "11-14 (Sat)",
-  "tt": 9,
-  "prevEtd": "11-05 (Thu)",
-  "prevEta": "11-14 (Sat)",
-  "prevTt": 9,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "SITC",
   "vessel": "M. ATLAS",
   "voyage": "2632S",
   "service": "JTH",
@@ -47,11 +33,11 @@
   "voyage": "2654S",
   "service": "JTH",
   "etd": "11-25 (Wed)",
-  "eta": "12-06 (Sun)",
-  "tt": 11,
+  "eta": "12-05 (Sat)",
+  "tt": 10,
   "prevEtd": "11-25 (Wed)",
-  "prevEta": "12-05 (Sat)",
-  "prevTt": 10,
+  "prevEta": "12-06 (Sun)",
+  "prevTt": 11,
   "changedFields": [],
   "status": "departed"
  },

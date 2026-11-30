@@ -80,30 +80,32 @@
   "voyage": "GU646W",
   "service": "AMERICA SERVICE",
   "etd": "12-02 (Wed)",
-  "eta": "12-30 (Wed)",
-  "tt": 28,
+  "eta": "01-01 (Fri)",
+  "tt": 30,
   "rotation": "Vung Tau → Singapore → New York",
   "prevEtd": "12-02 (Wed)",
   "prevEta": "12-30 (Wed)",
   "prevTt": 28,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "CMA CGM",
   "vessel": "APL ESPLANADE",
   "voyage": "CBX0O0E19",
   "service": "CBX",
-  "etd": "12-04 (Fri)",
+  "etd": "12-06 (Sun)",
   "eta": "01-15 (Fri)",
-  "tt": 42,
+  "tt": 40,
   "rotation": "Vung Tau → Shanghai → Busan → Norfolk → New York",
-  "prevEtd": "12-03 (Thu)",
-  "prevEta": "01-16 (Sat)",
-  "prevTt": 44,
+  "prevEtd": "12-04 (Fri)",
+  "prevEta": "01-15 (Fri)",
+  "prevTt": 42,
   "changedFields": [
    "etd",
-   "eta",
    "tt"
   ],
   "status": "changed"
@@ -114,29 +116,35 @@
   "voyage": "CBX0Q0E19",
   "service": "CBX",
   "etd": "12-08 (Tue)",
-  "eta": "01-23 (Sat)",
-  "tt": 46,
+  "eta": "01-22 (Fri)",
+  "tt": 45,
   "rotation": "Vung Tau → Yantian → Shanghai → Busan → Norfolk → New York",
   "prevEtd": "12-08 (Tue)",
   "prevEta": "01-23 (Sat)",
   "prevTt": 46,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "MSC",
   "vessel": "MSC MAEVA",
   "voyage": "GU648W",
   "service": "AMERICA SERVICE",
-  "etd": "12-13 (Sun)",
-  "eta": "01-10 (Sun)",
+  "etd": "12-14 (Mon)",
+  "eta": "01-11 (Mon)",
   "tt": 28,
   "rotation": "Vung Tau → Singapore → New York",
   "prevEtd": "12-13 (Sun)",
   "prevEta": "01-10 (Sun)",
   "prevTt": 28,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "CMA CGM",
@@ -162,11 +170,11 @@
   "eta": "02-03 (Wed)",
   "tt": 43,
   "rotation": "Vung Tau → Yantian → Shanghai → Busan → Norfolk → New York",
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
+  "prevEtd": "12-22 (Tue)",
+  "prevEta": "02-03 (Wed)",
+  "prevTt": 43,
   "changedFields": [],
-  "status": "new"
+  "status": "same"
  },
  {
   "carrier": "MSC",
@@ -189,13 +197,16 @@
   "voyage": "GU649W",
   "service": "AMERICA SERVICE",
   "etd": "12-22 (Tue)",
-  "eta": "01-19 (Tue)",
-  "tt": 28,
+  "eta": "01-20 (Wed)",
+  "tt": 29,
   "rotation": "Vung Tau → Singapore → New York",
   "prevEtd": "12-22 (Tue)",
   "prevEta": "01-19 (Tue)",
   "prevTt": 28,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  }
 ]

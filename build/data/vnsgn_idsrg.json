@@ -1,19 +1,6 @@
 [
  {
   "carrier": "EMC",
-  "vessel": "EVER CANDID",
-  "voyage": "0561-092S",
-  "etd": "11-04 (Wed)",
-  "eta": "11-13 (Fri)",
-  "tt": 9,
-  "prevEtd": "11-04 (Wed)",
-  "prevEta": "11-14 (Sat)",
-  "prevTt": 10,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "EMC",
   "vessel": "EVER CHASTE",
   "voyage": "0562-098S",
   "service": "",
@@ -52,7 +39,7 @@
   "prevEta": "12-06 (Sun)",
   "prevTt": 8,
   "changedFields": [],
-  "status": "same"
+  "status": "departed"
  },
  {
   "carrier": "EMC",

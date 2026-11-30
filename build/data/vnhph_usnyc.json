@@ -72,7 +72,7 @@
   "prevEta": "12-30 (Wed)",
   "prevTt": 31,
   "changedFields": [],
-  "status": "same"
+  "status": "departed"
  },
  {
   "carrier": "CMA CGM",
@@ -83,14 +83,11 @@
   "eta": "01-08 (Fri)",
   "tt": 38,
   "rotation": "Haiphong → Hong Kong → Kaohsiung → Yantian → Colon → Savannah → New York",
-  "prevEtd": "11-30 (Mon)",
+  "prevEtd": "12-01 (Tue)",
   "prevEta": "01-08 (Fri)",
-  "prevTt": 39,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 38,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "MSC",
@@ -98,14 +95,17 @@
   "voyage": "GU647W",
   "service": "AMERICA SERVICE",
   "etd": "12-01 (Tue)",
-  "eta": "01-01 (Fri)",
-  "tt": 31,
+  "eta": "01-02 (Sat)",
+  "tt": 32,
   "rotation": "Haiphong → Dong Nai → Singapore → New York",
   "prevEtd": "12-01 (Tue)",
   "prevEta": "01-01 (Fri)",
   "prevTt": 31,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "CMA CGM",
@@ -123,21 +123,6 @@
   "status": "same"
  },
  {
-  "carrier": "MSC",
-  "vessel": "MSC MAEVA",
-  "voyage": "GU648W",
-  "service": "AMERICA SERVICE",
-  "etd": "12-10 (Thu)",
-  "eta": "01-10 (Sun)",
-  "tt": 31,
-  "rotation": "Haiphong → Vung Tau → Singapore → New York",
-  "prevEtd": "12-10 (Thu)",
-  "prevEta": "01-10 (Sun)",
-  "prevTt": 31,
-  "changedFields": [],
-  "status": "same"
- },
- {
   "carrier": "CMA CGM",
   "vessel": "TAIPEI TRIUMPH",
   "voyage": "TWS0Q0E19",
@@ -151,6 +136,24 @@
   "prevTt": 43,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "MSC",
+  "vessel": "MSC MAEVA",
+  "voyage": "GU648W",
+  "service": "AMERICA SERVICE",
+  "etd": "12-11 (Fri)",
+  "eta": "01-11 (Mon)",
+  "tt": 31,
+  "rotation": "Haiphong → Vung Tau → Singapore → New York",
+  "prevEtd": "12-10 (Thu)",
+  "prevEta": "01-10 (Sun)",
+  "prevTt": 31,
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "CMA CGM",
@@ -173,14 +176,17 @@
   "voyage": "GU649W",
   "service": "AMERICA SERVICE",
   "etd": "12-19 (Sat)",
-  "eta": "01-19 (Tue)",
-  "tt": 31,
+  "eta": "01-20 (Wed)",
+  "tt": 32,
   "rotation": "Haiphong → Vung Tau → Singapore → New York",
   "prevEtd": "12-19 (Sat)",
   "prevEta": "01-19 (Tue)",
   "prevTt": 31,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "MSC",

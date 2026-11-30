@@ -89,30 +89,30 @@
   "tt": 1,
   "closedCarriers": "KMTC",
   "bookingClosed": true,
-  "prevEtd": "12-02 (Wed)",
-  "prevEta": "12-03 (Thu)",
+  "prevEtd": "12-03 (Thu)",
+  "prevEta": "12-04 (Fri)",
   "prevTt": 1,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC",
   "vessel": "SUNNY KALMIA",
   "voyage": "2623S",
   "service": "IHS1",
-  "etd": "12-08 (Tue)",
-  "eta": "12-09 (Wed)",
+  "etd": "12-10 (Thu)",
+  "eta": "12-11 (Fri)",
   "tt": 1,
   "closedCarriers": "KMTC",
   "bookingClosed": true,
   "prevEtd": "12-08 (Tue)",
   "prevEta": "12-09 (Wed)",
   "prevTt": 1,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "KMTC",
@@ -124,14 +124,11 @@
   "tt": 2,
   "closedCarriers": "KMTC",
   "bookingClosed": true,
-  "prevEtd": "12-15 (Tue)",
-  "prevEta": "12-17 (Thu)",
+  "prevEtd": "12-16 (Wed)",
+  "prevEta": "12-18 (Fri)",
   "prevTt": 2,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC",
@@ -154,31 +151,38 @@
   "vessel": "SUNNY KALMIA",
   "voyage": "2624S",
   "service": "IHS1",
-  "etd": "12-21 (Mon)",
-  "eta": "12-23 (Wed)",
-  "tt": 2,
+  "etd": "12-23 (Wed)",
+  "eta": "12-24 (Thu)",
+  "tt": 1,
   "closedCarriers": "",
   "bookingClosed": false,
   "prevEtd": "12-21 (Mon)",
   "prevEta": "12-23 (Wed)",
   "prevTt": 2,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "KMTC",
   "vessel": "STAR SKIPPER",
   "voyage": "2624S",
   "service": "BIH",
-  "etd": "12-23 (Wed)",
-  "eta": "12-25 (Fri)",
+  "etd": "12-24 (Thu)",
+  "eta": "12-26 (Sat)",
   "tt": 2,
   "closedCarriers": "",
   "bookingClosed": false,
   "prevEtd": "12-23 (Wed)",
   "prevEta": "12-25 (Fri)",
   "prevTt": 2,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  }
 ]

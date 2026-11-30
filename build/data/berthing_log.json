@@ -1,1 +1,32 @@
-[]
+[
+ {
+  "routeId": "krpus_vnsgn",
+  "pod": "Ho Chi Minh",
+  "vessel": "DONGJIN CONFIDENT",
+  "voyage": "0152",
+  "eta": "2026-10-07 16:30",
+  "etb": "2026-10-07 22:00",
+  "wait_hours": 5.5,
+  "observedAt": "2026-11-27"
+ },
+ {
+  "routeId": "krpus_vnsgn",
+  "pod": "Ho Chi Minh",
+  "vessel": "DONGJIN CONFIDENT",
+  "voyage": "0153",
+  "eta": "2026-10-31 01:00",
+  "etb": "2026-10-31 06:50",
+  "wait_hours": 5.83,
+  "observedAt": "2026-11-27"
+ },
+ {
+  "routeId": "krpus_vnsgn",
+  "pod": "Ho Chi Minh",
+  "vessel": "DONGJIN CONFIDENT",
+  "voyage": "0154",
+  "eta": "2026-11-23 01:20",
+  "etb": "2026-11-23 21:05",
+  "wait_hours": 19.75,
+  "observedAt": "2026-11-27"
+ }
+]
