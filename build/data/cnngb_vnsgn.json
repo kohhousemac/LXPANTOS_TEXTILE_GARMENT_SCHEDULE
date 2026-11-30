@@ -96,5 +96,47 @@
   "prevTt": 5,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "SITC RUIDE",
+  "voyage": "2626S",
+  "service": "VTX2",
+  "etd": "12-29 (Tue)",
+  "eta": "01-03 (Sun)",
+  "tt": 5,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "SITC MINGDE",
+  "voyage": "2626S",
+  "service": "VTX2",
+  "etd": "01-03 (Sun)",
+  "eta": "01-08 (Fri)",
+  "tt": 5,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "SUNRISE DRAGON",
+  "voyage": "2702S",
+  "service": "VTX2",
+  "etd": "01-10 (Sun)",
+  "eta": "01-15 (Fri)",
+  "tt": 5,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  }
 ]

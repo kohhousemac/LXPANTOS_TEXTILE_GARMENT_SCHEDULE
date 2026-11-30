@@ -272,20 +272,6 @@
   "status": "same"
  },
  {
-  "carrier": "SITC",
-  "vessel": "ERASMUS OASIS",
-  "voyage": "2657N",
-  "service": "JTH",
-  "etd": "12-26 (Sat)",
-  "eta": "01-05 (Tue)",
-  "tt": 10,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "changedFields": [],
-  "status": "new"
- },
- {
   "carrier": "MSK",
   "vessel": "OKEE CORNELIA",
   "voyage": "652N",
@@ -298,5 +284,21 @@
   "prevTt": null,
   "changedFields": [],
   "status": "new"
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "ERASMUS OASIS",
+  "voyage": "2657N",
+  "service": "JTH",
+  "etd": "12-27 (Sun)",
+  "eta": "01-05 (Tue)",
+  "tt": 9,
+  "prevEtd": "12-26 (Sat)",
+  "prevEta": "01-05 (Tue)",
+  "prevTt": 10,
+  "changedFields": [
+   "etd"
+  ],
+  "status": "changed"
  }
 ]

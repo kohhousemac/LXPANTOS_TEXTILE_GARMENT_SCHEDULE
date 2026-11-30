@@ -89,13 +89,12 @@
   "voyage": "2631N",
   "service": "CJV6",
   "etd": "12-10 (Thu)",
-  "eta": "12-24 (Thu)",
-  "tt": 14,
-  "prevEtd": "12-09 (Wed)",
-  "prevEta": "12-23 (Wed)",
+  "eta": "12-25 (Fri)",
+  "tt": 15,
+  "prevEtd": "12-10 (Thu)",
+  "prevEta": "12-24 (Thu)",
   "prevTt": 14,
   "changedFields": [
-   "etd",
    "eta"
   ],
   "status": "changed"
@@ -119,15 +118,15 @@
   "vessel": "SITC DALIAN",
   "voyage": "2641N",
   "service": "CJV7",
-  "etd": "12-17 (Thu)",
-  "eta": "12-21 (Mon)",
+  "etd": "12-18 (Fri)",
+  "eta": "12-22 (Tue)",
   "tt": 4,
-  "prevEtd": "12-18 (Fri)",
+  "prevEtd": "12-17 (Thu)",
   "prevEta": "12-21 (Mon)",
-  "prevTt": 3,
+  "prevTt": 4,
   "changedFields": [
    "etd",
-   "tt"
+   "eta"
   ],
   "status": "changed"
  },
@@ -192,9 +191,40 @@
   "vessel": "SITC DALIAN",
   "voyage": "2643N",
   "service": "CJV7",
-  "etd": "12-28 (Mon)",
-  "eta": "01-01 (Fri)",
+  "etd": "12-29 (Tue)",
+  "eta": "01-02 (Sat)",
   "tt": 4,
+  "prevEtd": "12-28 (Mon)",
+  "prevEta": "01-01 (Fri)",
+  "prevTt": 4,
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "SITC MINHE",
+  "voyage": "2633N",
+  "service": "CJV6",
+  "etd": "12-31 (Thu)",
+  "eta": "01-14 (Thu)",
+  "tt": 14,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "SITC YIHE",
+  "voyage": "2701N",
+  "service": "CJV6",
+  "etd": "01-10 (Sun)",
+  "eta": "01-25 (Mon)",
+  "tt": 15,
   "prevEtd": null,
   "prevEta": null,
   "prevTt": null,

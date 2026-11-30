@@ -196,5 +196,47 @@
    "tt"
   ],
   "status": "changed"
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "NOVA STAR",
+  "voyage": "2646S",
+  "service": "CJV4",
+  "etd": "01-01 (Fri)",
+  "eta": "01-04 (Mon)",
+  "tt": 3,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "SITC RENHE",
+  "voyage": "2634S",
+  "service": "CJV4",
+  "etd": "01-04 (Mon)",
+  "eta": "01-09 (Sat)",
+  "tt": 5,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "SITC ANHE",
+  "voyage": "2702S",
+  "service": "CJV4",
+  "etd": "01-13 (Wed)",
+  "eta": "01-17 (Sun)",
+  "tt": 4,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  }
 ]
