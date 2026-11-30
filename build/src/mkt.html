@@ -1,4 +1,65 @@
 <script>
+// ---- Market rate, several carriers per lane (US FAK spot, 2026-11-30): one line per carrier ----
+window.lxMktMulti = function (el, rows) {
+  var PAL = ['#2563eb', '#e11d48', '#16a34a', '#d97706', '#7c3aed', '#0891b2', '#475569', '#db2777'];
+  var by = {}, order = [];
+  rows.forEach(function (r) { if (!by[r.c]) { by[r.c] = []; order.push(r.c); } by[r.c].push(r); });
+  var lastT = rows[rows.length - 1].t;
+  var latest = rows.filter(function (r) { return r.t === lastT; }).sort(function (a, b) { return a.v - b.v; });
+  order.sort(function (a, b) {
+    var la = by[a][by[a].length - 1], lb = by[b][by[b].length - 1];
+    return (lb.t - la.t) || (la.v - lb.v);
+  });
+  var col = {}; order.forEach(function (c, i) { col[c] = PAL[i % PAL.length]; });
+  var big = document.createElement('div'); big.className = 'lx-mkt-big';
+  var lo = latest[0], hi = latest[latest.length - 1];
+  var bv = document.createElement('span'); bv.className = 'lx-mkt-big-v';
+  bv.textContent = '$' + lo.v.toLocaleString() + (hi.v !== lo.v ? ' ~ $' + hi.v.toLocaleString() : '');
+  big.appendChild(bv);
+  var bn = document.createElement('span'); bn.className = 'lx-mkt-big-d';
+  bn.textContent = (lo.note || lo.date.slice(0, 7)) + ' · 최저 ' + lo.c + ' · ' + latest.length + '개 선사';
+  big.appendChild(bn);
+  el.appendChild(big);
+  var W = el.clientWidth || 600, H = 170, top = 10, bottom = 22, left = 46, right = 12;
+  var svg = d3.select(el).append('svg').attr('width', '100%').attr('viewBox', '0 0 ' + W + ' ' + H)
+    .attr('role', 'img').attr('aria-label', 'Market rate 40ft by carrier over time');
+  var tMin = rows[0].t, tMax = lastT; if (tMax === tMin) tMax = tMin + 864e5;
+  var x = d3.scaleLinear([tMin, tMax], [left, W - right]);
+  var y = d3.scaleLinear().domain([0, d3.max(rows, function (r) { return r.v; })]).nice().range([H - bottom, top]);
+  var g = svg.append('g');
+  var yt = y.ticks(4);
+  g.selectAll('line.grid').data(yt).join('line').attr('x1', left).attr('x2', W - right)
+    .attr('y1', function (t) { return y(t); }).attr('y2', function (t) { return y(t); }).attr('stroke', 'var(--cds-chart-grid, var(--color-border-line))');
+  g.selectAll('text.yt').data(yt).join('text').attr('x', left - 6).attr('y', function (t) { return y(t) + 4; })
+    .attr('text-anchor', 'end').attr('font-size', 10).attr('fill', 'var(--color-fg-muted)')
+    .text(function (t) { return '$' + (t >= 1000 ? (t / 1000) + 'k' : t); });
+  var months = {}; rows.forEach(function (r) { months[r.t] = r.note || r.date.slice(5, 7); });
+  Object.keys(months).forEach(function (t) {
+    g.append('text').attr('x', x(+t)).attr('y', H - 6).attr('text-anchor', 'middle').attr('font-size', 10)
+      .attr('fill', 'var(--color-fg-muted)').text(months[t]);
+  });
+  order.forEach(function (c) {
+    var rs = by[c];
+    g.append('path').datum(rs).attr('fill', 'none').attr('stroke', col[c]).attr('stroke-width', 1.8)
+      .attr('d', d3.line().x(function (r) { return x(r.t); }).y(function (r) { return y(r.v); }));
+    rs.forEach(function (r) {
+      g.append('circle').attr('cx', x(r.t)).attr('cy', y(r.v)).attr('r', 2.8).attr('fill', col[c])
+        .append('title').text(c + ' · ' + (r.note || r.date) + ' · $' + r.v.toLocaleString());
+    });
+  });
+  var lg = document.createElement('div');
+  lg.style.cssText = 'display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;margin-top:4px';
+  order.forEach(function (c) {
+    var last = by[c][by[c].length - 1];
+    var s = document.createElement('span');
+    var sw = document.createElement('i');
+    sw.style.cssText = 'display:inline-block;width:10px;height:3px;border-radius:2px;margin-right:5px;vertical-align:middle;background:' + col[c];
+    s.appendChild(sw);
+    s.appendChild(document.createTextNode(c + ' $' + last.v.toLocaleString() + (last.t !== lastT ? ' (' + (last.note || last.date.slice(0, 7)) + ')' : '')));
+    lg.appendChild(s);
+  });
+  el.appendChild(lg);
+};
 // ---- Market rate (40ft) mini chart under each lane's schedule (same as the dashboard) ----
 (function () {
   function mktDraw(el, id) {
@@ -11,12 +72,13 @@
       return;
     }
     var rows = (g.data || []).filter(function (r) { return r.routeId === id && Number(r.ft40) > 0; })
-      .map(function (r) { return { date: r.date, period: r.period, note: r.note || '', terms: r.terms, v: Number(r.ft40), t: new Date(r.date + 'T00:00:00').getTime() }; })
+      .map(function (r) { return { date: r.date, period: r.period, note: r.note || '', c: r.carrier || '', terms: r.terms, v: Number(r.ft40), t: new Date(r.date + 'T00:00:00').getTime() }; })
       .sort(function (a, b) { return a.t - b.t; });
     if (!rows.length) {
       var e = document.createElement('p'); e.className = 'lx-mkt-empty'; e.textContent = '—'; el.appendChild(e);
       return;
     }
+    if (window.lxMktMulti && rows.some(function (r) { return r.c; })) { window.lxMktMulti(el, rows); return; }
     var color = (dash.colors && dash.colors[1]) || '#2563eb';
     // Headline: latest rate and its change from the previous figure.
     var lastR = rows[rows.length - 1], prevR = rows.length > 1 ? rows[rows.length - 2] : null;

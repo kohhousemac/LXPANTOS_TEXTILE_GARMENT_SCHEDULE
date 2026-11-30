@@ -41,6 +41,7 @@ PC_IDS = {'cnsha_vnhph', 'cnsha_vnsgn', 'cnshk_vnsgn', 'hkhkg_vnhph', 'hkhkg_vns
 PC_PANEL = '''        <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-{route}" data-source="port_calls_asia"></div></div>'''
 
 MKT_PANEL = '''        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-{route}" data-source="market_rate_40"></div></div>'''
+MKT_PANEL_US = MKT_PANEL.replace('40ft · USD · CY-CY · LX Pantos rate', '40ft · USD · 선사별 US FAK(SPOT) · 월별 · LX Pantos rate')
 def _mkt_ids():
     try: return {r.get('routeId') for r in json.loads((DATA / 'market_rate_40.json').read_text(encoding='utf-8'))}
     except Exception: return set()
@@ -135,7 +136,7 @@ def lane_page(page_id, tab_id, pod, route, pol_name, pod_name, hidden):
           </table>
         </div>
 {PC_PANEL.format(route=route) if not route.startswith(('krpus_trist', 'krpus_eg')) else ''}
-{MKT_PANEL.format(route=route) if route in MKT_IDS else ''}
+{(MKT_PANEL_US if route in USA_IDS else MKT_PANEL).format(route=route) if route in MKT_IDS else ''}
 {BW_PANEL.format(route=route, sub=BW_SUB[route], log=('whl_berth_log' if 'WHL' in BW_SUB[route] or '완하이' in BW_SUB[route] else 'sitc_berth_log')) if route in BW_SUB else ''}
 {('        <div class="lx-berth-mini dash-skeleton" data-draw="berthmini-' + route + '" data-source="berthing_wait"></div>') if route in BERTH_MINI else ''}
       </section>
