@@ -2,7 +2,7 @@
 
     python3 build/us_fak.py <xlsx> [--asof 2026-11] [--out build/data/market_rate_40.json]
 
-Reads the 셀링 sheet (LX Pantos selling spot rate; 바잉 = carrier buying cost, never published).
+Reads the 셀링 sheet (40ft column only is published) (LX Pantos selling spot rate; 바잉 = carrier buying cost, never published).
 Columns: 월 | POL | POD | CARRIER | 20' | 40' | 45'. One row per month/lane/carrier.
 POL Haiphong / Ho Chi Minh / Jakarta (with or without "VTN, " / "IDN, " prefix);
 POD New York -> <pol>_usnyc, Los Angeles or Long Beach -> the lane's West Coast table.
@@ -51,7 +51,7 @@ def parse(xlsx, asof):
         rid = p + '_usnyc' if d == 'new york' else WEST[p]
         out.append({'routeId': rid, 'label': f"{POLN[p]} → {'New York' if d == 'new york' else 'LA / Long Beach'}",
                     'terms': 'CY-CY', 'period': f'{year}-{mo:02d}', 'date': f'{year}-{mo:02d}-01',
-                    'ft40': num(f40), 'ft20': num(f20), 'ft45': num(f45),
+                    'ft40': num(f40),  # 40ft only (20'/45' not published)
                     'carrier': CAR.get(str(car).strip().upper(), str(car).strip()), 'pod': str(pod).strip(),
                     'note': f'{mo}월', 'source': 'US FAK'})
     return out, skipped
