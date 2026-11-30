@@ -259,20 +259,6 @@
  },
  {
   "carrier": "SITC",
-  "vessel": "TIDE VANTAGE",
-  "voyage": "2666S",
-  "service": "VTX8",
-  "etd": "12-06 (Sun)",
-  "eta": "12-16 (Wed)",
-  "tt": 10,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "changedFields": [],
-  "status": "new"
- },
- {
-  "carrier": "SITC",
   "vessel": "SITC MACAO",
   "voyage": "2626S",
   "service": "CVS2",
