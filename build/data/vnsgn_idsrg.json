@@ -74,13 +74,16 @@
   "vessel": "EVER CANDID",
   "voyage": "0568-094S",
   "service": "VMI",
-  "etd": "12-20 (Sun)",
-  "eta": "12-28 (Mon)",
+  "etd": "12-22 (Tue)",
+  "eta": "12-30 (Wed)",
   "tt": 8,
   "prevEtd": "12-20 (Sun)",
   "prevEta": "12-28 (Mon)",
   "prevTt": 8,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  }
 ]

@@ -61,5 +61,20 @@
   "prevTt": 32,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "CMA CGM",
+  "vessel": "CMA CGM ALCESTE",
+  "voyage": "PHX0O0W19",
+  "service": "BEX2",
+  "etd": "12-28 (Mon)",
+  "eta": "01-28 (Thu)",
+  "tt": 31,
+  "rotation": "Shanghai → Alexandria",
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  }
 ]

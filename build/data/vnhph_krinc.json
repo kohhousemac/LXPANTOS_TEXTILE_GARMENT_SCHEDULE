@@ -379,22 +379,6 @@
   "status": "same"
  },
  {
-  "carrier": "KMTC",
-  "vessel": "SKY MOON",
-  "voyage": "2620N",
-  "service": "HPX1",
-  "etd": "12-02 (Wed)",
-  "eta": "12-08 (Tue)",
-  "tt": 6,
-  "closedCarriers": "KMTC",
-  "bookingClosed": true,
-  "prevEtd": "12-02 (Wed)",
-  "prevEta": "12-08 (Tue)",
-  "prevTt": 6,
-  "changedFields": [],
-  "status": "same"
- },
- {
   "carrier": "PANOCEAN",
   "vessel": "SKY HOPE",
   "voyage": "2621N",
@@ -411,6 +395,25 @@
   "status": "same"
  },
  {
+  "carrier": "KMTC",
+  "vessel": "SKY MOON",
+  "voyage": "2620N",
+  "service": "HPX1",
+  "etd": "12-03 (Thu)",
+  "eta": "12-09 (Wed)",
+  "tt": 6,
+  "closedCarriers": "KMTC",
+  "bookingClosed": true,
+  "prevEtd": "12-02 (Wed)",
+  "prevEta": "12-08 (Tue)",
+  "prevTt": 6,
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
+ },
+ {
   "carrier": "NAMSUNG",
   "vessel": "KMTC POHANG",
   "voyage": "2617N",
@@ -423,22 +426,6 @@
   "prevEtd": "12-05 (Sat)",
   "prevEta": "12-10 (Thu)",
   "prevTt": 5,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "PANOCEAN",
-  "vessel": "STAR EXPLORER",
-  "voyage": "2623N",
-  "service": "BIH",
-  "etd": "12-05 (Sat)",
-  "eta": "12-13 (Sun)",
-  "tt": 8,
-  "closedCarriers": "",
-  "bookingClosed": false,
-  "prevEtd": "12-05 (Sat)",
-  "prevEta": "12-13 (Sun)",
-  "prevTt": 8,
   "changedFields": [],
   "status": "same"
  },
@@ -462,7 +449,7 @@
   "status": "changed"
  },
  {
-  "carrier": "KMTC / NAMSUNG",
+  "carrier": "KMTC / NAMSUNG / PANOCEAN",
   "vessel": "STAR EXPLORER",
   "voyage": "2623N",
   "service": "BIH",
@@ -558,23 +545,7 @@
   "status": "same"
  },
  {
-  "carrier": "KMTC",
-  "vessel": "SKY TIARA",
-  "voyage": "2621N",
-  "service": "HPX1",
-  "etd": "12-08 (Tue)",
-  "eta": "12-14 (Mon)",
-  "tt": 6,
-  "closedCarriers": "KMTC",
-  "bookingClosed": true,
-  "prevEtd": "12-08 (Tue)",
-  "prevEta": "12-14 (Mon)",
-  "prevTt": 6,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "NAMSUNG / PANOCEAN",
+  "carrier": "NAMSUNG",
   "vessel": "SM TOKYO",
   "voyage": "2622E",
   "service": "KHX",
@@ -588,6 +559,45 @@
   "prevTt": 6,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "KMTC",
+  "vessel": "SKY TIARA",
+  "voyage": "2621N",
+  "service": "HPX1",
+  "etd": "12-09 (Wed)",
+  "eta": "12-15 (Tue)",
+  "tt": 6,
+  "closedCarriers": "KMTC",
+  "bookingClosed": true,
+  "prevEtd": "12-08 (Tue)",
+  "prevEta": "12-14 (Mon)",
+  "prevTt": 6,
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
+ },
+ {
+  "carrier": "PANOCEAN",
+  "vessel": "SM TOKYO",
+  "voyage": "2622E",
+  "service": "KHX",
+  "etd": "12-10 (Thu)",
+  "eta": "12-15 (Tue)",
+  "tt": 5,
+  "closedCarriers": "",
+  "bookingClosed": false,
+  "prevEtd": "12-08 (Tue)",
+  "prevEta": "12-14 (Mon)",
+  "prevTt": 6,
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "NAMSUNG",
@@ -765,39 +775,26 @@
   "status": "same"
  },
  {
-  "carrier": "PANOCEAN",
-  "vessel": "STAR EXPLORER",
+  "carrier": "KMTC / NAMSUNG",
+  "vessel": "STAR FRONTIER",
   "voyage": "2624N",
-  "service": "BIH",
+  "service": "IHS1",
   "etd": "12-19 (Sat)",
   "eta": "12-26 (Sat)",
   "tt": 7,
   "closedCarriers": "",
   "bookingClosed": false,
   "prevEtd": "12-19 (Sat)",
-  "prevEta": "12-26 (Sat)",
-  "prevTt": 7,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "KMTC / NAMSUNG",
-  "vessel": "STAR FRONTIER",
-  "voyage": "2624N",
-  "service": "IHS1",
-  "etd": "12-19 (Sat)",
-  "eta": "12-25 (Fri)",
-  "tt": 6,
-  "closedCarriers": "",
-  "bookingClosed": false,
-  "prevEtd": "12-19 (Sat)",
   "prevEta": "12-25 (Fri)",
   "prevTt": 6,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
-  "carrier": "KMTC / NAMSUNG",
+  "carrier": "KMTC / NAMSUNG / PANOCEAN",
   "vessel": "STAR EXPLORER",
   "voyage": "2624N",
   "service": "BIH",
@@ -845,23 +842,7 @@
   "status": "same"
  },
  {
-  "carrier": "KMTC",
-  "vessel": "SKY TIARA",
-  "voyage": "2622N",
-  "service": "HPX1",
-  "etd": "12-22 (Tue)",
-  "eta": "12-28 (Mon)",
-  "tt": 6,
-  "closedCarriers": "",
-  "bookingClosed": false,
-  "prevEtd": "12-22 (Tue)",
-  "prevEta": "12-28 (Mon)",
-  "prevTt": 6,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "NAMSUNG / PANOCEAN",
+  "carrier": "NAMSUNG",
   "vessel": "SM TOKYO",
   "voyage": "2623E",
   "service": "KHX",
@@ -875,6 +856,44 @@
   "prevTt": 6,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "KMTC",
+  "vessel": "SKY TIARA",
+  "voyage": "2622N",
+  "service": "HPX1",
+  "etd": "12-23 (Wed)",
+  "eta": "12-28 (Mon)",
+  "tt": 5,
+  "closedCarriers": "",
+  "bookingClosed": false,
+  "prevEtd": "12-22 (Tue)",
+  "prevEta": "12-28 (Mon)",
+  "prevTt": 6,
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
+ },
+ {
+  "carrier": "PANOCEAN",
+  "vessel": "SM TOKYO",
+  "voyage": "2623E",
+  "service": "KHX",
+  "etd": "12-23 (Wed)",
+  "eta": "12-28 (Mon)",
+  "tt": 5,
+  "closedCarriers": "",
+  "bookingClosed": false,
+  "prevEtd": "12-22 (Tue)",
+  "prevEta": "12-28 (Mon)",
+  "prevTt": 6,
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "PANOCEAN",

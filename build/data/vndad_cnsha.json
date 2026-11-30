@@ -5,11 +5,11 @@
   "voyage": "2629N",
   "service": "CJV6",
   "etd": "11-20 (Fri)",
-  "eta": "12-02 (Wed)",
-  "tt": 12,
+  "eta": "12-03 (Thu)",
+  "tt": 13,
   "prevEtd": "11-20 (Fri)",
-  "prevEta": "12-03 (Thu)",
-  "prevTt": 13,
+  "prevEta": "12-02 (Wed)",
+  "prevTt": 12,
   "changedFields": [],
   "status": "departed"
  },
@@ -88,15 +88,15 @@
   "vessel": "SITC MINHE",
   "voyage": "2631N",
   "service": "CJV6",
-  "etd": "12-09 (Wed)",
-  "eta": "12-23 (Wed)",
+  "etd": "12-10 (Thu)",
+  "eta": "12-24 (Thu)",
   "tt": 14,
   "prevEtd": "12-09 (Wed)",
-  "prevEta": "12-24 (Thu)",
-  "prevTt": 15,
+  "prevEta": "12-23 (Wed)",
+  "prevTt": 14,
   "changedFields": [
-   "eta",
-   "tt"
+   "etd",
+   "eta"
   ],
   "status": "changed"
  },

@@ -116,9 +116,9 @@
   "vessel": "NATTHA BHUM",
   "voyage": "NB3/43/069S",
   "service": "",
-  "etd": "11-27 (Fri)",
-  "eta": "12-03 (Thu)",
-  "tt": 6,
+  "etd": "11-28 (Sat)",
+  "eta": "12-05 (Sat)",
+  "tt": 7,
   "closedCarriers": "",
   "bookingClosed": false,
   "prevEtd": "11-27 (Fri)",
@@ -203,22 +203,6 @@
   "status": "changed"
  },
  {
-  "carrier": "GSL",
-  "vessel": "NATTHA BHUM",
-  "voyage": "NB3/44/070S",
-  "service": "",
-  "etd": "12-11 (Fri)",
-  "eta": "12-17 (Thu)",
-  "tt": 6,
-  "closedCarriers": "",
-  "bookingClosed": false,
-  "prevEtd": "12-11 (Fri)",
-  "prevEta": "12-17 (Thu)",
-  "prevTt": 6,
-  "changedFields": [],
-  "status": "same"
- },
- {
   "carrier": "SITC",
   "vessel": "SINAR BANGKA",
   "voyage": "2632S",
@@ -233,6 +217,26 @@
   "prevTt": 2,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "GSL",
+  "vessel": "NATTHA BHUM",
+  "voyage": "NB3/44/070S",
+  "service": "",
+  "etd": "12-13 (Sun)",
+  "eta": "12-18 (Fri)",
+  "tt": 5,
+  "closedCarriers": "",
+  "bookingClosed": false,
+  "prevEtd": "12-11 (Fri)",
+  "prevEta": "12-17 (Thu)",
+  "prevTt": 6,
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "GSL",
@@ -313,16 +317,19 @@
   "vessel": "NATTHA BHUM",
   "voyage": "NB3/45/071S",
   "service": "",
-  "etd": "12-25 (Fri)",
-  "eta": "12-31 (Thu)",
+  "etd": "12-26 (Sat)",
+  "eta": "01-01 (Fri)",
   "tt": 6,
   "closedCarriers": "",
   "bookingClosed": false,
   "prevEtd": "12-25 (Fri)",
   "prevEta": "12-31 (Thu)",
   "prevTt": 6,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",
@@ -397,22 +404,6 @@
   "status": "changed"
  },
  {
-  "carrier": "GSL",
-  "vessel": "NATTHA BHUM",
-  "voyage": "NB3/46",
-  "service": "",
-  "etd": "01-07 (Thu)",
-  "eta": "01-14 (Thu)",
-  "tt": 7,
-  "closedCarriers": "",
-  "bookingClosed": false,
-  "prevEtd": "01-07 (Thu)",
-  "prevEta": "01-14 (Thu)",
-  "prevTt": 7,
-  "changedFields": [],
-  "status": "same"
- },
- {
   "carrier": "SITC",
   "vessel": "GREEN PACIFIC",
   "voyage": "2701S",
@@ -420,10 +411,32 @@
   "etd": "01-09 (Sat)",
   "eta": "01-11 (Mon)",
   "tt": 2,
+  "closedCarriers": "",
+  "bookingClosed": false,
   "prevEtd": null,
   "prevEta": null,
   "prevTt": null,
   "changedFields": [],
   "status": "new"
+ },
+ {
+  "carrier": "GSL",
+  "vessel": "NATTHA BHUM",
+  "voyage": "NB3/46",
+  "service": "",
+  "etd": "01-09 (Sat)",
+  "eta": "01-15 (Fri)",
+  "tt": 6,
+  "closedCarriers": "",
+  "bookingClosed": false,
+  "prevEtd": "01-07 (Thu)",
+  "prevEta": "01-14 (Thu)",
+  "prevTt": 7,
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  }
 ]

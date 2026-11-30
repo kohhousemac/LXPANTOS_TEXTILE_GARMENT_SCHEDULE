@@ -145,8 +145,8 @@
   "voyage": "2626S",
   "service": "VTX1",
   "etd": "11-24 (Tue)",
-  "eta": "11-29 (Sun)",
-  "tt": 5,
+  "eta": "11-30 (Mon)",
+  "tt": 6,
   "prevEtd": "11-24 (Tue)",
   "prevEta": "11-29 (Sun)",
   "prevTt": 5,
@@ -200,14 +200,17 @@
   "vessel": "EVER CENTER",
   "voyage": "0400-091S",
   "service": "JCH",
-  "etd": "12-01 (Tue)",
+  "etd": "12-02 (Wed)",
   "eta": "12-09 (Wed)",
-  "tt": 8,
+  "tt": 7,
   "prevEtd": "12-01 (Tue)",
   "prevEta": "12-09 (Wed)",
   "prevTt": 8,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",
@@ -228,14 +231,17 @@
   "vessel": "HONG AN",
   "voyage": "2627S",
   "service": "CVS2",
-  "etd": "12-03 (Thu)",
-  "eta": "12-08 (Tue)",
+  "etd": "12-04 (Fri)",
+  "eta": "12-09 (Wed)",
   "tt": 5,
   "prevEtd": "12-03 (Thu)",
   "prevEta": "12-08 (Tue)",
   "prevTt": 5,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",
@@ -250,23 +256,6 @@
   "prevTt": 9,
   "changedFields": [],
   "status": "same"
- },
- {
-  "carrier": "SITC",
-  "vessel": "SITC MINGDE",
-  "voyage": "2624S",
-  "service": "VTX2",
-  "etd": "12-06 (Sun)",
-  "eta": "12-11 (Fri)",
-  "tt": 5,
-  "prevEtd": "12-06 (Sun)",
-  "prevEta": "12-12 (Sat)",
-  "prevTt": 6,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
  },
  {
   "carrier": "SITC",
@@ -298,17 +287,20 @@
  },
  {
   "carrier": "SITC",
-  "vessel": "SITC SHANDONG",
-  "voyage": "2626S",
-  "service": "VTX3",
-  "etd": "12-09 (Wed)",
-  "eta": "12-19 (Sat)",
-  "tt": 10,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "changedFields": [],
-  "status": "new"
+  "vessel": "SITC MINGDE",
+  "voyage": "2624S",
+  "service": "VTX2",
+  "etd": "12-07 (Mon)",
+  "eta": "12-12 (Sat)",
+  "tt": 5,
+  "prevEtd": "12-06 (Sun)",
+  "prevEta": "12-11 (Fri)",
+  "prevTt": 5,
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",
@@ -323,6 +315,23 @@
   "prevTt": 4,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "SITC SHANDONG",
+  "voyage": "2626S",
+  "service": "VTX3",
+  "etd": "12-10 (Thu)",
+  "eta": "12-19 (Sat)",
+  "tt": 9,
+  "prevEtd": "12-09 (Wed)",
+  "prevEta": "12-19 (Sat)",
+  "prevTt": 10,
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",
@@ -381,20 +390,6 @@
   "status": "same"
  },
  {
-  "carrier": "EMC",
-  "vessel": "UNI-POPULAR",
-  "voyage": "0402-521S",
-  "service": "JCH",
-  "etd": "12-17 (Thu)",
-  "eta": "12-23 (Wed)",
-  "tt": 6,
-  "prevEtd": "12-17 (Thu)",
-  "prevEta": "12-23 (Wed)",
-  "prevTt": 6,
-  "changedFields": [],
-  "status": "same"
- },
- {
   "carrier": "SITC",
   "vessel": "SITC HONGKONG",
   "voyage": "2638S",
@@ -426,6 +421,41 @@
   "status": "changed"
  },
  {
+  "carrier": "EMC",
+  "vessel": "UNI-POPULAR",
+  "voyage": "0402-521S",
+  "service": "JCH",
+  "etd": "12-18 (Fri)",
+  "eta": "12-23 (Wed)",
+  "tt": 5,
+  "prevEtd": "12-17 (Thu)",
+  "prevEta": "12-23 (Wed)",
+  "prevTt": 6,
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
+ },
+ {
+  "carrier": "EMC",
+  "vessel": "EVER CENTER",
+  "voyage": "0403-092S",
+  "service": "JCH",
+  "etd": "12-22 (Tue)",
+  "eta": "12-30 (Wed)",
+  "tt": 8,
+  "prevEtd": "12-23 (Wed)",
+  "prevEta": "12-29 (Tue)",
+  "prevTt": 6,
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
+ },
+ {
   "carrier": "SITC",
   "vessel": "SITC SHUNDE",
   "voyage": "2628S",
@@ -443,30 +473,16 @@
   "status": "changed"
  },
  {
-  "carrier": "EMC",
-  "vessel": "EVER CENTER",
-  "voyage": "0403-092S",
-  "service": "JCH",
-  "etd": "12-23 (Wed)",
-  "eta": "12-29 (Tue)",
-  "tt": 6,
-  "prevEtd": "12-23 (Wed)",
-  "prevEta": "12-29 (Tue)",
-  "prevTt": 6,
-  "changedFields": [],
-  "status": "same"
- },
- {
   "carrier": "SITC",
   "vessel": "SITC WENDE",
   "voyage": "2626S",
   "service": "VTX2",
   "etd": "12-23 (Wed)",
-  "eta": "12-29 (Tue)",
-  "tt": 6,
+  "eta": "12-28 (Mon)",
+  "tt": 5,
   "prevEtd": "12-23 (Wed)",
-  "prevEta": "12-28 (Mon)",
-  "prevTt": 5,
+  "prevEta": "12-29 (Tue)",
+  "prevTt": 6,
   "changedFields": [
    "eta",
    "tt"

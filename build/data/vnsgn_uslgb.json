@@ -129,21 +129,6 @@
   "status": "changed"
  },
  {
-  "carrier": "WHL",
-  "vessel": "WAN HAI A03",
-  "voyage": "E019",
-  "service": "AP1",
-  "etd": "12-08 (Tue)",
-  "eta": "12-29 (Tue)",
-  "tt": 21,
-  "rotation": "Cai Mep → Los Angeles (직항)",
-  "prevEtd": "12-08 (Tue)",
-  "prevEta": "12-29 (Tue)",
-  "prevTt": 21,
-  "changedFields": [],
-  "status": "same"
- },
- {
   "carrier": "MSC",
   "vessel": "MSC OSCAR",
   "voyage": "FV648N",
@@ -163,18 +148,40 @@
  },
  {
   "carrier": "WHL",
+  "vessel": "WAN HAI A03",
+  "voyage": "E019",
+  "service": "AP1",
+  "etd": "12-10 (Thu)",
+  "eta": "12-31 (Thu)",
+  "tt": 21,
+  "rotation": "Cai Mep → Los Angeles (직항)",
+  "prevEtd": "12-08 (Tue)",
+  "prevEta": "12-29 (Tue)",
+  "prevTt": 21,
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
+ },
+ {
+  "carrier": "WHL",
   "vessel": "HYUNDAI NEPTUNE",
   "voyage": "E047",
   "service": "AP1",
-  "etd": "12-14 (Mon)",
-  "eta": "01-06 (Wed)",
-  "tt": 23,
+  "etd": "12-16 (Wed)",
+  "eta": "01-07 (Thu)",
+  "tt": 22,
   "rotation": "Cai Mep → Los Angeles (직항)",
   "prevEtd": "12-14 (Mon)",
   "prevEta": "01-06 (Wed)",
   "prevTt": 23,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "MSC",

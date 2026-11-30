@@ -1897,5 +1897,41 @@
   "change": "Removed",
   "old": "12-04 (Fri)",
   "new": ""
+ },
+ {
+  "id": "2026-11-30-0-Ho Chi Minh|AMALFI BAY",
+  "date": "2026-11-30",
+  "pol": "Ho Chi Minh",
+  "vessel": "AMALFI BAY",
+  "change": "ETA changed",
+  "old": "02-11 (Thu)",
+  "new": "02-04 (Thu)"
+ },
+ {
+  "id": "2026-11-30-1-Ho Chi Minh|AMALFI BAY",
+  "date": "2026-11-30",
+  "pol": "Ho Chi Minh",
+  "vessel": "AMALFI BAY",
+  "change": "T/S changed",
+  "old": "Shanghai → Busan → Lazaro Cardenas",
+  "new": "Shanghai → Lazaro Cardenas"
+ },
+ {
+  "id": "2026-11-30-2-Ho Chi Minh|SHIMANAMI BAY",
+  "date": "2026-11-30",
+  "pol": "Ho Chi Minh",
+  "vessel": "SHIMANAMI BAY",
+  "change": "ETA changed",
+  "old": "02-18 (Thu)",
+  "new": "02-04 (Thu)"
+ },
+ {
+  "id": "2026-11-30-3-Ho Chi Minh|SHIMANAMI BAY",
+  "date": "2026-11-30",
+  "pol": "Ho Chi Minh",
+  "vessel": "SHIMANAMI BAY",
+  "change": "T/S changed",
+  "old": "Shanghai → Busan → Lazaro Cardenas",
+  "new": "Shanghai → Lazaro Cardenas"
  }
 ]

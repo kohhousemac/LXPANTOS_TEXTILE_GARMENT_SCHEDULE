@@ -33,11 +33,11 @@
   "voyage": "2654S",
   "service": "JTH",
   "etd": "11-25 (Wed)",
-  "eta": "12-05 (Sat)",
-  "tt": 10,
+  "eta": "12-06 (Sun)",
+  "tt": 11,
   "prevEtd": "11-25 (Wed)",
-  "prevEta": "12-06 (Sun)",
-  "prevTt": 11,
+  "prevEta": "12-05 (Sat)",
+  "prevTt": 10,
   "changedFields": [],
   "status": "departed"
  },
@@ -46,14 +46,17 @@
   "vessel": "M. ATLAS",
   "voyage": "2634S",
   "service": "JTH",
-  "etd": "12-02 (Wed)",
+  "etd": "12-03 (Thu)",
   "eta": "12-11 (Fri)",
-  "tt": 9,
+  "tt": 8,
   "prevEtd": "12-02 (Wed)",
   "prevEta": "12-11 (Fri)",
   "prevTt": 9,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",

@@ -124,5 +124,19 @@
   "prevTt": 48,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "CMA CGM",
+  "vessel": "CSCL ZEEBRUGGE",
+  "voyage": "PEX0L0E19",
+  "service": "PEX2",
+  "etd": "12-28 (Mon)",
+  "eta": "02-15 (Mon)",
+  "tt": 49,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  }
 ]

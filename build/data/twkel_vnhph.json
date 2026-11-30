@@ -54,6 +54,21 @@
   "status": "departed"
  },
  {
+  "carrier": "WHL",
+  "vessel": "WAN HAI 105",
+  "voyage": "S471",
+  "service": "Taiwan-Haiphong Service",
+  "etd": "12-02 (Wed)",
+  "eta": "12-05 (Sat)",
+  "tt": 3,
+  "rotation": "",
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
   "carrier": "CMA CGM",
   "vessel": "ONE PEARL RIVER",
   "voyage": "JVH060S19",
@@ -72,15 +87,18 @@
   "vessel": "WAN HAI 105",
   "voyage": "S472",
   "service": "Taiwan-Haiphong Service",
-  "etd": "12-08 (Tue)",
-  "eta": "12-10 (Thu)",
+  "etd": "12-09 (Wed)",
+  "eta": "12-11 (Fri)",
   "tt": 2,
   "rotation": "",
   "prevEtd": "12-08 (Tue)",
   "prevEta": "12-10 (Thu)",
   "prevTt": 2,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "WHL",

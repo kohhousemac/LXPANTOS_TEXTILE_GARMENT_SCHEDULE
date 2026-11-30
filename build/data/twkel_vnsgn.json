@@ -70,13 +70,16 @@
   "voyage": "S075",
   "service": "Japan Kansai-Vietnam Service",
   "etd": "11-30 (Mon)",
-  "eta": "12-05 (Sat)",
-  "tt": 5,
+  "eta": "12-06 (Sun)",
+  "tt": 6,
   "prevEtd": "11-30 (Mon)",
   "prevEta": "12-05 (Sat)",
   "prevTt": 5,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "WHL",
@@ -139,14 +142,17 @@
   "vessel": "WAN HAI 292",
   "voyage": "S076",
   "service": "Japan Kansai-Vietnam Service",
-  "etd": "12-20 (Sun)",
+  "etd": "12-21 (Mon)",
   "eta": "12-25 (Fri)",
-  "tt": 5,
+  "tt": 4,
   "prevEtd": "12-20 (Sun)",
   "prevEta": "12-25 (Fri)",
   "prevTt": 5,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "WHL",

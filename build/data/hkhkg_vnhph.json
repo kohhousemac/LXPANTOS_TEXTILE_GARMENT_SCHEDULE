@@ -65,35 +65,41 @@
  },
  {
   "carrier": "KMTC",
-  "vessel": "STAR EXPLORER",
+  "vessel": "STAR FRONTIER",
   "voyage": "2623S",
-  "service": "BIH",
+  "service": "IHS1",
   "etd": "12-03 (Thu)",
   "eta": "12-05 (Sat)",
   "tt": 2,
   "closedCarriers": "KMTC",
   "bookingClosed": true,
   "prevEtd": "12-03 (Thu)",
-  "prevEta": "12-05 (Sat)",
-  "prevTt": 2,
-  "changedFields": [],
-  "status": "same"
+  "prevEta": "12-04 (Fri)",
+  "prevTt": 1,
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "KMTC",
-  "vessel": "STAR FRONTIER",
+  "vessel": "STAR EXPLORER",
   "voyage": "2623S",
-  "service": "IHS1",
-  "etd": "12-03 (Thu)",
-  "eta": "12-04 (Fri)",
+  "service": "BIH",
+  "etd": "12-04 (Fri)",
+  "eta": "12-05 (Sat)",
   "tt": 1,
   "closedCarriers": "KMTC",
   "bookingClosed": true,
   "prevEtd": "12-03 (Thu)",
-  "prevEta": "12-04 (Fri)",
-  "prevTt": 1,
-  "changedFields": [],
-  "status": "same"
+  "prevEta": "12-05 (Sat)",
+  "prevTt": 2,
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "KMTC",
@@ -119,32 +125,38 @@
   "vessel": "STAR FRONTIER",
   "voyage": "2624S",
   "service": "IHS1",
-  "etd": "12-16 (Wed)",
+  "etd": "12-17 (Thu)",
   "eta": "12-18 (Fri)",
-  "tt": 2,
+  "tt": 1,
   "closedCarriers": "KMTC",
   "bookingClosed": true,
   "prevEtd": "12-16 (Wed)",
   "prevEta": "12-18 (Fri)",
   "prevTt": 2,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "KMTC",
   "vessel": "STAR EXPLORER",
   "voyage": "2624S",
   "service": "BIH",
-  "etd": "12-17 (Thu)",
+  "etd": "12-18 (Fri)",
   "eta": "12-19 (Sat)",
-  "tt": 2,
+  "tt": 1,
   "closedCarriers": "KMTC",
   "bookingClosed": true,
   "prevEtd": "12-17 (Thu)",
   "prevEta": "12-19 (Sat)",
   "prevTt": 2,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "KMTC",

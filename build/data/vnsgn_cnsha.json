@@ -149,13 +149,13 @@
   "voyage": "2625N",
   "service": "VTX2",
   "etd": "12-05 (Sat)",
-  "eta": "12-12 (Sat)",
-  "tt": 7,
+  "eta": "12-11 (Fri)",
+  "tt": 6,
   "closedCarriers": "",
   "bookingClosed": false,
   "prevEtd": "12-05 (Sat)",
-  "prevEta": "12-11 (Fri)",
-  "prevTt": 6,
+  "prevEta": "12-12 (Sat)",
+  "prevTt": 7,
   "changedFields": [
    "eta",
    "tt"
@@ -211,22 +211,6 @@
   "status": "same"
  },
  {
-  "carrier": "SITC",
-  "vessel": "SITC MINGDE",
-  "voyage": "2625N",
-  "service": "VTX2",
-  "etd": "12-13 (Sun)",
-  "eta": "12-20 (Sun)",
-  "tt": 7,
-  "closedCarriers": "",
-  "bookingClosed": false,
-  "prevEtd": "12-13 (Sun)",
-  "prevEta": "12-20 (Sun)",
-  "prevTt": 7,
-  "changedFields": [],
-  "status": "same"
- },
- {
   "carrier": "SINOKOR",
   "vessel": "SAWASDEE ALTAIR",
   "voyage": "2612N",
@@ -243,21 +227,20 @@
   "status": "same"
  },
  {
-  "carrier": "KMTC",
-  "vessel": "KMTC SHANGHAI",
-  "voyage": "2610N",
-  "service": "CKI",
-  "etd": "12-18 (Fri)",
-  "eta": "12-22 (Tue)",
-  "tt": 4,
+  "carrier": "SITC",
+  "vessel": "SITC MINGDE",
+  "voyage": "2625N",
+  "service": "VTX2",
+  "etd": "12-14 (Mon)",
+  "eta": "12-20 (Sun)",
+  "tt": 6,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": "12-20 (Sun)",
-  "prevEta": "12-25 (Fri)",
-  "prevTt": 5,
+  "prevEtd": "12-13 (Sun)",
+  "prevEta": "12-20 (Sun)",
+  "prevTt": 7,
   "changedFields": [
    "etd",
-   "eta",
    "tt"
   ],
   "status": "changed"
@@ -280,18 +263,42 @@
  },
  {
   "carrier": "KMTC",
+  "vessel": "KMTC SHANGHAI",
+  "voyage": "2610N",
+  "service": "CKI",
+  "etd": "12-22 (Tue)",
+  "eta": "12-27 (Sun)",
+  "tt": 5,
+  "closedCarriers": "",
+  "bookingClosed": false,
+  "prevEtd": "12-18 (Fri)",
+  "prevEta": "12-22 (Tue)",
+  "prevTt": 4,
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
+ },
+ {
+  "carrier": "KMTC",
   "vessel": "KMTC INCHEON",
   "voyage": "2611N",
   "service": "CKI",
-  "etd": "12-23 (Wed)",
-  "eta": "12-28 (Mon)",
-  "tt": 5,
+  "etd": "12-26 (Sat)",
+  "eta": "12-30 (Wed)",
+  "tt": 4,
   "closedCarriers": "",
   "bookingClosed": false,
   "prevEtd": "12-23 (Wed)",
   "prevEta": "12-28 (Mon)",
   "prevTt": 5,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  }
 ]

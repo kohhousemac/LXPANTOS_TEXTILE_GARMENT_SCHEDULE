@@ -98,13 +98,16 @@
   "voyage": "S193",
   "service": "China-Vietnam Service",
   "etd": "12-04 (Fri)",
-  "eta": "12-07 (Mon)",
-  "tt": 3,
+  "eta": "12-08 (Tue)",
+  "tt": 4,
   "prevEtd": "12-04 (Fri)",
   "prevEta": "12-07 (Mon)",
   "prevTt": 3,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "CNC",
@@ -338,14 +341,17 @@
   "vessel": "INTERASIA FORWARD",
   "voyage": "S195",
   "service": "China-Vietnam Service",
-  "etd": "01-11 (Mon)",
-  "eta": "01-15 (Fri)",
+  "etd": "01-13 (Wed)",
+  "eta": "01-17 (Sun)",
   "tt": 4,
   "prevEtd": "01-11 (Mon)",
   "prevEta": "01-15 (Fri)",
   "prevTt": 4,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "WHL",

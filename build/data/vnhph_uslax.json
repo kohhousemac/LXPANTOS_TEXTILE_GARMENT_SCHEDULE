@@ -112,30 +112,19 @@
   "vessel": "WAN HAI A03",
   "voyage": "E019",
   "service": "AP1",
-  "etd": "12-04 (Fri)",
-  "eta": "12-29 (Tue)",
-  "tt": 25,
+  "etd": "12-05 (Sat)",
+  "eta": "12-31 (Thu)",
+  "tt": 26,
   "rotation": "Haiphong → Los Angeles (직항)",
   "prevEtd": "12-04 (Fri)",
   "prevEta": "12-29 (Tue)",
   "prevTt": 25,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "WHL",
-  "vessel": "HYUNDAI NEPTUNE",
-  "voyage": "E047",
-  "service": "AP1",
-  "etd": "12-10 (Thu)",
-  "eta": "01-06 (Wed)",
-  "tt": 27,
-  "rotation": "Haiphong → Los Angeles (직항)",
-  "prevEtd": "12-10 (Thu)",
-  "prevEta": "01-06 (Wed)",
-  "prevTt": 27,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "MSC",
@@ -151,6 +140,25 @@
   "prevTt": 20,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "WHL",
+  "vessel": "HYUNDAI NEPTUNE",
+  "voyage": "E047",
+  "service": "AP1",
+  "etd": "12-12 (Sat)",
+  "eta": "01-07 (Thu)",
+  "tt": 26,
+  "rotation": "Haiphong → Los Angeles (직항)",
+  "prevEtd": "12-10 (Thu)",
+  "prevEta": "01-06 (Wed)",
+  "prevTt": 27,
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "MSC",
