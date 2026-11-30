@@ -99,20 +99,6 @@
  },
  {
   "carrier": "SITC",
-  "vessel": "SITC DALIAN",
-  "voyage": "2638S",
-  "service": "CJV7",
-  "etd": "11-23 (Mon)",
-  "eta": "11-30 (Mon)",
-  "tt": 7,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "SITC",
   "vessel": "SITC YIHE",
   "voyage": "2638S",
   "service": "CJV6",
