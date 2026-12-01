@@ -163,16 +163,19 @@
   "vessel": "KMTC PUSAN",
   "voyage": "2614S",
   "service": "KVT",
-  "etd": "12-05 (Sat)",
-  "eta": "12-07 (Mon)",
+  "etd": "12-06 (Sun)",
+  "eta": "12-08 (Tue)",
   "tt": 2,
   "closedCarriers": "KMTC",
   "bookingClosed": true,
   "prevEtd": "12-05 (Sat)",
   "prevEta": "12-07 (Mon)",
   "prevTt": 2,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "KMTC",
@@ -192,25 +195,6 @@
  },
  {
   "carrier": "KMTC",
-  "vessel": "CA MANILA",
-  "voyage": "2617S",
-  "service": "KTS",
-  "etd": "12-09 (Wed)",
-  "eta": "12-12 (Sat)",
-  "tt": 3,
-  "closedCarriers": "",
-  "bookingClosed": false,
-  "prevEtd": "12-09 (Wed)",
-  "prevEta": "12-11 (Fri)",
-  "prevTt": 2,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
- },
- {
-  "carrier": "KMTC",
   "vessel": "SAWASDEE VEGA",
   "voyage": "2615S",
   "service": "VTS",
@@ -225,6 +209,25 @@
   "changedFields": [
    "etd",
    "tt"
+  ],
+  "status": "changed"
+ },
+ {
+  "carrier": "KMTC",
+  "vessel": "CA MANILA",
+  "voyage": "2617S",
+  "service": "KTS",
+  "etd": "12-10 (Thu)",
+  "eta": "12-13 (Sun)",
+  "tt": 3,
+  "closedCarriers": "",
+  "bookingClosed": false,
+  "prevEtd": "12-09 (Wed)",
+  "prevEta": "12-12 (Sat)",
+  "prevTt": 3,
+  "changedFields": [
+   "etd",
+   "eta"
   ],
   "status": "changed"
  },
@@ -386,16 +389,17 @@
   "vessel": "KMTC PUSAN",
   "voyage": "2615S",
   "service": "KVT",
-  "etd": "12-26 (Sat)",
-  "eta": "12-29 (Tue)",
-  "tt": 3,
+  "etd": "12-28 (Mon)",
+  "eta": "12-30 (Wed)",
+  "tt": 2,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": "12-27 (Sun)",
+  "prevEtd": "12-26 (Sat)",
   "prevEta": "12-29 (Tue)",
-  "prevTt": 2,
+  "prevTt": 3,
   "changedFields": [
    "etd",
+   "eta",
    "tt"
   ],
   "status": "changed"

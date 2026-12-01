@@ -60,14 +60,18 @@
   "vessel": "EVER CONSIST",
   "voyage": "0567-073S",
   "service": "VMI",
-  "etd": "12-14 (Mon)",
-  "eta": "12-21 (Mon)",
-  "tt": 7,
+  "etd": "12-15 (Tue)",
+  "eta": "12-23 (Wed)",
+  "tt": 8,
   "prevEtd": "12-14 (Mon)",
   "prevEta": "12-21 (Mon)",
   "prevTt": 7,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "EMC",

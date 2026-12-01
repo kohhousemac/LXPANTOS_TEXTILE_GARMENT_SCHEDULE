@@ -52,6 +52,23 @@
  },
  {
   "carrier": "KMTC",
+  "vessel": "KMTC SHIMIZU",
+  "voyage": "2611S",
+  "service": "KIS1",
+  "closedCarriers": "KMTC",
+  "bookingClosed": true,
+  "rotation": "Busan → Hong Kong → Singapore → Jakarta",
+  "etd": "12-05 (Sat)",
+  "eta": "12-15 (Tue)",
+  "tt": 10,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
+  "carrier": "KMTC",
   "vessel": "KMTC HOCHIMINH",
   "voyage": "2612S",
   "service": "KIS1",

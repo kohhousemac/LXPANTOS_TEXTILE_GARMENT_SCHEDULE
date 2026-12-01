@@ -292,15 +292,18 @@
   "vessel": "SITC SHENGDE",
   "voyage": "2702S",
   "service": "VTX1",
-  "etd": "01-11 (Mon)",
+  "etd": "01-12 (Tue)",
   "eta": "01-20 (Wed)",
-  "tt": 9,
+  "tt": 8,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "changedFields": [],
-  "status": "new"
+  "prevEtd": "01-11 (Mon)",
+  "prevEta": "01-20 (Wed)",
+  "prevTt": 9,
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  }
 ]

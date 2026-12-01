@@ -253,23 +253,6 @@
   "status": "departed"
  },
  {
-  "carrier": "DONGJIN / KMTC",
-  "vessel": "KMTC PUSAN",
-  "voyage": "2614S",
-  "service": "KVT",
-  "etd": "12-01 (Tue)",
-  "eta": "12-07 (Mon)",
-  "tt": 6,
-  "rotation": "Busan → Hong Kong → Ho Chi Minh",
-  "closedCarriers": "DONGJIN / KMTC",
-  "bookingClosed": true,
-  "prevEtd": "12-01 (Tue)",
-  "prevEta": "12-07 (Mon)",
-  "prevTt": 6,
-  "changedFields": [],
-  "status": "same"
- },
- {
   "carrier": "HEUNG-A / SINOKOR",
   "vessel": "PANCON CHAMPION",
   "voyage": "2613S",
@@ -285,23 +268,6 @@
   "prevTt": 6,
   "changedFields": [],
   "status": "same"
- },
- {
-  "carrier": "KMTC",
-  "vessel": "CA MANILA",
-  "voyage": "2617S",
-  "service": "KTS",
-  "etd": "12-05 (Sat)",
-  "eta": "12-12 (Sat)",
-  "tt": 7,
-  "rotation": "Busan → Ulsan → Hong Kong → Ho Chi Minh",
-  "closedCarriers": "KMTC",
-  "bookingClosed": true,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "changedFields": [],
-  "status": "new"
  },
  {
   "carrier": "DONGJIN / KMTC",
@@ -321,6 +287,26 @@
   "status": "same"
  },
  {
+  "carrier": "KMTC",
+  "vessel": "CA MANILA",
+  "voyage": "2617S",
+  "service": "KTS",
+  "etd": "12-06 (Sun)",
+  "eta": "12-13 (Sun)",
+  "tt": 7,
+  "rotation": "Busan → Ulsan → Hong Kong → Ho Chi Minh",
+  "closedCarriers": "KMTC",
+  "bookingClosed": true,
+  "prevEtd": "12-05 (Sat)",
+  "prevEta": "12-12 (Sat)",
+  "prevTt": 7,
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
+ },
+ {
   "carrier": "HEUNG-A / SINOKOR",
   "vessel": "DONGJIN CONFIDENT",
   "voyage": "0155S",
@@ -333,23 +319,6 @@
   "bookingClosed": false,
   "prevEtd": "12-08 (Tue)",
   "prevEta": "12-13 (Sun)",
-  "prevTt": 5,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "DONGJIN",
-  "vessel": "PEGASUS PROTO",
-  "voyage": "2615S",
-  "service": "NTX",
-  "etd": "12-12 (Sat)",
-  "eta": "12-17 (Thu)",
-  "tt": 5,
-  "rotation": "",
-  "closedCarriers": "",
-  "bookingClosed": false,
-  "prevEtd": "12-12 (Sat)",
-  "prevEta": "12-17 (Thu)",
   "prevTt": 5,
   "changedFields": [],
   "status": "same"
@@ -381,12 +350,32 @@
   "tt": 7,
   "rotation": "Busan → Kwangyang → Hong Kong → Ho Chi Minh",
   "closedCarriers": "KMTC",
-  "bookingClosed": false,
+  "bookingClosed": true,
   "prevEtd": "12-13 (Sun)",
   "prevEta": "12-20 (Sun)",
   "prevTt": 7,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "DONGJIN",
+  "vessel": "PEGASUS PROTO",
+  "voyage": "2615S",
+  "service": "NTX",
+  "etd": "12-13 (Sun)",
+  "eta": "12-18 (Fri)",
+  "tt": 5,
+  "rotation": "",
+  "closedCarriers": "DONGJIN",
+  "bookingClosed": true,
+  "prevEtd": "12-12 (Sat)",
+  "prevEta": "12-17 (Thu)",
+  "prevTt": 5,
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "KMTC",
@@ -435,7 +424,7 @@
   "tt": 6,
   "rotation": "Busan → Hong Kong → Ho Chi Minh",
   "closedCarriers": "KMTC",
-  "bookingClosed": false,
+  "bookingClosed": true,
   "prevEtd": "12-14 (Mon)",
   "prevEta": "12-20 (Sun)",
   "prevTt": 6,
@@ -483,23 +472,6 @@
   "status": "changed"
  },
  {
-  "carrier": "KMTC",
-  "vessel": "KMTC PUSAN",
-  "voyage": "2615S",
-  "service": "KVT",
-  "etd": "12-22 (Tue)",
-  "eta": "12-29 (Tue)",
-  "tt": 7,
-  "rotation": "Busan → Hong Kong → Ho Chi Minh",
-  "closedCarriers": "KMTC",
-  "bookingClosed": true,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "changedFields": [],
-  "status": "new"
- },
- {
   "carrier": "DONGJIN / PANOCEAN",
   "vessel": "KMTC ULSAN",
   "voyage": "2620S",
@@ -509,7 +481,7 @@
   "tt": 5,
   "rotation": "Busan → Ho Chi Minh",
   "closedCarriers": "PANOCEAN",
-  "bookingClosed": false,
+  "bookingClosed": true,
   "prevEtd": "12-26 (Sat)",
   "prevEta": "12-31 (Thu)",
   "prevTt": 5,
@@ -527,7 +499,7 @@
   "altDates": "KMTC 12-26→01-02",
   "rotation": "Busan → Kwangyang → Hong Kong → Ho Chi Minh",
   "closedCarriers": "KMTC",
-  "bookingClosed": false,
+  "bookingClosed": true,
   "prevEtd": "12-26 (Sat)",
   "prevEta": "01-01 (Fri)",
   "prevTt": 6,

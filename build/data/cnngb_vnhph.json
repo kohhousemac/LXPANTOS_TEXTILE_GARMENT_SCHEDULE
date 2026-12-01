@@ -196,13 +196,16 @@
   "voyage": "2646S",
   "service": "CJV4",
   "etd": "01-01 (Fri)",
-  "eta": "01-04 (Mon)",
-  "tt": 3,
+  "eta": "01-06 (Wed)",
+  "tt": 5,
   "prevEtd": "01-01 (Fri)",
   "prevEta": "01-04 (Mon)",
   "prevTt": 3,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",
@@ -223,13 +226,16 @@
   "vessel": "SITC ANHE",
   "voyage": "2702S",
   "service": "CJV4",
-  "etd": "01-13 (Wed)",
-  "eta": "01-17 (Sun)",
+  "etd": "01-14 (Thu)",
+  "eta": "01-18 (Mon)",
   "tt": 4,
   "prevEtd": "01-13 (Wed)",
   "prevEta": "01-17 (Sun)",
   "prevTt": 4,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  }
 ]

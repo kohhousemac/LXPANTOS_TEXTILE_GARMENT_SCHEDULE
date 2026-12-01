@@ -131,13 +131,16 @@
   "voyage": "0563-072N",
   "service": "VMI",
   "etd": "12-04 (Fri)",
-  "eta": "12-10 (Thu)",
-  "tt": 6,
+  "eta": "12-12 (Sat)",
+  "tt": 8,
   "prevEtd": "12-04 (Fri)",
   "prevEta": "12-10 (Thu)",
   "prevTt": 6,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",
@@ -263,14 +266,17 @@
   "vessel": "EVER CONSIST",
   "voyage": "0567-073N",
   "service": "VMI",
-  "etd": "12-24 (Thu)",
+  "etd": "12-25 (Fri)",
   "eta": "12-28 (Mon)",
-  "tt": 4,
+  "tt": 3,
   "prevEtd": "12-24 (Thu)",
   "prevEta": "12-28 (Mon)",
   "prevTt": 4,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "MSK",

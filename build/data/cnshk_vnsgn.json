@@ -85,13 +85,16 @@
   "voyage": "NCX080S89",
   "service": "",
   "etd": "12-02 (Wed)",
-  "eta": "12-04 (Fri)",
-  "tt": 2,
+  "eta": "12-05 (Sat)",
+  "tt": 3,
   "prevEtd": "12-02 (Wed)",
   "prevEta": "12-04 (Fri)",
   "prevTt": 2,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "WHL",

@@ -158,14 +158,17 @@
   "vessel": "SITC TAICANG",
   "voyage": "2671N",
   "service": "CJV6",
-  "etd": "12-21 (Mon)",
+  "etd": "12-22 (Tue)",
   "eta": "01-05 (Tue)",
-  "tt": 15,
+  "tt": 14,
   "prevEtd": "12-21 (Mon)",
   "prevEta": "01-05 (Tue)",
   "prevTt": 15,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "MSK",
@@ -201,13 +204,16 @@
   "voyage": "2633N",
   "service": "CJV6",
   "etd": "12-31 (Thu)",
-  "eta": "01-14 (Thu)",
-  "tt": 14,
+  "eta": "01-15 (Fri)",
+  "tt": 15,
   "prevEtd": "12-31 (Thu)",
   "prevEta": "01-14 (Thu)",
   "prevTt": 14,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",

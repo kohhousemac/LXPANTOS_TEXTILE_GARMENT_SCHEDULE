@@ -56,7 +56,8 @@
    "etd",
    "eta"
   ],
-  "status": "changed"
+  "status": "changed",
+  "service": ""
  },
  {
   "carrier": "CMA CGM",
@@ -70,7 +71,8 @@
   "prevEta": "01-07 (Thu)",
   "prevTt": 28,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "service": ""
  },
  {
   "carrier": "CMA CGM",
@@ -84,7 +86,8 @@
   "prevEta": "01-14 (Thu)",
   "prevTt": 27,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "service": ""
  },
  {
   "carrier": "CMA CGM",
@@ -102,6 +105,7 @@
    "eta",
    "tt"
   ],
-  "status": "changed"
+  "status": "changed",
+  "service": ""
  }
 ]

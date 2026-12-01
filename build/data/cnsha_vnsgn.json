@@ -427,14 +427,17 @@
   "vessel": "SITC MACAO",
   "voyage": "2628S",
   "service": "CVS2",
-  "etd": "12-28 (Mon)",
+  "etd": "12-29 (Tue)",
   "eta": "01-02 (Sat)",
-  "tt": 5,
+  "tt": 4,
   "prevEtd": "12-28 (Mon)",
   "prevEta": "01-02 (Sat)",
   "prevTt": 5,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",

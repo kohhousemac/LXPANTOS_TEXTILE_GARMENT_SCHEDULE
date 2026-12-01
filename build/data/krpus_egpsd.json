@@ -109,7 +109,8 @@
   "prevEta": "01-09 (Sat)",
   "prevTt": 37,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "service": ""
  },
  {
   "carrier": "MSK",
@@ -123,7 +124,8 @@
   "prevEta": "01-02 (Sat)",
   "prevTt": 28,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "service": ""
  },
  {
   "carrier": "MSK",
@@ -137,7 +139,8 @@
   "prevEta": "01-09 (Sat)",
   "prevTt": 33,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "service": ""
  },
  {
   "carrier": "MSK",
@@ -151,7 +154,8 @@
   "prevEta": "01-09 (Sat)",
   "prevTt": 28,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "service": ""
  },
  {
   "carrier": "MSK",
@@ -165,7 +169,8 @@
   "prevEta": "01-14 (Thu)",
   "prevTt": 30,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "service": ""
  },
  {
   "carrier": "MSK",
@@ -179,7 +184,8 @@
   "prevEta": "01-14 (Thu)",
   "prevTt": 26,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "service": ""
  },
  {
   "carrier": "MSK",
@@ -193,7 +199,8 @@
   "prevEta": "01-21 (Thu)",
   "prevTt": 31,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "service": ""
  },
  {
   "carrier": "MSK",
@@ -207,7 +214,8 @@
   "prevEta": "01-21 (Thu)",
   "prevTt": 26,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "service": ""
  },
  {
   "carrier": "MSK",
@@ -221,7 +229,8 @@
   "prevEta": "02-04 (Thu)",
   "prevTt": 38,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "service": ""
  },
  {
   "carrier": "MSK",
@@ -235,7 +244,8 @@
   "prevEta": null,
   "prevTt": null,
   "changedFields": [],
-  "status": "new"
+  "status": "new",
+  "service": ""
  },
  {
   "carrier": "MSK",
@@ -249,7 +259,8 @@
   "prevEta": null,
   "prevTt": null,
   "changedFields": [],
-  "status": "new"
+  "status": "new",
+  "service": ""
  },
  {
   "carrier": "MSK",
@@ -263,7 +274,8 @@
   "prevEta": null,
   "prevTt": null,
   "changedFields": [],
-  "status": "new"
+  "status": "new",
+  "service": ""
  },
  {
   "carrier": "MSK",
@@ -277,6 +289,7 @@
   "prevEta": null,
   "prevTt": null,
   "changedFields": [],
-  "status": "new"
+  "status": "new",
+  "service": ""
  }
 ]

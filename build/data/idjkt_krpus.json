@@ -522,15 +522,18 @@
   "voyage": "2610N",
   "service": "ANX",
   "etd": "12-27 (Sun)",
-  "eta": "01-09 (Sat)",
-  "tt": 13,
+  "eta": "01-10 (Sun)",
+  "tt": 14,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "changedFields": [],
-  "status": "new"
+  "prevEtd": "12-27 (Sun)",
+  "prevEta": "01-09 (Sat)",
+  "prevTt": 13,
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "KMTC",

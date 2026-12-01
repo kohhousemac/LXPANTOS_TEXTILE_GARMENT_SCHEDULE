@@ -169,15 +169,37 @@
   "vessel": "MSC SHAY",
   "voyage": "GQ651N",
   "service": "PEARL",
-  "etd": "12-17 (Thu)",
-  "eta": "01-05 (Tue)",
-  "tt": 19,
+  "etd": "12-19 (Sat)",
+  "eta": "01-08 (Fri)",
+  "tt": 20,
   "rotation": "Haiphong → Yantian → Los Angeles",
   "prevEtd": "12-17 (Thu)",
   "prevEta": "01-05 (Tue)",
   "prevTt": 19,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
+ },
+ {
+  "carrier": "MSC",
+  "vessel": "CONTI CONQUEST",
+  "voyage": "GQ652N",
+  "service": "PEARL",
+  "etd": "12-24 (Thu)",
+  "eta": "01-12 (Tue)",
+  "tt": 19,
+  "rotation": "Haiphong → Hong Kong → Yantian → Los Angeles",
+  "prevEtd": "12-28 (Mon)",
+  "prevEta": "01-16 (Sat)",
+  "prevTt": 19,
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "WHL",
@@ -193,23 +215,5 @@
   "prevTt": 25,
   "changedFields": [],
   "status": "same"
- },
- {
-  "carrier": "MSC",
-  "vessel": "CONTI CONQUEST",
-  "voyage": "GQ652N",
-  "service": "PEARL",
-  "etd": "12-28 (Mon)",
-  "eta": "01-16 (Sat)",
-  "tt": 19,
-  "rotation": "Haiphong → Yantian → Los Angeles",
-  "prevEtd": "12-24 (Thu)",
-  "prevEta": "01-12 (Tue)",
-  "prevTt": 19,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
  }
 ]

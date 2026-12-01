@@ -126,21 +126,6 @@
   "status": "same"
  },
  {
-  "carrier": "MSC",
-  "vessel": "MSC MAEVA",
-  "voyage": "GU648W",
-  "service": "AMERICA SERVICE",
-  "etd": "12-14 (Mon)",
-  "eta": "01-11 (Mon)",
-  "tt": 28,
-  "rotation": "Vung Tau → Singapore → New York",
-  "prevEtd": "12-14 (Mon)",
-  "prevEta": "01-11 (Mon)",
-  "prevTt": 28,
-  "changedFields": [],
-  "status": "same"
- },
- {
   "carrier": "CMA CGM",
   "vessel": "CMA CGM SYMI",
   "voyage": "CBX0S0E19",

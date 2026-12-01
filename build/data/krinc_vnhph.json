@@ -262,7 +262,6 @@
   "etd": "12-01 (Tue)",
   "eta": "12-08 (Tue)",
   "tt": 7,
-  "altDates": "PANOCEAN 12-01→12-09",
   "rotation": "Incheon → Kwangyang → Busan → Haiphong",
   "closedCarriers": "DONGJIN / PANOCEAN",
   "bookingClosed": true,
@@ -434,17 +433,17 @@
   "voyage": "2623S",
   "service": "BIH",
   "etd": "12-08 (Tue)",
-  "eta": "12-13 (Sun)",
-  "tt": 5,
+  "eta": "12-12 (Sat)",
+  "tt": 4,
   "rotation": "",
   "closedCarriers": "PANOCEAN",
   "bookingClosed": true,
-  "prevEtd": "12-06 (Sun)",
-  "prevEta": "12-11 (Fri)",
+  "prevEtd": "12-08 (Tue)",
+  "prevEta": "12-13 (Sun)",
   "prevTt": 5,
   "changedFields": [
-   "etd",
-   "eta"
+   "eta",
+   "tt"
   ],
   "status": "changed"
  },
@@ -517,6 +516,26 @@
   "status": "same"
  },
  {
+  "carrier": "DONGJIN",
+  "vessel": "DONGJIN PACIFIC LINK",
+  "voyage": "0002S",
+  "service": "IQH",
+  "etd": "12-15 (Tue)",
+  "eta": "12-21 (Mon)",
+  "tt": 6,
+  "rotation": "",
+  "closedCarriers": "DONGJIN",
+  "bookingClosed": true,
+  "prevEtd": "12-16 (Wed)",
+  "prevEta": "12-21 (Mon)",
+  "prevTt": 5,
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
+ },
+ {
   "carrier": "DONGJIN / PANOCEAN",
   "vessel": "SM TOKYO",
   "voyage": "2623W",
@@ -531,23 +550,6 @@
   "prevEtd": "12-15 (Tue)",
   "prevEta": "12-21 (Mon)",
   "prevTt": 6,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "DONGJIN",
-  "vessel": "DONGJIN PACIFIC LINK",
-  "voyage": "0002S",
-  "service": "IQH",
-  "etd": "12-16 (Wed)",
-  "eta": "12-21 (Mon)",
-  "tt": 5,
-  "rotation": "",
-  "closedCarriers": "DONGJIN",
-  "bookingClosed": true,
-  "prevEtd": "12-16 (Wed)",
-  "prevEta": "12-21 (Mon)",
-  "prevTt": 5,
   "changedFields": [],
   "status": "same"
  },
@@ -736,16 +738,19 @@
   "voyage": "0003S",
   "service": "IQH",
   "etd": "12-29 (Tue)",
-  "eta": "01-04 (Mon)",
-  "tt": 6,
+  "eta": "01-03 (Sun)",
+  "tt": 5,
   "rotation": "",
   "closedCarriers": "DONGJIN",
   "bookingClosed": true,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "changedFields": [],
-  "status": "new"
+  "prevEtd": "12-29 (Tue)",
+  "prevEta": "01-04 (Mon)",
+  "prevTt": 6,
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "DONGJIN",

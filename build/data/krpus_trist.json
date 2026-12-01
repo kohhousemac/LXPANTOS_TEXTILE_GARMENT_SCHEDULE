@@ -49,7 +49,8 @@
   "prevEta": "01-07 (Thu)",
   "prevTt": 32,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "service": ""
  },
  {
   "carrier": "YANG MING",
@@ -62,7 +63,8 @@
   "prevEta": "01-20 (Wed)",
   "prevTt": 33,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "service": ""
  },
  {
   "carrier": "YANG MING",
@@ -78,7 +80,8 @@
    "etd",
    "tt"
   ],
-  "status": "changed"
+  "status": "changed",
+  "service": ""
  },
  {
   "carrier": "YANG MING",
@@ -91,7 +94,8 @@
   "prevEta": "02-03 (Wed)",
   "prevTt": 39,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "service": ""
  },
  {
   "carrier": "YANG MING",
@@ -104,7 +108,8 @@
   "prevEta": null,
   "prevTt": null,
   "changedFields": [],
-  "status": "new"
+  "status": "new",
+  "service": ""
  },
  {
   "carrier": "YANG MING",
@@ -117,7 +122,8 @@
   "prevEta": "02-17 (Wed)",
   "prevTt": 39,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "service": ""
  },
  {
   "carrier": "YANG MING",
@@ -130,7 +136,8 @@
   "prevEta": "02-24 (Wed)",
   "prevTt": 39,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "service": ""
  },
  {
   "carrier": "YANG MING",
@@ -143,6 +150,7 @@
   "prevEta": "03-03 (Wed)",
   "prevTt": 39,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "service": ""
  }
 ]
