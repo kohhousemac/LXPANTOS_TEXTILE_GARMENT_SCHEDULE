@@ -103,8 +103,8 @@
   "etd": "12-02 (Wed)",
   "eta": "12-07 (Mon)",
   "tt": 5,
-  "closedCarriers": "",
-  "bookingClosed": false,
+  "closedCarriers": "KMTC",
+  "bookingClosed": true,
   "prevEtd": "12-02 (Wed)",
   "prevEta": "12-07 (Mon)",
   "prevTt": 5,
@@ -138,13 +138,10 @@
   "closedCarriers": "",
   "bookingClosed": false,
   "prevEtd": "12-05 (Sat)",
-  "prevEta": "12-12 (Sat)",
-  "prevTt": 7,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEta": "12-11 (Fri)",
+  "prevTt": 6,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "SITC",
@@ -156,14 +153,11 @@
   "tt": 6,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": "12-10 (Thu)",
-  "prevEta": "12-16 (Wed)",
+  "prevEtd": "12-09 (Wed)",
+  "prevEta": "12-15 (Tue)",
   "prevTt": 6,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "SINOKOR",
@@ -223,14 +217,11 @@
   "tt": 6,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": "12-13 (Sun)",
+  "prevEtd": "12-14 (Mon)",
   "prevEta": "12-20 (Sun)",
-  "prevTt": 7,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 6,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "SITC",
@@ -258,15 +249,11 @@
   "tt": 5,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": "12-18 (Fri)",
-  "prevEta": "12-22 (Tue)",
-  "prevTt": 4,
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEtd": "12-22 (Tue)",
+  "prevEta": "12-27 (Sun)",
+  "prevTt": 5,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC",
@@ -278,15 +265,11 @@
   "tt": 4,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": "12-23 (Wed)",
-  "prevEta": "12-28 (Mon)",
-  "prevTt": 5,
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEtd": "12-26 (Sat)",
+  "prevEta": "12-30 (Wed)",
+  "prevTt": 4,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "SITC",
@@ -296,6 +279,24 @@
   "etd": "12-30 (Wed)",
   "eta": "01-05 (Tue)",
   "tt": 6,
+  "closedCarriers": "",
+  "bookingClosed": false,
+  "prevEtd": "12-30 (Wed)",
+  "prevEta": "01-05 (Tue)",
+  "prevTt": 6,
+  "changedFields": [],
+  "status": "same"
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "SITC SHENGDE",
+  "voyage": "2702S",
+  "service": "VTX1",
+  "etd": "01-11 (Mon)",
+  "eta": "01-20 (Wed)",
+  "tt": 9,
+  "closedCarriers": "",
+  "bookingClosed": false,
   "prevEtd": null,
   "prevEta": null,
   "prevTt": null,

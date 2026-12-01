@@ -23,14 +23,11 @@
   "eta": "01-04 (Mon)",
   "tt": 22,
   "rotation": "Shanghai → Damietta",
-  "prevEtd": "12-11 (Fri)",
+  "prevEtd": "12-13 (Sun)",
   "prevEta": "01-04 (Mon)",
-  "prevTt": 24,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 22,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "YANG MING",

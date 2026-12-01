@@ -69,14 +69,14 @@
   "vessel": "WAN HAI 292",
   "voyage": "S075",
   "service": "Japan Kansai-Vietnam Service",
-  "etd": "11-30 (Mon)",
+  "etd": "12-01 (Tue)",
   "eta": "12-06 (Sun)",
-  "tt": 6,
+  "tt": 5,
   "prevEtd": "11-30 (Mon)",
-  "prevEta": "12-05 (Sat)",
-  "prevTt": 5,
+  "prevEta": "12-06 (Sun)",
+  "prevTt": 6,
   "changedFields": [
-   "eta",
+   "etd",
    "tt"
   ],
   "status": "changed"
@@ -145,14 +145,11 @@
   "etd": "12-21 (Mon)",
   "eta": "12-25 (Fri)",
   "tt": 4,
-  "prevEtd": "12-20 (Sun)",
+  "prevEtd": "12-21 (Mon)",
   "prevEta": "12-25 (Fri)",
-  "prevTt": 5,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 4,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "WHL",
@@ -162,11 +159,11 @@
   "etd": "12-27 (Sun)",
   "eta": "01-01 (Fri)",
   "tt": 5,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
+  "prevEtd": "12-27 (Sun)",
+  "prevEta": "01-01 (Fri)",
+  "prevTt": 5,
   "changedFields": [],
-  "status": "new"
+  "status": "same"
  },
  {
   "carrier": "WHL",
@@ -176,10 +173,10 @@
   "etd": "12-28 (Mon)",
   "eta": "01-01 (Fri)",
   "tt": 4,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
+  "prevEtd": "12-28 (Mon)",
+  "prevEta": "01-01 (Fri)",
+  "prevTt": 4,
   "changedFields": [],
-  "status": "new"
+  "status": "same"
  }
 ]

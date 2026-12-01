@@ -63,9 +63,9 @@
   "etd": "11-28 (Sat)",
   "eta": "01-11 (Mon)",
   "tt": 44,
-  "prevEtd": "11-27 (Fri)",
+  "prevEtd": "11-28 (Sat)",
   "prevEta": "01-11 (Mon)",
-  "prevTt": 45,
+  "prevTt": 44,
   "changedFields": [],
   "status": "departed"
  },
@@ -74,14 +74,17 @@
   "vessel": "CMA CGM CAPE COD",
   "voyage": "PEX0D0E19",
   "service": "PEX2",
-  "etd": "12-01 (Tue)",
+  "etd": "12-02 (Wed)",
   "eta": "01-18 (Mon)",
-  "tt": 48,
+  "tt": 47,
   "prevEtd": "12-01 (Tue)",
   "prevEta": "01-18 (Mon)",
   "prevTt": 48,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "CMA CGM",
@@ -133,10 +136,10 @@
   "etd": "12-28 (Mon)",
   "eta": "02-15 (Mon)",
   "tt": 49,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
+  "prevEtd": "12-28 (Mon)",
+  "prevEta": "02-15 (Mon)",
+  "prevTt": 49,
   "changedFields": [],
-  "status": "new"
+  "status": "same"
  }
 ]

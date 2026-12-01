@@ -346,17 +346,17 @@
   "vessel": "STARSHIP VENUS",
   "voyage": "2610N",
   "service": "KCI",
-  "etd": "12-09 (Wed)",
-  "eta": "12-25 (Fri)",
+  "etd": "12-10 (Thu)",
+  "eta": "12-26 (Sat)",
   "tt": 16,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": "12-08 (Tue)",
+  "prevEtd": "12-09 (Wed)",
   "prevEta": "12-25 (Fri)",
-  "prevTt": 17,
+  "prevTt": 16,
   "changedFields": [
    "etd",
-   "tt"
+   "eta"
   ],
   "status": "changed"
  },
@@ -410,6 +410,22 @@
  },
  {
   "carrier": "NAMSUNG",
+  "vessel": "HUA YUAN FU JIAN",
+  "voyage": "1302N",
+  "service": "CS2",
+  "etd": "12-17 (Thu)",
+  "eta": "01-04 (Mon)",
+  "tt": 18,
+  "closedCarriers": "",
+  "bookingClosed": false,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
+  "carrier": "NAMSUNG",
   "vessel": "KMTC SURABAYA",
   "voyage": "2609N",
   "service": "ANX",
@@ -418,15 +434,11 @@
   "tt": 15,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": "12-13 (Sun)",
-  "prevEta": "12-30 (Wed)",
-  "prevTt": 17,
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEtd": "12-17 (Thu)",
+  "prevEta": "01-01 (Fri)",
+  "prevTt": 15,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "NAMSUNG",
@@ -455,13 +467,10 @@
   "closedCarriers": "",
   "bookingClosed": false,
   "prevEtd": "12-21 (Mon)",
-  "prevEta": "12-29 (Tue)",
-  "prevTt": 8,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEta": "01-07 (Thu)",
+  "prevTt": 17,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "NAMSUNG",
@@ -473,29 +482,45 @@
   "tt": 15,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
+  "prevEtd": "12-26 (Sat)",
+  "prevEta": "01-10 (Sun)",
+  "prevTt": 15,
   "changedFields": [],
-  "status": "new"
+  "status": "same"
  },
  {
   "carrier": "NAMSUNG",
   "vessel": "INTERASIA ENGAGE",
   "voyage": "0047N",
   "service": "KCI",
-  "etd": "12-27 (Sun)",
+  "etd": "12-29 (Tue)",
   "eta": "01-06 (Wed)",
-  "tt": 10,
+  "tt": 8,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": "12-25 (Fri)",
+  "prevEtd": "12-27 (Sun)",
   "prevEta": "01-06 (Wed)",
-  "prevTt": 12,
+  "prevTt": 10,
   "changedFields": [
    "etd",
    "tt"
   ],
   "status": "changed"
+ },
+ {
+  "carrier": "NAMSUNG",
+  "vessel": "YEOSU VOYAGER",
+  "voyage": "2610N",
+  "service": "ANX",
+  "etd": "12-29 (Tue)",
+  "eta": "01-13 (Wed)",
+  "tt": 15,
+  "closedCarriers": "",
+  "bookingClosed": false,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  }
 ]

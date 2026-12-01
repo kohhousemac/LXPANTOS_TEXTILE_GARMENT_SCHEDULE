@@ -320,7 +320,7 @@
   "prevEta": "12-05 (Sat)",
   "prevTt": 5,
   "changedFields": [],
-  "status": "same"
+  "status": "departed"
  },
  {
   "carrier": "KMTC / NAMSUNG",
@@ -336,11 +336,8 @@
   "prevEtd": "11-30 (Mon)",
   "prevEta": "12-09 (Wed)",
   "prevTt": 9,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "departed"
  },
  {
   "carrier": "KMTC / PANOCEAN",
@@ -356,7 +353,7 @@
   "prevEta": "12-06 (Sun)",
   "prevTt": 6,
   "changedFields": [],
-  "status": "same"
+  "status": "departed"
  },
  {
   "carrier": "KMTC / PANOCEAN",
@@ -366,16 +363,13 @@
   "etd": "12-02 (Wed)",
   "eta": "12-08 (Tue)",
   "tt": 6,
-  "closedCarriers": "",
+  "closedCarriers": "PANOCEAN",
   "bookingClosed": false,
   "prevEtd": "12-02 (Wed)",
-  "prevEta": "12-07 (Mon)",
-  "prevTt": 5,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEta": "12-08 (Tue)",
+  "prevTt": 6,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "HEUNG-A / KMTC / PANOCEAN / SINOKOR",
@@ -390,22 +384,6 @@
   "prevEtd": "12-03 (Thu)",
   "prevEta": "12-09 (Wed)",
   "prevTt": 6,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "PANOCEAN",
-  "vessel": "SKY RAINBOW",
-  "voyage": "2614N",
-  "service": "KTX",
-  "etd": "12-03 (Thu)",
-  "eta": "12-08 (Tue)",
-  "tt": 5,
-  "closedCarriers": "",
-  "bookingClosed": false,
-  "prevEtd": "12-03 (Thu)",
-  "prevEta": "12-08 (Tue)",
-  "prevTt": 5,
   "changedFields": [],
   "status": "same"
  },
@@ -427,25 +405,6 @@
  },
  {
   "carrier": "KMTC",
-  "vessel": "SKY RAINBOW",
-  "voyage": "2614N",
-  "service": "KTX",
-  "etd": "12-04 (Fri)",
-  "eta": "12-10 (Thu)",
-  "tt": 6,
-  "closedCarriers": "",
-  "bookingClosed": false,
-  "prevEtd": "12-02 (Wed)",
-  "prevEta": "12-08 (Tue)",
-  "prevTt": 6,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
- },
- {
-  "carrier": "KMTC",
   "vessel": "STARSHIP AQUILA",
   "voyage": "2613N",
   "service": "NKT",
@@ -459,6 +418,25 @@
   "prevTt": 5,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "KMTC / PANOCEAN",
+  "vessel": "SKY RAINBOW",
+  "voyage": "2614N",
+  "service": "KTX",
+  "etd": "12-05 (Sat)",
+  "eta": "12-10 (Thu)",
+  "tt": 5,
+  "closedCarriers": "",
+  "bookingClosed": false,
+  "prevEtd": "12-03 (Thu)",
+  "prevEta": "12-08 (Tue)",
+  "prevTt": 5,
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "KMTC / NAMSUNG",
@@ -518,15 +496,11 @@
   "tt": 7,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": "12-08 (Tue)",
-  "prevEta": "12-14 (Mon)",
-  "prevTt": 6,
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEtd": "12-10 (Thu)",
+  "prevEta": "12-17 (Thu)",
+  "prevTt": 7,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "PANOCEAN",
@@ -538,15 +512,11 @@
   "tt": 10,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": "12-11 (Fri)",
-  "prevEta": "12-19 (Sat)",
-  "prevTt": 8,
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEtd": "12-12 (Sat)",
+  "prevEta": "12-22 (Tue)",
+  "prevTt": 10,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC",
@@ -558,15 +528,11 @@
   "tt": 9,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": "12-10 (Thu)",
-  "prevEta": "12-18 (Fri)",
-  "prevTt": 8,
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEtd": "12-12 (Sat)",
+  "prevEta": "12-21 (Mon)",
+  "prevTt": 9,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "NAMSUNG",
@@ -590,34 +556,18 @@
   "voyage": "0434N",
   "service": "NFS",
   "etd": "12-14 (Mon)",
-  "eta": "12-22 (Tue)",
-  "tt": 8,
-  "closedCarriers": "",
-  "bookingClosed": false,
-  "prevEtd": "12-11 (Fri)",
-  "prevEta": "12-19 (Sat)",
-  "prevTt": 8,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
- },
- {
-  "carrier": "KMTC / PANOCEAN",
-  "vessel": "PANCON CHAMPION",
-  "voyage": "2613N",
-  "service": "KST",
-  "etd": "12-14 (Mon)",
-  "eta": "12-20 (Sun)",
-  "tt": 6,
+  "eta": "12-19 (Sat)",
+  "tt": 5,
   "closedCarriers": "",
   "bookingClosed": false,
   "prevEtd": "12-14 (Mon)",
-  "prevEta": "12-20 (Sun)",
-  "prevTt": 6,
-  "changedFields": [],
-  "status": "same"
+  "prevEta": "12-22 (Tue)",
+  "prevTt": 8,
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "KMTC",
@@ -629,14 +579,11 @@
   "tt": 5,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": "12-13 (Sun)",
-  "prevEta": "12-18 (Fri)",
+  "prevEtd": "12-14 (Mon)",
+  "prevEta": "12-19 (Sat)",
   "prevTt": 5,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "NAMSUNG",
@@ -655,6 +602,25 @@
   "status": "same"
  },
  {
+  "carrier": "KMTC / PANOCEAN",
+  "vessel": "PANCON CHAMPION",
+  "voyage": "2613N",
+  "service": "KST",
+  "etd": "12-15 (Tue)",
+  "eta": "12-21 (Mon)",
+  "tt": 6,
+  "closedCarriers": "",
+  "bookingClosed": false,
+  "prevEtd": "12-14 (Mon)",
+  "prevEta": "12-20 (Sun)",
+  "prevTt": 6,
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
+ },
+ {
   "carrier": "KMTC",
   "vessel": "STARSHIP JUPITER",
   "voyage": "2609N",
@@ -664,14 +630,11 @@
   "tt": 9,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": "12-15 (Tue)",
-  "prevEta": "12-24 (Thu)",
+  "prevEtd": "12-16 (Wed)",
+  "prevEta": "12-25 (Fri)",
   "prevTt": 9,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC / PANOCEAN",
@@ -699,15 +662,11 @@
   "tt": 9,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": "12-15 (Tue)",
-  "prevEta": "12-23 (Wed)",
-  "prevTt": 8,
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEtd": "12-17 (Thu)",
+  "prevEta": "12-26 (Sat)",
+  "prevTt": 9,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC",
@@ -720,13 +679,10 @@
   "closedCarriers": "",
   "bookingClosed": false,
   "prevEtd": "12-17 (Thu)",
-  "prevEta": "12-26 (Sat)",
-  "prevTt": 9,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEta": "12-27 (Sun)",
+  "prevTt": 10,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC",
@@ -734,15 +690,15 @@
   "voyage": "2614N",
   "service": "NKT",
   "etd": "12-18 (Fri)",
-  "eta": "12-23 (Wed)",
-  "tt": 5,
+  "eta": "12-24 (Thu)",
+  "tt": 6,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": "12-17 (Thu)",
+  "prevEtd": "12-18 (Fri)",
   "prevEta": "12-23 (Wed)",
-  "prevTt": 6,
+  "prevTt": 5,
   "changedFields": [
-   "etd",
+   "eta",
    "tt"
   ],
   "status": "changed"
@@ -773,14 +729,11 @@
   "tt": 5,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": "12-21 (Mon)",
-  "prevEta": "12-26 (Sat)",
+  "prevEtd": "12-20 (Sun)",
+  "prevEta": "12-25 (Fri)",
   "prevTt": 5,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC / NAMSUNG",
@@ -792,33 +745,11 @@
   "tt": 7,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": "12-18 (Fri)",
-  "prevEta": "12-25 (Fri)",
-  "prevTt": 7,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
- },
- {
-  "carrier": "NAMSUNG",
-  "vessel": "KMTC PENANG",
-  "voyage": "2610N",
-  "service": "NFS",
-  "etd": "12-22 (Tue)",
-  "eta": "12-31 (Thu)",
-  "tt": 9,
-  "closedCarriers": "",
-  "bookingClosed": false,
   "prevEtd": "12-21 (Mon)",
-  "prevEta": "12-30 (Wed)",
-  "prevTt": 9,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "prevEta": "12-28 (Mon)",
+  "prevTt": 7,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC / PANOCEAN",
@@ -831,14 +762,28 @@
   "altDates": "PANOCEAN 12-22→12-28",
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": "12-21 (Mon)",
-  "prevEta": "12-26 (Sat)",
+  "prevEtd": "12-22 (Tue)",
+  "prevEta": "12-27 (Sun)",
   "prevTt": 5,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
+ },
+ {
+  "carrier": "KMTC / NAMSUNG",
+  "vessel": "KMTC LAEM CHABANG",
+  "voyage": "2612N",
+  "service": "KPX",
+  "etd": "12-23 (Wed)",
+  "eta": "01-01 (Fri)",
+  "tt": 9,
+  "altDates": "KMTC 12-23→01-02",
+  "closedCarriers": "",
+  "bookingClosed": false,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  },
  {
   "carrier": "KMTC",
@@ -850,15 +795,11 @@
   "tt": 7,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": "12-21 (Mon)",
-  "prevEta": "12-29 (Tue)",
-  "prevTt": 8,
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEtd": "12-23 (Wed)",
+  "prevEta": "12-30 (Wed)",
+  "prevTt": 7,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC",
@@ -909,13 +850,14 @@
   "status": "same"
  },
  {
-  "carrier": "KMTC",
-  "vessel": "STARSHIP TAURUS",
-  "voyage": "2622N",
-  "service": "NKT",
+  "carrier": "KMTC / NAMSUNG",
+  "vessel": "KMTC OSAKA",
+  "voyage": "2613N",
+  "service": "KPX",
   "etd": "12-26 (Sat)",
-  "eta": "12-31 (Thu)",
-  "tt": 5,
+  "eta": "01-02 (Sat)",
+  "tt": 7,
+  "altDates": "NAMSUNG 12-26→01-03",
   "closedCarriers": "",
   "bookingClosed": false,
   "prevEtd": null,
@@ -925,13 +867,77 @@
   "status": "new"
  },
  {
-  "carrier": "PANOCEAN",
+  "carrier": "KMTC",
+  "vessel": "STARSHIP TAURUS",
+  "voyage": "2622N",
+  "service": "NKT",
+  "etd": "12-26 (Sat)",
+  "eta": "12-31 (Thu)",
+  "tt": 5,
+  "closedCarriers": "",
+  "bookingClosed": false,
+  "prevEtd": "12-26 (Sat)",
+  "prevEta": "12-31 (Thu)",
+  "prevTt": 5,
+  "changedFields": [],
+  "status": "same"
+ },
+ {
+  "carrier": "KMTC",
+  "vessel": "KMTC PENANG",
+  "voyage": "2610N",
+  "service": "KCM4",
+  "etd": "12-27 (Sun)",
+  "eta": "01-06 (Wed)",
+  "tt": 10,
+  "closedCarriers": "",
+  "bookingClosed": false,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
+  "carrier": "KMTC / PANOCEAN",
   "vessel": "SKY SUNSHINE",
   "voyage": "2615N",
   "service": "KTX",
   "etd": "12-27 (Sun)",
   "eta": "01-01 (Fri)",
   "tt": 5,
+  "closedCarriers": "",
+  "bookingClosed": false,
+  "prevEtd": "12-27 (Sun)",
+  "prevEta": "01-01 (Fri)",
+  "prevTt": 5,
+  "changedFields": [],
+  "status": "same"
+ },
+ {
+  "carrier": "PANOCEAN",
+  "vessel": "POS BANGKOK",
+  "voyage": "1094N",
+  "service": "CVT",
+  "etd": "12-29 (Tue)",
+  "eta": "01-09 (Sat)",
+  "tt": 11,
+  "closedCarriers": "",
+  "bookingClosed": false,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
+  "carrier": "NAMSUNG",
+  "vessel": "SAWASDEE BALTIC",
+  "voyage": "2620N",
+  "service": "NTX",
+  "etd": "12-29 (Tue)",
+  "eta": "01-04 (Mon)",
+  "tt": 6,
   "closedCarriers": "",
   "bookingClosed": false,
   "prevEtd": null,

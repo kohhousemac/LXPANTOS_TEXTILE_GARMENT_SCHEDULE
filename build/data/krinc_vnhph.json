@@ -201,23 +201,6 @@
   "status": "departed"
  },
  {
-  "carrier": "PANOCEAN",
-  "vessel": "POS QINGDAO",
-  "voyage": "1080S",
-  "service": "KCH",
-  "etd": "11-30 (Mon)",
-  "eta": "12-06 (Sun)",
-  "tt": 6,
-  "rotation": "Incheon → Qingdao → Haiphong",
-  "closedCarriers": "PANOCEAN",
-  "bookingClosed": true,
-  "prevEtd": "11-30 (Mon)",
-  "prevEta": "12-06 (Sun)",
-  "prevTt": 6,
-  "changedFields": [],
-  "status": "same"
- },
- {
   "carrier": "SM LINE",
   "vessel": "SM TOKYO",
   "voyage": "2622W",
@@ -232,7 +215,7 @@
   "prevEta": "12-06 (Sun)",
   "prevTt": 6,
   "changedFields": [],
-  "status": "same"
+  "status": "departed"
  },
  {
   "carrier": "PANOCEAN",
@@ -248,9 +231,26 @@
   "prevEtd": "11-29 (Sun)",
   "prevEta": "12-05 (Sat)",
   "prevTt": 6,
+  "changedFields": [],
+  "status": "departed"
+ },
+ {
+  "carrier": "PANOCEAN",
+  "vessel": "POS QINGDAO",
+  "voyage": "1080S",
+  "service": "KCH",
+  "etd": "12-01 (Tue)",
+  "eta": "12-07 (Mon)",
+  "tt": 6,
+  "rotation": "Incheon → Qingdao → Haiphong",
+  "closedCarriers": "PANOCEAN",
+  "bookingClosed": true,
+  "prevEtd": "11-30 (Mon)",
+  "prevEta": "12-06 (Sun)",
+  "prevTt": 6,
   "changedFields": [
    "etd",
-   "tt"
+   "eta"
   ],
   "status": "changed"
  },
@@ -258,22 +258,19 @@
   "carrier": "DONGJIN / PANOCEAN",
   "vessel": "SM TOKYO",
   "voyage": "2622W",
-  "service": "KHX",
+  "service": "HP1",
   "etd": "12-01 (Tue)",
   "eta": "12-08 (Tue)",
   "tt": 7,
-  "rotation": "Incheon → Kwangyang → Busan → Haiphong",
   "altDates": "PANOCEAN 12-01→12-09",
+  "rotation": "Incheon → Kwangyang → Busan → Haiphong",
   "closedCarriers": "DONGJIN / PANOCEAN",
   "bookingClosed": true,
   "prevEtd": "12-01 (Tue)",
-  "prevEta": "12-07 (Mon)",
-  "prevTt": 6,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEta": "12-08 (Tue)",
+  "prevTt": 7,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "DONGJIN",
@@ -303,14 +300,11 @@
   "rotation": "Incheon → Pyeongtaek → Haiphong",
   "closedCarriers": "DONGJIN",
   "bookingClosed": true,
-  "prevEtd": "12-02 (Wed)",
-  "prevEta": "12-07 (Mon)",
+  "prevEtd": "12-04 (Fri)",
+  "prevEta": "12-09 (Wed)",
   "prevTt": 5,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "SM LINE",
@@ -360,23 +354,6 @@
   "prevEtd": "12-06 (Sun)",
   "prevEta": "12-13 (Sun)",
   "prevTt": 7,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "PANOCEAN",
-  "vessel": "STAR SKIPPER",
-  "voyage": "2623S",
-  "service": "BIH",
-  "etd": "12-06 (Sun)",
-  "eta": "12-11 (Fri)",
-  "tt": 5,
-  "rotation": "",
-  "closedCarriers": "PANOCEAN",
-  "bookingClosed": true,
-  "prevEtd": "12-06 (Sun)",
-  "prevEta": "12-11 (Fri)",
-  "prevTt": 5,
   "changedFields": [],
   "status": "same"
  },
@@ -436,8 +413,8 @@
   "vessel": "PEGASUS HOPE",
   "voyage": "2628S",
   "service": "IQH",
-  "etd": "12-07 (Mon)",
-  "eta": "12-13 (Sun)",
+  "etd": "12-08 (Tue)",
+  "eta": "12-14 (Mon)",
   "tt": 6,
   "rotation": "Incheon → Qingdao → Haiphong",
   "closedCarriers": "DONGJIN",
@@ -445,8 +422,31 @@
   "prevEtd": "12-07 (Mon)",
   "prevEta": "12-13 (Sun)",
   "prevTt": 6,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
+ },
+ {
+  "carrier": "PANOCEAN",
+  "vessel": "STAR SKIPPER",
+  "voyage": "2623S",
+  "service": "BIH",
+  "etd": "12-08 (Tue)",
+  "eta": "12-13 (Sun)",
+  "tt": 5,
+  "rotation": "",
+  "closedCarriers": "PANOCEAN",
+  "bookingClosed": true,
+  "prevEtd": "12-06 (Sun)",
+  "prevEta": "12-11 (Fri)",
+  "prevTt": 5,
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "PANOCEAN",
@@ -510,27 +510,24 @@
   "rotation": "Incheon → Hong Kong → Haiphong",
   "closedCarriers": "PANOCEAN",
   "bookingClosed": true,
-  "prevEtd": "12-13 (Sun)",
+  "prevEtd": "12-14 (Mon)",
   "prevEta": "12-19 (Sat)",
-  "prevTt": 6,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 5,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "DONGJIN / PANOCEAN",
   "vessel": "SM TOKYO",
   "voyage": "2623W",
-  "service": "KHX",
+  "service": "HP1",
   "etd": "12-15 (Tue)",
   "eta": "12-21 (Mon)",
   "tt": 6,
-  "rotation": "Incheon → Kwangyang → Busan → Haiphong",
   "altDates": "PANOCEAN 12-15→12-22",
-  "closedCarriers": "DONGJIN",
-  "bookingClosed": false,
+  "rotation": "Incheon → Kwangyang → Busan → Haiphong",
+  "closedCarriers": "DONGJIN / PANOCEAN",
+  "bookingClosed": true,
   "prevEtd": "12-15 (Tue)",
   "prevEta": "12-21 (Mon)",
   "prevTt": 6,
@@ -560,37 +557,19 @@
   "voyage": "2620W",
   "service": "IHP",
   "etd": "12-16 (Wed)",
-  "eta": "12-22 (Tue)",
-  "tt": 6,
+  "eta": "12-21 (Mon)",
+  "tt": 5,
   "rotation": "Incheon → Pyeongtaek → Haiphong",
   "closedCarriers": "DONGJIN",
   "bookingClosed": true,
-  "prevEtd": "12-15 (Tue)",
-  "prevEta": "12-20 (Sun)",
-  "prevTt": 5,
+  "prevEtd": "12-16 (Wed)",
+  "prevEta": "12-22 (Tue)",
+  "prevTt": 6,
   "changedFields": [
-   "etd",
    "eta",
    "tt"
   ],
   "status": "changed"
- },
- {
-  "carrier": "PANOCEAN",
-  "vessel": "STAR SKIPPER",
-  "voyage": "2624S",
-  "service": "BIH",
-  "etd": "12-17 (Thu)",
-  "eta": "12-22 (Tue)",
-  "tt": 5,
-  "rotation": "",
-  "closedCarriers": "PANOCEAN",
-  "bookingClosed": true,
-  "prevEtd": "12-17 (Thu)",
-  "prevEta": "12-22 (Tue)",
-  "prevTt": 5,
-  "changedFields": [],
-  "status": "same"
  },
  {
   "carrier": "DONGJIN",
@@ -644,12 +623,32 @@
   "status": "same"
  },
  {
+  "carrier": "PANOCEAN",
+  "vessel": "STAR SKIPPER",
+  "voyage": "2624S",
+  "service": "BIH",
+  "etd": "12-21 (Mon)",
+  "eta": "12-26 (Sat)",
+  "tt": 5,
+  "rotation": "",
+  "closedCarriers": "PANOCEAN",
+  "bookingClosed": true,
+  "prevEtd": "12-17 (Thu)",
+  "prevEta": "12-22 (Tue)",
+  "prevTt": 5,
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
+ },
+ {
   "carrier": "DONGJIN",
   "vessel": "PEGASUS HOPE",
   "voyage": "2629S",
   "service": "IQH",
-  "etd": "12-21 (Mon)",
-  "eta": "12-27 (Sun)",
+  "etd": "12-22 (Tue)",
+  "eta": "12-28 (Mon)",
   "tt": 6,
   "rotation": "Incheon → Qingdao → Haiphong",
   "closedCarriers": "DONGJIN",
@@ -657,8 +656,11 @@
   "prevEtd": "12-21 (Mon)",
   "prevEta": "12-27 (Sun)",
   "prevTt": 6,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "PANOCEAN",
@@ -688,11 +690,11 @@
   "rotation": "",
   "closedCarriers": "PANOCEAN",
   "bookingClosed": true,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
+  "prevEtd": "12-27 (Sun)",
+  "prevEta": "01-03 (Sun)",
+  "prevTt": 7,
   "changedFields": [],
-  "status": "new"
+  "status": "same"
  },
  {
   "carrier": "PANOCEAN",
@@ -705,11 +707,11 @@
   "rotation": "",
   "closedCarriers": "PANOCEAN",
   "bookingClosed": true,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
+  "prevEtd": "12-27 (Sun)",
+  "prevEta": "01-01 (Fri)",
+  "prevTt": 5,
   "changedFields": [],
-  "status": "new"
+  "status": "same"
  },
  {
   "carrier": "PANOCEAN",
@@ -722,14 +724,61 @@
   "rotation": "",
   "closedCarriers": "PANOCEAN",
   "bookingClosed": true,
-  "prevEtd": "12-25 (Fri)",
-  "prevEta": "12-31 (Thu)",
-  "prevTt": 6,
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEtd": "12-28 (Mon)",
+  "prevEta": "01-04 (Mon)",
+  "prevTt": 7,
+  "changedFields": [],
+  "status": "same"
+ },
+ {
+  "carrier": "DONGJIN",
+  "vessel": "DONGJIN PACIFIC LINK",
+  "voyage": "0003S",
+  "service": "IQH",
+  "etd": "12-29 (Tue)",
+  "eta": "01-04 (Mon)",
+  "tt": 6,
+  "rotation": "",
+  "closedCarriers": "DONGJIN",
+  "bookingClosed": true,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
+  "carrier": "DONGJIN",
+  "vessel": "SM TOKYO",
+  "voyage": "2624W",
+  "service": "KHX",
+  "etd": "12-29 (Tue)",
+  "eta": "01-04 (Mon)",
+  "tt": 6,
+  "rotation": "",
+  "closedCarriers": "DONGJIN",
+  "bookingClosed": true,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
+  "carrier": "DONGJIN",
+  "vessel": "YOKOHAMA TRADER",
+  "voyage": "2621W",
+  "service": "IHP",
+  "etd": "12-29 (Tue)",
+  "eta": "01-03 (Sun)",
+  "tt": 5,
+  "rotation": "",
+  "closedCarriers": "DONGJIN",
+  "bookingClosed": true,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  }
 ]

@@ -3,22 +3,25 @@
   "carrier": "CMA CGM",
   "vessel": "CMA CGM MAGELLAN",
   "voyage": "RX20F0W19",
-  "service": "REX2",
-  "etd": "12-01 (Tue)",
+  "service": "",
+  "etd": "12-02 (Wed)",
   "eta": "01-01 (Fri)",
-  "tt": 31,
+  "tt": 30,
   "rotation": "Shanghai → Ain Sokhna",
   "prevEtd": "12-01 (Tue)",
   "prevEta": "01-01 (Fri)",
   "prevTt": 31,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "CMA CGM",
   "vessel": "CMA CGM ZEPHYR",
   "voyage": "RX20H0W19",
-  "service": "REX2",
+  "service": "",
   "etd": "12-08 (Tue)",
   "eta": "01-08 (Fri)",
   "tt": 31,
@@ -33,7 +36,7 @@
   "carrier": "CMA CGM",
   "vessel": "CMA CGM CHIWAN",
   "voyage": "RX20J0W19",
-  "service": "REX2",
+  "service": "",
   "etd": "12-15 (Tue)",
   "eta": "01-15 (Fri)",
   "tt": 31,
@@ -48,7 +51,7 @@
   "carrier": "CMA CGM",
   "vessel": "CMA CGM G. WASHINGTON",
   "voyage": "RX20L0W19",
-  "service": "REX2",
+  "service": "",
   "etd": "12-22 (Tue)",
   "eta": "01-22 (Fri)",
   "tt": 31,
@@ -58,5 +61,20 @@
   "prevTt": 31,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "CMA CGM",
+  "vessel": "CMA CGM BENJAMIN FRANKLIN",
+  "voyage": "RX20N0W19",
+  "service": "",
+  "etd": "12-29 (Tue)",
+  "eta": "01-29 (Fri)",
+  "tt": 31,
+  "rotation": "Shanghai → Ain Sokhna",
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  }
 ]

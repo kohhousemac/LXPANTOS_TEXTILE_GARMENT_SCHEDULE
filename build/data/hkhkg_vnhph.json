@@ -74,13 +74,10 @@
   "closedCarriers": "KMTC",
   "bookingClosed": true,
   "prevEtd": "12-03 (Thu)",
-  "prevEta": "12-04 (Fri)",
-  "prevTt": 1,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEta": "12-05 (Sat)",
+  "prevTt": 2,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC",
@@ -92,14 +89,11 @@
   "tt": 1,
   "closedCarriers": "KMTC",
   "bookingClosed": true,
-  "prevEtd": "12-03 (Thu)",
+  "prevEtd": "12-04 (Fri)",
   "prevEta": "12-05 (Sat)",
-  "prevTt": 2,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 1,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC",
@@ -111,14 +105,11 @@
   "tt": 1,
   "closedCarriers": "KMTC",
   "bookingClosed": true,
-  "prevEtd": "12-08 (Tue)",
-  "prevEta": "12-09 (Wed)",
+  "prevEtd": "12-10 (Thu)",
+  "prevEta": "12-11 (Fri)",
   "prevTt": 1,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC",
@@ -130,14 +121,11 @@
   "tt": 1,
   "closedCarriers": "KMTC",
   "bookingClosed": true,
-  "prevEtd": "12-16 (Wed)",
+  "prevEtd": "12-17 (Thu)",
   "prevEta": "12-18 (Fri)",
-  "prevTt": 2,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 1,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC",
@@ -149,14 +137,11 @@
   "tt": 1,
   "closedCarriers": "KMTC",
   "bookingClosed": true,
-  "prevEtd": "12-17 (Thu)",
+  "prevEtd": "12-18 (Fri)",
   "prevEta": "12-19 (Sat)",
-  "prevTt": 2,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 1,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC",
@@ -164,15 +149,14 @@
   "voyage": "2624S",
   "service": "IHS1",
   "etd": "12-23 (Wed)",
-  "eta": "12-24 (Thu)",
-  "tt": 1,
+  "eta": "12-25 (Fri)",
+  "tt": 2,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": "12-21 (Mon)",
-  "prevEta": "12-23 (Wed)",
-  "prevTt": 2,
+  "prevEtd": "12-23 (Wed)",
+  "prevEta": "12-24 (Thu)",
+  "prevTt": 1,
   "changedFields": [
-   "etd",
    "eta",
    "tt"
   ],
@@ -183,17 +167,17 @@
   "vessel": "STAR SKIPPER",
   "voyage": "2624S",
   "service": "BIH",
-  "etd": "12-24 (Thu)",
+  "etd": "12-25 (Fri)",
   "eta": "12-26 (Sat)",
-  "tt": 2,
+  "tt": 1,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": "12-23 (Wed)",
-  "prevEta": "12-25 (Fri)",
+  "prevEtd": "12-24 (Thu)",
+  "prevEta": "12-26 (Sat)",
   "prevTt": 2,
   "changedFields": [
    "etd",
-   "eta"
+   "tt"
   ],
   "status": "changed"
  }

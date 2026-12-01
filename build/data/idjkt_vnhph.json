@@ -140,20 +140,6 @@
   "status": "same"
  },
  {
-  "carrier": "MSK",
-  "vessel": "OKEE CORNELIA",
-  "voyage": "649N",
-  "service": "IA15",
-  "etd": "12-05 (Sat)",
-  "eta": "12-14 (Mon)",
-  "tt": 9,
-  "prevEtd": "12-05 (Sat)",
-  "prevEta": "12-14 (Mon)",
-  "prevTt": 9,
-  "changedFields": [],
-  "status": "same"
- },
- {
   "carrier": "SITC",
   "vessel": "ERASMUS OASIS",
   "voyage": "2655N",
@@ -161,12 +147,27 @@
   "etd": "12-07 (Mon)",
   "eta": "12-16 (Wed)",
   "tt": 9,
-  "prevEtd": "12-06 (Sun)",
-  "prevEta": "12-15 (Tue)",
+  "prevEtd": "12-07 (Mon)",
+  "prevEta": "12-16 (Wed)",
+  "prevTt": 9,
+  "changedFields": [],
+  "status": "same"
+ },
+ {
+  "carrier": "MSK",
+  "vessel": "OKEE CORNELIA",
+  "voyage": "649N",
+  "service": "IA15",
+  "etd": "12-08 (Tue)",
+  "eta": "12-16 (Wed)",
+  "tt": 8,
+  "prevEtd": "12-05 (Sat)",
+  "prevEta": "12-14 (Mon)",
   "prevTt": 9,
   "changedFields": [
    "etd",
-   "eta"
+   "eta",
+   "tt"
   ],
   "status": "changed"
  },
@@ -178,26 +179,9 @@
   "etd": "12-11 (Fri)",
   "eta": "12-18 (Fri)",
   "tt": 7,
-  "prevEtd": "12-09 (Wed)",
-  "prevEta": "12-16 (Wed)",
+  "prevEtd": "12-11 (Fri)",
+  "prevEta": "12-18 (Fri)",
   "prevTt": 7,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
- },
- {
-  "carrier": "MSK",
-  "vessel": "ERASMUS LEO",
-  "voyage": "650N",
-  "service": "IA15",
-  "etd": "12-12 (Sat)",
-  "eta": "12-21 (Mon)",
-  "tt": 9,
-  "prevEtd": "12-12 (Sat)",
-  "prevEta": "12-21 (Mon)",
-  "prevTt": 9,
   "changedFields": [],
   "status": "same"
  },
@@ -214,6 +198,23 @@
   "prevTt": 10,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "MSK",
+  "vessel": "ERASMUS LEO",
+  "voyage": "650N",
+  "service": "IA15",
+  "etd": "12-13 (Sun)",
+  "eta": "12-21 (Mon)",
+  "tt": 8,
+  "prevEtd": "12-12 (Sat)",
+  "prevEta": "12-21 (Mon)",
+  "prevTt": 9,
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "MSK",
@@ -279,11 +280,11 @@
   "etd": "12-26 (Sat)",
   "eta": "01-04 (Mon)",
   "tt": 9,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
+  "prevEtd": "12-26 (Sat)",
+  "prevEta": "01-04 (Mon)",
+  "prevTt": 9,
   "changedFields": [],
-  "status": "new"
+  "status": "same"
  },
  {
   "carrier": "SITC",
@@ -293,12 +294,10 @@
   "etd": "12-27 (Sun)",
   "eta": "01-05 (Tue)",
   "tt": 9,
-  "prevEtd": "12-26 (Sat)",
+  "prevEtd": "12-27 (Sun)",
   "prevEta": "01-05 (Tue)",
-  "prevTt": 10,
-  "changedFields": [
-   "etd"
-  ],
-  "status": "changed"
+  "prevTt": 9,
+  "changedFields": [],
+  "status": "same"
  }
 ]

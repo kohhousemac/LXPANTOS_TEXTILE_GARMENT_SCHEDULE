@@ -77,13 +77,10 @@
   "etd": "12-22 (Tue)",
   "eta": "12-30 (Wed)",
   "tt": 8,
-  "prevEtd": "12-20 (Sun)",
-  "prevEta": "12-28 (Mon)",
+  "prevEtd": "12-22 (Tue)",
+  "prevEta": "12-30 (Wed)",
   "prevTt": 8,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  }
 ]

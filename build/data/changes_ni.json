@@ -1933,5 +1933,50 @@
   "change": "T/S changed",
   "old": "Shanghai → Busan → Lazaro Cardenas",
   "new": "Shanghai → Lazaro Cardenas"
+ },
+ {
+  "id": "2026-12-01-0-Shanghai|DYROS",
+  "date": "2026-12-01",
+  "pol": "Shanghai",
+  "vessel": "DYROS",
+  "change": "New sailing",
+  "old": "",
+  "new": "12-03 (Thu)"
+ },
+ {
+  "id": "2026-12-01-1-Ho Chi Minh|SHIMANAMI BAY",
+  "date": "2026-12-01",
+  "pol": "Ho Chi Minh",
+  "vessel": "SHIMANAMI BAY",
+  "change": "ETA changed",
+  "old": "02-04 (Thu)",
+  "new": "02-18 (Thu)"
+ },
+ {
+  "id": "2026-12-01-2-Ho Chi Minh|SHIMANAMI BAY",
+  "date": "2026-12-01",
+  "pol": "Ho Chi Minh",
+  "vessel": "SHIMANAMI BAY",
+  "change": "T/S changed",
+  "old": "Shanghai → Lazaro Cardenas",
+  "new": "Shanghai → Busan → Lazaro Cardenas"
+ },
+ {
+  "id": "2026-12-01-3-Ho Chi Minh|AMALFI BAY",
+  "date": "2026-12-01",
+  "pol": "Ho Chi Minh",
+  "vessel": "AMALFI BAY",
+  "change": "ETA changed",
+  "old": "02-04 (Thu)",
+  "new": "02-11 (Thu)"
+ },
+ {
+  "id": "2026-12-01-4-Ho Chi Minh|AMALFI BAY",
+  "date": "2026-12-01",
+  "pol": "Ho Chi Minh",
+  "vessel": "AMALFI BAY",
+  "change": "T/S changed",
+  "old": "Shanghai → Lazaro Cardenas",
+  "new": "Shanghai → Busan → Lazaro Cardenas"
  }
 ]

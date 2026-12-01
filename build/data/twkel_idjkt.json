@@ -22,13 +22,10 @@
   "eta": "12-15 (Tue)",
   "tt": 12,
   "prevEtd": "12-03 (Thu)",
-  "prevEta": "12-13 (Sun)",
-  "prevTt": 10,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEta": "12-15 (Tue)",
+  "prevTt": 12,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "WHL",
@@ -38,15 +35,11 @@
   "etd": "12-21 (Mon)",
   "eta": "12-29 (Tue)",
   "tt": 8,
-  "prevEtd": "12-17 (Thu)",
-  "prevEta": "12-27 (Sun)",
-  "prevTt": 10,
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEtd": "12-21 (Mon)",
+  "prevEta": "12-29 (Tue)",
+  "prevTt": 8,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "WHL",
@@ -56,13 +49,10 @@
   "etd": "12-26 (Sat)",
   "eta": "01-05 (Tue)",
   "tt": 10,
-  "prevEtd": "12-24 (Thu)",
+  "prevEtd": "12-26 (Sat)",
   "prevEta": "01-05 (Tue)",
-  "prevTt": 12,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 10,
+  "changedFields": [],
+  "status": "same"
  }
 ]

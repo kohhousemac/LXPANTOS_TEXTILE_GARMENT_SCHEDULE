@@ -98,14 +98,11 @@
   "eta": "12-25 (Fri)",
   "tt": 23,
   "rotation": "Haiphong → Los Angeles (직항)",
-  "prevEtd": "12-01 (Tue)",
-  "prevEta": "12-24 (Thu)",
+  "prevEtd": "12-02 (Wed)",
+  "prevEta": "12-25 (Fri)",
   "prevTt": 23,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "WHL",
@@ -116,15 +113,11 @@
   "eta": "12-31 (Thu)",
   "tt": 26,
   "rotation": "Haiphong → Los Angeles (직항)",
-  "prevEtd": "12-04 (Fri)",
-  "prevEta": "12-29 (Tue)",
-  "prevTt": 25,
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEtd": "12-05 (Sat)",
+  "prevEta": "12-31 (Thu)",
+  "prevTt": 26,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "MSC",
@@ -150,15 +143,11 @@
   "eta": "01-07 (Thu)",
   "tt": 26,
   "rotation": "Haiphong → Los Angeles (직항)",
-  "prevEtd": "12-10 (Thu)",
-  "prevEta": "01-06 (Wed)",
-  "prevTt": 27,
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEtd": "12-12 (Sat)",
+  "prevEta": "01-07 (Thu)",
+  "prevTt": 26,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "MSC",
@@ -191,21 +180,6 @@
   "status": "same"
  },
  {
-  "carrier": "MSC",
-  "vessel": "CONTI CONQUEST",
-  "voyage": "GQ652N",
-  "service": "PEARL",
-  "etd": "12-24 (Thu)",
-  "eta": "01-12 (Tue)",
-  "tt": 19,
-  "rotation": "Haiphong → Hong Kong → Yantian → Los Angeles",
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "changedFields": [],
-  "status": "new"
- },
- {
   "carrier": "WHL",
   "vessel": "WAN HAI A19",
   "voyage": "E010",
@@ -219,5 +193,23 @@
   "prevTt": 25,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "MSC",
+  "vessel": "CONTI CONQUEST",
+  "voyage": "GQ652N",
+  "service": "PEARL",
+  "etd": "12-28 (Mon)",
+  "eta": "01-16 (Sat)",
+  "tt": 19,
+  "rotation": "Haiphong → Yantian → Los Angeles",
+  "prevEtd": "12-24 (Thu)",
+  "prevEta": "01-12 (Tue)",
+  "prevTt": 19,
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  }
 ]

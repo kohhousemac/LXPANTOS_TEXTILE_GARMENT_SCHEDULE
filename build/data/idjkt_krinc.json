@@ -153,30 +153,27 @@
   "closedCarriers": "KMTC",
   "bookingClosed": true,
   "prevEtd": "12-02 (Wed)",
-  "prevEta": "12-13 (Sun)",
-  "prevTt": 11,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEta": "12-12 (Sat)",
+  "prevTt": 10,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "NAMSUNG",
   "vessel": "STARSHIP VENUS",
   "voyage": "2610N",
   "service": "KCI",
-  "etd": "12-09 (Wed)",
+  "etd": "12-10 (Thu)",
   "eta": "12-22 (Tue)",
-  "tt": 13,
+  "tt": 12,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": "12-08 (Tue)",
-  "prevEta": "12-21 (Mon)",
+  "prevEtd": "12-09 (Wed)",
+  "prevEta": "12-22 (Tue)",
   "prevTt": 13,
   "changedFields": [
    "etd",
-   "eta"
+   "tt"
   ],
   "status": "changed"
  },
@@ -191,13 +188,10 @@
   "closedCarriers": "",
   "bookingClosed": false,
   "prevEtd": "12-11 (Fri)",
-  "prevEta": "12-24 (Thu)",
-  "prevTt": 13,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEta": "12-21 (Mon)",
+  "prevTt": 10,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC",
@@ -209,14 +203,11 @@
   "tt": 13,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": "12-11 (Fri)",
-  "prevEta": "12-24 (Thu)",
+  "prevEtd": "12-12 (Sat)",
+  "prevEta": "12-25 (Fri)",
   "prevTt": 13,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC / NAMSUNG",
@@ -228,15 +219,11 @@
   "tt": 11,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": "12-13 (Sun)",
-  "prevEta": "12-25 (Fri)",
-  "prevTt": 12,
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEtd": "12-17 (Thu)",
+  "prevEta": "12-28 (Mon)",
+  "prevTt": 11,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "NAMSUNG",
@@ -265,13 +252,10 @@
   "closedCarriers": "",
   "bookingClosed": false,
   "prevEtd": "12-21 (Mon)",
-  "prevEta": "12-25 (Fri)",
-  "prevTt": 4,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEta": "01-03 (Sun)",
+  "prevTt": 13,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "NAMSUNG",
@@ -281,6 +265,22 @@
   "etd": "12-26 (Sat)",
   "eta": "01-06 (Wed)",
   "tt": 11,
+  "closedCarriers": "",
+  "bookingClosed": false,
+  "prevEtd": "12-26 (Sat)",
+  "prevEta": "01-06 (Wed)",
+  "prevTt": 11,
+  "changedFields": [],
+  "status": "same"
+ },
+ {
+  "carrier": "KMTC",
+  "vessel": "KMTC XIAMEN",
+  "voyage": "2610N",
+  "service": "ANX",
+  "etd": "12-27 (Sun)",
+  "eta": "01-08 (Fri)",
+  "tt": 12,
   "closedCarriers": "",
   "bookingClosed": false,
   "prevEtd": null,
@@ -294,18 +294,34 @@
   "vessel": "INTERASIA ENGAGE",
   "voyage": "0047N",
   "service": "KCI",
-  "etd": "12-27 (Sun)",
+  "etd": "12-29 (Tue)",
   "eta": "01-02 (Sat)",
-  "tt": 6,
+  "tt": 4,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": "12-25 (Fri)",
+  "prevEtd": "12-27 (Sun)",
   "prevEta": "01-02 (Sat)",
-  "prevTt": 8,
+  "prevTt": 6,
   "changedFields": [
    "etd",
    "tt"
   ],
   "status": "changed"
+ },
+ {
+  "carrier": "NAMSUNG",
+  "vessel": "YEOSU VOYAGER",
+  "voyage": "2610N",
+  "service": "ANX",
+  "etd": "12-29 (Tue)",
+  "eta": "01-09 (Sat)",
+  "tt": 11,
+  "closedCarriers": "",
+  "bookingClosed": false,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  }
 ]

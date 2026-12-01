@@ -83,6 +83,7 @@
   "carrier": "CNC",
   "vessel": "CNC PUMA",
   "voyage": "NCX080S89",
+  "service": "",
   "etd": "12-02 (Wed)",
   "eta": "12-04 (Fri)",
   "tt": 2,
@@ -101,18 +102,16 @@
   "eta": "12-08 (Tue)",
   "tt": 4,
   "prevEtd": "12-04 (Fri)",
-  "prevEta": "12-07 (Mon)",
-  "prevTt": 3,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEta": "12-08 (Tue)",
+  "prevTt": 4,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "CNC",
   "vessel": "TERATAKI",
   "voyage": "NCX0A0S89",
+  "service": "",
   "etd": "12-07 (Mon)",
   "eta": "12-10 (Thu)",
   "tt": 3,
@@ -140,6 +139,7 @@
   "carrier": "CNC",
   "vessel": "CNC CHEETAH",
   "voyage": "NCX0C0S89",
+  "service": "",
   "etd": "12-14 (Mon)",
   "eta": "12-17 (Thu)",
   "tt": 3,
@@ -181,6 +181,7 @@
   "carrier": "CNC",
   "vessel": "CNC PUMA",
   "voyage": "NCX0E0S89",
+  "service": "",
   "etd": "12-21 (Mon)",
   "eta": "12-24 (Thu)",
   "tt": 3,
@@ -198,14 +199,11 @@
   "etd": "12-21 (Mon)",
   "eta": "12-23 (Wed)",
   "tt": 2,
-  "prevEtd": "12-23 (Wed)",
-  "prevEta": "12-25 (Fri)",
+  "prevEtd": "12-21 (Mon)",
+  "prevEta": "12-23 (Wed)",
   "prevTt": 2,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "WHL",
@@ -215,14 +213,11 @@
   "etd": "12-23 (Wed)",
   "eta": "12-27 (Sun)",
   "tt": 4,
-  "prevEtd": "12-24 (Thu)",
-  "prevEta": "12-28 (Mon)",
+  "prevEtd": "12-23 (Wed)",
+  "prevEta": "12-27 (Sun)",
   "prevTt": 4,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "WHL",
@@ -242,6 +237,7 @@
   "carrier": "CNC",
   "vessel": "TERATAKI",
   "voyage": "NCX0G0S89",
+  "service": "",
   "etd": "12-28 (Mon)",
   "eta": "12-31 (Thu)",
   "tt": 3,
@@ -273,19 +269,17 @@
   "etd": "01-03 (Sun)",
   "eta": "01-05 (Tue)",
   "tt": 2,
-  "prevEtd": "01-05 (Tue)",
-  "prevEta": "01-07 (Thu)",
+  "prevEtd": "01-03 (Sun)",
+  "prevEta": "01-05 (Tue)",
   "prevTt": 2,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "CNC",
   "vessel": "CNC CHEETAH",
   "voyage": "NCX0I0S89",
+  "service": "",
   "etd": "01-04 (Mon)",
   "eta": "01-07 (Thu)",
   "tt": 3,
@@ -327,6 +321,7 @@
   "carrier": "CNC",
   "vessel": "CNC PUMA",
   "voyage": "NCX0K0S89",
+  "service": "",
   "etd": "01-11 (Mon)",
   "eta": "01-14 (Thu)",
   "tt": 3,
@@ -344,14 +339,11 @@
   "etd": "01-13 (Wed)",
   "eta": "01-17 (Sun)",
   "tt": 4,
-  "prevEtd": "01-11 (Mon)",
-  "prevEta": "01-15 (Fri)",
+  "prevEtd": "01-13 (Wed)",
+  "prevEta": "01-17 (Sun)",
   "prevTt": 4,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "WHL",
@@ -371,6 +363,7 @@
   "carrier": "CNC",
   "vessel": "TERATAKI",
   "voyage": "NCX0M0S89",
+  "service": "",
   "etd": "01-18 (Mon)",
   "eta": "01-21 (Thu)",
   "tt": 3,
@@ -402,16 +395,17 @@
   "etd": "01-23 (Sat)",
   "eta": "01-26 (Tue)",
   "tt": 3,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
+  "prevEtd": "01-23 (Sat)",
+  "prevEta": "01-26 (Tue)",
+  "prevTt": 3,
   "changedFields": [],
-  "status": "new"
+  "status": "same"
  },
  {
   "carrier": "CNC",
   "vessel": "CNC CHEETAH",
   "voyage": "NCX0O0S89",
+  "service": "",
   "etd": "01-25 (Mon)",
   "eta": "01-28 (Thu)",
   "tt": 3,
@@ -420,5 +414,19 @@
   "prevTt": 3,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "WHL",
+  "vessel": "WAN HAI 377",
+  "voyage": "S033",
+  "service": "China-Vietnam Service",
+  "etd": "01-25 (Mon)",
+  "eta": "01-29 (Fri)",
+  "tt": 4,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  }
 ]

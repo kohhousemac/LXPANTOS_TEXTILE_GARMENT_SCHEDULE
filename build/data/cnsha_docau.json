@@ -29,34 +29,20 @@
  },
  {
   "carrier": "CMA CGM",
-  "vessel": "CSCL LONG BEACH",
-  "voyage": "PEX0B0E19",
+  "vessel": "CMA CGM CAPE COD",
+  "voyage": "PEX0D0E19",
   "service": "PEX2",
-  "etd": "12-03 (Thu)",
-  "eta": "01-11 (Mon)",
-  "tt": 39,
-  "prevEtd": "12-02 (Wed)",
-  "prevEta": "01-11 (Mon)",
-  "prevTt": 40,
+  "etd": "12-11 (Fri)",
+  "eta": "01-18 (Mon)",
+  "tt": 38,
+  "prevEtd": "12-06 (Sun)",
+  "prevEta": "01-18 (Mon)",
+  "prevTt": 43,
   "changedFields": [
    "etd",
    "tt"
   ],
   "status": "changed"
- },
- {
-  "carrier": "CMA CGM",
-  "vessel": "CMA CGM CAPE COD",
-  "voyage": "PEX0D0E19",
-  "service": "PEX2",
-  "etd": "12-06 (Sun)",
-  "eta": "01-18 (Mon)",
-  "tt": 43,
-  "prevEtd": "12-06 (Sun)",
-  "prevEta": "01-18 (Mon)",
-  "prevTt": 43,
-  "changedFields": [],
-  "status": "same"
  },
  {
   "carrier": "CMA CGM",
@@ -94,10 +80,10 @@
   "etd": "12-28 (Mon)",
   "eta": "02-08 (Mon)",
   "tt": 42,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
+  "prevEtd": "12-28 (Mon)",
+  "prevEta": "02-08 (Mon)",
+  "prevTt": 42,
   "changedFields": [],
-  "status": "new"
+  "status": "same"
  }
 ]

@@ -1,39 +1,5 @@
 [
  {
-  "carrier": "KMTC",
-  "vessel": "KMTC INCHEON",
-  "voyage": "2610S",
-  "service": "CKI",
-  "etd": "10-31 (Sat)",
-  "eta": "11-16 (Mon)",
-  "tt": 16,
-  "rotation": "",
-  "closedCarriers": "KMTC",
-  "bookingClosed": true,
-  "prevEtd": "10-31 (Sat)",
-  "prevEta": "11-16 (Mon)",
-  "prevTt": 16,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "KMTC",
-  "vessel": "KMTC SHIMIZU",
-  "voyage": "2610S",
-  "service": "KIS1",
-  "etd": "11-02 (Mon)",
-  "eta": "11-16 (Mon)",
-  "tt": 14,
-  "rotation": "",
-  "closedCarriers": "KMTC",
-  "bookingClosed": true,
-  "prevEtd": "11-02 (Mon)",
-  "prevEta": "11-16 (Mon)",
-  "prevTt": 14,
-  "changedFields": [],
-  "status": "departed"
- },
- {
   "carrier": "HEUNG-A / KMTC / SINOKOR",
   "vessel": "TIANJIN VOYAGER",
   "voyage": "2610S",
@@ -95,13 +61,10 @@
   "rotation": "Busan → Hong Kong → Singapore → Jakarta",
   "closedCarriers": "KMTC",
   "bookingClosed": true,
-  "prevEtd": "12-14 (Mon)",
-  "prevEta": "12-26 (Sat)",
+  "prevEtd": "12-15 (Tue)",
+  "prevEta": "12-27 (Sun)",
   "prevTt": 12,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  }
 ]
