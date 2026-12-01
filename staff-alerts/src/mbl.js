@@ -338,8 +338,10 @@ export async function handleMbl(request, env, url) {
     const t = await env.BOOKINGS.get('t:' + rep[1], 'json');
     if (!t) return json({ error: 'not found' }, 404);
     if (t.state !== 'active') return json({ ok: true, skipped: 'not active', state: t.state });
-    if (t.lastReportDate === kstDate()) return json({ ok: true, skipped: 'already reported today' });
     const b = await request.json().catch(() => ({}));
+    // resend: true re-sends today's mail once (e.g. after a mail layout change), without counting a new day.
+    const resend = b.resend === true && t.lastReportDate === kstDate() && t.resentDate !== kstDate();
+    if (t.lastReportDate === kstDate() && !resend) return json({ ok: true, skipped: 'already reported today' });
     const status = String(b.status || '');
     if (!STATUS_EN[status]) return json({ error: 'status must be one of ' + Object.keys(STATUS_EN).join(', ') }, 400);
     const s = (v, n = 80) => (v == null ? '' : String(v).slice(0, n));
@@ -364,20 +366,24 @@ export async function handleMbl(request, env, url) {
     const inline = [];
     const m = /^data:image\/(png|jpeg);base64,([A-Za-z0-9+/=]+)$/.exec(String(b.mapImage || ''));
     if (m && m[2].length < 900000) { inline.push({ cid: 'vesselmap', mime: 'image/' + m[1], data: m[2] }); r.hasMap = true; }
-    const prev = t.lastReport;
-    t.notFound = status === 'not_found' ? (t.notFound || 0) + 1 : 0;
-    if (status === 'arrived') { t.state = 'arrived'; t.arrivedAt = new Date().toISOString(); }
-    else if (t.notFound >= NOT_FOUND_STOP) { t.state = 'not_found'; }
+    const prev = resend ? (t.prevReport || null) : t.lastReport;
+    if (resend) t.resentDate = kstDate();
+    else {
+      t.prevReport = t.lastReport;
+      t.notFound = status === 'not_found' ? (t.notFound || 0) + 1 : 0;
+      if (status === 'arrived') { t.state = 'arrived'; t.arrivedAt = new Date().toISOString(); }
+      else if (t.notFound >= NOT_FOUND_STOP) { t.state = 'not_found'; }
+    }
     // Remember the first published ETD/ETA so later mails can show "original → new".
     t.first = t.first || {};
     if (!t.first.etd && r.etd) t.first.etd = r.etd;
     if (!t.first.eta && r.eta) t.first.eta = r.eta;
-    t.lastReport = r; t.lastReportDate = kstDate(); t.reports = (t.reports || 0) + 1;
+    t.lastReport = r; t.lastReportDate = kstDate(); if (!resend) t.reports = (t.reports || 0) + 1;
     // "blocked" means we could not look today: tell the person only once in a row.
     const quiet = status === 'blocked' && prev && prev.status === 'blocked';
     if (!quiet) await reportMail(env, t, r, prev, inline);
     await put(env, t, t.state === 'active' ? undefined : KEEP_DONE_DAYS);
-    return json({ ok: true, mailed: !quiet, state: t.state });
+    return json({ ok: true, mailed: !quiet, state: t.state, resent: resend });
   }
 
   return null;
