@@ -226,14 +226,28 @@ ${evs.map((e, i) => `<tr>
 
   const endNote = final ? 'Arrival at the port of discharge is confirmed. Tracking for this MBL is now finished.'
     : stopped ? 'The carrier has not shown this number for several days, so tracking has ended. Please check the MBL number and carrier and register again.' : '';
-  const body = `${gap(14)}<tr><td style="padding:0 28px">${pill(esc(STATUS_EN[r.status] || r.status), color, STATUS_BG[r.status] || '#fbe6e3')}</td></tr>
+  // Schedule changes vs the first report, repeated at the top next to the status so they're seen first.
+  const shortD = (v) => esc(String(v).slice(5).replace('-', '/'));
+  const moves = [['ETD', 'etd', 'atd'], ['ETA', 'eta', 'ata']].map(([name, key, actual]) => {
+    const orig = first[key], now = r[key];
+    if (!orig || !now || orig === now || r[actual] || final) return null;
+    const d = dayDiff(orig, now);
+    const what = d == null || d === 0 ? 'changed' : d > 0 ? `delayed ${plural(d, 'day')}` : `${plural(-d, 'day')} earlier`;
+    return `${name} ${what}&nbsp;&nbsp;<s style="color:#a59f95;font-weight:normal">${shortD(orig)}</s> &rarr; ${shortD(now)}`;
+  }).filter(Boolean);
+  const topRow = `${pill(esc(STATUS_EN[r.status] || r.status), color, STATUS_BG[r.status] || '#fbe6e3')}${moves.length ? `<div style="font-size:0;line-height:0;height:10px">&nbsp;</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="#fbe6e3" style="background:#fbe6e3;border-left:4px solid #c0392b;padding:10px 14px;${f(15, '#c0392b', true, 'line-height:1.6')}">${moves.join('<br>')}</td></tr></table>` : ''}`;
+  const body = `${gap(14)}<tr><td style="padding:0 28px">${topRow}</td></tr>
 ${route}${details}${posSection(r)}${events}
 ${gap(8)}<tr><td style="padding:0 28px;${f(12, MUTED)}">Checked ${esc(r.checkedAt || '')} KST${r.sourceUrl ? ` · <a href="${esc(r.sourceUrl)}" style="color:${RED};text-decoration:none;font-weight:bold">Carrier page &rarr;</a>` : ''}</td></tr>
 ${endNote ? `${gap(14)}<tr><td style="padding:0 28px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="${final ? '#e2f3ea' : SOFT}" style="padding:12px 16px;${f(13, final ? '#1f6b47' : INK)}">${endNote}</td></tr></table></td></tr>` : ''}`;
 
   const etaMoved = first.eta && r.eta && first.eta !== r.eta;
   const tag = final ? 'Arrived' : r.status === 'not_found' ? 'Not found' : r.status === 'blocked' ? 'Carrier site unavailable'
-    : etaMoved ? `ETA changed ${first.eta.slice(5, 10)} → ${r.eta.slice(5, 10)}` : `ETA ${r.eta || '-'}`;
+    : etaMoved ? (() => { const d = dayDiff(first.eta, r.eta); const w = d > 0 ? `ETA delayed ${plural(d, 'day')}` : d < 0 ? `ETA ${plural(-d, 'day')} earlier` : 'ETA changed';
+      return `${w} ${first.eta.slice(5, 10)} → ${r.eta.slice(5, 10)}`; })()
+    : (() => { const d = first.etd && r.etd && first.etd !== r.etd && !r.atd ? dayDiff(first.etd, r.etd) : null;
+      return `ETA ${r.eta || '-'}${d ? ` · ETD ${d > 0 ? `delayed ${plural(d, 'day')}` : `${plural(-d, 'day')} earlier`}` : ''}`; })();
   await sendMail(env, [t.email], `[LX Pantos] MBL ${t.mbl}${hblText(t) ? ' / HBL ' + hblText(t) : ''} — ${tag} (${kstDate().slice(5).replace('-', '/')})`,
     frame(`MBL ${esc(t.mbl)}${hblText(t) ? `<div style="${f(14, MUTED, false, 'margin-top:4px')}">HBL ${esc(hblText(t))}</div>` : ''}`, r.summary ? esc(r.summary) : '', body), t.cc || [], inline);
 }
