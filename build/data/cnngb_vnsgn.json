@@ -29,31 +29,33 @@
  },
  {
   "carrier": "SITC",
-  "vessel": "SITC HAODE",
-  "voyage": "2626S",
-  "service": "VTX6",
-  "etd": "11-30 (Mon)",
-  "eta": "12-10 (Thu)",
-  "tt": 10,
-  "prevEtd": "11-30 (Mon)",
-  "prevEta": "12-10 (Thu)",
-  "prevTt": 10,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "SITC",
   "vessel": "SITC RUIDE",
   "voyage": "2624S",
   "service": "VTX2",
   "etd": "12-04 (Fri)",
-  "eta": "12-08 (Tue)",
-  "tt": 4,
+  "eta": "12-09 (Wed)",
+  "tt": 5,
   "prevEtd": "12-04 (Fri)",
   "prevEta": "12-08 (Tue)",
   "prevTt": 4,
+  "changedFields": [
+   "eta"
+  ],
+  "status": "changed"
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "SITC KANTO",
+  "voyage": "2628S",
+  "service": "VTX6",
+  "etd": "12-05 (Sat)",
+  "eta": "12-15 (Tue)",
+  "tt": 10,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
   "changedFields": [],
-  "status": "same"
+  "status": "new"
  },
  {
   "carrier": "SITC",
@@ -74,14 +76,31 @@
   "vessel": "SITC RUIDE",
   "voyage": "2626S",
   "service": "VTX2",
-  "etd": "12-29 (Tue)",
-  "eta": "01-03 (Sun)",
+  "etd": "12-19 (Sat)",
+  "eta": "12-24 (Thu)",
   "tt": 5,
   "prevEtd": "12-29 (Tue)",
   "prevEta": "01-03 (Sun)",
   "prevTt": 5,
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "SITC WENDE",
+  "voyage": "2626S",
+  "service": "VTX2",
+  "etd": "12-27 (Sun)",
+  "eta": "01-01 (Fri)",
+  "tt": 5,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
   "changedFields": [],
-  "status": "same"
+  "status": "new"
  },
  {
   "carrier": "SITC",
@@ -102,16 +121,16 @@
  },
  {
   "carrier": "SITC",
-  "vessel": "SUNRISE DRAGON",
-  "voyage": "2702S",
+  "vessel": "TBN",
+  "voyage": "2702SS",
   "service": "VTX2",
-  "etd": "01-10 (Sun)",
+  "etd": "01-09 (Sat)",
   "eta": "01-15 (Fri)",
-  "tt": 5,
-  "prevEtd": "01-10 (Sun)",
-  "prevEta": "01-15 (Fri)",
-  "prevTt": 5,
+  "tt": 6,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
   "changedFields": [],
-  "status": "same"
+  "status": "new"
  }
 ]

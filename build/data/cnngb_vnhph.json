@@ -75,13 +75,15 @@
   "voyage": "2644S",
   "service": "CJV4",
   "etd": "12-05 (Sat)",
-  "eta": "12-10 (Thu)",
-  "tt": 5,
+  "eta": "12-09 (Wed)",
+  "tt": 4,
   "prevEtd": "12-05 (Sat)",
   "prevEta": "12-10 (Thu)",
   "prevTt": 5,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",
@@ -103,13 +105,15 @@
   "voyage": "2632S",
   "service": "CJV4",
   "etd": "12-08 (Tue)",
-  "eta": "12-13 (Sun)",
-  "tt": 5,
+  "eta": "12-12 (Sat)",
+  "tt": 4,
   "prevEtd": "12-08 (Tue)",
   "prevEta": "12-13 (Sun)",
   "prevTt": 5,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",
@@ -151,13 +155,15 @@
   "voyage": "2643S",
   "service": "CJV5(SNL)",
   "etd": "12-19 (Sat)",
-  "eta": "12-25 (Fri)",
-  "tt": 6,
+  "eta": "12-26 (Sat)",
+  "tt": 7,
   "prevEtd": "12-19 (Sat)",
   "prevEta": "12-25 (Fri)",
   "prevTt": 6,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",
@@ -195,15 +201,14 @@
   "vessel": "NOVA STAR",
   "voyage": "2646S",
   "service": "CJV4",
-  "etd": "01-01 (Fri)",
+  "etd": "12-31 (Thu)",
   "eta": "01-05 (Tue)",
-  "tt": 4,
+  "tt": 5,
   "prevEtd": "01-01 (Fri)",
-  "prevEta": "01-06 (Wed)",
-  "prevTt": 5,
+  "prevEta": "01-05 (Tue)",
+  "prevTt": 4,
   "changedFields": [
-   "eta",
-   "tt"
+   "etd"
   ],
   "status": "changed"
  },
@@ -226,13 +231,16 @@
   "vessel": "SITC ANHE",
   "voyage": "2702S",
   "service": "CJV4",
-  "etd": "01-14 (Thu)",
-  "eta": "01-18 (Mon)",
+  "etd": "01-13 (Wed)",
+  "eta": "01-17 (Sun)",
   "tt": 4,
   "prevEtd": "01-14 (Thu)",
   "prevEta": "01-18 (Mon)",
   "prevTt": 4,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  }
 ]
