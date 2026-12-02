@@ -140,7 +140,7 @@
   "prevEta": "12-03 (Thu)",
   "prevTt": 2,
   "changedFields": [],
-  "status": "same"
+  "status": "departed"
  },
  {
   "carrier": "KMTC",
@@ -168,14 +168,11 @@
   "tt": 2,
   "closedCarriers": "KMTC",
   "bookingClosed": true,
-  "prevEtd": "12-05 (Sat)",
-  "prevEta": "12-07 (Mon)",
+  "prevEtd": "12-06 (Sun)",
+  "prevEta": "12-08 (Tue)",
   "prevTt": 2,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC",
@@ -203,14 +200,11 @@
   "tt": 3,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": "12-10 (Thu)",
+  "prevEtd": "12-09 (Wed)",
   "prevEta": "12-12 (Sat)",
-  "prevTt": 2,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 3,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC",
@@ -222,14 +216,11 @@
   "tt": 3,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": "12-09 (Wed)",
-  "prevEta": "12-12 (Sat)",
+  "prevEtd": "12-10 (Thu)",
+  "prevEta": "12-13 (Sun)",
   "prevTt": 3,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC",
@@ -237,15 +228,18 @@
   "voyage": "2616S",
   "service": "KVT",
   "etd": "12-13 (Sun)",
-  "eta": "12-15 (Tue)",
-  "tt": 2,
+  "eta": "12-16 (Wed)",
+  "tt": 3,
   "closedCarriers": "",
   "bookingClosed": false,
   "prevEtd": "12-13 (Sun)",
   "prevEta": "12-15 (Tue)",
   "prevTt": 2,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "KMTC",
@@ -273,33 +267,11 @@
   "tt": 2,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": "12-18 (Fri)",
-  "prevEta": "12-20 (Sun)",
-  "prevTt": 2,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
- },
- {
-  "carrier": "KMTC",
-  "vessel": "SAWASDEE ATLANTIC",
-  "voyage": "2613S",
-  "service": "KTS",
-  "etd": "12-19 (Sat)",
-  "eta": "12-22 (Tue)",
-  "tt": 3,
-  "closedCarriers": "",
-  "bookingClosed": false,
   "prevEtd": "12-19 (Sat)",
   "prevEta": "12-21 (Mon)",
   "prevTt": 2,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC",
@@ -335,6 +307,25 @@
  },
  {
   "carrier": "KMTC",
+  "vessel": "SAWASDEE ATLANTIC",
+  "voyage": "2613S",
+  "service": "KTS",
+  "etd": "12-20 (Sun)",
+  "eta": "12-23 (Wed)",
+  "tt": 3,
+  "closedCarriers": "",
+  "bookingClosed": false,
+  "prevEtd": "12-19 (Sat)",
+  "prevEta": "12-22 (Tue)",
+  "prevTt": 3,
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
+ },
+ {
+  "carrier": "KMTC",
   "vessel": "SKY ORION",
   "voyage": "2615S",
   "service": "VTS",
@@ -348,6 +339,25 @@
   "prevTt": 2,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "KMTC",
+  "vessel": "KMTC JAKARTA",
+  "voyage": "2614S",
+  "service": "KTS",
+  "etd": "12-24 (Thu)",
+  "eta": "12-27 (Sun)",
+  "tt": 3,
+  "closedCarriers": "",
+  "bookingClosed": false,
+  "prevEtd": "12-26 (Sat)",
+  "prevEta": "12-29 (Tue)",
+  "prevTt": 3,
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "KMTC",
@@ -367,25 +377,6 @@
  },
  {
   "carrier": "KMTC",
-  "vessel": "KMTC JAKARTA",
-  "voyage": "2614S",
-  "service": "KTS",
-  "etd": "12-26 (Sat)",
-  "eta": "12-29 (Tue)",
-  "tt": 3,
-  "closedCarriers": "",
-  "bookingClosed": false,
-  "prevEtd": "12-26 (Sat)",
-  "prevEta": "12-28 (Mon)",
-  "prevTt": 2,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
- },
- {
-  "carrier": "KMTC",
   "vessel": "KMTC PUSAN",
   "voyage": "2615S",
   "service": "KVT",
@@ -394,14 +385,26 @@
   "tt": 2,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": "12-26 (Sat)",
-  "prevEta": "12-29 (Tue)",
-  "prevTt": 3,
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEtd": "12-28 (Mon)",
+  "prevEta": "12-30 (Wed)",
+  "prevTt": 2,
+  "changedFields": [],
+  "status": "same"
+ },
+ {
+  "carrier": "KMTC",
+  "vessel": "SAWASDEE VEGA",
+  "voyage": "2616S",
+  "service": "VTS",
+  "etd": "12-30 (Wed)",
+  "eta": "01-02 (Sat)",
+  "tt": 3,
+  "closedCarriers": "",
+  "bookingClosed": false,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  }
 ]

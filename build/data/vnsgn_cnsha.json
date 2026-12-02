@@ -17,22 +17,6 @@
  },
  {
   "carrier": "SITC",
-  "vessel": "SITC RUIDE",
-  "voyage": "2623N",
-  "service": "VTX2",
-  "etd": "11-10 (Tue)",
-  "eta": "11-17 (Tue)",
-  "tt": 7,
-  "closedCarriers": "",
-  "bookingClosed": false,
-  "prevEtd": "11-10 (Tue)",
-  "prevEta": "11-17 (Tue)",
-  "prevTt": 7,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "SITC",
   "vessel": "SITC MINGDE",
   "voyage": "2623N",
   "service": "VTX2",
@@ -212,16 +196,19 @@
   "vessel": "SITC MINGDE",
   "voyage": "2625N",
   "service": "VTX2",
-  "etd": "12-14 (Mon)",
-  "eta": "12-20 (Sun)",
+  "etd": "12-15 (Tue)",
+  "eta": "12-21 (Mon)",
   "tt": 6,
   "closedCarriers": "",
   "bookingClosed": false,
   "prevEtd": "12-14 (Mon)",
   "prevEta": "12-20 (Sun)",
   "prevTt": 6,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",
@@ -261,15 +248,18 @@
   "voyage": "2611N",
   "service": "CKI",
   "etd": "12-26 (Sat)",
-  "eta": "12-30 (Wed)",
-  "tt": 4,
+  "eta": "12-31 (Thu)",
+  "tt": 5,
   "closedCarriers": "",
   "bookingClosed": false,
   "prevEtd": "12-26 (Sat)",
   "prevEta": "12-30 (Wed)",
   "prevTt": 4,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",
@@ -286,24 +276,5 @@
   "prevTt": 6,
   "changedFields": [],
   "status": "same"
- },
- {
-  "carrier": "SITC",
-  "vessel": "SITC SHENGDE",
-  "voyage": "2702S",
-  "service": "VTX1",
-  "etd": "01-12 (Tue)",
-  "eta": "01-20 (Wed)",
-  "tt": 8,
-  "closedCarriers": "",
-  "bookingClosed": false,
-  "prevEtd": "01-11 (Mon)",
-  "prevEta": "01-20 (Wed)",
-  "prevTt": 9,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
  }
 ]

@@ -15,20 +15,6 @@
  },
  {
   "carrier": "EMC",
-  "vessel": "EVER CONSIST",
-  "voyage": "0560-071N",
-  "service": "",
-  "etd": "11-10 (Tue)",
-  "eta": "11-17 (Tue)",
-  "tt": 7,
-  "prevEtd": "11-10 (Tue)",
-  "prevEta": "11-17 (Tue)",
-  "prevTt": 7,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "EMC",
   "vessel": "EVER CANDID",
   "voyage": "0561-092N",
   "service": "",
@@ -75,8 +61,8 @@
   "voyage": "2633N",
   "service": "JTH",
   "etd": "11-22 (Sun)",
-  "eta": "12-01 (Tue)",
-  "tt": 9,
+  "eta": "12-02 (Wed)",
+  "tt": 10,
   "prevEtd": "11-22 (Sun)",
   "prevEta": "12-01 (Tue)",
   "prevTt": 9,
@@ -130,14 +116,14 @@
   "vessel": "EVER CONSIST",
   "voyage": "0563-072N",
   "service": "VMI",
-  "etd": "12-04 (Fri)",
+  "etd": "12-05 (Sat)",
   "eta": "12-12 (Sat)",
-  "tt": 8,
+  "tt": 7,
   "prevEtd": "12-04 (Fri)",
-  "prevEta": "12-10 (Thu)",
-  "prevTt": 6,
+  "prevEta": "12-12 (Sat)",
+  "prevTt": 8,
   "changedFields": [
-   "eta",
+   "etd",
    "tt"
   ],
   "status": "changed"
@@ -164,15 +150,11 @@
   "etd": "12-08 (Tue)",
   "eta": "12-16 (Wed)",
   "tt": 8,
-  "prevEtd": "12-05 (Sat)",
-  "prevEta": "12-14 (Mon)",
-  "prevTt": 9,
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEtd": "12-08 (Tue)",
+  "prevEta": "12-16 (Wed)",
+  "prevTt": 8,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "EMC",
@@ -210,14 +192,11 @@
   "etd": "12-13 (Sun)",
   "eta": "12-21 (Mon)",
   "tt": 8,
-  "prevEtd": "12-12 (Sat)",
+  "prevEtd": "12-13 (Sun)",
   "prevEta": "12-21 (Mon)",
-  "prevTt": 9,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 8,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "MSK",
@@ -252,14 +231,18 @@
   "vessel": "EVER CHASTE",
   "voyage": "0566-099N",
   "service": "VMI",
-  "etd": "12-21 (Mon)",
-  "eta": "12-29 (Tue)",
-  "tt": 8,
+  "etd": "12-23 (Wed)",
+  "eta": "12-30 (Wed)",
+  "tt": 7,
   "prevEtd": "12-21 (Mon)",
   "prevEta": "12-29 (Tue)",
   "prevTt": 8,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "EMC",
@@ -269,14 +252,11 @@
   "etd": "12-25 (Fri)",
   "eta": "12-28 (Mon)",
   "tt": 3,
-  "prevEtd": "12-24 (Thu)",
+  "prevEtd": "12-25 (Fri)",
   "prevEta": "12-28 (Mon)",
-  "prevTt": 4,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 3,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "MSK",

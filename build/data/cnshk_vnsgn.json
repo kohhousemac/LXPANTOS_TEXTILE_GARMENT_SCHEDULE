@@ -88,13 +88,10 @@
   "eta": "12-05 (Sat)",
   "tt": 3,
   "prevEtd": "12-02 (Wed)",
-  "prevEta": "12-04 (Fri)",
-  "prevTt": 2,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEta": "12-05 (Sat)",
+  "prevTt": 3,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "WHL",
@@ -213,14 +210,17 @@
   "vessel": "INTERASIA FORWARD",
   "voyage": "S194",
   "service": "China-Vietnam Service",
-  "etd": "12-23 (Wed)",
-  "eta": "12-27 (Sun)",
+  "etd": "12-24 (Thu)",
+  "eta": "12-28 (Mon)",
   "tt": 4,
   "prevEtd": "12-23 (Wed)",
   "prevEta": "12-27 (Sun)",
   "prevTt": 4,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "WHL",
@@ -426,10 +426,10 @@
   "etd": "01-25 (Mon)",
   "eta": "01-29 (Fri)",
   "tt": 4,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
+  "prevEtd": "01-25 (Mon)",
+  "prevEta": "01-29 (Fri)",
+  "prevTt": 4,
   "changedFields": [],
-  "status": "new"
+  "status": "same"
  }
 ]

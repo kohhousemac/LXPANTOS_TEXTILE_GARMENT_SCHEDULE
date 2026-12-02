@@ -1978,5 +1978,41 @@
   "change": "T/S changed",
   "old": "Shanghai → Lazaro Cardenas",
   "new": "Shanghai → Busan → Lazaro Cardenas"
+ },
+ {
+  "id": "2026-12-02-0-Shanghai|DYROS",
+  "date": "2026-12-02",
+  "pol": "Shanghai",
+  "vessel": "DYROS",
+  "change": "ETD changed",
+  "old": "12-03 (Thu)",
+  "new": "12-04 (Fri)"
+ },
+ {
+  "id": "2026-12-02-1-Shanghai|MAERSK SALINA",
+  "date": "2026-12-02",
+  "pol": "Shanghai",
+  "vessel": "MAERSK SALINA",
+  "change": "New sailing",
+  "old": "",
+  "new": "12-06 (Sun)"
+ },
+ {
+  "id": "2026-12-02-2-Yantian|MAERSK LIMA",
+  "date": "2026-12-02",
+  "pol": "Yantian",
+  "vessel": "MAERSK LIMA",
+  "change": "New sailing",
+  "old": "",
+  "new": "12-31 (Thu)"
+ },
+ {
+  "id": "2026-12-02-3-Nansha|MERATUS JIMBARAN",
+  "date": "2026-12-02",
+  "pol": "Nansha",
+  "vessel": "MERATUS JIMBARAN",
+  "change": "New sailing",
+  "old": "",
+  "new": "12-31 (Thu)"
  }
 ]

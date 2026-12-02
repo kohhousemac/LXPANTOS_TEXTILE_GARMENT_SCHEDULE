@@ -77,14 +77,11 @@
   "etd": "12-02 (Wed)",
   "eta": "01-18 (Mon)",
   "tt": 47,
-  "prevEtd": "12-01 (Tue)",
+  "prevEtd": "12-02 (Wed)",
   "prevEta": "01-18 (Mon)",
-  "prevTt": 48,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 47,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "CMA CGM",

@@ -87,7 +87,25 @@
   "prevEta": "01-08 (Fri)",
   "prevTt": 38,
   "changedFields": [],
-  "status": "same"
+  "status": "departed"
+ },
+ {
+  "carrier": "CMA CGM",
+  "vessel": "EVER META",
+  "voyage": "TWS0O0E19",
+  "service": "TWS",
+  "etd": "12-03 (Thu)",
+  "eta": "01-15 (Fri)",
+  "tt": 43,
+  "rotation": "Haiphong → Hong Kong → Kaohsiung → Yantian → Colon → Savannah → New York",
+  "prevEtd": "12-04 (Fri)",
+  "prevEta": "01-15 (Fri)",
+  "prevTt": 42,
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "MSC",
@@ -98,38 +116,17 @@
   "eta": "01-02 (Sat)",
   "tt": 30,
   "rotation": "Haiphong → Dong Nai → Singapore → New York",
-  "prevEtd": "12-01 (Tue)",
-  "prevEta": "01-02 (Sat)",
-  "prevTt": 32,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
- },
- {
-  "carrier": "CMA CGM",
-  "vessel": "EVER META",
-  "voyage": "TWS0O0E19",
-  "service": "",
-  "etd": "12-04 (Fri)",
-  "eta": "01-15 (Fri)",
-  "tt": 42,
-  "rotation": "Haiphong → Hong Kong → Kaohsiung → Yantian → Colon → Savannah → New York",
   "prevEtd": "12-03 (Thu)",
-  "prevEta": "01-15 (Fri)",
-  "prevTt": 43,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEta": "01-02 (Sat)",
+  "prevTt": 30,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "CMA CGM",
   "vessel": "TAIPEI TRIUMPH",
   "voyage": "TWS0Q0E19",
-  "service": "",
+  "service": "TWS",
   "etd": "12-10 (Thu)",
   "eta": "01-22 (Fri)",
   "tt": 43,
@@ -141,10 +138,44 @@
   "status": "same"
  },
  {
+  "carrier": "MSC",
+  "vessel": "MSC MAEVA",
+  "voyage": "GU648W",
+  "service": "AMERICA SERVICE",
+  "etd": "12-12 (Sat)",
+  "eta": "01-14 (Thu)",
+  "tt": 33,
+  "rotation": "Haiphong → New York",
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
+  "carrier": "MSC",
+  "vessel": "MSC MAPUTO",
+  "voyage": "GU649W",
+  "service": "AMERICA SERVICE",
+  "etd": "12-16 (Wed)",
+  "eta": "01-16 (Sat)",
+  "tt": 31,
+  "rotation": "Haiphong → Vung Tau → Singapore → New York",
+  "prevEtd": "12-19 (Sat)",
+  "prevEta": "01-20 (Wed)",
+  "prevTt": 32,
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
+ },
+ {
   "carrier": "CMA CGM",
   "vessel": "EVER MUSE",
   "voyage": "TWS0S0E19",
-  "service": "",
+  "service": "TWS",
   "etd": "12-17 (Thu)",
   "eta": "01-29 (Fri)",
   "tt": 43,
@@ -152,21 +183,6 @@
   "prevEtd": "12-17 (Thu)",
   "prevEta": "01-29 (Fri)",
   "prevTt": 43,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "MSC",
-  "vessel": "MSC MAPUTO",
-  "voyage": "GU649W",
-  "service": "AMERICA SERVICE",
-  "etd": "12-19 (Sat)",
-  "eta": "01-20 (Wed)",
-  "tt": 32,
-  "rotation": "Haiphong → Vung Tau → Singapore → New York",
-  "prevEtd": "12-19 (Sat)",
-  "prevEta": "01-20 (Wed)",
-  "prevTt": 32,
   "changedFields": [],
   "status": "same"
  },
@@ -189,7 +205,7 @@
   "carrier": "CMA CGM",
   "vessel": "THESEUS",
   "voyage": "TWS0U0E19",
-  "service": "",
+  "service": "TWS",
   "etd": "12-24 (Thu)",
   "eta": "02-05 (Fri)",
   "tt": 43,
@@ -199,5 +215,20 @@
   "prevTt": 43,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "MSC",
+  "vessel": "MSC CRISTINA",
+  "voyage": "GU651W",
+  "service": "AMERICA SERVICE",
+  "etd": "12-30 (Wed)",
+  "eta": "01-29 (Fri)",
+  "tt": 30,
+  "rotation": "Haiphong → Vung Tau → Singapore → New York",
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  }
 ]

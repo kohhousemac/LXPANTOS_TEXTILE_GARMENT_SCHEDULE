@@ -52,17 +52,15 @@
   "prevEtd": "11-30 (Mon)",
   "prevEta": "12-25 (Fri)",
   "prevTt": 25,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed",
+  "changedFields": [],
+  "status": "departed",
   "service": ""
  },
  {
   "carrier": "CMA CGM",
   "vessel": "CMA CGM APOLLON",
   "voyage": "PHX0I0W19",
+  "service": "",
   "etd": "12-10 (Thu)",
   "eta": "01-07 (Thu)",
   "tt": 28,
@@ -71,41 +69,42 @@
   "prevEta": "01-07 (Thu)",
   "prevTt": 28,
   "changedFields": [],
-  "status": "same",
-  "service": ""
+  "status": "same"
  },
  {
   "carrier": "CMA CGM",
   "vessel": "CMA CGM PLATINUM",
   "voyage": "PHX0K0W19",
-  "etd": "12-18 (Fri)",
+  "service": "",
+  "etd": "12-17 (Thu)",
   "eta": "01-14 (Thu)",
-  "tt": 27,
+  "tt": 28,
   "rotation": "Busan → Ningbo → Shekou → Singapore → Alexandria",
   "prevEtd": "12-18 (Fri)",
   "prevEta": "01-14 (Thu)",
   "prevTt": 27,
-  "changedFields": [],
-  "status": "same",
-  "service": ""
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "CMA CGM",
   "vessel": "CMA CGM SAO PAULO",
   "voyage": "PHX0M0W19",
-  "etd": "12-24 (Thu)",
-  "eta": "01-20 (Wed)",
+  "service": "",
+  "etd": "12-25 (Fri)",
+  "eta": "01-21 (Thu)",
   "tt": 27,
   "rotation": "Busan → Ningbo → Shekou → Singapore → Alexandria",
-  "prevEtd": "12-25 (Fri)",
-  "prevEta": "01-22 (Fri)",
-  "prevTt": 28,
+  "prevEtd": "12-24 (Thu)",
+  "prevEta": "01-20 (Wed)",
+  "prevTt": 27,
   "changedFields": [
    "etd",
-   "eta",
-   "tt"
+   "eta"
   ],
-  "status": "changed",
-  "service": ""
+  "status": "changed"
  }
 ]

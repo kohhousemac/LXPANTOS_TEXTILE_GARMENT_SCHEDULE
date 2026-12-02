@@ -19,13 +19,16 @@
   "voyage": "2632E",
   "service": "HDT",
   "etd": "12-03 (Thu)",
-  "eta": "12-05 (Sat)",
-  "tt": 2,
+  "eta": "12-06 (Sun)",
+  "tt": 3,
   "prevEtd": "12-03 (Thu)",
   "prevEta": "12-05 (Sat)",
   "prevTt": 2,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "CUL",

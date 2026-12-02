@@ -1,20 +1,6 @@
 [
  {
   "carrier": "SITC",
-  "vessel": "SITC KANTO",
-  "voyage": "2626S",
-  "service": "VTX6",
-  "etd": "11-07 (Sat)",
-  "eta": "11-17 (Tue)",
-  "tt": 10,
-  "prevEtd": "11-07 (Sat)",
-  "prevEta": "11-17 (Tue)",
-  "prevTt": 10,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "SITC",
   "vessel": "SITC RUNDE",
   "voyage": "2624S",
   "service": "VTX6",
@@ -102,14 +88,17 @@
   "vessel": "SITC MINGDE",
   "voyage": "2626S",
   "service": "VTX2",
-  "etd": "01-03 (Sun)",
-  "eta": "01-08 (Fri)",
+  "etd": "01-04 (Mon)",
+  "eta": "01-09 (Sat)",
   "tt": 5,
   "prevEtd": "01-03 (Sun)",
   "prevEta": "01-08 (Fri)",
   "prevTt": 5,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",

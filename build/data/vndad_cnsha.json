@@ -33,8 +33,8 @@
   "voyage": "2639N",
   "service": "CJV6",
   "etd": "11-28 (Sat)",
-  "eta": "12-13 (Sun)",
-  "tt": 15,
+  "eta": "12-12 (Sat)",
+  "tt": 14,
   "prevEtd": "11-28 (Sat)",
   "prevEta": "12-13 (Sun)",
   "prevTt": 15,
@@ -89,13 +89,16 @@
   "voyage": "2631N",
   "service": "CJV6",
   "etd": "12-10 (Thu)",
-  "eta": "12-25 (Fri)",
-  "tt": 15,
+  "eta": "12-24 (Thu)",
+  "tt": 14,
   "prevEtd": "12-10 (Thu)",
   "prevEta": "12-25 (Fri)",
   "prevTt": 15,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "MSK",
@@ -117,27 +120,16 @@
   "voyage": "2641N",
   "service": "CJV7",
   "etd": "12-18 (Fri)",
-  "eta": "12-22 (Tue)",
-  "tt": 4,
+  "eta": "12-21 (Mon)",
+  "tt": 3,
   "prevEtd": "12-18 (Fri)",
   "prevEta": "12-22 (Tue)",
   "prevTt": 4,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "SITC",
-  "vessel": "SITC YIHE",
-  "voyage": "2641N",
-  "service": "CJV6",
-  "etd": "12-19 (Sat)",
-  "eta": "01-03 (Sun)",
-  "tt": 15,
-  "prevEtd": "12-19 (Sat)",
-  "prevEta": "01-03 (Sun)",
-  "prevTt": 15,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "MSK",
@@ -158,14 +150,15 @@
   "vessel": "SITC TAICANG",
   "voyage": "2671N",
   "service": "CJV6",
-  "etd": "12-22 (Tue)",
-  "eta": "01-05 (Tue)",
-  "tt": 14,
-  "prevEtd": "12-21 (Mon)",
+  "etd": "12-23 (Wed)",
+  "eta": "01-07 (Thu)",
+  "tt": 15,
+  "prevEtd": "12-22 (Tue)",
   "prevEta": "01-05 (Tue)",
-  "prevTt": 15,
+  "prevTt": 14,
   "changedFields": [
    "etd",
+   "eta",
    "tt"
   ],
   "status": "changed"
@@ -190,13 +183,16 @@
   "voyage": "2643N",
   "service": "CJV7",
   "etd": "12-29 (Tue)",
-  "eta": "01-02 (Sat)",
-  "tt": 4,
+  "eta": "01-01 (Fri)",
+  "tt": 3,
   "prevEtd": "12-29 (Tue)",
   "prevEta": "01-02 (Sat)",
   "prevTt": 4,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",
@@ -207,26 +203,26 @@
   "eta": "01-15 (Fri)",
   "tt": 15,
   "prevEtd": "12-31 (Thu)",
-  "prevEta": "01-14 (Thu)",
-  "prevTt": 14,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEta": "01-15 (Fri)",
+  "prevTt": 15,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "SITC",
   "vessel": "SITC YIHE",
   "voyage": "2701N",
   "service": "CJV6",
-  "etd": "01-10 (Sun)",
+  "etd": "01-07 (Thu)",
   "eta": "01-25 (Mon)",
-  "tt": 15,
+  "tt": 18,
   "prevEtd": "01-10 (Sun)",
   "prevEta": "01-25 (Mon)",
   "prevTt": 15,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  }
 ]

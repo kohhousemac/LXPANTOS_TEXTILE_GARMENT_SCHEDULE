@@ -83,38 +83,32 @@
   "eta": "01-01 (Fri)",
   "tt": 29,
   "rotation": "Vung Tau → Singapore → New York",
-  "prevEtd": "12-02 (Wed)",
+  "prevEtd": "12-03 (Thu)",
   "prevEta": "01-01 (Fri)",
-  "prevTt": 30,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 29,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "CMA CGM",
   "vessel": "APL ESPLANADE",
   "voyage": "CBX0O0E19",
-  "service": "",
+  "service": "CBX",
   "etd": "12-05 (Sat)",
   "eta": "01-15 (Fri)",
   "tt": 41,
   "rotation": "Vung Tau → Shanghai → Busan → Norfolk → New York",
-  "prevEtd": "12-06 (Sun)",
+  "prevEtd": "12-05 (Sat)",
   "prevEta": "01-15 (Fri)",
-  "prevTt": 40,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 41,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "CMA CGM",
   "vessel": "CMA CGM T. ROOSEVELT",
   "voyage": "CBX0Q0E19",
-  "service": "",
+  "service": "CBX",
   "etd": "12-08 (Tue)",
   "eta": "01-22 (Fri)",
   "tt": 45,
@@ -126,10 +120,25 @@
   "status": "same"
  },
  {
+  "carrier": "MSC",
+  "vessel": "MSC MAEVA",
+  "voyage": "GU648W",
+  "service": "AMERICA SERVICE",
+  "etd": "12-15 (Tue)",
+  "eta": "01-14 (Thu)",
+  "tt": 30,
+  "rotation": "Vung Tau → New York",
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
   "carrier": "CMA CGM",
   "vessel": "CMA CGM SYMI",
   "voyage": "CBX0S0E19",
-  "service": "",
+  "service": "CBX",
   "etd": "12-16 (Wed)",
   "eta": "01-30 (Sat)",
   "tt": 45,
@@ -141,10 +150,29 @@
   "status": "same"
  },
  {
+  "carrier": "MSC",
+  "vessel": "MSC MAPUTO",
+  "voyage": "GU649W",
+  "service": "AMERICA SERVICE",
+  "etd": "12-19 (Sat)",
+  "eta": "01-16 (Sat)",
+  "tt": 28,
+  "rotation": "Vung Tau → Singapore → New York",
+  "prevEtd": "12-22 (Tue)",
+  "prevEta": "01-20 (Wed)",
+  "prevTt": 29,
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
+ },
+ {
   "carrier": "CMA CGM",
   "vessel": "APL SENTOSA",
   "voyage": "CBX0U0E19",
-  "service": "",
+  "service": "CBX",
   "etd": "12-22 (Tue)",
   "eta": "02-03 (Wed)",
   "tt": 43,
@@ -167,21 +195,6 @@
   "prevEtd": "12-22 (Tue)",
   "prevEta": "01-21 (Thu)",
   "prevTt": 30,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "MSC",
-  "vessel": "MSC MAPUTO",
-  "voyage": "GU649W",
-  "service": "AMERICA SERVICE",
-  "etd": "12-22 (Tue)",
-  "eta": "01-20 (Wed)",
-  "tt": 29,
-  "rotation": "Vung Tau → Singapore → New York",
-  "prevEtd": "12-22 (Tue)",
-  "prevEta": "01-20 (Wed)",
-  "prevTt": 29,
   "changedFields": [],
   "status": "same"
  }

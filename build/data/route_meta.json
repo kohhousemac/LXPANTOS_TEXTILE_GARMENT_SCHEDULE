@@ -5,11 +5,11 @@
   "pol": "Ho Chi Minh",
   "pod": "Jakarta",
   "group": "vn_id",
-  "updateDate": "12/01",
-  "newCount": 0,
-  "changedCount": 1,
+  "updateDate": "12/02",
+  "newCount": 1,
+  "changedCount": 2,
   "excludedCount": 0,
-  "vesselCount": 17
+  "vesselCount": 18
  },
  {
   "routeId": "vnsgn_idsrg",
@@ -17,7 +17,7 @@
   "pol": "Ho Chi Minh",
   "pod": "Semarang",
   "group": "vn_id",
-  "updateDate": "12/01",
+  "updateDate": "12/02",
   "newCount": 0,
   "changedCount": 1,
   "excludedCount": 0,
@@ -29,7 +29,7 @@
   "pol": "Haiphong",
   "pod": "Jakarta",
   "group": "vn_id",
-  "updateDate": "12/01",
+  "updateDate": "12/02",
   "newCount": 0,
   "changedCount": 0,
   "excludedCount": 0,
@@ -41,9 +41,9 @@
   "pol": "Jakarta",
   "pod": "Haiphong",
   "group": "vn_id",
-  "updateDate": "12/01",
+  "updateDate": "12/02",
   "newCount": 0,
-  "changedCount": 4,
+  "changedCount": 2,
   "excludedCount": 0,
   "vesselCount": 12
  },
@@ -53,11 +53,11 @@
   "pol": "Shanghai",
   "pod": "Haiphong",
   "group": "cn",
-  "updateDate": "12/01",
-  "newCount": 0,
-  "changedCount": 5,
+  "updateDate": "12/02",
+  "newCount": 1,
+  "changedCount": 9,
   "excludedCount": 0,
-  "vesselCount": 27
+  "vesselCount": 28
  },
  {
   "routeId": "cnsha_vnsgn",
@@ -65,11 +65,11 @@
   "pol": "Shanghai",
   "pod": "Ho Chi Minh",
   "group": "cn",
-  "updateDate": "12/01",
-  "newCount": 0,
-  "changedCount": 2,
+  "updateDate": "12/02",
+  "newCount": 1,
+  "changedCount": 6,
   "excludedCount": 0,
-  "vesselCount": 28
+  "vesselCount": 29
  },
  {
   "routeId": "cnsha_twkel",
@@ -77,9 +77,9 @@
   "pol": "Shanghai",
   "pod": "Keelung",
   "group": "cn",
-  "updateDate": "12/01",
+  "updateDate": "12/02",
   "newCount": 0,
-  "changedCount": 0,
+  "changedCount": 1,
   "excludedCount": 0,
   "vesselCount": 4
  },
@@ -89,8 +89,8 @@
   "pol": "Shekou",
   "pod": "Ho Chi Minh",
   "group": "cn",
-  "updateDate": "12/01",
-  "newCount": 1,
+  "updateDate": "12/02",
+  "newCount": 0,
   "changedCount": 1,
   "excludedCount": 0,
   "vesselCount": 25
@@ -101,11 +101,11 @@
   "pol": "Keelung",
   "pod": "Ho Chi Minh",
   "group": "tw",
-  "updateDate": "12/01",
+  "updateDate": "12/02",
   "newCount": 0,
-  "changedCount": 1,
+  "changedCount": 2,
   "excludedCount": 0,
-  "vesselCount": 8
+  "vesselCount": 7
  },
  {
   "routeId": "twkel_vnhph",
@@ -113,9 +113,9 @@
   "pol": "Keelung",
   "pod": "Haiphong",
   "group": "tw",
-  "updateDate": "12/01",
-  "newCount": 1,
-  "changedCount": 1,
+  "updateDate": "12/02",
+  "newCount": 0,
+  "changedCount": 4,
   "excludedCount": 0,
   "vesselCount": 9
  },
@@ -125,7 +125,7 @@
   "pol": "Keelung",
   "pod": "Jakarta",
   "group": "tw",
-  "updateDate": "12/01",
+  "updateDate": "12/02",
   "newCount": 0,
   "changedCount": 0,
   "excludedCount": 0,
@@ -137,9 +137,9 @@
   "pol": "Hong Kong",
   "pod": "Haiphong",
   "group": "hk",
-  "updateDate": "12/01",
+  "updateDate": "12/02",
   "newCount": 0,
-  "changedCount": 3,
+  "changedCount": 0,
   "excludedCount": 0,
   "vesselCount": 7
  },
@@ -149,9 +149,9 @@
   "pol": "Hong Kong",
   "pod": "Ho Chi Minh",
   "group": "hk",
-  "updateDate": "12/01",
-  "newCount": 0,
-  "changedCount": 7,
+  "updateDate": "12/02",
+  "newCount": 1,
+  "changedCount": 3,
   "excludedCount": 0,
   "vesselCount": 16
  },
@@ -161,7 +161,7 @@
   "pol": "Hong Kong",
   "pod": "Jakarta",
   "group": "hk",
-  "updateDate": "12/01",
+  "updateDate": "12/02",
   "newCount": 0,
   "changedCount": 0,
   "excludedCount": 0,
@@ -173,11 +173,11 @@
   "pol": "Shanghai",
   "pod": "Busan",
   "group": "kr",
-  "updateDate": "12/01",
-  "newCount": 4,
-  "changedCount": 23,
-  "excludedCount": 1,
-  "vesselCount": 46
+  "updateDate": "12/02",
+  "newCount": 2,
+  "changedCount": 5,
+  "excludedCount": 0,
+  "vesselCount": 47
  },
  {
   "routeId": "vnsgn_krpus",
@@ -185,11 +185,11 @@
   "pol": "Ho Chi Minh",
   "pod": "Busan",
   "group": "kr",
-  "updateDate": "12/01",
-  "newCount": 12,
-  "changedCount": 17,
+  "updateDate": "12/02",
+  "newCount": 4,
+  "changedCount": 12,
   "excludedCount": 0,
-  "vesselCount": 58
+  "vesselCount": 65
  },
  {
   "routeId": "vnsgn_krinc",
@@ -197,11 +197,11 @@
   "pol": "Ho Chi Minh",
   "pod": "Incheon",
   "group": "kr",
-  "updateDate": "12/01",
-  "newCount": 6,
-  "changedCount": 9,
+  "updateDate": "12/02",
+  "newCount": 4,
+  "changedCount": 3,
   "excludedCount": 0,
-  "vesselCount": 37
+  "vesselCount": 41
  },
  {
   "routeId": "vnhph_krpus",
@@ -209,11 +209,11 @@
   "pol": "Haiphong",
   "pod": "Busan",
   "group": "kr",
-  "updateDate": "12/01",
-  "newCount": 4,
-  "changedCount": 15,
+  "updateDate": "12/02",
+  "newCount": 1,
+  "changedCount": 6,
   "excludedCount": 0,
-  "vesselCount": 38
+  "vesselCount": 40
  },
  {
   "routeId": "vnhph_krinc",
@@ -221,11 +221,11 @@
   "pol": "Haiphong",
   "pod": "Incheon",
   "group": "kr",
-  "updateDate": "12/01",
-  "newCount": 4,
-  "changedCount": 13,
+  "updateDate": "12/02",
+  "newCount": 2,
+  "changedCount": 2,
   "excludedCount": 0,
-  "vesselCount": 37
+  "vesselCount": 36
  },
  {
   "routeId": "krpus_vnsgn",
@@ -233,11 +233,11 @@
   "pol": "Busan",
   "pod": "Ho Chi Minh",
   "group": "kr_pol",
-  "updateDate": "12/01",
-  "newCount": 1,
-  "changedCount": 5,
+  "updateDate": "12/02",
+  "newCount": 0,
+  "changedCount": 3,
   "excludedCount": 2,
-  "vesselCount": 16
+  "vesselCount": 14
  },
  {
   "routeId": "krpus_idjkt",
@@ -245,10 +245,10 @@
   "pol": "Busan",
   "pod": "Jakarta",
   "group": "kr_pol",
-  "updateDate": "12/01",
-  "newCount": 1,
+  "updateDate": "12/02",
+  "newCount": 0,
   "changedCount": 0,
-  "excludedCount": 0,
+  "excludedCount": 2,
   "vesselCount": 2
  },
  {
@@ -257,9 +257,9 @@
   "pol": "Busan",
   "pod": "Istanbul",
   "group": "med",
-  "updateDate": "12/01",
-  "newCount": 1,
-  "changedCount": 1,
+  "updateDate": "12/02",
+  "newCount": 0,
+  "changedCount": 4,
   "excludedCount": 0,
   "vesselCount": 8
  },
@@ -269,11 +269,11 @@
   "pol": "Ho Chi Minh",
   "pod": "Shanghai",
   "group": "cn",
-  "updateDate": "12/01",
+  "updateDate": "12/02",
   "newCount": 0,
-  "changedCount": 1,
-  "excludedCount": 0,
-  "vesselCount": 13
+  "changedCount": 2,
+  "excludedCount": 1,
+  "vesselCount": 12
  },
  {
   "routeId": "vnhph_cnsha",
@@ -281,11 +281,11 @@
   "pol": "Haiphong",
   "pod": "Shanghai",
   "group": "cn",
-  "updateDate": "12/01",
+  "updateDate": "12/02",
   "newCount": 0,
-  "changedCount": 2,
+  "changedCount": 5,
   "excludedCount": 0,
-  "vesselCount": 15
+  "vesselCount": 14
  },
  {
   "routeId": "idjkt_cnsha",
@@ -293,11 +293,11 @@
   "pol": "Jakarta",
   "pod": "Shanghai",
   "group": "cn",
-  "updateDate": "12/01",
-  "newCount": 2,
+  "updateDate": "12/02",
+  "newCount": 0,
   "changedCount": 2,
-  "excludedCount": 0,
-  "vesselCount": 16
+  "excludedCount": 2,
+  "vesselCount": 14
  },
  {
   "routeId": "cnsha_krinc",
@@ -305,11 +305,11 @@
   "pol": "Shanghai",
   "pod": "Incheon",
   "group": "kr",
-  "updateDate": "12/01",
-  "newCount": 6,
-  "changedCount": 13,
+  "updateDate": "12/02",
+  "newCount": 1,
+  "changedCount": 3,
   "excludedCount": 0,
-  "vesselCount": 28
+  "vesselCount": 24
  },
  {
   "routeId": "idjkt_krinc",
@@ -317,11 +317,11 @@
   "pol": "Jakarta",
   "pod": "Incheon",
   "group": "kr",
-  "updateDate": "12/01",
-  "newCount": 2,
+  "updateDate": "12/02",
+  "newCount": 0,
   "changedCount": 2,
-  "excludedCount": 0,
-  "vesselCount": 12
+  "excludedCount": 1,
+  "vesselCount": 9
  },
  {
   "routeId": "idjkt_krpus",
@@ -329,11 +329,11 @@
   "pol": "Jakarta",
   "pod": "Busan",
   "group": "kr",
-  "updateDate": "12/01",
-  "newCount": 5,
+  "updateDate": "12/02",
+  "newCount": 0,
   "changedCount": 4,
-  "excludedCount": 0,
-  "vesselCount": 19
+  "excludedCount": 1,
+  "vesselCount": 17
  },
  {
   "routeId": "krpus_egdam",
@@ -341,7 +341,7 @@
   "pol": "Busan",
   "pod": "Damietta",
   "group": "med",
-  "updateDate": "12/01",
+  "updateDate": "12/02",
   "newCount": 0,
   "changedCount": 0,
   "excludedCount": 0,
@@ -353,11 +353,11 @@
   "pol": "Busan",
   "pod": "Ain Sukhna",
   "group": "med",
-  "updateDate": "12/01",
+  "updateDate": "12/02",
   "newCount": 2,
-  "changedCount": 4,
+  "changedCount": 8,
   "excludedCount": 0,
-  "vesselCount": 22
+  "vesselCount": 23
  },
  {
   "routeId": "krpus_egaly",
@@ -365,11 +365,11 @@
   "pol": "Busan",
   "pod": "Alexandria",
   "group": "med",
-  "updateDate": "12/01",
+  "updateDate": "12/02",
   "newCount": 0,
   "changedCount": 2,
   "excludedCount": 0,
-  "vesselCount": 4
+  "vesselCount": 3
  },
  {
   "routeId": "krpus_egpsd",
@@ -377,9 +377,9 @@
   "pol": "Busan",
   "pod": "Port Said",
   "group": "med",
-  "updateDate": "12/01",
-  "newCount": 4,
-  "changedCount": 0,
+  "updateDate": "12/02",
+  "newCount": 0,
+  "changedCount": 9,
   "excludedCount": 0,
   "vesselCount": 13
  },
@@ -389,9 +389,9 @@
   "pol": "Shekou",
   "pod": "Incheon",
   "group": "kr",
-  "updateDate": "12/01",
-  "newCount": 9,
-  "changedCount": 16,
+  "updateDate": "12/02",
+  "newCount": 2,
+  "changedCount": 8,
   "excludedCount": 0,
   "vesselCount": 55
  },
@@ -401,11 +401,11 @@
   "pol": "Shekou",
   "pod": "Busan",
   "group": "kr",
-  "updateDate": "12/01",
-  "newCount": 12,
-  "changedCount": 26,
+  "updateDate": "12/02",
+  "newCount": 2,
+  "changedCount": 14,
   "excludedCount": 0,
-  "vesselCount": 56
+  "vesselCount": 55
  },
  {
   "routeId": "vnhph_uslax",
@@ -413,9 +413,9 @@
   "pol": "Haiphong",
   "pod": "Los Angeles",
   "group": "us",
-  "updateDate": "12/01",
+  "updateDate": "12/02",
   "newCount": 0,
-  "changedCount": 2,
+  "changedCount": 0,
   "excludedCount": 0,
   "vesselCount": 9
  },
@@ -425,11 +425,11 @@
   "pol": "Ho Chi Minh",
   "pod": "LA / Long Beach",
   "group": "us",
-  "updateDate": "12/01",
+  "updateDate": "12/02",
   "newCount": 0,
-  "changedCount": 3,
+  "changedCount": 1,
   "excludedCount": 0,
-  "vesselCount": 10
+  "vesselCount": 9
  },
  {
   "routeId": "vnhph_usnyc",
@@ -437,11 +437,11 @@
   "pol": "Haiphong",
   "pod": "New York",
   "group": "us",
-  "updateDate": "12/01",
-  "newCount": 0,
+  "updateDate": "12/02",
+  "newCount": 2,
   "changedCount": 2,
-  "excludedCount": 1,
-  "vesselCount": 8
+  "excludedCount": 0,
+  "vesselCount": 9
  },
  {
   "routeId": "vnsgn_usnyc",
@@ -449,11 +449,11 @@
   "pol": "Ho Chi Minh",
   "pod": "New York",
   "group": "us",
-  "updateDate": "12/01",
-  "newCount": 0,
-  "changedCount": 2,
-  "excludedCount": 1,
-  "vesselCount": 7
+  "updateDate": "12/02",
+  "newCount": 1,
+  "changedCount": 1,
+  "excludedCount": 0,
+  "vesselCount": 8
  },
  {
   "routeId": "krinc_vnhph",
@@ -461,18 +461,18 @@
   "pol": "Incheon",
   "pod": "Haiphong",
   "group": "kr_pol",
-  "updateDate": "12/01",
-  "newCount": 2,
-  "changedCount": 8,
+  "updateDate": "12/02",
+  "newCount": 0,
+  "changedCount": 6,
   "excludedCount": 0,
-  "vesselCount": 31
+  "vesselCount": 29
  },
  {
   "routeId": "cnngb_vnhph",
   "newCount": 0,
-  "changedCount": 5,
+  "changedCount": 4,
   "excludedCount": 0,
-  "updateDate": "12/01",
+  "updateDate": "12/02",
   "vesselCount": 11,
   "label": "Ningbo → Haiphong",
   "pol": "Ningbo",
@@ -482,9 +482,9 @@
  {
   "routeId": "cnngb_vnsgn",
   "newCount": 0,
-  "changedCount": 0,
+  "changedCount": 1,
   "excludedCount": 0,
-  "updateDate": "12/01",
+  "updateDate": "12/02",
   "vesselCount": 5,
   "label": "Ningbo → Ho Chi Minh",
   "pol": "Ningbo",
@@ -545,7 +545,7 @@
   "pol": "Shanghai",
   "pod": "Caucedo",
   "group": "ca",
-  "updateDate": "12/01",
+  "updateDate": "12/02",
   "newCount": 0,
   "changedCount": 1,
   "excludedCount": 0,
@@ -557,9 +557,9 @@
   "pol": "Shekou",
   "pod": "Caucedo",
   "group": "ca",
-  "updateDate": "12/01",
+  "updateDate": "12/02",
   "newCount": 0,
-  "changedCount": 1,
+  "changedCount": 0,
   "excludedCount": 0,
   "vesselCount": 5
  },
@@ -641,11 +641,11 @@
   "pol": "Da Nang",
   "pod": "Shanghai",
   "group": "cn",
-  "updateDate": "12/01",
+  "updateDate": "12/02",
   "newCount": 0,
-  "changedCount": 2,
-  "excludedCount": 0,
-  "vesselCount": 12
+  "changedCount": 5,
+  "excludedCount": 1,
+  "vesselCount": 11
  },
  {
   "routeId": "cnsha_egdam",
@@ -653,7 +653,7 @@
   "pol": "Shanghai",
   "pod": "Damietta",
   "group": "med",
-  "updateDate": "12/01",
+  "updateDate": "12/02",
   "newCount": 0,
   "changedCount": 0,
   "excludedCount": 0,
@@ -665,9 +665,9 @@
   "pol": "Shanghai",
   "pod": "Ain Sokhna",
   "group": "med",
-  "updateDate": "12/01",
-  "newCount": 1,
-  "changedCount": 1,
+  "updateDate": "12/02",
+  "newCount": 0,
+  "changedCount": 0,
   "excludedCount": 0,
   "vesselCount": 5
  },
@@ -677,9 +677,9 @@
   "pol": "Shanghai",
   "pod": "Alexandria",
   "group": "med",
-  "updateDate": "12/01",
+  "updateDate": "12/02",
   "newCount": 0,
-  "changedCount": 2,
+  "changedCount": 1,
   "excludedCount": 0,
   "vesselCount": 4
  },
@@ -689,9 +689,9 @@
   "pol": "Shanghai",
   "pod": "Port Said",
   "group": "med",
-  "updateDate": "12/01",
+  "updateDate": "12/02",
   "newCount": 0,
-  "changedCount": 1,
+  "changedCount": 5,
   "excludedCount": 0,
   "vesselCount": 6
  }

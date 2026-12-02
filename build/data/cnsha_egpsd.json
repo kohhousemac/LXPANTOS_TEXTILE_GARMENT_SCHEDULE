@@ -4,15 +4,18 @@
   "vessel": "WARSAW EXPRESS",
   "voyage": "648W",
   "service": "AE12",
-  "etd": "12-03 (Thu)",
+  "etd": "12-04 (Fri)",
   "eta": "12-28 (Mon)",
-  "tt": 25,
+  "tt": 24,
   "rotation": "Shanghai → Port Said",
   "prevEtd": "12-03 (Thu)",
   "prevEta": "12-28 (Mon)",
   "prevTt": 25,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "MSK",
@@ -23,9 +26,24 @@
   "eta": "12-21 (Mon)",
   "tt": 15,
   "rotation": "Shanghai → Port Said",
-  "prevEtd": "12-03 (Thu)",
+  "prevEtd": "12-06 (Sun)",
   "prevEta": "12-21 (Mon)",
-  "prevTt": 18,
+  "prevTt": 15,
+  "changedFields": [],
+  "status": "same"
+ },
+ {
+  "carrier": "MSK",
+  "vessel": "ALBERT MAERSK",
+  "voyage": "649W",
+  "service": "AE12",
+  "etd": "12-08 (Tue)",
+  "eta": "12-28 (Mon)",
+  "tt": 20,
+  "rotation": "Shanghai → Port Said",
+  "prevEtd": "12-07 (Mon)",
+  "prevEta": "12-28 (Mon)",
+  "prevTt": 21,
   "changedFields": [
    "etd",
    "tt"
@@ -34,33 +52,21 @@
  },
  {
   "carrier": "MSK",
-  "vessel": "ALBERT MAERSK",
-  "voyage": "649W",
-  "service": "AE12",
-  "etd": "12-07 (Mon)",
-  "eta": "12-28 (Mon)",
-  "tt": 21,
-  "rotation": "Shanghai → Port Said",
-  "prevEtd": "12-07 (Mon)",
-  "prevEta": "12-28 (Mon)",
-  "prevTt": 21,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "MSK",
   "vessel": "RIJEKA EXPRESS",
   "voyage": "650W",
   "service": "AE12",
   "etd": "12-13 (Sun)",
-  "eta": "01-04 (Mon)",
-  "tt": 22,
+  "eta": "01-03 (Sun)",
+  "tt": 21,
   "rotation": "Shanghai → Port Said",
   "prevEtd": "12-13 (Sun)",
   "prevEta": "01-04 (Mon)",
   "prevTt": 22,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "MSK",
@@ -68,14 +74,17 @@
   "voyage": "651W",
   "service": "AE12",
   "etd": "12-20 (Sun)",
-  "eta": "01-11 (Mon)",
-  "tt": 22,
+  "eta": "01-10 (Sun)",
+  "tt": 21,
   "rotation": "Shanghai → Port Said",
   "prevEtd": "12-20 (Sun)",
   "prevEta": "01-11 (Mon)",
   "prevTt": 22,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "MSK",
@@ -83,13 +92,16 @@
   "voyage": "652W",
   "service": "AE12",
   "etd": "12-27 (Sun)",
-  "eta": "01-18 (Mon)",
-  "tt": 22,
+  "eta": "01-17 (Sun)",
+  "tt": 21,
   "rotation": "Shanghai → Port Said",
   "prevEtd": "12-27 (Sun)",
   "prevEta": "01-18 (Mon)",
   "prevTt": 22,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  }
 ]

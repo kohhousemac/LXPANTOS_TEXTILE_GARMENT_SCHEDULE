@@ -173,15 +173,11 @@
   "eta": "01-08 (Fri)",
   "tt": 20,
   "rotation": "Haiphong → Yantian → Los Angeles",
-  "prevEtd": "12-17 (Thu)",
-  "prevEta": "01-05 (Tue)",
-  "prevTt": 19,
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEtd": "12-19 (Sat)",
+  "prevEta": "01-08 (Fri)",
+  "prevTt": 20,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "MSC",
@@ -192,14 +188,11 @@
   "eta": "01-12 (Tue)",
   "tt": 19,
   "rotation": "Haiphong → Hong Kong → Yantian → Los Angeles",
-  "prevEtd": "12-28 (Mon)",
-  "prevEta": "01-16 (Sat)",
+  "prevEtd": "12-24 (Thu)",
+  "prevEta": "01-12 (Tue)",
   "prevTt": 19,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "WHL",

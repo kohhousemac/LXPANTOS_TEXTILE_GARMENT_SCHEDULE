@@ -23,14 +23,11 @@
   "eta": "01-07 (Thu)",
   "tt": 32,
   "rotation": "Shanghai → Alexandria",
-  "prevEtd": "12-07 (Mon)",
+  "prevEtd": "12-06 (Sun)",
   "prevEta": "01-07 (Thu)",
-  "prevTt": 31,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 32,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "CMA CGM",
@@ -52,16 +49,16 @@
   "vessel": "CMA CGM SAO PAULO",
   "voyage": "PHX0M0W19",
   "service": "",
-  "etd": "12-21 (Mon)",
-  "eta": "01-20 (Wed)",
+  "etd": "12-22 (Tue)",
+  "eta": "01-21 (Thu)",
   "tt": 30,
   "rotation": "Shanghai → Alexandria",
   "prevEtd": "12-21 (Mon)",
-  "prevEta": "01-22 (Fri)",
-  "prevTt": 32,
+  "prevEta": "01-20 (Wed)",
+  "prevTt": 30,
   "changedFields": [
-   "eta",
-   "tt"
+   "etd",
+   "eta"
   ],
   "status": "changed"
  },

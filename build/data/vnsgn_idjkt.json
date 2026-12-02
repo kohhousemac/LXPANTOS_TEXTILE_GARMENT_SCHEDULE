@@ -1,21 +1,5 @@
 [
  {
-  "carrier": "GSL",
-  "vessel": "NATTHA BHUM",
-  "voyage": "NB3/42/068S",
-  "service": "",
-  "etd": "11-08 (Sun)",
-  "eta": "11-17 (Tue)",
-  "tt": 9,
-  "closedCarriers": "",
-  "bookingClosed": false,
-  "prevEtd": "11-08 (Sun)",
-  "prevEta": "11-17 (Tue)",
-  "prevTt": 9,
-  "changedFields": [],
-  "status": "departed"
- },
- {
   "carrier": "SITC",
   "vessel": "SITC YUHE",
   "voyage": "2630S",
@@ -137,14 +121,11 @@
   "tt": 3,
   "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": "12-05 (Sat)",
+  "prevEtd": "12-04 (Fri)",
   "prevEta": "12-07 (Mon)",
-  "prevTt": 2,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 3,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "SINOKOR",
@@ -177,6 +158,22 @@
   "prevTt": 6,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "GSL",
+  "vessel": "SINAR SANUR",
+  "voyage": "SS8/60/155N",
+  "service": "",
+  "etd": "12-06 (Sun)",
+  "eta": "12-11 (Fri)",
+  "tt": 5,
+  "closedCarriers": "",
+  "bookingClosed": false,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  },
  {
   "carrier": "SINOKOR",
@@ -227,22 +224,6 @@
   "status": "same"
  },
  {
-  "carrier": "GSL",
-  "vessel": "SAN PEDRO",
-  "voyage": "UFM/120",
-  "service": "",
-  "etd": "12-18 (Fri)",
-  "eta": "12-25 (Fri)",
-  "tt": 7,
-  "closedCarriers": "",
-  "bookingClosed": false,
-  "prevEtd": "12-18 (Fri)",
-  "prevEta": "12-25 (Fri)",
-  "prevTt": 7,
-  "changedFields": [],
-  "status": "same"
- },
- {
   "carrier": "SITC",
   "vessel": "GREEN PACIFIC",
   "voyage": "2634S",
@@ -257,6 +238,25 @@
   "prevTt": 3,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "GSL",
+  "vessel": "SAN PEDRO",
+  "voyage": "UFM/120",
+  "service": "",
+  "etd": "12-19 (Sat)",
+  "eta": "12-25 (Fri)",
+  "tt": 6,
+  "closedCarriers": "",
+  "bookingClosed": false,
+  "prevEtd": "12-18 (Fri)",
+  "prevEta": "12-25 (Fri)",
+  "prevTt": 7,
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SINOKOR",
@@ -327,16 +327,19 @@
   "vessel": "SAN PEDRO",
   "voyage": "UFM/121",
   "service": "",
-  "etd": "01-01 (Fri)",
+  "etd": "01-02 (Sat)",
   "eta": "01-08 (Fri)",
-  "tt": 7,
+  "tt": 6,
   "closedCarriers": "",
   "bookingClosed": false,
   "prevEtd": "01-01 (Fri)",
   "prevEta": "01-08 (Fri)",
   "prevTt": 7,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",

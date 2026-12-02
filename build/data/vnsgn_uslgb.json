@@ -84,13 +84,10 @@
   "tt": 22,
   "rotation": "Vung Tau → Yantian → Xiamen → Long Beach",
   "prevEtd": "12-01 (Tue)",
-  "prevEta": "12-21 (Mon)",
-  "prevTt": 20,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEta": "12-23 (Wed)",
+  "prevTt": 22,
+  "changedFields": [],
+  "status": "departed"
  },
  {
   "carrier": "WHL",
@@ -117,13 +114,10 @@
   "tt": 22,
   "rotation": "Vung Tau → Yantian → Xiamen → Long Beach",
   "prevEtd": "12-05 (Sat)",
-  "prevEta": "12-26 (Sat)",
-  "prevTt": 21,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEta": "12-27 (Sun)",
+  "prevTt": 22,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "MSC",
@@ -175,15 +169,16 @@
   "vessel": "MSC NEW YORK",
   "voyage": "FV649N",
   "service": "SENTOSA",
-  "etd": "12-20 (Sun)",
-  "eta": "01-08 (Fri)",
-  "tt": 19,
+  "etd": "12-16 (Wed)",
+  "eta": "01-05 (Tue)",
+  "tt": 20,
   "rotation": "Vung Tau → Yantian → Xiamen → Long Beach",
-  "prevEtd": "12-18 (Fri)",
+  "prevEtd": "12-20 (Sun)",
   "prevEta": "01-08 (Fri)",
-  "prevTt": 21,
+  "prevTt": 19,
   "changedFields": [
    "etd",
+   "eta",
    "tt"
   ],
   "status": "changed"
