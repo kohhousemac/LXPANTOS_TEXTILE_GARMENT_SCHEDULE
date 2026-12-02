@@ -1,32 +1,6 @@
 [
  {
   "carrier": "CNC",
-  "vessel": "TERATAKI",
-  "voyage": "NCX040S89",
-  "etd": "11-14 (Sat)",
-  "eta": "11-18 (Wed)",
-  "tt": 4,
-  "prevEtd": "11-14 (Sat)",
-  "prevEta": "11-18 (Wed)",
-  "prevTt": 4,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "WHL",
-  "vessel": "WAN HAI 291",
-  "voyage": "S072",
-  "etd": "11-16 (Mon)",
-  "eta": "11-18 (Wed)",
-  "tt": 2,
-  "prevEtd": "11-15 (Sun)",
-  "prevEta": "11-18 (Wed)",
-  "prevTt": 3,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "CNC",
   "vessel": "CNC CHEETAH",
   "voyage": "NCX060S89",
   "etd": "11-23 (Mon)",

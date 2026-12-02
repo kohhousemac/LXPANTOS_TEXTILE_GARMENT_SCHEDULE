@@ -1,22 +1,6 @@
 [
  {
   "carrier": "KMTC",
-  "vessel": "ZHONG GU PENG LAI",
-  "voyage": "2608N",
-  "service": "KMSK",
-  "etd": "11-15 (Sun)",
-  "eta": "11-18 (Wed)",
-  "tt": 3,
-  "closedCarriers": "KMTC",
-  "bookingClosed": true,
-  "prevEtd": "11-15 (Sun)",
-  "prevEta": "11-18 (Wed)",
-  "prevTt": 3,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "KMTC",
   "vessel": "KMTC KEELUNG",
   "voyage": "2609N",
   "service": "KMSK",

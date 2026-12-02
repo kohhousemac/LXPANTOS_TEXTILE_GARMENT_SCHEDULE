@@ -1,21 +1,5 @@
 [
  {
-  "carrier": "SINOKOR",
-  "vessel": "HAPPY LUCKY",
-  "voyage": "2641N",
-  "service": "",
-  "etd": "11-10 (Tue)",
-  "eta": "11-18 (Wed)",
-  "tt": 8,
-  "closedCarriers": "SINOKOR",
-  "bookingClosed": true,
-  "prevEtd": "11-10 (Tue)",
-  "prevEta": "11-18 (Wed)",
-  "prevTt": 8,
-  "changedFields": [],
-  "status": "departed"
- },
- {
   "carrier": "SITC",
   "vessel": "SITC MINGDE",
   "voyage": "2623N",

@@ -16,22 +16,6 @@
   "status": "departed"
  },
  {
-  "carrier": "KMTC",
-  "vessel": "STARSHIP AQUILA",
-  "voyage": "2612N",
-  "service": "NKT",
-  "etd": "11-08 (Sun)",
-  "eta": "11-18 (Wed)",
-  "tt": 10,
-  "closedCarriers": "KMTC",
-  "bookingClosed": true,
-  "prevEtd": "11-08 (Sun)",
-  "prevEta": "11-18 (Wed)",
-  "prevTt": 10,
-  "changedFields": [],
-  "status": "departed"
- },
- {
   "carrier": "HEUNG-A / KMTC / NAMSUNG / SINOKOR",
   "vessel": "STARSHIP JUPITER",
   "voyage": "2608N",

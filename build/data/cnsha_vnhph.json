@@ -1,20 +1,6 @@
 [
  {
   "carrier": "SITC",
-  "vessel": "SITC SHENZHEN",
-  "voyage": "2626S",
-  "service": "CJV3",
-  "etd": "11-13 (Fri)",
-  "eta": "11-18 (Wed)",
-  "tt": 5,
-  "prevEtd": "11-13 (Fri)",
-  "prevEta": "11-18 (Wed)",
-  "prevTt": 5,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "SITC",
   "vessel": "SIRI BHUM",
   "voyage": "2645S",
   "service": "CJV5(SNL)",

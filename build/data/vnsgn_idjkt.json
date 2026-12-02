@@ -1,21 +1,5 @@
 [
  {
-  "carrier": "SITC",
-  "vessel": "SITC YUHE",
-  "voyage": "2630S",
-  "service": "CMI2",
-  "etd": "11-14 (Sat)",
-  "eta": "11-18 (Wed)",
-  "tt": 4,
-  "closedCarriers": "",
-  "bookingClosed": false,
-  "prevEtd": "11-14 (Sat)",
-  "prevEta": "11-18 (Wed)",
-  "prevTt": 4,
-  "changedFields": [],
-  "status": "departed"
- },
- {
   "carrier": "SINOKOR",
   "vessel": "KMTC XIAMEN",
   "voyage": "2609S",

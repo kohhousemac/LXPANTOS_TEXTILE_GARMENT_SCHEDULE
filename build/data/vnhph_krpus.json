@@ -1,21 +1,5 @@
 [
  {
-  "carrier": "NAMSUNG / PANOCEAN",
-  "vessel": "SM TOKYO",
-  "voyage": "2620E",
-  "service": "KHX",
-  "etd": "11-08 (Sun)",
-  "eta": "11-18 (Wed)",
-  "tt": 10,
-  "closedCarriers": "NAMSUNG / PANOCEAN",
-  "bookingClosed": true,
-  "prevEtd": "11-08 (Sun)",
-  "prevEta": "11-18 (Wed)",
-  "prevTt": 10,
-  "changedFields": [],
-  "status": "departed"
- },
- {
   "carrier": "NAMSUNG",
   "vessel": "SUNNY KALMIA",
   "voyage": "2621N",
@@ -27,22 +11,6 @@
   "prevEtd": "11-11 (Wed)",
   "prevEta": "11-29 (Sun)",
   "prevTt": 18,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "KMTC / PANOCEAN",
-  "vessel": "SUNNY ACACIA",
-  "voyage": "2617N",
-  "service": "HIX",
-  "etd": "11-12 (Thu)",
-  "eta": "11-18 (Wed)",
-  "tt": 6,
-  "closedCarriers": "KMTC / PANOCEAN",
-  "bookingClosed": true,
-  "prevEtd": "11-12 (Thu)",
-  "prevEta": "11-18 (Wed)",
-  "prevTt": 6,
   "changedFields": [],
   "status": "departed"
  },

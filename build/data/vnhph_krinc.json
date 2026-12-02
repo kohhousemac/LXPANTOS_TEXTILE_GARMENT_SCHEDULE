@@ -1,20 +1,5 @@
 [
  {
-  "carrier": "NAMSUNG",
-  "vessel": "PANCON HARMONY",
-  "voyage": "2620N",
-  "etd": "11-06 (Fri)",
-  "eta": "11-18 (Wed)",
-  "tt": 12,
-  "closedCarriers": "NAMSUNG",
-  "bookingClosed": true,
-  "prevEtd": "11-06 (Fri)",
-  "prevEta": "11-18 (Wed)",
-  "prevTt": 12,
-  "changedFields": [],
-  "status": "departed"
- },
- {
   "carrier": "KMTC / NAMSUNG",
   "vessel": "SUNNY KALMIA",
   "voyage": "2621N",

@@ -1,21 +1,5 @@
 [
  {
-  "carrier": "KMTC",
-  "vessel": "STARSHIP JUPITER",
-  "voyage": "2608N",
-  "service": "ANX",
-  "etd": "11-04 (Wed)",
-  "eta": "11-18 (Wed)",
-  "tt": 14,
-  "closedCarriers": "KMTC",
-  "bookingClosed": true,
-  "prevEtd": "11-04 (Wed)",
-  "prevEta": "11-18 (Wed)",
-  "prevTt": 14,
-  "changedFields": [],
-  "status": "departed"
- },
- {
   "carrier": "NAMSUNG",
   "vessel": "STARSHIP VENUS",
   "voyage": "2609N",

@@ -1,22 +1,6 @@
 [
  {
   "carrier": "NAMSUNG",
-  "vessel": "KMTC OSAKA",
-  "voyage": "2611N",
-  "service": "KMV",
-  "etd": "11-10 (Tue)",
-  "eta": "11-18 (Wed)",
-  "tt": 8,
-  "closedCarriers": "NAMSUNG",
-  "bookingClosed": true,
-  "prevEtd": "11-10 (Tue)",
-  "prevEta": "11-18 (Wed)",
-  "prevTt": 8,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "NAMSUNG",
   "vessel": "STARSHIP JUPITER",
   "voyage": "2608N",
   "service": "ANX",
