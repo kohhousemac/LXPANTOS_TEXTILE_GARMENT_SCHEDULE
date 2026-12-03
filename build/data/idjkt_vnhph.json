@@ -103,13 +103,13 @@
   "voyage": "0563-072N",
   "service": "VMI",
   "etd": "12-05 (Sat)",
-  "eta": "12-12 (Sat)",
-  "tt": 7,
-  "prevEtd": "12-04 (Fri)",
+  "eta": "12-13 (Sun)",
+  "tt": 8,
+  "prevEtd": "12-05 (Sat)",
   "prevEta": "12-12 (Sat)",
-  "prevTt": 8,
+  "prevTt": 7,
   "changedFields": [
-   "etd",
+   "eta",
    "tt"
   ],
   "status": "changed"
@@ -148,13 +148,16 @@
   "voyage": "0564-093N",
   "service": "VMI",
   "etd": "12-11 (Fri)",
-  "eta": "12-18 (Fri)",
-  "tt": 7,
+  "eta": "12-19 (Sat)",
+  "tt": 8,
   "prevEtd": "12-11 (Fri)",
   "prevEta": "12-18 (Fri)",
   "prevTt": 7,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",
@@ -217,16 +220,15 @@
   "vessel": "EVER CHASTE",
   "voyage": "0566-099N",
   "service": "VMI",
-  "etd": "12-23 (Wed)",
-  "eta": "12-30 (Wed)",
+  "etd": "12-22 (Tue)",
+  "eta": "12-29 (Tue)",
   "tt": 7,
-  "prevEtd": "12-21 (Mon)",
-  "prevEta": "12-29 (Tue)",
-  "prevTt": 8,
+  "prevEtd": "12-23 (Wed)",
+  "prevEta": "12-30 (Wed)",
+  "prevTt": 7,
   "changedFields": [
    "etd",
-   "eta",
-   "tt"
+   "eta"
   ],
   "status": "changed"
  },
@@ -235,14 +237,17 @@
   "vessel": "EVER CONSIST",
   "voyage": "0567-073N",
   "service": "VMI",
-  "etd": "12-25 (Fri)",
+  "etd": "12-26 (Sat)",
   "eta": "12-28 (Mon)",
-  "tt": 3,
+  "tt": 2,
   "prevEtd": "12-25 (Fri)",
   "prevEta": "12-28 (Mon)",
   "prevTt": 3,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "MSK",

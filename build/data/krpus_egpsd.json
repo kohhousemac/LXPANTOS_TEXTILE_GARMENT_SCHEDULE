@@ -172,16 +172,19 @@
   "carrier": "MSK",
   "vessel": "POTOMAC EXPRESS",
   "voyage": "650E",
-  "etd": "12-15 (Tue)",
+  "etd": "12-16 (Wed)",
   "eta": "01-16 (Sat)",
-  "tt": 32,
+  "tt": 31,
   "service": "",
   "rotation": "Busan → Ningbo (T/S) → Port Said East",
   "prevEtd": "12-15 (Tue)",
   "prevEta": "01-16 (Sat)",
   "prevTt": 32,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "MSK",

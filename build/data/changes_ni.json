@@ -2293,5 +2293,59 @@
   "change": "Removed",
   "old": "12-18 (Fri)",
   "new": ""
+ },
+ {
+  "id": "2026-12-03-0-Shanghai|NAVIOS DEVOTION",
+  "date": "2026-12-03",
+  "pol": "Shanghai",
+  "vessel": "NAVIOS DEVOTION",
+  "change": "New sailing",
+  "old": "",
+  "new": "12-19 (Sat)"
+ },
+ {
+  "id": "2026-12-03-1-Shanghai|MAERSK BALTIMORE",
+  "date": "2026-12-03",
+  "pol": "Shanghai",
+  "vessel": "MAERSK BALTIMORE",
+  "change": "New sailing",
+  "old": "",
+  "new": "12-26 (Sat)"
+ },
+ {
+  "id": "2026-12-03-2-Shanghai|MAERSK EDINBURGH",
+  "date": "2026-12-03",
+  "pol": "Shanghai",
+  "vessel": "MAERSK EDINBURGH",
+  "change": "New sailing",
+  "old": "",
+  "new": "01-01 (Fri)"
+ },
+ {
+  "id": "2026-12-03-3-Ho Chi Minh|SHIMANAMI BAY",
+  "date": "2026-12-03",
+  "pol": "Ho Chi Minh",
+  "vessel": "SHIMANAMI BAY",
+  "change": "ETA changed",
+  "old": "03-04 (Thu)",
+  "new": "02-04 (Thu)"
+ },
+ {
+  "id": "2026-12-03-4-Ho Chi Minh|SHIMANAMI BAY",
+  "date": "2026-12-03",
+  "pol": "Ho Chi Minh",
+  "vessel": "SHIMANAMI BAY",
+  "change": "T/S changed",
+  "old": "Shanghai → Busan → Lazaro Cardenas",
+  "new": "Shanghai → Lazaro Cardenas"
+ },
+ {
+  "id": "2026-12-03-5-Ho Chi Minh|AMALFI BAY",
+  "date": "2026-12-03",
+  "pol": "Ho Chi Minh",
+  "vessel": "AMALFI BAY",
+  "change": "New sailing",
+  "old": "",
+  "new": "01-01 (Fri)"
  }
 ]

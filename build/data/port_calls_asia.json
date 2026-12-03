@@ -762,7 +762,7 @@
   "eta": "2026-11-22 06:00",
   "etd": "2026-11-23 23:30",
   "status": "ACTUAL",
-  "collectedAt": "2026-11-27 08:00",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-22 06:00",
   "actualDep": "2026-11-23 23:30"
  },
@@ -777,7 +777,7 @@
   "eta": "2026-11-25 18:00",
   "etd": "2026-11-26 03:52",
   "status": "ACTUAL",
-  "collectedAt": "2026-11-27 08:00",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-25 18:00",
   "actualDep": "2026-11-26 03:52"
  },
@@ -791,8 +791,10 @@
   "role": "POD",
   "eta": "2026-11-29 02:00",
   "etd": "2026-11-30 12:00",
-  "status": "ESTIMATED",
-  "collectedAt": "2026-11-27 08:00"
+  "status": "ACTUAL",
+  "collectedAt": "2026-12-03 09:50",
+  "actualArr": "2026-11-29 22:49",
+  "actualDep": "2026-11-30 21:30"
  },
  {
   "routeId": "cnshk_docau",
@@ -18040,7 +18042,7 @@
   "eta": "2026-11-18 03:24",
   "etd": "2026-11-19 02:12",
   "status": "ACTUAL",
-  "collectedAt": "2026-11-27 08:00",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-18 03:24",
   "actualDep": "2026-11-19 02:12"
  },
@@ -18055,7 +18057,7 @@
   "eta": "2026-11-23 05:48",
   "etd": "2026-11-24 02:54",
   "status": "ACTUAL",
-  "collectedAt": "2026-11-27 08:00",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-23 05:48",
   "actualDep": "2026-11-24 02:54"
  },
@@ -18229,7 +18231,7 @@
   "eta": "2026-11-18 17:04",
   "etd": "2026-11-19 16:52",
   "status": "ACTUAL",
-  "collectedAt": "2026-11-27 08:00",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-18 17:04",
   "actualDep": "2026-11-19 16:52"
  },
@@ -18244,7 +18246,7 @@
   "eta": "2026-11-21 04:00",
   "etd": "2026-11-21 14:12",
   "status": "ACTUAL",
-  "collectedAt": "2026-11-27 08:00",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-21 04:00",
   "actualDep": "2026-11-21 14:12"
  },
@@ -18259,7 +18261,7 @@
   "eta": "2026-11-22 14:54",
   "etd": "2026-11-23 02:18",
   "status": "ACTUAL",
-  "collectedAt": "2026-11-27 08:00",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-22 14:54",
   "actualDep": "2026-11-23 02:18"
  },
@@ -18274,7 +18276,7 @@
   "eta": "2026-11-24 10:30",
   "etd": "2026-11-25 10:24",
   "status": "ACTUAL",
-  "collectedAt": "2026-11-27 08:00",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-24 10:30",
   "actualDep": "2026-11-25 10:24"
  },
@@ -22602,7 +22604,7 @@
   "eta": "2026-11-19 19:00",
   "etd": "2026-11-20 18:48",
   "status": "ACTUAL",
-  "collectedAt": "2026-11-30 07:00",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-19 19:00",
   "actualDep": "2026-11-20 18:48"
  },
@@ -22617,7 +22619,7 @@
   "eta": "2026-11-23 13:48",
   "etd": "2026-11-24 16:12",
   "status": "ACTUAL",
-  "collectedAt": "2026-11-30 07:00",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-23 13:48",
   "actualDep": "2026-11-24 16:12"
  },
@@ -22632,7 +22634,7 @@
   "eta": "2026-11-26 23:00",
   "etd": "2026-11-27 17:00",
   "status": "ACTUAL",
-  "collectedAt": "2026-12-01 06:55",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-26 23:00",
   "actualDep": "2026-11-27 17:00"
  },
@@ -22645,9 +22647,11 @@
   "port": "Jakarta",
   "role": "POD",
   "eta": "2026-11-30 18:00",
-  "etd": "2026-12-02 04:00",
+  "etd": "2026-12-02 11:00",
   "status": "ACTUAL",
-  "collectedAt": "2026-12-01 06:55"
+  "collectedAt": "2026-12-03 09:50",
+  "actualArr": "2026-11-30 18:00",
+  "actualDep": "2026-12-02 11:00"
  },
  {
   "routeId": "vnsgn_idjkt",
@@ -22686,7 +22690,7 @@
   "eta": "2026-11-19 06:24",
   "etd": "2026-11-19 18:18",
   "status": "ACTUAL",
-  "collectedAt": "2026-11-30 07:00",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-19 06:24",
   "actualDep": "2026-11-19 18:18"
  },
@@ -22701,7 +22705,7 @@
   "eta": "2026-11-23 18:48",
   "etd": "2026-11-24 07:00",
   "status": "ACTUAL",
-  "collectedAt": "2026-11-30 07:00",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-23 18:48",
   "actualDep": "2026-11-24 07:00"
  },
@@ -22716,7 +22720,7 @@
   "eta": "2026-11-27 20:18",
   "etd": "2026-11-28 20:54",
   "status": "ACTUAL",
-  "collectedAt": "2026-11-30 07:00",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-27 20:18",
   "actualDep": "2026-11-28 20:54"
  },
@@ -22731,7 +22735,7 @@
   "eta": "2026-11-24 17:12",
   "etd": "2026-11-25 18:24",
   "status": "ACTUAL",
-  "collectedAt": "2026-12-01 06:55",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-24 17:12",
   "actualDep": "2026-11-25 18:24"
  },
@@ -22746,7 +22750,7 @@
   "eta": "2026-11-26 06:00",
   "etd": "2026-11-28 01:06",
   "status": "ACTUAL",
-  "collectedAt": "2026-12-01 06:55",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-26 06:00",
   "actualDep": "2026-11-28 01:06"
  },
@@ -22760,8 +22764,10 @@
   "role": "CALL",
   "eta": "2026-12-02 01:00",
   "etd": "2026-12-02 13:00",
-  "status": "ESTIMATED",
-  "collectedAt": "2026-12-01 06:55"
+  "status": "ACTUAL",
+  "collectedAt": "2026-12-03 09:50",
+  "actualArr": "2026-12-01 23:30",
+  "actualDep": "2026-12-02 15:00"
  },
  {
   "routeId": "vnhph_idjkt",
@@ -22774,7 +22780,7 @@
   "eta": "2026-12-04 05:00",
   "etd": "2026-12-04 19:00",
   "status": "ESTIMATED",
-  "collectedAt": "2026-12-01 06:55"
+  "collectedAt": "2026-12-03 09:50"
  },
  {
   "routeId": "vnhph_idjkt",
@@ -22787,7 +22793,7 @@
   "eta": "2026-12-06 13:00",
   "etd": "2026-12-07 13:00",
   "status": "ESTIMATED",
-  "collectedAt": "2026-12-01 06:55"
+  "collectedAt": "2026-12-03 09:50"
  },
  {
   "routeId": "vnhph_idjkt",
@@ -22912,7 +22918,7 @@
   "eta": "2026-11-27 20:18",
   "etd": "2026-11-28 20:54",
   "status": "ACTUAL",
-  "collectedAt": "2026-11-30 07:00",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-27 20:18",
   "actualDep": "2026-11-28 20:54"
  },
@@ -22926,8 +22932,10 @@
   "role": "CALL",
   "eta": "2026-12-02 14:00",
   "etd": "2026-12-03 10:00",
-  "status": "ESTIMATED",
-  "collectedAt": "2026-11-30 07:00"
+  "status": "ACTUAL",
+  "collectedAt": "2026-12-03 09:50",
+  "actualArr": "2026-12-02 15:42",
+  "actualDep": "2026-12-03 05:12"
  },
  {
   "routeId": "idjkt_vnhph",
@@ -22940,7 +22948,7 @@
   "eta": "2026-12-07 04:00",
   "etd": "2026-12-07 23:00",
   "status": "ESTIMATED",
-  "collectedAt": "2026-11-30 07:00"
+  "collectedAt": "2026-12-03 09:50"
  },
  {
   "routeId": "idjkt_vnhph",
@@ -22953,7 +22961,7 @@
   "eta": "2026-12-08 08:00",
   "etd": "2026-12-09 17:00",
   "status": "ESTIMATED",
-  "collectedAt": "2026-11-30 07:00"
+  "collectedAt": "2026-12-03 09:50"
  },
  {
   "routeId": "cnsha_vnhph",
@@ -22966,7 +22974,7 @@
   "eta": "2026-11-19 10:00",
   "etd": "2026-11-20 21:12",
   "status": "ACTUAL",
-  "collectedAt": "2026-12-01 06:55",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-19 10:00",
   "actualDep": "2026-11-20 21:12"
  },
@@ -22981,7 +22989,7 @@
   "eta": "2026-11-24 17:12",
   "etd": "2026-11-25 18:24",
   "status": "ACTUAL",
-  "collectedAt": "2026-12-01 06:55",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-24 17:12",
   "actualDep": "2026-11-25 18:24"
  },
@@ -22996,7 +23004,7 @@
   "eta": "2026-11-18 12:48",
   "etd": "2026-11-20 00:18",
   "status": "ACTUAL",
-  "collectedAt": "2026-11-30 07:00",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-18 12:48",
   "actualDep": "2026-11-20 00:18"
  },
@@ -23011,7 +23019,7 @@
   "eta": "2026-11-21 20:12",
   "etd": "2026-11-22 08:54",
   "status": "ACTUAL",
-  "collectedAt": "2026-11-30 07:00",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-21 20:12",
   "actualDep": "2026-11-22 08:54"
  },
@@ -23026,7 +23034,7 @@
   "eta": "2026-11-24 13:24",
   "etd": "2026-11-25 17:18",
   "status": "ACTUAL",
-  "collectedAt": "2026-11-30 07:00",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-24 13:24",
   "actualDep": "2026-11-25 17:18"
  },
@@ -23146,7 +23154,7 @@
   "eta": "2026-11-26 06:00",
   "etd": "2026-11-27 03:48",
   "status": "ACTUAL",
-  "collectedAt": "2026-11-30 07:00",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-26 06:00",
   "actualDep": "2026-11-27 03:48"
  },
@@ -23160,8 +23168,10 @@
   "role": "POD",
   "eta": "2026-12-01 03:00",
   "etd": "2026-12-01 22:30",
-  "status": "ESTIMATED",
-  "collectedAt": "2026-11-30 07:00"
+  "status": "ACTUAL",
+  "collectedAt": "2026-12-03 09:50",
+  "actualArr": "2026-12-01 01:30",
+  "actualDep": "2026-12-01 22:54"
  },
  {
   "routeId": "cnsha_vnhph",
@@ -23174,7 +23184,7 @@
   "eta": "2026-11-27 06:30",
   "etd": "2026-11-28 11:30",
   "status": "ACTUAL",
-  "collectedAt": "2026-12-01 06:55",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-27 06:30",
   "actualDep": "2026-11-28 11:30"
  },
@@ -23186,10 +23196,12 @@
   "seq": 2,
   "port": "Haiphong",
   "role": "POD",
-  "eta": "2026-12-02 11:00",
-  "etd": "2026-12-03 11:00",
-  "status": "ESTIMATED",
-  "collectedAt": "2026-12-01 06:55"
+  "eta": "2026-12-02 06:42",
+  "etd": "2026-12-03 01:00",
+  "status": "ACTUAL",
+  "collectedAt": "2026-12-03 09:50",
+  "actualArr": "2026-12-02 06:42",
+  "actualDep": "2026-12-03 01:00"
  },
  {
   "routeId": "cnsha_vnhph",
@@ -23202,7 +23214,7 @@
   "eta": "2026-11-27 04:30",
   "etd": "2026-11-28 04:00",
   "status": "ACTUAL",
-  "collectedAt": "2026-12-01 06:55",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-27 04:30",
   "actualDep": "2026-11-28 04:00"
  },
@@ -23214,10 +23226,12 @@
   "seq": 2,
   "port": "Haiphong",
   "role": "POD",
-  "eta": "2026-12-02 03:00",
-  "etd": "2026-12-03 05:00",
-  "status": "ESTIMATED",
-  "collectedAt": "2026-12-01 06:55"
+  "eta": "2026-12-02 00:00",
+  "etd": "2026-12-03 00:18",
+  "status": "ACTUAL",
+  "collectedAt": "2026-12-03 09:50",
+  "actualArr": "2026-12-02 00:00",
+  "actualDep": "2026-12-03 00:18"
  },
  {
   "routeId": "cnsha_vnhph",
@@ -23272,8 +23286,9 @@
   "role": "POL",
   "eta": "2026-12-01 22:00",
   "etd": "2026-12-03 18:00",
-  "status": "ESTIMATED",
-  "collectedAt": "2026-11-30 07:00"
+  "status": "ACTUAL",
+  "collectedAt": "2026-12-03 09:50",
+  "actualArr": "2026-12-02 09:54"
  },
  {
   "routeId": "cnsha_vnhph",
@@ -23286,7 +23301,7 @@
   "eta": "2026-12-05 07:00",
   "etd": "2026-12-06 01:00",
   "status": "ESTIMATED",
-  "collectedAt": "2026-11-30 07:00"
+  "collectedAt": "2026-12-03 09:50"
  },
  {
   "routeId": "cnsha_vnhph",
@@ -23299,7 +23314,7 @@
   "eta": "2026-12-08 00:00",
   "etd": "2026-12-09 02:00",
   "status": "ESTIMATED",
-  "collectedAt": "2026-11-30 07:00"
+  "collectedAt": "2026-12-03 09:50"
  },
  {
   "routeId": "cnsha_vnhph",
@@ -23521,7 +23536,7 @@
   "eta": "2026-11-22 23:00",
   "etd": "2026-11-24 21:24",
   "status": "ACTUAL",
-  "collectedAt": "2026-11-30 07:00",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-22 23:00",
   "actualDep": "2026-11-24 21:24"
  },
@@ -23533,10 +23548,12 @@
   "seq": 2,
   "port": "Ho Chi Minh",
   "role": "POD",
-  "eta": "2026-11-29 20:00",
-  "etd": "2026-11-30 13:00",
+  "eta": "2026-11-30 00:00",
+  "etd": "2026-11-30 13:48",
   "status": "ACTUAL",
-  "collectedAt": "2026-11-30 07:00"
+  "collectedAt": "2026-12-03 09:50",
+  "actualArr": "2026-11-30 00:00",
+  "actualDep": "2026-11-30 13:48"
  },
  {
   "routeId": "cnsha_vnsgn",
@@ -23549,7 +23566,7 @@
   "eta": "2026-11-23 18:36",
   "etd": "2026-11-27 02:00",
   "status": "ACTUAL",
-  "collectedAt": "2026-11-30 07:00",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-23 18:36",
   "actualDep": "2026-11-27 02:00"
  },
@@ -23564,7 +23581,7 @@
   "eta": "2026-11-27 22:30",
   "etd": "2026-11-28 20:06",
   "status": "ACTUAL",
-  "collectedAt": "2026-11-30 07:00",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-27 22:30",
   "actualDep": "2026-11-28 20:06"
  },
@@ -23579,7 +23596,7 @@
   "eta": "2026-12-04 05:00",
   "etd": "2026-12-05 07:00",
   "status": "ESTIMATED",
-  "collectedAt": "2026-11-30 07:00"
+  "collectedAt": "2026-12-03 09:50"
  },
  {
   "routeId": "cnsha_vnsgn",
@@ -23592,7 +23609,7 @@
   "eta": "2026-12-06 22:00",
   "etd": "2026-12-08 02:00",
   "status": "ESTIMATED",
-  "collectedAt": "2026-11-30 07:00"
+  "collectedAt": "2026-12-03 09:50"
  },
  {
   "routeId": "cnsha_vnsgn",
@@ -23605,7 +23622,7 @@
   "eta": "2026-11-26 18:06",
   "etd": "2026-11-29 00:36",
   "status": "ACTUAL",
-  "collectedAt": "2026-11-30 07:00",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-26 18:06",
   "actualDep": "2026-11-29 00:36"
  },
@@ -23619,8 +23636,10 @@
   "role": "CALL",
   "eta": "2026-11-30 19:00",
   "etd": "2026-12-01 13:00",
-  "status": "ESTIMATED",
-  "collectedAt": "2026-11-30 07:00"
+  "status": "ACTUAL",
+  "collectedAt": "2026-12-03 09:50",
+  "actualArr": "2026-11-30 17:30",
+  "actualDep": "2026-12-01 09:00"
  },
  {
   "routeId": "cnsha_vnsgn",
@@ -23633,7 +23652,7 @@
   "eta": "2026-12-04 13:00",
   "etd": "2026-12-05 23:00",
   "status": "ESTIMATED",
-  "collectedAt": "2026-11-30 07:00"
+  "collectedAt": "2026-12-03 09:50"
  },
  {
   "routeId": "cnsha_vnsgn",
@@ -23645,8 +23664,10 @@
   "role": "POL",
   "eta": "2026-11-30 19:00",
   "etd": "2026-12-02 17:00",
-  "status": "ESTIMATED",
-  "collectedAt": "2026-11-30 07:00"
+  "status": "ACTUAL",
+  "collectedAt": "2026-12-03 09:50",
+  "actualArr": "2026-12-01 10:06",
+  "actualDep": "2026-12-02 06:12"
  },
  {
   "routeId": "cnsha_vnsgn",
@@ -23658,8 +23679,9 @@
   "role": "CALL",
   "eta": "2026-12-03 02:00",
   "etd": "2026-12-04 16:00",
-  "status": "ESTIMATED",
-  "collectedAt": "2026-11-30 07:00"
+  "status": "ACTUAL",
+  "collectedAt": "2026-12-03 09:50",
+  "actualArr": "2026-12-02 20:36"
  },
  {
   "routeId": "cnsha_vnsgn",
@@ -23672,7 +23694,7 @@
   "eta": "2026-12-08 19:00",
   "etd": "2026-12-10 05:00",
   "status": "ESTIMATED",
-  "collectedAt": "2026-11-30 07:00"
+  "collectedAt": "2026-12-03 09:50"
  },
  {
   "routeId": "cnsha_vnsgn",
@@ -23957,7 +23979,7 @@
   "eta": "2026-11-24 13:24",
   "etd": "2026-11-25 17:18",
   "status": "ACTUAL",
-  "collectedAt": "2026-11-30 07:00",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-24 13:24",
   "actualDep": "2026-11-25 17:18"
  },
@@ -23970,10 +23992,11 @@
   "port": "Shanghai",
   "role": "POD",
   "eta": "2026-11-29 15:30",
-  "etd": "2026-11-30 20:00",
+  "etd": "2026-12-02 21:54",
   "status": "ACTUAL",
-  "collectedAt": "2026-11-30 07:00",
-  "actualArr": "2026-11-29 15:30"
+  "collectedAt": "2026-12-03 09:50",
+  "actualArr": "2026-11-29 15:30",
+  "actualDep": "2026-12-02 21:54"
  },
  {
   "routeId": "vnhph_cnsha",
@@ -24041,8 +24064,10 @@
   "role": "POL",
   "eta": "2026-12-01 03:00",
   "etd": "2026-12-01 22:30",
-  "status": "ESTIMATED",
-  "collectedAt": "2026-11-30 07:00"
+  "status": "ACTUAL",
+  "collectedAt": "2026-12-03 09:50",
+  "actualArr": "2026-12-01 01:30",
+  "actualDep": "2026-12-01 22:54"
  },
  {
   "routeId": "vnhph_cnsha",
@@ -24055,7 +24080,7 @@
   "eta": "2026-12-03 05:00",
   "etd": "2026-12-03 23:00",
   "status": "ESTIMATED",
-  "collectedAt": "2026-11-30 07:00"
+  "collectedAt": "2026-12-03 09:50"
  },
  {
   "routeId": "vnhph_cnsha",
@@ -24068,7 +24093,7 @@
   "eta": "2026-12-06 08:00",
   "etd": "2026-12-08 04:00",
   "status": "ESTIMATED",
-  "collectedAt": "2026-11-30 07:00"
+  "collectedAt": "2026-12-03 09:50"
  },
  {
   "routeId": "vnhph_cnsha",
@@ -24080,8 +24105,10 @@
   "role": "POL",
   "eta": "2026-12-02 03:00",
   "etd": "2026-12-03 05:00",
-  "status": "ESTIMATED",
-  "collectedAt": "2026-12-01 06:55"
+  "status": "ACTUAL",
+  "collectedAt": "2026-12-03 09:50",
+  "actualArr": "2026-12-02 00:00",
+  "actualDep": "2026-12-03 00:18"
  },
  {
   "routeId": "vnhph_cnsha",
@@ -24094,7 +24121,7 @@
   "eta": "2026-12-06 18:00",
   "etd": "2026-12-08 14:00",
   "status": "ESTIMATED",
-  "collectedAt": "2026-12-01 06:55"
+  "collectedAt": "2026-12-03 09:50"
  },
  {
   "routeId": "vnhph_cnsha",
@@ -24284,7 +24311,7 @@
   "eta": "2026-11-23 14:18",
   "etd": "2026-11-24 14:02",
   "status": "ACTUAL",
-  "collectedAt": "2026-11-30 07:00",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-23 14:18",
   "actualDep": "2026-11-24 14:02"
  },
@@ -24299,7 +24326,7 @@
   "eta": "2026-11-26 02:24",
   "etd": "2026-11-26 10:30",
   "status": "ACTUAL",
-  "collectedAt": "2026-11-30 07:00",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-26 02:24",
   "actualDep": "2026-11-26 10:30"
  },
@@ -24314,7 +24341,7 @@
   "eta": "2026-11-27 08:18",
   "etd": "2026-11-27 16:54",
   "status": "ACTUAL",
-  "collectedAt": "2026-11-30 07:00",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-27 08:18",
   "actualDep": "2026-11-27 16:54"
  },
@@ -24329,7 +24356,7 @@
   "eta": "2026-11-29 02:48",
   "etd": "2026-11-30 00:06",
   "status": "ACTUAL",
-  "collectedAt": "2026-11-30 07:00",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-29 02:48",
   "actualDep": "2026-11-30 00:06"
  },
@@ -24558,7 +24585,7 @@
   "eta": "2026-11-26 11:18",
   "etd": "2026-11-27 21:36",
   "status": "ACTUAL",
-  "collectedAt": "2026-11-30 07:00",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-26 11:18",
   "actualDep": "2026-11-27 21:36"
  },
@@ -24573,7 +24600,7 @@
   "eta": "2026-12-02 20:00",
   "etd": "2026-12-04 06:00",
   "status": "ESTIMATED",
-  "collectedAt": "2026-11-30 07:00"
+  "collectedAt": "2026-12-03 09:50"
  },
  {
   "routeId": "cnngb_vnsgn",
@@ -24586,7 +24613,7 @@
   "eta": "2026-12-04 22:00",
   "etd": "2026-12-05 18:00",
   "status": "ESTIMATED",
-  "collectedAt": "2026-11-30 07:00"
+  "collectedAt": "2026-12-03 09:50"
  },
  {
   "routeId": "cnngb_vnsgn",
@@ -24599,7 +24626,7 @@
   "eta": "2026-12-07 09:00",
   "etd": "2026-12-08 09:00",
   "status": "ESTIMATED",
-  "collectedAt": "2026-11-30 07:00"
+  "collectedAt": "2026-12-03 09:50"
  },
  {
   "routeId": "cnngb_vnsgn",
@@ -24677,8 +24704,9 @@
   "role": "POL",
   "eta": "2026-12-03 02:00",
   "etd": "2026-12-04 16:00",
-  "status": "ESTIMATED",
-  "collectedAt": "2026-11-30 07:00"
+  "status": "ACTUAL",
+  "collectedAt": "2026-12-03 09:50",
+  "actualArr": "2026-12-02 20:36"
  },
  {
   "routeId": "cnngb_vnsgn",
@@ -24691,7 +24719,7 @@
   "eta": "2026-12-08 19:00",
   "etd": "2026-12-10 05:00",
   "status": "ESTIMATED",
-  "collectedAt": "2026-11-30 07:00"
+  "collectedAt": "2026-12-03 09:50"
  },
  {
   "routeId": "vndad_cnsha",
@@ -24807,7 +24835,7 @@
   "eta": "2026-11-21 14:30",
   "etd": "2026-11-22 07:03",
   "status": "ACTUAL",
-  "collectedAt": "2026-11-30 07:00",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-21 14:30",
   "actualDep": "2026-11-22 07:03"
  },
@@ -24822,7 +24850,7 @@
   "eta": "2026-11-28 11:12",
   "etd": "2026-11-29 13:03",
   "status": "ACTUAL",
-  "collectedAt": "2026-11-30 07:00",
+  "collectedAt": "2026-12-03 09:50",
   "actualArr": "2026-11-28 11:12",
   "actualDep": "2026-11-29 13:03"
  },
@@ -43332,8 +43360,10 @@
   "eta": "",
   "etd": "2026-11-26",
   "status": "ACTUAL",
-  "collectedAt": "2026-12-03 08:07",
-  "source": "p2p"
+  "collectedAt": "2026-12-03 09:50",
+  "source": "p2p",
+  "actualArr": "2026-11-24 17:48",
+  "actualDep": "2026-11-26 02:24"
  },
  {
   "routeId": "cnsha_vnsgn",
@@ -43346,7 +43376,7 @@
   "eta": "2026-12-06",
   "etd": "",
   "status": "ESTIMATED",
-  "collectedAt": "2026-12-03 08:07",
+  "collectedAt": "2026-12-03 09:50",
   "source": "p2p"
  },
  {
@@ -43695,9 +43725,10 @@
   "role": "POL",
   "eta": "",
   "etd": "2026-12-05",
-  "status": "ESTIMATED",
-  "collectedAt": "2026-12-03 08:07",
-  "source": "p2p"
+  "status": "ACTUAL",
+  "collectedAt": "2026-12-03 09:50",
+  "source": "p2p",
+  "actualArr": "2026-12-02 19:48"
  },
  {
   "routeId": "cnngb_vnsgn",
@@ -43710,7 +43741,7 @@
   "eta": "2026-12-15",
   "etd": "",
   "status": "ESTIMATED",
-  "collectedAt": "2026-12-03 08:07",
+  "collectedAt": "2026-12-03 09:50",
   "source": "p2p"
  },
  {

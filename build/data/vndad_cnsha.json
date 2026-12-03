@@ -105,14 +105,11 @@
   "etd": "12-09 (Wed)",
   "eta": "12-23 (Wed)",
   "tt": 14,
-  "prevEtd": "12-10 (Thu)",
-  "prevEta": "12-24 (Thu)",
+  "prevEtd": "12-09 (Wed)",
+  "prevEta": "12-23 (Wed)",
   "prevTt": 14,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "MSK",
@@ -137,12 +134,10 @@
   "eta": "12-22 (Tue)",
   "tt": 4,
   "prevEtd": "12-18 (Fri)",
-  "prevEta": "12-21 (Mon)",
-  "prevTt": 3,
-  "changedFields": [
-   "eta"
-  ],
-  "status": "changed"
+  "prevEta": "12-22 (Tue)",
+  "prevTt": 4,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "MSK",
@@ -166,15 +161,11 @@
   "etd": "12-23 (Wed)",
   "eta": "01-07 (Thu)",
   "tt": 15,
-  "prevEtd": "12-22 (Tue)",
-  "prevEta": "01-05 (Tue)",
-  "prevTt": 14,
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEtd": "12-23 (Wed)",
+  "prevEta": "01-07 (Thu)",
+  "prevTt": 15,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "MSK",
@@ -199,12 +190,10 @@
   "eta": "01-02 (Sat)",
   "tt": 4,
   "prevEtd": "12-29 (Tue)",
-  "prevEta": "01-01 (Fri)",
-  "prevTt": 3,
-  "changedFields": [
-   "eta"
-  ],
-  "status": "changed"
+  "prevEta": "01-02 (Sat)",
+  "prevTt": 4,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "SITC",
@@ -214,13 +203,11 @@
   "etd": "12-30 (Wed)",
   "eta": "01-15 (Fri)",
   "tt": 16,
-  "prevEtd": "12-31 (Thu)",
+  "prevEtd": "12-30 (Wed)",
   "prevEta": "01-15 (Fri)",
-  "prevTt": 15,
-  "changedFields": [
-   "etd"
-  ],
-  "status": "changed"
+  "prevTt": 16,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "SITC",
@@ -231,11 +218,9 @@
   "eta": "01-22 (Fri)",
   "tt": 15,
   "prevEtd": "01-07 (Thu)",
-  "prevEta": "01-25 (Mon)",
-  "prevTt": 18,
-  "changedFields": [
-   "eta"
-  ],
-  "status": "changed"
+  "prevEta": "01-22 (Fri)",
+  "prevTt": 15,
+  "changedFields": [],
+  "status": "same"
  }
 ]
