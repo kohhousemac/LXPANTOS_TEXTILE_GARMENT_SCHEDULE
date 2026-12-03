@@ -60,14 +60,17 @@
   "vessel": "SUNRISE DRAGON",
   "voyage": "2628S",
   "service": "VTX2",
-  "etd": "12-13 (Sun)",
-  "eta": "12-18 (Fri)",
+  "etd": "12-15 (Tue)",
+  "eta": "12-20 (Sun)",
   "tt": 5,
   "prevEtd": "12-13 (Sun)",
   "prevEta": "12-18 (Fri)",
   "prevTt": 5,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",

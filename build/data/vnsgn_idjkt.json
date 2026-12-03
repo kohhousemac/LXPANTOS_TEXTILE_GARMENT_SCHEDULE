@@ -34,16 +34,16 @@
   "carrier": "SITC",
   "vessel": "SINAR BANGKA",
   "voyage": "2630S",
+  "service": "CMI2",
   "etd": "11-20 (Fri)",
   "eta": "11-23 (Mon)",
-  "service": "CMI2",
   "tt": 3,
   "bookingClosed": false,
   "prevEtd": "11-20 (Fri)",
   "prevEta": "11-23 (Mon)",
   "prevTt": 3,
-  "status": "departed",
-  "changedFields": []
+  "changedFields": [],
+  "status": "departed"
  },
  {
   "carrier": "SINOKOR",
@@ -65,16 +65,16 @@
   "carrier": "SITC",
   "vessel": "GREEN PACIFIC",
   "voyage": "2632S",
+  "service": "CMI2",
   "etd": "11-27 (Fri)",
   "eta": "11-30 (Mon)",
-  "service": "CMI2",
   "tt": 3,
   "bookingClosed": false,
   "prevEtd": "11-27 (Fri)",
   "prevEta": "11-30 (Mon)",
   "prevTt": 3,
-  "status": "departed",
-  "changedFields": []
+  "changedFields": [],
+  "status": "departed"
  },
  {
   "carrier": "GSL",
@@ -92,21 +92,6 @@
   "status": "departed"
  },
  {
-  "carrier": "SITC",
-  "vessel": "SITC YUHE",
-  "voyage": "2632S",
-  "etd": "12-04 (Fri)",
-  "eta": "12-07 (Mon)",
-  "service": "CMI2",
-  "tt": 3,
-  "bookingClosed": false,
-  "prevEtd": "12-04 (Fri)",
-  "prevEta": "12-07 (Mon)",
-  "prevTt": 3,
-  "changedFields": [],
-  "status": "same"
- },
- {
   "carrier": "SINOKOR",
   "vessel": "STARSHIP JUPITER",
   "voyage": "2609S",
@@ -119,6 +104,21 @@
   "prevEtd": "12-04 (Fri)",
   "prevEta": "12-09 (Wed)",
   "prevTt": 5,
+  "changedFields": [],
+  "status": "same"
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "SITC YUHE",
+  "voyage": "2632S",
+  "service": "CMI2",
+  "etd": "12-04 (Fri)",
+  "eta": "12-07 (Mon)",
+  "tt": 3,
+  "bookingClosed": false,
+  "prevEtd": "12-04 (Fri)",
+  "prevEta": "12-07 (Mon)",
+  "prevTt": 3,
   "changedFields": [],
   "status": "same"
  },
@@ -174,9 +174,9 @@
   "carrier": "SITC",
   "vessel": "SINAR BANGKA",
   "voyage": "2632S",
+  "service": "CMI2",
   "etd": "12-12 (Sat)",
   "eta": "12-14 (Mon)",
-  "service": "CMI2",
   "tt": 2,
   "bookingClosed": false,
   "prevEtd": "12-12 (Sat)",
@@ -201,21 +201,6 @@
   "status": "same"
  },
  {
-  "carrier": "SITC",
-  "vessel": "GREEN PACIFIC",
-  "voyage": "2634S",
-  "etd": "12-19 (Sat)",
-  "eta": "12-22 (Tue)",
-  "service": "CMI2",
-  "tt": 3,
-  "bookingClosed": false,
-  "prevEtd": "12-19 (Sat)",
-  "prevEta": "12-22 (Tue)",
-  "prevTt": 3,
-  "changedFields": [],
-  "status": "same"
- },
- {
   "carrier": "GSL",
   "vessel": "SAN PEDRO",
   "voyage": "UFM/120",
@@ -232,6 +217,21 @@
    "tt"
   ],
   "status": "changed"
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "GREEN PACIFIC",
+  "voyage": "2634S",
+  "service": "CMI2",
+  "etd": "12-19 (Sat)",
+  "eta": "12-22 (Tue)",
+  "tt": 3,
+  "bookingClosed": false,
+  "prevEtd": "12-19 (Sat)",
+  "prevEta": "12-22 (Tue)",
+  "prevTt": 3,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "SINOKOR",
@@ -282,9 +282,9 @@
   "carrier": "SITC",
   "vessel": "SITC YUHE",
   "voyage": "2634S",
+  "service": "CMI2",
   "etd": "12-26 (Sat)",
   "eta": "12-28 (Mon)",
-  "service": "CMI2",
   "tt": 2,
   "bookingClosed": false,
   "prevEtd": "12-26 (Sat)",
@@ -342,21 +342,6 @@
   "status": "same"
  },
  {
-  "carrier": "SITC",
-  "vessel": "GREEN PACIFIC",
-  "voyage": "2701S",
-  "service": "CMI2",
-  "etd": "01-09 (Sat)",
-  "eta": "01-11 (Mon)",
-  "tt": 2,
-  "bookingClosed": false,
-  "prevEtd": "01-09 (Sat)",
-  "prevEta": "01-11 (Mon)",
-  "prevTt": 2,
-  "changedFields": [],
-  "status": "same"
- },
- {
   "carrier": "GSL",
   "vessel": "NATTHA BHUM",
   "voyage": "NB3/46",
@@ -368,6 +353,21 @@
   "prevEtd": "01-09 (Sat)",
   "prevEta": "01-15 (Fri)",
   "prevTt": 6,
+  "changedFields": [],
+  "status": "same"
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "GREEN PACIFIC",
+  "voyage": "2701S",
+  "service": "CMI2",
+  "etd": "01-09 (Sat)",
+  "eta": "01-11 (Mon)",
+  "tt": 2,
+  "bookingClosed": false,
+  "prevEtd": "01-09 (Sat)",
+  "prevEta": "01-11 (Mon)",
+  "prevTt": 2,
   "changedFields": [],
   "status": "same"
  }
