@@ -6,7 +6,7 @@
   "headline": "",
   "url": "",
   "holiday": "",
-  "updatedAt": "2026-12-01T11:06:32Z"
+  "updatedAt": "2026-12-02T14:39:12Z"
  },
  {
   "country": "니카라과",
@@ -15,16 +15,16 @@
   "headline": "",
   "url": "",
   "holiday": "",
-  "updatedAt": "2026-12-01T11:06:32Z"
+  "updatedAt": "2026-12-02T14:39:12Z"
  },
  {
   "country": "파나마",
   "flag": "🇵🇦",
-  "hasIssue": false,
-  "headline": "",
-  "url": "",
+  "hasIssue": true,
+  "headline": "파나마운하 가툰호 수위, 11월 한 달간 약 1피트 하락 — 건기 통항 여력 경고",
+  "url": "https://www.infobae.com/panama/2026/12/01/lago-gatun-perdio-cerca-de-un-pie-de-elevacion-durante-noviembre-un-mes-decisivo-para-las-operaciones-del-canal-de-panama/",
   "holiday": "",
-  "updatedAt": "2026-12-01T11:06:32Z"
+  "updatedAt": "2026-12-02T14:39:12Z"
  },
  {
   "country": "엘살바도르",
@@ -33,6 +33,6 @@
   "headline": "",
   "url": "",
   "holiday": "",
-  "updatedAt": "2026-12-01T11:06:32Z"
+  "updatedAt": "2026-12-02T14:39:12Z"
  }
 ]

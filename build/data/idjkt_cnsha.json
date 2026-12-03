@@ -272,13 +272,12 @@
   "etd": "12-02 (Wed)",
   "eta": "12-15 (Tue)",
   "tt": 13,
-  "closedCarriers": "",
   "bookingClosed": false,
   "prevEtd": "12-02 (Wed)",
   "prevEta": "12-15 (Tue)",
   "prevTt": 13,
   "changedFields": [],
-  "status": "same"
+  "status": "departed"
  },
  {
   "carrier": "HEUNG-A / SINOKOR",
@@ -288,13 +287,12 @@
   "etd": "12-02 (Wed)",
   "eta": "12-15 (Tue)",
   "tt": 13,
-  "closedCarriers": "",
   "bookingClosed": false,
   "prevEtd": "12-02 (Wed)",
   "prevEta": "12-15 (Tue)",
   "prevTt": 13,
   "changedFields": [],
-  "status": "same"
+  "status": "departed"
  },
  {
   "carrier": "NAMSUNG",
@@ -309,11 +307,8 @@
   "prevEtd": "12-01 (Tue)",
   "prevEta": "12-16 (Wed)",
   "prevTt": 15,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "departed"
  },
  {
   "carrier": "HEUNG-A / SINOKOR",
@@ -323,13 +318,13 @@
   "etd": "12-04 (Fri)",
   "eta": "12-16 (Wed)",
   "tt": 12,
-  "closedCarriers": "",
   "bookingClosed": false,
   "prevEtd": "12-04 (Fri)",
   "prevEta": "12-16 (Wed)",
   "prevTt": 12,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "closedCarriers": null
  },
  {
   "carrier": "SINOKOR",
@@ -339,13 +334,13 @@
   "etd": "12-07 (Mon)",
   "eta": "12-20 (Sun)",
   "tt": 13,
-  "closedCarriers": "",
   "bookingClosed": false,
   "prevEtd": "12-07 (Mon)",
   "prevEta": "12-20 (Sun)",
   "prevTt": 13,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "closedCarriers": null
  },
  {
   "carrier": "NAMSUNG",
@@ -355,7 +350,6 @@
   "etd": "12-10 (Thu)",
   "eta": "12-26 (Sat)",
   "tt": 16,
-  "closedCarriers": "",
   "bookingClosed": false,
   "prevEtd": "12-10 (Thu)",
   "prevEta": "12-26 (Sat)",
@@ -371,7 +365,6 @@
   "etd": "12-11 (Fri)",
   "eta": "12-25 (Fri)",
   "tt": 14,
-  "closedCarriers": "",
   "bookingClosed": false,
   "prevEtd": "12-11 (Fri)",
   "prevEta": "12-25 (Fri)",
@@ -387,13 +380,13 @@
   "etd": "12-14 (Mon)",
   "eta": "12-25 (Fri)",
   "tt": 11,
-  "closedCarriers": "",
   "bookingClosed": false,
   "prevEtd": "12-14 (Mon)",
   "prevEta": "12-25 (Fri)",
   "prevTt": 11,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "closedCarriers": null
  },
  {
   "carrier": "SINOKOR",
@@ -403,13 +396,13 @@
   "etd": "12-16 (Wed)",
   "eta": "12-29 (Tue)",
   "tt": 13,
-  "closedCarriers": "",
   "bookingClosed": false,
   "prevEtd": "12-16 (Wed)",
   "prevEta": "12-29 (Tue)",
   "prevTt": 13,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "closedCarriers": null
  },
  {
   "carrier": "NAMSUNG",
@@ -419,7 +412,6 @@
   "etd": "12-17 (Thu)",
   "eta": "01-01 (Fri)",
   "tt": 15,
-  "closedCarriers": "",
   "bookingClosed": false,
   "prevEtd": "12-17 (Thu)",
   "prevEta": "01-01 (Fri)",
@@ -435,16 +427,12 @@
   "etd": "12-20 (Sun)",
   "eta": "01-07 (Thu)",
   "tt": 18,
-  "closedCarriers": "",
   "bookingClosed": false,
-  "prevEtd": "12-19 (Sat)",
-  "prevEta": "01-06 (Wed)",
+  "prevEtd": "12-20 (Sun)",
+  "prevEta": "01-07 (Thu)",
   "prevTt": 18,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "NAMSUNG",
@@ -454,7 +442,6 @@
   "etd": "12-21 (Mon)",
   "eta": "01-07 (Thu)",
   "tt": 17,
-  "closedCarriers": "",
   "bookingClosed": false,
   "prevEtd": "12-21 (Mon)",
   "prevEta": "01-07 (Thu)",
@@ -468,13 +455,12 @@
   "voyage": "2610N",
   "service": "ANX",
   "etd": "12-26 (Sat)",
-  "eta": "01-10 (Sun)",
-  "tt": 15,
-  "closedCarriers": "",
+  "eta": "01-13 (Wed)",
+  "tt": 18,
   "bookingClosed": false,
   "prevEtd": "12-26 (Sat)",
-  "prevEta": "01-10 (Sun)",
-  "prevTt": 15,
+  "prevEta": "01-13 (Wed)",
+  "prevTt": 18,
   "changedFields": [],
   "status": "same"
  },
@@ -483,14 +469,13 @@
   "vessel": "INTERASIA ENGAGE",
   "voyage": "0047N",
   "service": "KCI",
-  "etd": "12-29 (Tue)",
+  "etd": "12-28 (Mon)",
   "eta": "01-06 (Wed)",
-  "tt": 8,
-  "closedCarriers": "",
+  "tt": 9,
   "bookingClosed": false,
-  "prevEtd": "12-29 (Tue)",
+  "prevEtd": "12-28 (Mon)",
   "prevEta": "01-06 (Wed)",
-  "prevTt": 8,
+  "prevTt": 9,
   "changedFields": [],
   "status": "same"
  }
