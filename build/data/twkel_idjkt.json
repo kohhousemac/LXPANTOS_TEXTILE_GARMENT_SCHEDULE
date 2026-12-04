@@ -14,10 +14,10 @@
   "status": "departed"
  },
  {
+  "service": "Taiwan - PRC - Indonesia Service",
   "carrier": "WHL",
   "vessel": "WAN HAI 352",
   "voyage": "S049",
-  "service": "Taiwan - PRC - Indonesia Service",
   "etd": "12-03 (Thu)",
   "eta": "12-15 (Tue)",
   "tt": 12,
@@ -25,29 +25,27 @@
   "prevEta": "12-15 (Tue)",
   "prevTt": 12,
   "changedFields": [],
-  "status": "same"
+  "status": "departed"
  },
  {
+  "service": "Taiwan - PRC - Indonesia Service",
   "carrier": "WHL",
   "vessel": "WAN HAI 376",
   "voyage": "S038",
-  "service": "Taiwan - PRC - Indonesia Service",
   "etd": "12-20 (Sun)",
   "eta": "12-29 (Tue)",
   "tt": 9,
-  "prevEtd": "12-21 (Mon)",
+  "prevEtd": "12-20 (Sun)",
   "prevEta": "12-29 (Tue)",
-  "prevTt": 8,
-  "changedFields": [
-   "etd"
-  ],
-  "status": "changed"
+  "prevTt": 9,
+  "changedFields": [],
+  "status": "same"
  },
  {
+  "service": "Taiwan - PRC - Indonesia Service",
   "carrier": "WHL",
   "vessel": "WAN HAI 352",
   "voyage": "S050",
-  "service": "Taiwan - PRC - Indonesia Service",
   "etd": "12-26 (Sat)",
   "eta": "01-05 (Tue)",
   "tt": 10,

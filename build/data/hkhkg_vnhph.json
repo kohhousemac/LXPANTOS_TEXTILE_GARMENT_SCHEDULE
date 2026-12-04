@@ -48,42 +48,26 @@
   "status": "departed"
  },
  {
+  "service": "IHS1",
   "carrier": "KMTC",
   "vessel": "SUNNY KALMIA",
   "voyage": "2622S",
-  "service": "IHS1",
   "etd": "11-24 (Tue)",
   "eta": "11-26 (Thu)",
   "tt": 2,
   "closedCarriers": "KMTC",
   "bookingClosed": true,
-  "prevEtd": "11-25 (Wed)",
+  "prevEtd": "11-24 (Tue)",
   "prevEta": "11-26 (Thu)",
-  "prevTt": 1,
+  "prevTt": 2,
   "changedFields": [],
   "status": "departed"
  },
  {
-  "carrier": "KMTC",
-  "vessel": "STAR FRONTIER",
-  "voyage": "2623S",
-  "service": "IHS1",
-  "etd": "12-03 (Thu)",
-  "eta": "12-05 (Sat)",
-  "tt": 2,
-  "closedCarriers": "KMTC",
-  "bookingClosed": true,
-  "prevEtd": "12-03 (Thu)",
-  "prevEta": "12-05 (Sat)",
-  "prevTt": 2,
-  "changedFields": [],
-  "status": "same"
- },
- {
+  "service": "BIH",
   "carrier": "KMTC",
   "vessel": "STAR EXPLORER",
   "voyage": "2623S",
-  "service": "BIH",
   "etd": "12-04 (Fri)",
   "eta": "12-05 (Sat)",
   "tt": 1,
@@ -96,10 +80,29 @@
   "status": "same"
  },
  {
+  "service": "IHS1",
+  "carrier": "KMTC",
+  "vessel": "STAR FRONTIER",
+  "voyage": "2623S",
+  "etd": "12-04 (Fri)",
+  "eta": "12-06 (Sun)",
+  "tt": 2,
+  "closedCarriers": "KMTC",
+  "bookingClosed": true,
+  "prevEtd": "12-03 (Thu)",
+  "prevEta": "12-05 (Sat)",
+  "prevTt": 2,
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
+ },
+ {
+  "service": "IHS1",
   "carrier": "KMTC",
   "vessel": "SUNNY KALMIA",
   "voyage": "2623S",
-  "service": "IHS1",
   "etd": "12-10 (Thu)",
   "eta": "12-12 (Sat)",
   "tt": 2,
@@ -112,26 +115,10 @@
   "status": "same"
  },
  {
-  "carrier": "KMTC",
-  "vessel": "STAR FRONTIER",
-  "voyage": "2624S",
-  "service": "IHS1",
-  "etd": "12-17 (Thu)",
-  "eta": "12-18 (Fri)",
-  "tt": 1,
-  "closedCarriers": "KMTC",
-  "bookingClosed": true,
-  "prevEtd": "12-17 (Thu)",
-  "prevEta": "12-18 (Fri)",
-  "prevTt": 1,
-  "changedFields": [],
-  "status": "same"
- },
- {
+  "service": "BIH",
   "carrier": "KMTC",
   "vessel": "STAR EXPLORER",
   "voyage": "2624S",
-  "service": "BIH",
   "etd": "12-18 (Fri)",
   "eta": "12-19 (Sat)",
   "tt": 1,
@@ -144,14 +131,32 @@
   "status": "same"
  },
  {
+  "service": "IHS1",
+  "carrier": "KMTC",
+  "vessel": "STAR FRONTIER",
+  "voyage": "2624S",
+  "etd": "12-19 (Sat)",
+  "eta": "12-20 (Sun)",
+  "tt": 1,
+  "closedCarriers": "KMTC",
+  "bookingClosed": true,
+  "prevEtd": "12-17 (Thu)",
+  "prevEta": "12-18 (Fri)",
+  "prevTt": 1,
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
+ },
+ {
+  "service": "IHS1",
   "carrier": "KMTC",
   "vessel": "SUNNY KALMIA",
   "voyage": "2624S",
-  "service": "IHS1",
   "etd": "12-24 (Thu)",
   "eta": "12-25 (Fri)",
   "tt": 1,
-  "closedCarriers": null,
   "bookingClosed": false,
   "prevEtd": "12-24 (Thu)",
   "prevEta": "12-25 (Fri)",
@@ -160,14 +165,13 @@
   "status": "same"
  },
  {
+  "service": "BIH",
   "carrier": "KMTC",
   "vessel": "STAR SKIPPER",
   "voyage": "2624S",
-  "service": "BIH",
   "etd": "12-25 (Fri)",
   "eta": "12-26 (Sat)",
   "tt": 1,
-  "closedCarriers": null,
   "bookingClosed": false,
   "prevEtd": "12-25 (Fri)",
   "prevEta": "12-26 (Sat)",
@@ -176,35 +180,36 @@
   "status": "same"
  },
  {
+  "service": "BIH",
   "carrier": "KMTC",
   "vessel": "STAR EXPLORER",
   "voyage": "2625S",
-  "service": "BIH",
   "etd": "12-31 (Thu)",
   "eta": "01-01 (Fri)",
   "tt": 1,
-  "closedCarriers": null,
   "bookingClosed": false,
   "prevEtd": "12-31 (Thu)",
   "prevEta": "01-01 (Fri)",
   "prevTt": 1,
   "changedFields": [],
-  "status": "new"
+  "status": "same"
  },
  {
+  "service": "IHS1",
   "carrier": "KMTC",
   "vessel": "STAR FRONTIER",
   "voyage": "2625S",
-  "service": "IHS1",
-  "etd": "12-31 (Thu)",
-  "eta": "01-01 (Fri)",
+  "etd": "01-01 (Fri)",
+  "eta": "01-02 (Sat)",
   "tt": 1,
-  "closedCarriers": null,
   "bookingClosed": false,
   "prevEtd": "12-31 (Thu)",
   "prevEta": "01-01 (Fri)",
   "prevTt": 1,
-  "changedFields": [],
-  "status": "new"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  }
 ]

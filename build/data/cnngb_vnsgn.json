@@ -14,10 +14,10 @@
   "status": "departed"
  },
  {
+  "service": "VTX6",
   "carrier": "SITC",
   "vessel": "SITC XIN",
   "voyage": "2626S",
-  "service": "VTX6",
   "etd": "11-27 (Fri)",
   "eta": "12-07 (Mon)",
   "tt": 10,
@@ -28,24 +28,10 @@
   "status": "departed"
  },
  {
-  "carrier": "SITC",
-  "vessel": "SITC RUIDE",
-  "voyage": "2624S",
-  "service": "VTX2",
-  "etd": "12-04 (Fri)",
-  "eta": "12-09 (Wed)",
-  "tt": 5,
-  "prevEtd": "12-04 (Fri)",
-  "prevEta": "12-09 (Wed)",
-  "prevTt": 5,
-  "changedFields": [],
-  "status": "same"
- },
- {
+  "service": "VTX6",
   "carrier": "SITC",
   "vessel": "SITC KANTO",
   "voyage": "2628S",
-  "service": "VTX6",
   "etd": "12-05 (Sat)",
   "eta": "12-15 (Tue)",
   "tt": 10,
@@ -56,27 +42,42 @@
   "status": "same"
  },
  {
+  "service": "VTX2",
+  "carrier": "SITC",
+  "vessel": "SITC RUIDE",
+  "voyage": "2624S",
+  "etd": "12-05 (Sat)",
+  "eta": "12-09 (Wed)",
+  "tt": 4,
+  "prevEtd": "12-04 (Fri)",
+  "prevEta": "12-09 (Wed)",
+  "prevTt": 5,
+  "changedFields": [
+   "etd"
+  ],
+  "status": "changed"
+ },
+ {
+  "service": "VTX2",
   "carrier": "SITC",
   "vessel": "SUNRISE DRAGON",
   "voyage": "2628S",
-  "service": "VTX2",
   "etd": "12-15 (Tue)",
-  "eta": "12-20 (Sun)",
-  "tt": 5,
-  "prevEtd": "12-13 (Sun)",
-  "prevEta": "12-18 (Fri)",
+  "eta": "12-19 (Sat)",
+  "tt": 4,
+  "prevEtd": "12-15 (Tue)",
+  "prevEta": "12-20 (Sun)",
   "prevTt": 5,
   "changedFields": [
-   "etd",
    "eta"
   ],
   "status": "changed"
  },
  {
+  "service": "VTX2",
   "carrier": "SITC",
   "vessel": "SITC RUIDE",
   "voyage": "2626S",
-  "service": "VTX2",
   "etd": "12-19 (Sat)",
   "eta": "12-24 (Thu)",
   "tt": 5,
@@ -87,10 +88,10 @@
   "status": "same"
  },
  {
+  "service": "VTX2",
   "carrier": "SITC",
   "vessel": "SITC WENDE",
   "voyage": "2626S",
-  "service": "VTX2",
   "etd": "12-27 (Sun)",
   "eta": "01-01 (Fri)",
   "tt": 5,
@@ -101,10 +102,10 @@
   "status": "same"
  },
  {
+  "service": "VTX2",
   "carrier": "SITC",
   "vessel": "SITC MINGDE",
   "voyage": "2626S",
-  "service": "VTX2",
   "etd": "01-04 (Mon)",
   "eta": "01-09 (Sat)",
   "tt": 5,
@@ -115,10 +116,10 @@
   "status": "same"
  },
  {
+  "service": "VTX2",
   "carrier": "SITC",
   "vessel": "TBN",
   "voyage": "2702SS",
-  "service": "VTX2",
   "etd": "01-09 (Sat)",
   "eta": "01-15 (Fri)",
   "tt": 6,
@@ -127,5 +128,19 @@
   "prevTt": 6,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "SITC CHANGDE",
+  "voyage": "2702S",
+  "service": "VTX6",
+  "etd": "01-18 (Mon)",
+  "eta": "01-28 (Thu)",
+  "tt": 10,
+  "prevEtd": "",
+  "prevEta": "",
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  }
 ]

@@ -1,20 +1,6 @@
 [
  {
   "carrier": "SITC",
-  "vessel": "SIRI BHUM",
-  "voyage": "2645S",
-  "service": "CJV5(SNL)",
-  "etd": "11-13 (Fri)",
-  "eta": "11-19 (Thu)",
-  "tt": 6,
-  "prevEtd": "11-13 (Fri)",
-  "prevEta": "11-19 (Thu)",
-  "prevTt": 6,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "SITC",
   "vessel": "SITC ANHE",
   "voyage": "2632S",
   "service": "CJV4",
@@ -42,10 +28,10 @@
   "status": "departed"
  },
  {
+  "service": "CJV4",
   "carrier": "SITC",
   "vessel": "SITC YUANHE",
   "voyage": "2632S",
-  "service": "CJV4",
   "etd": "11-24 (Tue)",
   "eta": "11-29 (Sun)",
   "tt": 5,
@@ -56,10 +42,10 @@
   "status": "departed"
  },
  {
+  "service": "CJV5(SNL)",
   "carrier": "SITC",
   "vessel": "SIRI BHUM",
   "voyage": "2647S",
-  "service": "CJV5(SNL)",
   "etd": "11-25 (Wed)",
   "eta": "12-02 (Wed)",
   "tt": 7,
@@ -70,10 +56,10 @@
   "status": "departed"
  },
  {
+  "service": "CJV4",
   "carrier": "SITC",
   "vessel": "NOVA STAR",
   "voyage": "2644S",
-  "service": "CJV4",
   "etd": "12-05 (Sat)",
   "eta": "12-09 (Wed)",
   "tt": 4,
@@ -84,10 +70,10 @@
   "status": "same"
  },
  {
+  "service": "CJV5(SNL)",
   "carrier": "SITC",
   "vessel": "SNL DA LIAN",
   "voyage": "2641S",
-  "service": "CJV5(SNL)",
   "etd": "12-05 (Sat)",
   "eta": "12-12 (Sat)",
   "tt": 7,
@@ -98,24 +84,26 @@
   "status": "same"
  },
  {
+  "service": "CJV4",
   "carrier": "SITC",
   "vessel": "SITC RENHE",
   "voyage": "2632S",
-  "service": "CJV4",
   "etd": "12-08 (Tue)",
-  "eta": "12-12 (Sat)",
-  "tt": 4,
+  "eta": "12-13 (Sun)",
+  "tt": 5,
   "prevEtd": "12-08 (Tue)",
   "prevEta": "12-12 (Sat)",
   "prevTt": 4,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta"
+  ],
+  "status": "changed"
  },
  {
+  "service": "CJV5(SNL)",
   "carrier": "SITC",
   "vessel": "SIRI BHUM",
   "voyage": "2649S",
-  "service": "CJV5(SNL)",
   "etd": "12-10 (Thu)",
   "eta": "12-16 (Wed)",
   "tt": 6,
@@ -126,24 +114,26 @@
   "status": "same"
  },
  {
+  "service": "CJV4",
   "carrier": "SITC",
   "vessel": "SITC ANHE",
   "voyage": "2634S",
-  "service": "CJV4",
   "etd": "12-18 (Fri)",
-  "eta": "12-22 (Tue)",
-  "tt": 4,
+  "eta": "12-23 (Wed)",
+  "tt": 5,
   "prevEtd": "12-18 (Fri)",
   "prevEta": "12-22 (Tue)",
   "prevTt": 4,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta"
+  ],
+  "status": "changed"
  },
  {
+  "service": "CJV5(SNL)",
   "carrier": "SITC",
   "vessel": "SNL DA LIAN",
   "voyage": "2643S",
-  "service": "CJV5(SNL)",
   "etd": "12-19 (Sat)",
   "eta": "12-26 (Sat)",
   "tt": 7,
@@ -154,10 +144,10 @@
   "status": "same"
  },
  {
+  "service": "CJV4",
   "carrier": "SITC",
   "vessel": "SITC YUANHE",
   "voyage": "2634S",
-  "service": "CJV4",
   "etd": "12-21 (Mon)",
   "eta": "12-26 (Sat)",
   "tt": 5,
@@ -168,10 +158,10 @@
   "status": "same"
  },
  {
+  "service": "CJV5(SNL)",
   "carrier": "SITC",
   "vessel": "SIRI BHUM",
   "voyage": "2651S",
-  "service": "CJV5(SNL)",
   "etd": "12-23 (Wed)",
   "eta": "12-30 (Wed)",
   "tt": 7,
@@ -182,10 +172,10 @@
   "status": "same"
  },
  {
+  "service": "CJV4",
   "carrier": "SITC",
   "vessel": "NOVA STAR",
   "voyage": "2646S",
-  "service": "CJV4",
   "etd": "12-31 (Thu)",
   "eta": "01-05 (Tue)",
   "tt": 5,
@@ -196,10 +186,10 @@
   "status": "same"
  },
  {
+  "service": "CJV4",
   "carrier": "SITC",
   "vessel": "SITC RENHE",
   "voyage": "2634S",
-  "service": "CJV4",
   "etd": "01-04 (Mon)",
   "eta": "01-09 (Sat)",
   "tt": 5,
@@ -210,10 +200,10 @@
   "status": "same"
  },
  {
+  "service": "CJV4",
   "carrier": "SITC",
   "vessel": "SITC ANHE",
   "voyage": "2702S",
-  "service": "CJV4",
   "etd": "01-13 (Wed)",
   "eta": "01-17 (Sun)",
   "tt": 4,

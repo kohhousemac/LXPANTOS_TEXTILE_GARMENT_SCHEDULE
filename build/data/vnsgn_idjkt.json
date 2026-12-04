@@ -16,10 +16,10 @@
   "status": "departed"
  },
  {
+  "service": "VMS",
   "carrier": "GSL",
   "vessel": "SAN PEDRO",
   "voyage": "UFM/118",
-  "service": "VMS",
   "etd": "11-20 (Fri)",
   "eta": "11-25 (Wed)",
   "tt": 5,
@@ -31,10 +31,10 @@
   "status": "departed"
  },
  {
+  "service": "CMI2",
   "carrier": "SITC",
   "vessel": "SINAR BANGKA",
   "voyage": "2630S",
-  "service": "CMI2",
   "etd": "11-20 (Fri)",
   "eta": "11-23 (Mon)",
   "tt": 3,
@@ -62,10 +62,10 @@
   "status": "departed"
  },
  {
+  "service": "CMI2",
   "carrier": "SITC",
   "vessel": "GREEN PACIFIC",
   "voyage": "2632S",
-  "service": "CMI2",
   "etd": "11-27 (Fri)",
   "eta": "11-30 (Mon)",
   "tt": 3,
@@ -77,10 +77,10 @@
   "status": "departed"
  },
  {
+  "service": "VMS",
   "carrier": "GSL",
   "vessel": "NATTHA BHUM",
   "voyage": "NB3/43/069S",
-  "service": "VMS",
   "etd": "11-28 (Sat)",
   "eta": "12-05 (Sat)",
   "tt": 7,
@@ -90,6 +90,21 @@
   "prevTt": 7,
   "changedFields": [],
   "status": "departed"
+ },
+ {
+  "service": "CMI2",
+  "carrier": "SITC",
+  "vessel": "SITC YUHE",
+  "voyage": "2632S",
+  "etd": "12-04 (Fri)",
+  "eta": "12-07 (Mon)",
+  "tt": 3,
+  "bookingClosed": false,
+  "prevEtd": "12-04 (Fri)",
+  "prevEta": "12-07 (Mon)",
+  "prevTt": 3,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "SINOKOR",
@@ -108,52 +123,34 @@
   "status": "same"
  },
  {
-  "carrier": "SITC",
-  "vessel": "SITC YUHE",
-  "voyage": "2632S",
-  "service": "CMI2",
-  "etd": "12-04 (Fri)",
-  "eta": "12-07 (Mon)",
-  "tt": 3,
+  "service": "VMS",
+  "carrier": "GSL",
+  "vessel": "SAN PEDRO",
+  "voyage": "UFM/119",
+  "etd": "12-06 (Sun)",
+  "eta": "12-11 (Fri)",
+  "tt": 5,
   "bookingClosed": false,
-  "prevEtd": "12-04 (Fri)",
-  "prevEta": "12-07 (Mon)",
-  "prevTt": 3,
+  "prevEtd": "12-06 (Sun)",
+  "prevEta": "12-11 (Fri)",
+  "prevTt": 5,
   "changedFields": [],
   "status": "same"
  },
  {
-  "carrier": "GSL",
-  "vessel": "SAN PEDRO",
-  "voyage": "UFM/119",
-  "service": "VMS",
-  "etd": "12-06 (Sun)",
-  "eta": "12-11 (Fri)",
-  "tt": 5,
-  "bookingClosed": false,
-  "prevEtd": "12-05 (Sat)",
-  "prevEta": "12-11 (Fri)",
-  "prevTt": 6,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
- },
- {
+  "service": "QIS",
   "carrier": "GSL",
   "vessel": "SINAR SANUR",
   "voyage": "SS8/60/155N",
-  "service": "QIS",
   "etd": "12-06 (Sun)",
   "eta": "12-11 (Fri)",
   "tt": 5,
   "bookingClosed": false,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
+  "prevEtd": "12-06 (Sun)",
+  "prevEta": "12-11 (Fri)",
+  "prevTt": 5,
   "changedFields": [],
-  "status": "new"
+  "status": "same"
  },
  {
   "carrier": "SINOKOR",
@@ -171,10 +168,10 @@
   "status": "same"
  },
  {
+  "service": "CMI2",
   "carrier": "SITC",
   "vessel": "SINAR BANGKA",
   "voyage": "2632S",
-  "service": "CMI2",
   "etd": "12-12 (Sat)",
   "eta": "12-14 (Mon)",
   "tt": 2,
@@ -186,10 +183,10 @@
   "status": "same"
  },
  {
+  "service": "VMS",
   "carrier": "GSL",
   "vessel": "NATTHA BHUM",
   "voyage": "NB3/44/070S",
-  "service": "VMS",
   "etd": "12-13 (Sun)",
   "eta": "12-18 (Fri)",
   "tt": 5,
@@ -201,28 +198,10 @@
   "status": "same"
  },
  {
-  "carrier": "GSL",
-  "vessel": "SAN PEDRO",
-  "voyage": "UFM/120",
-  "service": "VMS",
-  "etd": "12-19 (Sat)",
-  "eta": "12-25 (Fri)",
-  "tt": 6,
-  "bookingClosed": false,
-  "prevEtd": "12-18 (Fri)",
-  "prevEta": "12-25 (Fri)",
-  "prevTt": 7,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
- },
- {
+  "service": "CMI2",
   "carrier": "SITC",
   "vessel": "GREEN PACIFIC",
   "voyage": "2634S",
-  "service": "CMI2",
   "etd": "12-19 (Sat)",
   "eta": "12-22 (Tue)",
   "tt": 3,
@@ -230,6 +209,21 @@
   "prevEtd": "12-19 (Sat)",
   "prevEta": "12-22 (Tue)",
   "prevTt": 3,
+  "changedFields": [],
+  "status": "same"
+ },
+ {
+  "service": "VMS",
+  "carrier": "GSL",
+  "vessel": "SAN PEDRO",
+  "voyage": "UFM/120",
+  "etd": "12-19 (Sat)",
+  "eta": "12-25 (Fri)",
+  "tt": 6,
+  "bookingClosed": false,
+  "prevEtd": "12-19 (Sat)",
+  "prevEta": "12-25 (Fri)",
+  "prevTt": 6,
   "changedFields": [],
   "status": "same"
  },
@@ -264,10 +258,10 @@
   "status": "same"
  },
  {
+  "service": "VMS",
   "carrier": "GSL",
   "vessel": "NATTHA BHUM",
   "voyage": "NB3/45/071S",
-  "service": "VMS",
   "etd": "12-26 (Sat)",
   "eta": "01-01 (Fri)",
   "tt": 6,
@@ -279,10 +273,10 @@
   "status": "same"
  },
  {
+  "service": "CMI2",
   "carrier": "SITC",
   "vessel": "SITC YUHE",
   "voyage": "2634S",
-  "service": "CMI2",
   "etd": "12-26 (Sat)",
   "eta": "12-28 (Mon)",
   "tt": 2,
@@ -294,28 +288,25 @@
   "status": "same"
  },
  {
+  "service": "VMS",
   "carrier": "GSL",
   "vessel": "SAN PEDRO",
   "voyage": "UFM/121",
-  "service": "VMS",
   "etd": "01-02 (Sat)",
   "eta": "01-08 (Fri)",
   "tt": 6,
   "bookingClosed": false,
-  "prevEtd": "01-01 (Fri)",
+  "prevEtd": "01-02 (Sat)",
   "prevEta": "01-08 (Fri)",
-  "prevTt": 7,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 6,
+  "changedFields": [],
+  "status": "same"
  },
  {
+  "service": "CMI2",
   "carrier": "SITC",
   "vessel": "SINAR BANGKA",
   "voyage": "2634S",
-  "service": "CMI2",
   "etd": "01-02 (Sat)",
   "eta": "01-04 (Mon)",
   "tt": 2,
@@ -342,25 +333,10 @@
   "status": "same"
  },
  {
-  "carrier": "GSL",
-  "vessel": "NATTHA BHUM",
-  "voyage": "NB3/46",
-  "service": "VMS",
-  "etd": "01-09 (Sat)",
-  "eta": "01-15 (Fri)",
-  "tt": 6,
-  "bookingClosed": false,
-  "prevEtd": "01-09 (Sat)",
-  "prevEta": "01-15 (Fri)",
-  "prevTt": 6,
-  "changedFields": [],
-  "status": "same"
- },
- {
+  "service": "CMI2",
   "carrier": "SITC",
   "vessel": "GREEN PACIFIC",
   "voyage": "2701S",
-  "service": "CMI2",
   "etd": "01-09 (Sat)",
   "eta": "01-11 (Mon)",
   "tt": 2,
@@ -368,6 +344,21 @@
   "prevEtd": "01-09 (Sat)",
   "prevEta": "01-11 (Mon)",
   "prevTt": 2,
+  "changedFields": [],
+  "status": "same"
+ },
+ {
+  "service": "VMS",
+  "carrier": "GSL",
+  "vessel": "NATTHA BHUM",
+  "voyage": "NB3/46",
+  "etd": "01-09 (Sat)",
+  "eta": "01-15 (Fri)",
+  "tt": 6,
+  "bookingClosed": false,
+  "prevEtd": "01-09 (Sat)",
+  "prevEta": "01-15 (Fri)",
+  "prevTt": 6,
   "changedFields": [],
   "status": "same"
  }

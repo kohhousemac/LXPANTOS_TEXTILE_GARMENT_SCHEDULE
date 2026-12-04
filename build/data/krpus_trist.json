@@ -33,58 +33,66 @@
   "eta": "12-26 (Sat)",
   "tt": 34,
   "prevEtd": "11-22 (Sun)",
-  "prevEta": "12-24 (Thu)",
-  "prevTt": 32,
+  "prevEta": "12-26 (Sat)",
+  "prevTt": 34,
   "changedFields": [],
   "status": "departed"
  },
  {
+  "service": "MD3",
   "carrier": "YANG MING",
   "vessel": "MSC SIXIN",
   "voyage": "MD32647W",
-  "service": "",
   "etd": "12-07 (Mon)",
-  "eta": "01-08 (Fri)",
-  "tt": 32,
+  "eta": "01-07 (Thu)",
+  "tt": 31,
   "prevEtd": "12-07 (Mon)",
   "prevEta": "01-08 (Fri)",
   "prevTt": 32,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta"
+  ],
+  "status": "changed"
  },
  {
+  "service": "MD3",
   "carrier": "YANG MING",
   "vessel": "MSC OLIVER",
   "voyage": "MD32649W",
-  "service": "",
-  "etd": "12-18 (Fri)",
-  "eta": "01-22 (Fri)",
+  "etd": "12-20 (Sun)",
+  "eta": "01-24 (Sun)",
   "tt": 35,
   "prevEtd": "12-18 (Fri)",
   "prevEta": "01-22 (Fri)",
   "prevTt": 35,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
+  "service": "MD3",
   "carrier": "YANG MING",
   "vessel": "MSC VIVIANA",
   "voyage": "MD32650W",
-  "service": "",
-  "etd": "12-25 (Fri)",
-  "eta": "01-29 (Fri)",
+  "etd": "12-23 (Wed)",
+  "eta": "01-27 (Wed)",
   "tt": 35,
   "prevEtd": "12-25 (Fri)",
   "prevEta": "01-29 (Fri)",
   "prevTt": 35,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
+  "service": "MD3",
   "carrier": "YANG MING",
   "vessel": "MSC ANNA",
   "voyage": "MD32651W",
-  "service": "",
   "etd": "12-26 (Sat)",
   "eta": "02-03 (Wed)",
   "tt": 39,
@@ -95,10 +103,10 @@
   "status": "same"
  },
  {
+  "service": "MD3",
   "carrier": "YANG MING",
   "vessel": "MSC DITTE",
   "voyage": "MD32652W",
-  "service": "",
   "etd": "01-05 (Tue)",
   "eta": "02-10 (Wed)",
   "tt": 36,
@@ -109,24 +117,27 @@
   "status": "same"
  },
  {
+  "service": "MD3",
   "carrier": "YANG MING",
   "vessel": "MSC MAYA",
   "voyage": "MD32653W",
-  "service": "",
-  "etd": "01-09 (Sat)",
-  "eta": "02-17 (Wed)",
+  "etd": "01-13 (Wed)",
+  "eta": "02-21 (Sun)",
   "tt": 39,
   "prevEtd": "01-09 (Sat)",
   "prevEta": "02-17 (Wed)",
   "prevTt": 39,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
+  "service": "MD3",
   "carrier": "YANG MING",
   "vessel": "MSC THAIS",
   "voyage": "MD32701W",
-  "service": "",
   "etd": "01-16 (Sat)",
   "eta": "02-24 (Wed)",
   "tt": 39,
@@ -137,10 +148,10 @@
   "status": "same"
  },
  {
+  "service": "MD3",
   "carrier": "YANG MING",
   "vessel": "MSC REEF",
   "voyage": "MD32702W",
-  "service": "",
   "etd": "01-23 (Sat)",
   "eta": "03-03 (Wed)",
   "tt": 39,
@@ -151,17 +162,17 @@
   "status": "same"
  },
  {
+  "service": "MD3",
   "carrier": "YANG MING",
   "vessel": "MSC ISTANBUL",
   "voyage": "MD32703W",
-  "service": "",
   "etd": "01-30 (Sat)",
   "eta": "03-10 (Wed)",
   "tt": 39,
-  "prevEtd": "",
-  "prevEta": "",
-  "prevTt": null,
+  "prevEtd": "01-30 (Sat)",
+  "prevEta": "03-10 (Wed)",
+  "prevTt": 39,
   "changedFields": [],
-  "status": "new"
+  "status": "same"
  }
 ]

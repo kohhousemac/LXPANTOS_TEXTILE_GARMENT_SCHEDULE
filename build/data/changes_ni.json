@@ -2347,5 +2347,32 @@
   "change": "New sailing",
   "old": "",
   "new": "01-01 (Fri)"
+ },
+ {
+  "id": "2026-12-04-0-Shanghai|ALBERT P",
+  "date": "2026-12-04",
+  "pol": "Shanghai",
+  "vessel": "ALBERT P",
+  "change": "ETA changed",
+  "old": "01-07 (Thu)",
+  "new": "01-28 (Thu)"
+ },
+ {
+  "id": "2026-12-04-1-Ho Chi Minh|AMALFI BAY",
+  "date": "2026-12-04",
+  "pol": "Ho Chi Minh",
+  "vessel": "AMALFI BAY",
+  "change": "ETA changed",
+  "old": "02-11 (Thu)",
+  "new": "03-04 (Thu)"
+ },
+ {
+  "id": "2026-12-04-2-Ho Chi Minh|AMALFI BAY",
+  "date": "2026-12-04",
+  "pol": "Ho Chi Minh",
+  "vessel": "AMALFI BAY",
+  "change": "T/S changed",
+  "old": "Shanghai → Lazaro Cardenas",
+  "new": "Shanghai → Busan → Lazaro Cardenas"
  }
 ]

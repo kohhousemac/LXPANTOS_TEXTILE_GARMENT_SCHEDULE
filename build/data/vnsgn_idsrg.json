@@ -8,8 +8,8 @@
   "eta": "11-26 (Thu)",
   "tt": 11,
   "prevEtd": "11-15 (Sun)",
-  "prevEta": "11-23 (Mon)",
-  "prevTt": 8,
+  "prevEta": "11-26 (Thu)",
+  "prevTt": 11,
   "changedFields": [],
   "status": "departed"
  },
@@ -22,8 +22,8 @@
   "eta": "11-30 (Mon)",
   "tt": 9,
   "prevEtd": "11-21 (Sat)",
-  "prevEta": "11-28 (Sat)",
-  "prevTt": 7,
+  "prevEta": "11-30 (Mon)",
+  "prevTt": 9,
   "changedFields": [],
   "status": "departed"
  },
@@ -42,54 +42,59 @@
   "status": "departed"
  },
  {
+  "service": "VMI",
   "carrier": "EMC",
   "vessel": "EVER CHASTE",
   "voyage": "0566-099S",
-  "service": "VMI",
   "etd": "12-11 (Fri)",
   "eta": "12-20 (Sun)",
   "tt": 9,
-  "prevEtd": "12-12 (Sat)",
-  "prevEta": "12-21 (Mon)",
+  "prevEtd": "12-11 (Fri)",
+  "prevEta": "12-20 (Sun)",
   "prevTt": 9,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
+  "service": "VMI",
   "carrier": "EMC",
   "vessel": "EVER CONSIST",
   "voyage": "0567-073S",
-  "service": "VMI",
   "etd": "12-16 (Wed)",
   "eta": "12-24 (Thu)",
   "tt": 8,
-  "prevEtd": "12-15 (Tue)",
-  "prevEta": "12-23 (Wed)",
+  "prevEtd": "12-16 (Wed)",
+  "prevEta": "12-24 (Thu)",
   "prevTt": 8,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
+  "service": "VMI",
   "carrier": "EMC",
   "vessel": "EVER CANDID",
   "voyage": "0568-094S",
-  "service": "VMI",
   "etd": "12-23 (Wed)",
   "eta": "12-31 (Thu)",
   "tt": 8,
-  "prevEtd": "12-22 (Tue)",
-  "prevEta": "12-30 (Wed)",
+  "prevEtd": "12-23 (Wed)",
+  "prevEta": "12-31 (Thu)",
   "prevTt": 8,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
+ },
+ {
+  "carrier": "EMC",
+  "vessel": "EVER CHASTE",
+  "voyage": "0569-100S",
+  "service": "VMI",
+  "etd": "01-01 (Fri)",
+  "eta": "01-10 (Sun)",
+  "tt": 9,
+  "prevEtd": "",
+  "prevEta": "",
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  }
 ]

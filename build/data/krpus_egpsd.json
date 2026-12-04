@@ -22,9 +22,9 @@
   "eta": "12-07 (Mon)",
   "tt": 25,
   "rotation": "",
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
+  "prevEtd": "11-12 (Thu)",
+  "prevEta": "12-07 (Mon)",
+  "prevTt": 25,
   "changedFields": [],
   "status": "departed",
   "service": ""
@@ -38,8 +38,8 @@
   "tt": 18,
   "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
   "prevEtd": "11-12 (Thu)",
-  "prevEta": "12-04 (Fri)",
-  "prevTt": 23,
+  "prevEta": "11-30 (Mon)",
+  "prevTt": 18,
   "changedFields": [],
   "status": "departed",
   "service": ""
@@ -97,9 +97,9 @@
   "eta": "12-17 (Thu)",
   "tt": 23,
   "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
+  "prevEtd": "11-24 (Tue)",
+  "prevEta": "12-17 (Thu)",
+  "prevTt": 23,
   "changedFields": [],
   "status": "departed",
   "service": ""
@@ -117,51 +117,47 @@
   "prevEta": "01-09 (Sat)",
   "prevTt": 37,
   "changedFields": [],
-  "status": "same"
+  "status": "departed"
  },
  {
+  "service": "",
+  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
   "carrier": "MSK",
   "vessel": "MAERSK VIGO",
   "voyage": "649S",
-  "service": "",
   "etd": "12-06 (Sun)",
   "eta": "01-02 (Sat)",
   "tt": 27,
-  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
-  "prevEtd": "12-05 (Sat)",
+  "prevEtd": "12-06 (Sun)",
   "prevEta": "01-02 (Sat)",
-  "prevTt": 28,
-  "changedFields": [
-   "etd"
-  ],
-  "status": "changed"
+  "prevTt": 27,
+  "changedFields": [],
+  "status": "same"
  },
  {
+  "service": "",
+  "rotation": "Busan → Ningbo (T/S) → Port Said East",
   "carrier": "MSK",
   "vessel": "HUDSON EXPRESS",
   "voyage": "649E",
-  "service": "",
   "etd": "12-11 (Fri)",
   "eta": "01-09 (Sat)",
   "tt": 29,
-  "rotation": "Busan → Ningbo (T/S) → Port Said East",
   "prevEtd": "12-11 (Fri)",
-  "prevEta": "01-16 (Sat)",
-  "prevTt": 36,
-  "changedFields": [
-   "eta"
-  ],
-  "status": "changed"
+  "prevEta": "01-09 (Sat)",
+  "prevTt": 29,
+  "changedFields": [],
+  "status": "same"
  },
  {
+  "service": "",
+  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
   "carrier": "MSK",
   "vessel": "MAERSK VARNA",
   "voyage": "650S",
-  "service": "",
   "etd": "12-12 (Sat)",
   "eta": "01-09 (Sat)",
   "tt": 28,
-  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
   "prevEtd": "12-12 (Sat)",
   "prevEta": "01-09 (Sat)",
   "prevTt": 28,
@@ -169,32 +165,29 @@
   "status": "same"
  },
  {
+  "service": "",
+  "rotation": "Busan → Ningbo (T/S) → Port Said East",
   "carrier": "MSK",
   "vessel": "POTOMAC EXPRESS",
   "voyage": "650E",
-  "service": "",
   "etd": "12-16 (Wed)",
   "eta": "01-16 (Sat)",
   "tt": 31,
-  "rotation": "Busan → Ningbo (T/S) → Port Said East",
-  "prevEtd": "12-15 (Tue)",
+  "prevEtd": "12-16 (Wed)",
   "prevEta": "01-16 (Sat)",
-  "prevTt": 32,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 31,
+  "changedFields": [],
+  "status": "same"
  },
  {
+  "service": "",
+  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
   "carrier": "MSK",
   "vessel": "MAERSK VALLVIK",
   "voyage": "651S",
-  "service": "",
   "etd": "12-19 (Sat)",
   "eta": "01-16 (Sat)",
   "tt": 28,
-  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
   "prevEtd": "12-19 (Sat)",
   "prevEta": "01-16 (Sat)",
   "prevTt": 28,
@@ -202,14 +195,14 @@
   "status": "same"
  },
  {
+  "service": "",
+  "rotation": "Busan → Ningbo (T/S) → Port Said East",
   "carrier": "MSK",
   "vessel": "MAERSK KINLOSS",
   "voyage": "651E",
-  "service": "",
   "etd": "12-21 (Mon)",
   "eta": "01-23 (Sat)",
   "tt": 33,
-  "rotation": "Busan → Ningbo (T/S) → Port Said East",
   "prevEtd": "12-21 (Mon)",
   "prevEta": "01-23 (Sat)",
   "prevTt": 33,
@@ -217,14 +210,14 @@
   "status": "same"
  },
  {
+  "service": "",
+  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
   "carrier": "MSK",
   "vessel": "MAERSK VIGO",
   "voyage": "652S",
-  "service": "",
   "etd": "12-26 (Sat)",
   "eta": "01-23 (Sat)",
   "tt": 28,
-  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
   "prevEtd": "12-26 (Sat)",
   "prevEta": "01-23 (Sat)",
   "prevTt": 28,
@@ -232,14 +225,14 @@
   "status": "same"
  },
  {
+  "service": "",
+  "rotation": "Busan → Ningbo (T/S) → Port Said East",
   "carrier": "MSK",
   "vessel": "COLORADO EXPRESS",
   "voyage": "652E",
-  "service": "",
   "etd": "12-28 (Mon)",
   "eta": "01-30 (Sat)",
   "tt": 33,
-  "rotation": "Busan → Ningbo (T/S) → Port Said East",
   "prevEtd": "12-28 (Mon)",
   "prevEta": "01-30 (Sat)",
   "prevTt": 33,
@@ -247,14 +240,14 @@
   "status": "same"
  },
  {
+  "service": "",
+  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
   "carrier": "MSK",
   "vessel": "MAERSK VARNA",
   "voyage": "653S",
-  "service": "",
   "etd": "01-02 (Sat)",
   "eta": "01-30 (Sat)",
   "tt": 28,
-  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
   "prevEtd": "01-02 (Sat)",
   "prevEta": "01-30 (Sat)",
   "prevTt": 28,
@@ -262,54 +255,64 @@
   "status": "same"
  },
  {
+  "service": "",
+  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
   "carrier": "MSK",
   "vessel": "MAERSK VALLVIK",
   "voyage": "701S",
-  "service": "",
   "etd": "01-09 (Sat)",
-  "eta": "02-13 (Sat)",
-  "tt": 35,
-  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
+  "eta": "02-06 (Sat)",
+  "tt": 28,
   "prevEtd": "01-09 (Sat)",
-  "prevEta": "02-06 (Sat)",
-  "prevTt": 28,
+  "prevEta": "02-13 (Sat)",
+  "prevTt": 35,
   "changedFields": [
    "eta"
   ],
   "status": "changed"
  },
  {
+  "service": "",
+  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
   "carrier": "MSK",
   "vessel": "MAERSK VIGO",
   "voyage": "702S",
-  "service": "",
   "etd": "01-16 (Sat)",
   "eta": "02-13 (Sat)",
   "tt": 28,
-  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
   "prevEtd": "01-16 (Sat)",
-  "prevEta": "02-18 (Thu)",
-  "prevTt": 33,
-  "changedFields": [
-   "eta"
-  ],
-  "status": "changed"
+  "prevEta": "02-13 (Sat)",
+  "prevTt": 28,
+  "changedFields": [],
+  "status": "same"
  },
  {
+  "service": "",
+  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
   "carrier": "MSK",
   "vessel": "MAERSK VARNA",
   "voyage": "703S",
-  "service": "",
   "etd": "01-23 (Sat)",
   "eta": "02-20 (Sat)",
   "tt": 28,
-  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
   "prevEtd": "01-23 (Sat)",
-  "prevEta": "02-18 (Thu)",
-  "prevTt": 26,
-  "changedFields": [
-   "eta"
-  ],
-  "status": "changed"
+  "prevEta": "02-20 (Sat)",
+  "prevTt": 28,
+  "changedFields": [],
+  "status": "same"
+ },
+ {
+  "carrier": "MSK",
+  "vessel": "MAERSK VALLVIK",
+  "voyage": "704S",
+  "etd": "01-30 (Sat)",
+  "eta": "02-27 (Sat)",
+  "tt": 28,
+  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
+  "prevEtd": "",
+  "prevEta": "",
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  }
 ]
