@@ -829,7 +829,7 @@
   function xEsc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' }[c]; }); }
   function xCol(n) { var s = ''; n += 1; while (n > 0) { var r = (n - 1) % 26; s = String.fromCharCode(65 + r) + s; n = Math.floor((n - 1) / 26); } return s; }
   function xlsxWorkbook(sheetName, rows) {
-    var sheet = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><cols><col min="1" max="2" width="14" customWidth="1"/><col min="3" max="3" width="30" customWidth="1"/><col min="4" max="4" width="22" customWidth="1"/><col min="5" max="5" width="10" customWidth="1"/><col min="6" max="7" width="12" style="2" customWidth="1"/><col min="8" max="9" width="11" customWidth="1"/><col min="10" max="10" width="36" customWidth="1"/></cols><sheetData>' +
+    var sheet = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><cols><col min="1" max="2" width="16" customWidth="1"/><col min="3" max="3" width="24" customWidth="1"/><col min="4" max="4" width="30" customWidth="1"/><col min="5" max="6" width="12" style="2" customWidth="1"/><col min="7" max="7" width="8" customWidth="1"/><col min="8" max="8" width="15" style="2" customWidth="1"/><col min="9" max="9" width="20" customWidth="1"/><col min="10" max="10" width="10" customWidth="1"/></cols><sheetData>' +
       rows.map(function (row, ri) {
         return '<row r="' + (ri + 1) + '">' + row.map(function (cell, ci) {
           if (cell === null || cell === undefined || cell === '') return '';
@@ -866,7 +866,8 @@
     'Busan': 'KR(PUSAN)', 'Incheon': 'KR(INCHON)'
   };
   function asiaRowsForXlsx() {
-    var rows = [['POL', 'POD', 'Carrier', 'Vessel', 'Voyage', 'ETD', 'ETA', 'T/T (days)', 'Stage', 'Calling Order']];
+    // 2026-12-04 user layout: POL/POD/LINE/VESSEL NAME/ETD/ETA/TYPE/Operation date/REMARK/MAINUSE
+    var rows = [['POL', 'POD', 'LINE', 'VESSEL NAME', 'ETD', 'ETA', 'TYPE', 'Operation date', 'REMARK', 'MAINUSE']];
     Array.prototype.slice.call(document.querySelectorAll('#net-asia tbody[data-draw^="rows-"]')).forEach(function (tb) {
       var id = tb.getAttribute('data-draw').slice(5);
       var h2 = document.getElementById('lane-' + id + '-h');
@@ -877,11 +878,10 @@
         data = (g.data || []).slice().sort(function (a, b) { return parseKey(a.etd) - parseKey(b.etd); });
       }
       data.forEach(function (v) {
-        var rot = v.rotation; if (Array.isArray(rot)) rot = rot.join(' → ');
-        var co = String(rot || '').split(/\s*(?:→|->|>|,)\s*/).filter(Boolean).join(' → ');
         var pp = lane.split(' → ');
-        rows.push([XLSX_PORT_CODE[pp[0]] || pp[0] || lane, XLSX_PORT_CODE[pp[1]] || pp[1] || '', v.carrier, v.vessel, v.voyage, xlsxDate(v.etd), xlsxDate(v.eta), (typeof v.tt === 'number') ? v.tt : '',
-          STAGE_LABEL[rowStage(v)] || '', co]);
+        var vsl = [v.vessel, v.voyage].filter(Boolean).join(' ');
+        rows.push([XLSX_PORT_CODE[pp[0]] || pp[0] || lane, XLSX_PORT_CODE[pp[1]] || pp[1] || '', v.carrier, vsl,
+          xlsxDate(v.etd), xlsxDate(v.eta), 'FCL', '', '', 'Y']);
       });
     });
     return rows;
