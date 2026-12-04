@@ -160,12 +160,74 @@ window.lxMktMulti = function (el, rows) {
     cnsha_vnhph: ['CNSHA', 'VNHPH'], cnsha_vnsgn: ['CNSHA', 'VNSGN'], vnsgn_cnsha: ['VNSGN', 'CNSHA'],
     vnhph_cnsha: ['VNHPH', 'CNSHA'], vnhph_idjkt: ['VNHPH', 'IDJKT'], idjkt_vnhph: ['IDJKT', 'VNHPH'],
     vnsgn_idjkt: ['VNSGN', 'IDJKT'],
-    twkel_vnsgn: ['TWKHH', 'VNSGN'], twkel_vnhph: ['TWKHH', 'VNHPH'], cnshk_vnsgn: ['CNSHK', 'VNSGN']
+    twkel_vnsgn: ['TWKHH', 'VNSGN'], twkel_vnhph: ['TWKHH', 'VNHPH'], cnshk_vnsgn: ['CNSHK', 'VNSGN'],
+    vndad_cnsha: ['VNDAD', 'CNSHA']
+  };
+  // 2026-12-04: POD-only charts. KR lanes = PORT-MIS log (lane vessels' arrivals at the Korean POD);
+  // idjkt_cnsha = no SITC/WHL vessel on the lane, so every SITC vessel's Shanghai call.
+  var BW_POD = {
+    vnsgn_krpus: ['kr_berth_log', 'KRPUS'], vnhph_krpus: ['kr_berth_log', 'KRPUS'], idjkt_krpus: ['kr_berth_log', 'KRPUS'],
+    cnsha_krpus: ['kr_berth_log', 'KRPUS'], cnshk_krpus: ['kr_berth_log', 'KRPUS'],
+    vnsgn_krinc: ['kr_berth_log', 'KRINC'], vnhph_krinc: ['kr_berth_log', 'KRINC'], idjkt_krinc: ['kr_berth_log', 'KRINC'],
+    cnsha_krinc: ['kr_berth_log', 'KRINC'], cnshk_krinc: ['kr_berth_log', 'KRINC'],
+    idjkt_cnsha: ['sitc_berth_log', 'CNSHA', 'all']
   };
   var BW_CARRIERS = ['SITC', 'WHL'];
   function parseT(s) { if (!s) return NaN; return new Date(String(s).replace(/\//g, '-').replace(' ', 'T')).getTime(); }
 
+  function bwPodDraw(el, id) {
+    var cfg = BW_POD[id], lane = dash.data(id), log = dash.data(cfg[0]);
+    if (lane.status === 'loading' || log.status === 'loading') { el.classList.add('dash-skeleton'); return; }
+    el.classList.remove('dash-skeleton');
+    el.replaceChildren();
+    function msg(t) { var p = document.createElement('p'); p.className = 'lx-mkt-empty'; p.textContent = t; el.appendChild(p); }
+    if (lane.status !== 'ok' || log.status !== 'ok') { msg('Failed to load'); return; }
+    var vs = {};
+    (lane.data || []).forEach(function (r) { vs[String(r.vessel || '').trim().toUpperCase()] = 1; });
+    var cut = Date.now() - WINDOW_DAYS * 864e5, by = {};
+    (log.data || []).forEach(function (r) {
+      if (r.portCode !== cfg[1]) return;
+      if (cfg[2] !== 'all' && !vs[String(r.vessel || '').trim().toUpperCase()]) return;
+      var t = parseT(r.atb), w = Number(r.wait_days);
+      if (!(t >= cut) || !(w >= 0)) return;
+      (by[r.port] = by[r.port] || []).push(w);
+    });
+    bwBars(el, by, msg, '최근 60일 이 노선 모선의 도착항 접안 실측이 아직 없습니다.');
+  }
+  function bwBars(el, by, msg, emptyText) {
+    var rows = Object.keys(by).map(function (p) {
+      var v = by[p], s = 0, m = 0;
+      v.forEach(function (x) { s += x; if (x > m) m = x; });
+      return { port: p, avg: Math.round(s / v.length * 10) / 10, max: Math.round(m * 10) / 10, calls: v.length };
+    }).sort(function (a, b) { return b.avg - a.avg; });
+    if (!rows.length) { msg(emptyText); return; }
+    var W = el.clientWidth || 600, rowH = 24, top = 4;
+    var H = top + rows.length * rowH + 4;
+    var svg = d3.select(el).append('svg').attr('width', '100%').attr('viewBox', '0 0 ' + W + ' ' + H)
+      .attr('role', 'img').attr('aria-label', 'Average berthing wait days by port');
+    var meas = svg.append('text').attr('font-size', 12);
+    var lw = 0, rw = 0;
+    rows.forEach(function (r) {
+      meas.text(r.port); lw = Math.max(lw, meas.node().getComputedTextLength());
+      meas.text(r.avg + 'd (max ' + r.max + 'd · ' + r.calls + ' calls)'); rw = Math.max(rw, meas.node().getComputedTextLength());
+    });
+    meas.remove();
+    var left = Math.ceil(lw) + 12, right = Math.ceil(rw) + 12;
+    var x = d3.scaleLinear([0, d3.max(rows, function (r) { return r.avg; }) || 1], [left, Math.max(left + 40, W - right)]);
+    var g = svg.selectAll('g.row').data(rows).join('g').attr('class', 'row')
+      .attr('transform', function (r, i) { return 'translate(0,' + (top + i * rowH) + ')'; });
+    g.append('text').attr('x', left - 8).attr('y', rowH / 2 + 4).attr('text-anchor', 'end').attr('font-size', 12)
+      .attr('fill', 'var(--color-fg)').text(function (r) { return r.port; });
+    g.append('rect').attr('x', left).attr('y', 5).attr('height', rowH - 10).attr('rx', 4)
+      .attr('width', function (r) { return Math.max(2, x(r.avg) - left); })
+      .attr('fill', function (r) { return r.avg >= 2 ? 'var(--cds-chart-status-critical, var(--color-bad))' : dash.colors[0]; });
+    g.append('text').attr('x', function (r) { return x(r.avg) + 6; }).attr('y', rowH / 2 + 4).attr('font-size', 12)
+      .attr('fill', 'var(--color-fg-muted)')
+      .text(function (r) { return r.avg + 'd (max ' + r.max + 'd · ' + r.calls + ' calls)'; });
+  }
+
   function bwDraw(el, id) {
+    if (BW_POD[id]) { bwPodDraw(el, id); return; }
     var lane = dash.data(id), log = dash.data('sitc_berth_log'), wlog = dash.data('whl_berth_log');
     if (lane.status === 'loading' || log.status === 'loading' || wlog.status === 'loading') { el.classList.add('dash-skeleton'); return; }
     el.classList.remove('dash-skeleton');

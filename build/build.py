@@ -91,9 +91,15 @@ BW_SUB = {
 }
 for _r in ('vnsgn_idjkt', 'vnsgn_cnsha', 'vnhph_idjkt', 'vnhph_cnsha', 'idjkt_vnhph', 'cnsha_vnhph', 'cnsha_vnsgn'):
     BW_SUB[_r] = 'SITC 모선 실측 입항(ATA)→접안(ATB) · 이 구간 출발항~도착항 사이 기항만 · 최근 60일 · 막대 옆: 최대 대기·기항 수'
+# 2026-12-04 user: "다 실측해서 넣어야지" — Shanghai / Busan / Incheon import lanes
+BW_SUB['vndad_cnsha'] = 'SITC 모선 실측 입항(ATA)→접안(ATB) · 이 구간 출발항~도착항 사이 기항만 · 최근 60일 · 막대 옆: 최대 대기·기항 수'
+BW_SUB['idjkt_cnsha'] = 'SITC 모선 실측 · 상해항 입항(ATA)→접안(ATB) · 이 구간 선사(남성·시노코·흥아)는 실측 비공개라 같은 기간 상해 입항 SITC 전 모선 기준 · 최근 60일'
+for _r in ('vnsgn_krpus', 'vnhph_krpus', 'idjkt_krpus', 'cnsha_krpus', 'cnshk_krpus'):
+    BW_SUB[_r] = 'PORT-MIS 실측(해수부) · 이 구간 모선의 부산항 입항→접안 · 정박지 대기 없이 바로 접안하면 0일 · 최근 60일'
+for _r in ('vnsgn_krinc', 'vnhph_krinc', 'idjkt_krinc', 'cnsha_krinc', 'cnshk_krinc'):
+    BW_SUB[_r] = 'PORT-MIS 실측(해수부) · 이 구간 모선의 인천항 입항→접안 · 정박지 대기 없이 바로 접안하면 0일 · 최근 60일'
 BW_PANEL = '''        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">{sub}</span></p><div class="lx-bw dash-skeleton" data-draw="bw-{route}" data-source="{log} {route}"></div></div>'''
-BERTH_MINI = {'vnsgn_idsrg', 'vnsgn_krpus', 'vnsgn_krinc', 'vnhph_krpus', 'vnhph_krinc', 'idjkt_cnsha', 'idjkt_krinc', 'idjkt_krpus',
-              'cnsha_krpus', 'cnsha_krinc', 'hkhkg_vnhph', 'hkhkg_vnsgn', 'hkhkg_idjkt', 'krpus_vnsgn', 'krpus_idjkt', 'krpus_trist'}
+BERTH_MINI = {'vnsgn_idsrg', 'hkhkg_vnhph', 'hkhkg_vnsgn', 'hkhkg_idjkt', 'krpus_vnsgn', 'krpus_idjkt', 'krpus_trist'}
 
 TT = {}  # routeId -> average transit stats (tt_stats.py), filled in main()
 
@@ -138,7 +144,7 @@ def lane_page(page_id, tab_id, pod, route, pol_name, pod_name, hidden):
         </div>
 {PC_PANEL.format(route=route) if not route.startswith(('krpus_trist', 'krpus_eg')) else ''}
 {(MKT_PANEL_US if route in USA_IDS else MKT_PANEL).format(route=route) if route in MKT_IDS else ''}
-{BW_PANEL.format(route=route, sub=BW_SUB[route], log=('whl_berth_log' if 'WHL' in BW_SUB[route] or '완하이' in BW_SUB[route] else 'sitc_berth_log')) if route in BW_SUB else ''}
+{BW_PANEL.format(route=route, sub=BW_SUB[route], log=('kr_berth_log' if 'PORT-MIS' in BW_SUB[route] else 'whl_berth_log' if 'WHL' in BW_SUB[route] or '완하이' in BW_SUB[route] else 'sitc_berth_log')) if route in BW_SUB else ''}
 {('        <div class="lx-berth-mini dash-skeleton" data-draw="berthmini-' + route + '" data-source="berthing_wait"></div>') if route in BERTH_MINI else ''}
       </section>
     </section>
