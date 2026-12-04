@@ -172,6 +172,7 @@ def merge_new_lanes():
             ASIA.append((pol, [(pod, rid)]))
         print('auto-added lane', rid)
 
+POL_ROW2 = ['sha', 'ngb', 'skk', 'kel', 'hkg']  # Asia POL tabs shown on the second row
 COUNTRY = {'hcm': 0, 'hph': 0, 'dad': 0, 'jkt': 1, 'srg': 1, 'sha': 2, 'ngb': 2, 'skk': 2, 'hkg': 2, 'pus': 3, 'inc': 3, 'lax': 4, 'lgb': 4, 'nyc': 5}
 KR_ORDER = {'pus': 0, 'inc': 1}
 
@@ -200,9 +201,14 @@ def asia_markup():
 
   <div class="lx-group">
     <p class="lx-group-label">POL</p>
-    <nav class="lx-nav" role="tablist" aria-label="Departure port">''']
-    for i, (pol, _) in enumerate(pols):
-        sel = 'true' if i == 0 else 'false'
+    <nav class="lx-nav lx-nav-2row" role="tablist" aria-label="Departure port">''']
+    # 2026-12-04 user: two rows — China / Taiwan / Hong Kong ports on the second row
+    row2 = [p for p in POL_ROW2 if any(p == q for q, _ in pols)]
+    order = [p for p, _ in pols if p not in row2] + row2
+    for pol in order:
+        if row2 and pol == row2[0]:
+            out.append('      <span class="lx-nav-break" aria-hidden="true"></span>')
+        sel = 'true' if pol == pols[0][0] else 'false'
         out.append(f'      <button class="lx-nav-btn" id="tab-pol-{pol}" role="tab" aria-selected="{sel}" aria-controls="polgroup-{pol}" data-pol="{pol}">{PORT[pol]}</button>')
     out.append('    </nav>\n  </div>')
     for i, (pol, pods) in enumerate(pols):

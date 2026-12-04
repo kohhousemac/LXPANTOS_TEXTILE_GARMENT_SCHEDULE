@@ -150,6 +150,8 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
 /* POL bar */
 #net-asia > div.lx-group .lx-nav, #net-med .lx-nav { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; gap: .25rem; }
 #net-asia > div.lx-group .lx-nav::-webkit-scrollbar { display: none; }
+#net-asia > div.lx-group .lx-nav.lx-nav-2row { flex-wrap: wrap; overflow-x: visible; row-gap: .15rem; }
+.lx-nav-break { flex-basis: 100%; height: 0; }
 .lx-nav-btn { white-space: nowrap; padding: .6rem .7rem; font-size: 1rem; }
 
 /* Lane card */
