@@ -855,6 +855,15 @@
     if (!d) return s || '';
     return { d: Math.round((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.UTC(1899, 11, 30)) / 864e5) };
   }
+  // POL/POD codes for the Excel download (2026-12-04 user list, SCM style)
+  var XLSX_PORT_CODE = {
+    'Ho Chi Minh': 'VN(HOCHIMINH)', 'Haiphong': 'VN(HAIPHONG)', 'Da Nang': 'VN(DANANG)',
+    'Jakarta': 'ID(JAKARTA)', 'Semarang': 'ID(SEMARANG)',
+    'Shanghai': 'CN(SHANGHAI)', 'Ningbo': 'CN(NINGBO)', 'Qingdao': 'CN(QINGDAO)',
+    'Shekou': 'HK(SHEKOU)', 'Hong Kong': 'HK(HONGKONG)', 'Nansha': 'HK(NANSHA)', 'Shenzhen': 'HK(SHENZHEN)', 'Xiamen': 'HK(XIAMEN)',
+    'Keelung': 'TW(KEELUNG)', 'Laem Chabang': 'TH(LAEMCHABANG)',
+    'Busan': 'KR(PUSAN)', 'Incheon': 'KR(INCHON)'
+  };
   function asiaRowsForXlsx() {
     var rows = [['POL', 'POD', 'Carrier', 'Vessel', 'Voyage', 'ETD', 'ETA', 'T/T (days)', 'Stage', 'Calling Order']];
     Array.prototype.slice.call(document.querySelectorAll('#net-asia tbody[data-draw^="rows-"]')).forEach(function (tb) {
@@ -870,7 +879,7 @@
         var rot = v.rotation; if (Array.isArray(rot)) rot = rot.join(' → ');
         var co = String(rot || '').split(/\s*(?:→|->|>|,)\s*/).filter(Boolean).join(' → ');
         var pp = lane.split(' → ');
-        rows.push([pp[0] || lane, pp[1] || '', v.carrier, v.vessel, v.voyage, xlsxDate(v.etd), xlsxDate(v.eta), (typeof v.tt === 'number') ? v.tt : '',
+        rows.push([XLSX_PORT_CODE[pp[0]] || pp[0] || lane, XLSX_PORT_CODE[pp[1]] || pp[1] || '', v.carrier, v.vessel, v.voyage, xlsxDate(v.etd), xlsxDate(v.eta), (typeof v.tt === 'number') ? v.tt : '',
           STAGE_LABEL[rowStage(v)] || '', co]);
       });
     });
