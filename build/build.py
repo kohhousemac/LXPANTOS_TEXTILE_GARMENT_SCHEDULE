@@ -20,7 +20,7 @@ def rd(name):
 # ---------------------------------------------------------------- lanes
 PORT = {'hcm': 'Ho Chi Minh', 'hph': 'Haiphong', 'dad': 'Da Nang', 'jkt': 'Jakarta', 'srg': 'Semarang',
         'pus': 'Busan', 'inc': 'Incheon', 'sha': 'Shanghai', 'skk': 'Shekou', 'ngb': 'Ningbo',
-        'kel': 'Keelung', 'hkg': 'Hong Kong', 'ist': 'Istanbul',
+        'kel': 'Keelung', 'hkg': 'Hong Kong', 'nsa': 'Nansha', 'ist': 'Istanbul',
         'lax': 'Los Angeles', 'lgb': 'Long Beach', 'nyc': 'New York'}
 
 ASIA = [  # (pol code, [(pod code, route id), ...]) — same order as the dashboard
@@ -31,6 +31,7 @@ ASIA = [  # (pol code, [(pod code, route id), ...]) — same order as the dashbo
     ('sha', [('hph', 'cnsha_vnhph'), ('hcm', 'cnsha_vnsgn'), ('pus', 'cnsha_krpus'), ('inc', 'cnsha_krinc')]),
     ('ngb', [('hph', 'cnngb_vnhph'), ('hcm', 'cnngb_vnsgn')]),
     ('skk', [('hcm', 'cnshk_vnsgn'), ('inc', 'cnshk_krinc'), ('pus', 'cnshk_krpus')]),
+    ('nsa', [('hcm', 'cnnsa_vnsgn')]),
     ('kel', [('hcm', 'twkel_vnsgn'), ('hph', 'twkel_vnhph')]),
     ('hkg', [('hph', 'hkhkg_vnhph'), ('hcm', 'hkhkg_vnsgn'), ('jkt', 'hkhkg_idjkt')]),
     ('pus', [('hcm', 'krpus_vnsgn'), ('jkt', 'krpus_idjkt')]),
@@ -144,10 +145,10 @@ def lane_page(page_id, tab_id, pod, route, pol_name, pod_name, hidden):
 '''
 
 LOCODE = {'egdam': 'dam', 'egsok': 'sok', 'egaly': 'aly', 'egpsd': 'psd', 'vnsgn': 'hcm', 'vnhph': 'hph', 'vndad': 'dad', 'idjkt': 'jkt', 'idsrg': 'srg', 'krpus': 'pus', 'krinc': 'inc',
-          'cnsha': 'sha', 'cnshk': 'skk', 'cnngb': 'ngb', 'twkel': 'kel', 'hkhkg': 'hkg', 'trist': 'ist',
+          'cnsha': 'sha', 'cnshk': 'skk', 'cnnsa': 'nsa', 'cnngb': 'ngb', 'twkel': 'kel', 'hkhkg': 'hkg', 'trist': 'ist',
           'uslax': 'lax', 'uslgb': 'lgb', 'usnyc': 'nyc'}
 PORT_LOCODE_NAME = {'hcm': 'Ho Chi Minh', 'hph': 'Haiphong', 'dad': 'Da Nang', 'jkt': 'Jakarta', 'srg': 'Semarang', 'pus': 'Busan', 'inc': 'Incheon',
-                    'sha': 'Shanghai', 'skk': 'Shekou', 'ngb': 'Ningbo', 'kel': 'Keelung', 'hkg': 'Hong Kong', 'ist': 'Istanbul',
+                    'sha': 'Shanghai', 'skk': 'Shekou', 'nsa': 'Nansha', 'ngb': 'Ningbo', 'kel': 'Keelung', 'hkg': 'Hong Kong', 'ist': 'Istanbul',
                     'lax': 'Los Angeles', 'lgb': 'Long Beach', 'nyc': 'New York'}
 
 def merge_new_lanes():
@@ -172,8 +173,8 @@ def merge_new_lanes():
             ASIA.append((pol, [(pod, rid)]))
         print('auto-added lane', rid)
 
-POL_ROW2 = ['sha', 'ngb', 'skk', 'kel', 'hkg']  # Asia POL tabs shown on the second row
-COUNTRY = {'hcm': 0, 'hph': 0, 'dad': 0, 'jkt': 1, 'srg': 1, 'sha': 2, 'ngb': 2, 'skk': 2, 'hkg': 2, 'pus': 3, 'inc': 3, 'lax': 4, 'lgb': 4, 'nyc': 5}
+POL_ROW2 = ['sha', 'ngb', 'skk', 'nsa', 'kel', 'hkg']  # Asia POL tabs shown on the second row
+COUNTRY = {'hcm': 0, 'hph': 0, 'dad': 0, 'jkt': 1, 'srg': 1, 'sha': 2, 'ngb': 2, 'skk': 2, 'nsa': 2, 'hkg': 2, 'pus': 3, 'inc': 3, 'lax': 4, 'lgb': 4, 'nyc': 5}
 KR_ORDER = {'pus': 0, 'inc': 1}
 
 BUSAN_NOTE = '''

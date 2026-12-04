@@ -16,6 +16,20 @@
   "status": "departed"
  },
  {
+  "carrier": "COSCO",
+  "vessel": "INCRES",
+  "voyage": "084S",
+  "service": "IHX",
+  "etd": "11-20 (Fri)",
+  "eta": "11-26 (Thu)",
+  "tt": 6,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "departed"
+ },
+ {
   "service": "VMS",
   "carrier": "GSL",
   "vessel": "SAN PEDRO",
@@ -31,10 +45,10 @@
   "status": "departed"
  },
  {
-  "service": "CMI2",
   "carrier": "SITC",
   "vessel": "SINAR BANGKA",
   "voyage": "2630S",
+  "service": "CMI2",
   "etd": "11-20 (Fri)",
   "eta": "11-23 (Mon)",
   "tt": 3,
@@ -42,6 +56,20 @@
   "prevEtd": "11-20 (Fri)",
   "prevEta": "11-23 (Mon)",
   "prevTt": 3,
+  "changedFields": [],
+  "status": "departed"
+ },
+ {
+  "carrier": "COSCO",
+  "vessel": "SINAR SANUR",
+  "voyage": "154S",
+  "service": "IHX",
+  "etd": "11-24 (Tue)",
+  "eta": "11-29 (Sun)",
+  "tt": 5,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
   "changedFields": [],
   "status": "departed"
  },
@@ -62,10 +90,10 @@
   "status": "departed"
  },
  {
-  "service": "CMI2",
   "carrier": "SITC",
   "vessel": "GREEN PACIFIC",
   "voyage": "2632S",
+  "service": "CMI2",
   "etd": "11-27 (Fri)",
   "eta": "11-30 (Mon)",
   "tt": 3,
@@ -92,10 +120,24 @@
   "status": "departed"
  },
  {
-  "service": "CMI2",
+  "carrier": "COSCO",
+  "vessel": "INCRES",
+  "voyage": "085S",
+  "service": "IHX",
+  "etd": "12-04 (Fri)",
+  "eta": "12-09 (Wed)",
+  "tt": 5,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
   "carrier": "SITC",
   "vessel": "SITC YUHE",
   "voyage": "2632S",
+  "service": "CMI2",
   "etd": "12-04 (Fri)",
   "eta": "12-07 (Mon)",
   "tt": 3,
@@ -123,10 +165,10 @@
   "status": "same"
  },
  {
-  "service": "VMS",
   "carrier": "GSL",
   "vessel": "SAN PEDRO",
   "voyage": "UFM/119",
+  "service": "VMS",
   "etd": "12-06 (Sun)",
   "eta": "12-11 (Fri)",
   "tt": 5,
@@ -138,10 +180,10 @@
   "status": "same"
  },
  {
-  "service": "QIS",
   "carrier": "GSL",
   "vessel": "SINAR SANUR",
   "voyage": "SS8/60/155N",
+  "service": "QIS",
   "etd": "12-06 (Sun)",
   "eta": "12-11 (Fri)",
   "tt": 5,
@@ -151,6 +193,20 @@
   "prevTt": 5,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "COSCO",
+  "vessel": "SINAR SANUR",
+  "voyage": "155S",
+  "service": "IHX",
+  "etd": "12-07 (Mon)",
+  "eta": "12-12 (Sat)",
+  "tt": 5,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  },
  {
   "carrier": "SINOKOR",
@@ -168,10 +224,10 @@
   "status": "same"
  },
  {
-  "service": "CMI2",
   "carrier": "SITC",
   "vessel": "SINAR BANGKA",
   "voyage": "2632S",
+  "service": "CMI2",
   "etd": "12-12 (Sat)",
   "eta": "12-14 (Mon)",
   "tt": 2,
@@ -183,25 +239,41 @@
   "status": "same"
  },
  {
-  "service": "VMS",
   "carrier": "GSL",
   "vessel": "NATTHA BHUM",
   "voyage": "NB3/44/070S",
+  "service": "VMS",
   "etd": "12-13 (Sun)",
-  "eta": "12-18 (Fri)",
-  "tt": 5,
+  "eta": "12-19 (Sat)",
+  "tt": 6,
   "bookingClosed": false,
   "prevEtd": "12-13 (Sun)",
   "prevEta": "12-18 (Fri)",
   "prevTt": 5,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta"
+  ],
+  "status": "changed"
  },
  {
-  "service": "CMI2",
+  "carrier": "COSCO",
+  "vessel": "INCRES",
+  "voyage": "086S",
+  "service": "IHX",
+  "etd": "12-16 (Wed)",
+  "eta": "12-21 (Mon)",
+  "tt": 5,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
   "carrier": "SITC",
   "vessel": "GREEN PACIFIC",
   "voyage": "2634S",
+  "service": "CMI2",
   "etd": "12-19 (Sat)",
   "eta": "12-22 (Tue)",
   "tt": 3,
@@ -213,10 +285,10 @@
   "status": "same"
  },
  {
-  "service": "VMS",
   "carrier": "GSL",
   "vessel": "SAN PEDRO",
   "voyage": "UFM/120",
+  "service": "VMS",
   "etd": "12-19 (Sat)",
   "eta": "12-25 (Fri)",
   "tt": 6,
@@ -226,6 +298,20 @@
   "prevTt": 6,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "COSCO",
+  "vessel": "SINAR SANUR",
+  "voyage": "156S",
+  "service": "IHX",
+  "etd": "12-21 (Mon)",
+  "eta": "12-26 (Sat)",
+  "tt": 5,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  },
  {
   "carrier": "SINOKOR",
@@ -258,25 +344,10 @@
   "status": "same"
  },
  {
-  "service": "VMS",
-  "carrier": "GSL",
-  "vessel": "NATTHA BHUM",
-  "voyage": "NB3/45/071S",
-  "etd": "12-26 (Sat)",
-  "eta": "01-01 (Fri)",
-  "tt": 6,
-  "bookingClosed": false,
-  "prevEtd": "12-26 (Sat)",
-  "prevEta": "01-01 (Fri)",
-  "prevTt": 6,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "service": "CMI2",
   "carrier": "SITC",
   "vessel": "SITC YUHE",
   "voyage": "2634S",
+  "service": "CMI2",
   "etd": "12-26 (Sat)",
   "eta": "12-28 (Mon)",
   "tt": 2,
@@ -288,10 +359,42 @@
   "status": "same"
  },
  {
+  "carrier": "GSL",
+  "vessel": "NATTHA BHUM",
+  "voyage": "NB3/45/071S",
   "service": "VMS",
+  "etd": "12-27 (Sun)",
+  "eta": "01-02 (Sat)",
+  "tt": 6,
+  "bookingClosed": false,
+  "prevEtd": "12-26 (Sat)",
+  "prevEta": "01-01 (Fri)",
+  "prevTt": 6,
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
+ },
+ {
+  "carrier": "COSCO",
+  "vessel": "INCRES",
+  "voyage": "087S",
+  "service": "IHX",
+  "etd": "12-28 (Mon)",
+  "eta": "01-02 (Sat)",
+  "tt": 5,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
   "carrier": "GSL",
   "vessel": "SAN PEDRO",
   "voyage": "UFM/121",
+  "service": "VMS",
   "etd": "01-02 (Sat)",
   "eta": "01-08 (Fri)",
   "tt": 6,
@@ -303,10 +406,10 @@
   "status": "same"
  },
  {
-  "service": "CMI2",
   "carrier": "SITC",
   "vessel": "SINAR BANGKA",
   "voyage": "2634S",
+  "service": "CMI2",
   "etd": "01-02 (Sat)",
   "eta": "01-04 (Mon)",
   "tt": 2,
@@ -316,6 +419,20 @@
   "prevTt": 2,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "COSCO",
+  "vessel": "SINAR SANUR",
+  "voyage": "157S",
+  "service": "IHX",
+  "etd": "01-04 (Mon)",
+  "eta": "01-09 (Sat)",
+  "tt": 5,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  },
  {
   "carrier": "SINOKOR",
@@ -333,10 +450,10 @@
   "status": "same"
  },
  {
-  "service": "CMI2",
   "carrier": "SITC",
   "vessel": "GREEN PACIFIC",
   "voyage": "2701S",
+  "service": "CMI2",
   "etd": "01-09 (Sat)",
   "eta": "01-11 (Mon)",
   "tt": 2,
@@ -348,18 +465,35 @@
   "status": "same"
  },
  {
-  "service": "VMS",
+  "carrier": "COSCO",
+  "vessel": "INCRES",
+  "voyage": "088S",
+  "service": "IHX",
+  "etd": "01-11 (Mon)",
+  "eta": "01-16 (Sat)",
+  "tt": 5,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
   "carrier": "GSL",
   "vessel": "NATTHA BHUM",
   "voyage": "NB3/46",
-  "etd": "01-09 (Sat)",
-  "eta": "01-15 (Fri)",
+  "service": "VMS",
+  "etd": "01-11 (Mon)",
+  "eta": "01-17 (Sun)",
   "tt": 6,
   "bookingClosed": false,
   "prevEtd": "01-09 (Sat)",
   "prevEta": "01-15 (Fri)",
   "prevTt": 6,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  }
 ]
