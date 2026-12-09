@@ -38,7 +38,10 @@ export const CARRIERS = {
 const ACTIVE_LIMIT = 300;          // all active requests together
 const PER_EMAIL_LIMIT = 30;        // active requests per person
 const PER_IP_DAY = 20;             // new requests per IP per day
-const MAX_CC = 5;                  // extra @lxpantos.com addresses in Cc
+const MAX_CC = 5;                  // extra allowed-domain addresses in Cc
+// Allowed mail domains (2026-12-09 user: LX Pantos + customers SAE-A, YAKJIN, SSTS, SHINWON, HANSAE)
+const MAIL_RE = /^[a-z0-9._%+-]+@(lxpantos\.com|sae-a\.com|yakjin\.com|ssts\.co\.kr|shinwon\.com|hansae\.com)$/;
+const MAIL_DOMAINS_TXT = '@lxpantos.com, @sae-a.com, @yakjin.com, @ssts.co.kr, @shinwon.com, @hansae.com';
 const NOT_FOUND_STOP = 5;          // stop after this many daily "not found" in a row
 const MAX_DAYS = 90;               // stop tracking after 90 days in any case
 const KEEP_DONE_DAYS = 30;         // finished requests stay visible this long
@@ -271,12 +274,12 @@ export async function handleMbl(request, env, url) {
     if (!CARRIERS[carrier]) return json({ error: '선사를 선택해 주세요.' }, 400, c);
     const hbl = normHbls(body.hbl);
     if (hbl.length > 10 || hbl.some((h) => !/^[A-Z0-9]{4,25}$/.test(h))) return json({ error: 'HBL 번호를 확인해 주세요 (영문·숫자, 쉼표로 구분, 최대 10개).' }, 400, c);
-    if (!/^[a-z0-9._%+-]+@lxpantos\.com$/.test(email)) return json({ error: '메일은 @lxpantos.com 주소만 가능합니다.' }, 400, c);
+    if (!MAIL_RE.test(email)) return json({ error: `메일은 ${MAIL_DOMAINS_TXT} 주소만 가능합니다.` }, 400, c);
     const ccIn = (Array.isArray(body.cc) ? body.cc : String(body.cc || '').split(/[,;\s]+/))
       .map((e) => String(e).trim().toLowerCase()).filter(Boolean);
     const cc = [...new Set(ccIn)].filter((e) => e !== email);
-    const badCc = cc.filter((e) => !/^[a-z0-9._%+-]+@lxpantos\.com$/.test(e));
-    if (badCc.length) return json({ error: `CC도 @lxpantos.com 주소만 가능합니다: ${badCc.join(', ')}` }, 400, c);
+    const badCc = cc.filter((e) => !MAIL_RE.test(e));
+    if (badCc.length) return json({ error: `CC도 ${MAIL_DOMAINS_TXT} 주소만 가능합니다: ${badCc.join(', ')}` }, 400, c);
     if (cc.length > MAX_CC) return json({ error: `CC는 ${MAX_CC}명까지 넣을 수 있습니다.` }, 400, c);
 
     const ipKey = 'mrl:' + kstDate() + ':' + (request.headers.get('cf-connecting-ip') || 'local');

@@ -6092,7 +6092,8 @@ window.lxMktMulti = function (el, rows) {
     }
     return attempt(0);
   }
-  var RE = /^[a-z0-9._%+-]+@lxpantos\.com$/;
+  var RE = /^[a-z0-9._%+-]+@(lxpantos\.com|sae-a\.com|yakjin\.com|ssts\.co\.kr|shinwon\.com|hansae\.com)$/;
+  var DOMS = '@lxpantos.com, @sae-a.com, @yakjin.com, @ssts.co.kr, @shinwon.com, @hansae.com';
   var MAX_CC = 5;
   var box = document.getElementById('lx-cc-box'), ccIn = document.getElementById('lx-cc-input');
   var cc = [];
@@ -6133,7 +6134,7 @@ window.lxMktMulti = function (el, rows) {
     var parts = ccIn.value.toLowerCase().split(/[,;\s]+/).filter(Boolean);
     if (!parts.length) return true;
     var bad = parts.filter(function (e) { return !RE.test(e); });
-    if (bad.length) { say('CC는 @lxpantos.com 주소만 가능합니다: ' + bad.join(', ')); return false; }
+    if (bad.length) { say('CC는 ' + DOMS + ' 주소만 가능합니다: ' + bad.join(', ')); return false; }
     var email = f.email.value.trim().toLowerCase();
     parts.forEach(function (e) { if (cc.indexOf(e) === -1 && e !== email && cc.length < MAX_CC) cc.push(e); });
     if (parts.some(function (e) { return cc.indexOf(e) === -1 && e !== email; })) say('CC는 ' + MAX_CC + '명까지 넣을 수 있습니다.');
@@ -6169,7 +6170,7 @@ window.lxMktMulti = function (el, rows) {
     var mbl = f.mbl.value.toUpperCase().replace(/[\s-]+/g, ''), hbl = f.hbl ? f.hbl.value.trim() : '', carrier = f.carrier.value, email = f.email.value.trim().toLowerCase();
     if (!/^[A-Z0-9]{6,25}$/.test(mbl)) return say('MBL 번호를 확인해 주세요 (영문·숫자 6~25자).');
     if (!carrier) return say('선사를 선택해 주세요.');
-    if (!RE.test(email)) return say('메일은 @lxpantos.com 주소만 가능합니다.');
+    if (!RE.test(email)) return say('메일은 ' + DOMS + ' 주소만 가능합니다.');
     var list = cc.filter(function (e) { return e !== email; });
     var btn = f.querySelector('.lx-mbl-submit'); btn.disabled = true; say('등록 중…', true);
     call('', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ mbl: mbl, hbl: hbl, carrier: carrier, email: email, cc: list }) })
