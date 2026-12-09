@@ -565,6 +565,16 @@ def main():
         <button type="submit" class="lx-mbl-submit lx-mbl-wide">추적 시작</button>
       </form>
       <p class="lx-mbl-msg" id="lx-mbl-msg" role="status" aria-live="polite"></p>
+      <details class="lx-mbl-stop" id="lx-mbl-stopbox">
+        <summary>추적 중단 요청</summary>
+        <p class="lx-mbl-lead">등록한 메일로 요청하면 추적이 끝나고(CC 포함 전원), CC로 받는 분이 요청하면 그 주소만 CC에서 빠집니다. 보내 드리는 확인 메일의 버튼을 눌러야 적용됩니다.</p>
+        <form id="lx-mbl-stop" class="lx-mbl-form" novalidate>
+          <label><span>MBL No.</span><input name="mbl" required maxlength="30" autocomplete="off" spellcheck="false" placeholder="예) MEDU1234567"></label>
+          <label><span>내 메일 E-mail</span><input name="email" type="email" required maxlength="80" autocomplete="email" placeholder="name@lxpantos.com"></label>
+          <button type="submit" class="lx-mbl-submit lx-mbl-stopbtn lx-mbl-wide">확인 메일 받기</button>
+        </form>
+        <p class="lx-mbl-msg" id="lx-mbl-stopmsg" role="status" aria-live="polite"></p>
+      </details>
     </div>
   </div>
 </header>

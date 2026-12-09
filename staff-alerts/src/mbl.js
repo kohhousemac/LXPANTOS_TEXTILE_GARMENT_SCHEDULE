@@ -5,9 +5,11 @@
 //
 // Public (homepage, CORS):   POST /api/mbl              {mbl, carrier, email}
 //                            GET  /api/mbl/carriers
-// No stop link in mails: tracking is stopped only by the admin (KV state).
-// GET /mbl/stop (links in older mails) no longer stops anything.
+//                            POST /api/mbl/stop         {mbl, email}  → mails a confirm link
+// GET/POST /mbl/stop?k=…  confirm page (GET shows a button, POST stops / removes from Cc).
+// Mails have no direct stop link (scanners opened it and stopped tracking).
 // Tracker (x-tracker-token): GET  /api/mbl/queue
+//                            GET  /api/mbl/admin/list, POST /api/mbl/admin/cc-remove
 //                            POST /api/mbl/<id>/report  {status, ...}
 
 import { esc, sendMail } from './mail.js';
@@ -45,6 +47,7 @@ const MAIL_DOMAINS_TXT = '@lxpantos.com, @sae-a.com, @yakjin.com, @ssts.co.kr, @
 const NOT_FOUND_STOP = 5;          // stop after this many daily "not found" in a row
 const MAX_DAYS = 90;               // stop tracking after 90 days in any case
 const KEEP_DONE_DAYS = 30;         // finished requests stay visible this long
+const STOP_KEY_HOURS = 48;         // stop-request mail link lifetime
 
 const RED = '#a50034';
 const LOGO = 'https://lxpantosfashion.co.kr/mail-logo.png';
@@ -264,6 +267,23 @@ ${endNote ? `${gap(14)}<tr><td style="padding:0 28px"><table role="presentation"
     frame(`MBL ${esc(t.mbl)}${hblText(t) ? `<div style="${f(14, MUTED, false, 'margin-top:4px')}">HBL ${esc(hblText(t))}</div>` : ''}`, r.summary ? esc(r.summary) : '', body), t.cc || [], inline);
 }
 
+// Plain page for the stop link.
+const page = (msg) => new Response(`<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>LX Pantos · MBL tracking</title><body style="font-family:${FONT};padding:40px 20px;color:#1d1d1f;max-width:560px;margin:0 auto;line-height:1.6"><p>${msg}</p><p style="margin-top:28px"><a href="https://lxpantosfashion.co.kr/" style="color:${RED}">lxpantosfashion.co.kr</a></p></body>`,
+  { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store' } });
+
+async function stopConfirmMail(env, email, mbl, owner, link) {
+  const what = owner ? `Tracking of MBL ${esc(mbl)} will end for you and everyone in Cc.` : `Your address (${esc(email)}) will be removed from Cc. Tracking continues for the others.`;
+  const btn = `${gap(20)}<tr><td style="padding:0 28px"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="${RED}" style="background:${RED};border-radius:6px;padding:12px 22px"><a href="${link}" style="${f(14, '#ffffff', true, 'text-decoration:none')}">${owner ? 'Open stop page' : 'Open Cc removal page'}</a></td></tr></table>
+<div style="${f(12, MUTED, false, 'margin-top:10px')}">The page opens with a confirm button; nothing changes until you press it. The link works for ${STOP_KEY_HOURS} hours. If you did not ask for this, ignore this mail.</div></td></tr>`;
+  await sendMail(env, [email], `[LX Pantos] MBL ${mbl} — confirm stop request`, frame('Stop request', what, btn), []);
+}
+
+async function stoppedMail(env, t) {
+  await sendMail(env, [t.email], `[LX Pantos] MBL ${t.mbl}${hblText(t) ? ' / HBL ' + hblText(t) : ''} — tracking stopped`,
+    frame('Tracking stopped', `Tracking of this MBL was stopped at the request of ${esc(t.stoppedBy || t.email)}. No more mails will be sent.`,
+      section('Shipment', kv([['MBL', esc(t.mbl)], hblText(t) ? ['HBL', esc(hblText(t))] : null, ['Carrier', esc(carrierEn(t.carrier))]]))), t.cc || []);
+}
+
 // ---------- handlers ----------
 export async function handleMbl(request, env, url) {
   const c = cors(request);
@@ -323,12 +343,80 @@ export async function handleMbl(request, env, url) {
     return new Response(MAP_JS, { headers: { 'content-type': 'text/javascript; charset=utf-8', 'cache-control': 'max-age=300' } });
   }
 
-  // Stop link in older mails: no longer stops anything (mail scanners were
-  // opening it and ending tracking within seconds of registration).
-  if (url.pathname === '/mbl/stop' && request.method === 'GET') {
-    const msg = 'Tracking can no longer be stopped from a mail link. It ends automatically on arrival at the port of discharge.';
-    return new Response(`<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LX Pantos</title><body style="font-family:Arial,sans-serif;padding:40px 20px;color:#1d1d1f"><p>${msg}</p><p><a href="https://lxpantosfashion.co.kr/" style="color:${RED}">lxpantosfashion.co.kr</a></p>`,
-      { headers: { 'content-type': 'text/html; charset=utf-8' } });
+  // ----- stop request (2026-12-09) -----
+  // Homepage form → POST /api/mbl/stop {mbl, email}. If that address is the registrant or a Cc of an
+  // active tracking of that MBL, it gets a mail with a link to /mbl/stop?k=<key>. The link only opens a
+  // page with a button; the stop happens on the button's POST, so mail scanners that open links can't
+  // stop anything. Registrant → tracking ends (everyone gets a last mail). Cc → only removed from Cc.
+  if (url.pathname === '/api/mbl/stop' && request.method === 'POST') {
+    const body = await request.json().catch(() => ({}));
+    const mbl = normMbl(body.mbl);
+    const email = String(body.email || '').trim().toLowerCase();
+    if (!/^[A-Z0-9]{6,25}$/.test(mbl)) return json({ error: 'MBL 번호를 확인해 주세요 (영문·숫자 6~25자).' }, 400, c);
+    if (!MAIL_RE.test(email)) return json({ error: `메일은 ${MAIL_DOMAINS_TXT} 주소만 가능합니다.` }, 400, c);
+    const ipKey = 'msr:' + kstDate() + ':' + (request.headers.get('cf-connecting-ip') || 'local');
+    const n = Number(await env.BOOKINGS.get(ipKey)) || 0;
+    if (n >= PER_IP_DAY) return json({ error: '오늘 요청 가능 건수를 넘었습니다. 내일 다시 시도해 주세요.' }, 429, c);
+    await env.BOOKINGS.put(ipKey, String(n + 1), { expirationTtl: 2 * 86400 });
+    const hits = (await listAll(env)).filter((t) => t.state === 'active' && t.mbl === mbl && (t.email === email || (t.cc || []).includes(email)));
+    if (hits.length) {
+      const key = [...crypto.getRandomValues(new Uint8Array(20))].map((b) => b.toString(16).padStart(2, '0')).join('');
+      await env.BOOKINGS.put('sk:' + key, JSON.stringify({ email, mbl, ids: hits.map((t) => t.id) }), { expirationTtl: STOP_KEY_HOURS * 3600 });
+      const owner = hits.some((t) => t.email === email);
+      try { await stopConfirmMail(env, email, mbl, owner, `${new URL(request.url).origin}/mbl/stop?k=${key}`); } catch (e) { console.error('stop mail', e); }
+    }
+    // Same answer either way, so the form can't be used to find out who tracks what.
+    return json({ ok: true, message: '등록된 메일이면 확인 메일을 보냈습니다. 메일 안의 버튼을 눌러야 중단됩니다 (48시간 안).' }, 200, c);
+  }
+
+  if (url.pathname === '/mbl/stop' && (request.method === 'GET' || request.method === 'POST')) {
+    let key = url.searchParams.get('k') || '';
+    if (request.method === 'POST') key = String((await request.formData().catch(() => new FormData())).get('k') || key);
+    const rec = /^[0-9a-f]{40}$/.test(key) ? await env.BOOKINGS.get('sk:' + key, 'json') : null;
+    if (!rec) return page(key ? '이 링크는 만료됐거나 이미 사용됐습니다. 홈페이지에서 다시 요청해 주세요.<br>This link has expired or was already used.'
+      : '추적 중단은 홈페이지(MBL 도착 추적 창 아래 "추적 중단 요청")에서 요청할 수 있습니다.<br>To stop tracking, use "Stop request" on the homepage.');
+    const list = (await Promise.all(rec.ids.map((id) => env.BOOKINGS.get('t:' + id, 'json')))).filter((t) => t && t.state === 'active');
+    const owner = list.some((t) => t.email === rec.email);
+    if (request.method === 'GET') {
+      if (!list.length) return page(`MBL ${esc(rec.mbl)}: 이미 추적이 끝났습니다. / Tracking has already ended.`);
+      const what = owner ? `MBL ${esc(rec.mbl)} 추적을 <b>중단</b>합니다. 등록자와 CC 모두 더 이상 메일을 받지 않습니다.<br>Stop tracking MBL ${esc(rec.mbl)} for everyone.`
+        : `MBL ${esc(rec.mbl)} 추적 메일의 CC에서 <b>${esc(rec.email)}</b> 을(를) 뺍니다. 추적은 계속됩니다.<br>Remove ${esc(rec.email)} from Cc. Tracking continues.`;
+      return page(`${what}<form method="post" action="/mbl/stop" style="margin-top:22px"><input type="hidden" name="k" value="${key}"><button type="submit" style="font:inherit;font-weight:bold;color:#fff;background:${RED};border:0;border-radius:8px;padding:12px 22px;cursor:pointer">${owner ? '추적 중단 확인 / Stop tracking' : 'CC에서 빼기 / Remove me from Cc'}</button></form>`);
+    }
+    await env.BOOKINGS.delete('sk:' + key);
+    for (const t of list) {
+      if (t.email === rec.email) {
+        t.state = 'stopped'; t.stoppedAt = new Date().toISOString(); t.stoppedBy = rec.email;
+        await put(env, t, KEEP_DONE_DAYS);
+        try { await stoppedMail(env, t); } catch (e) { console.error('stopped mail', e); }
+      } else if ((t.cc || []).includes(rec.email)) {
+        t.cc = t.cc.filter((e) => e !== rec.email);
+        await put(env, t);
+      }
+    }
+    return page(owner ? `MBL ${esc(rec.mbl)} 추적을 중단했습니다. / Tracking stopped.` : `MBL ${esc(rec.mbl)} 추적 메일 CC에서 ${esc(rec.email)} 을(를) 뺐습니다. / Removed from Cc.`);
+  }
+
+  // ----- admin (tracker token) -----
+  // GET  /api/mbl/admin/list                      → every stored tracking (registrant, Cc, state)
+  // POST /api/mbl/admin/cc-remove {email, registrant?} → drop that address from Cc of active trackings
+  if (url.pathname === '/api/mbl/admin/list' && request.method === 'GET') {
+    if (!tokenOk(request, env)) return json({ error: 'forbidden' }, 403);
+    const list = (await listAll(env)).map((t) => ({ id: t.id, mbl: t.mbl, carrier: t.carrier, email: t.email, cc: t.cc || [], state: t.state, createdAt: t.createdAt }));
+    return json({ count: list.length, items: list });
+  }
+  if (url.pathname === '/api/mbl/admin/cc-remove' && request.method === 'POST') {
+    if (!tokenOk(request, env)) return json({ error: 'forbidden' }, 403);
+    const body = await request.json().catch(() => ({}));
+    const email = String(body.email || '').trim().toLowerCase();
+    const reg = String(body.registrant || '').trim().toLowerCase();
+    if (!email) return json({ error: 'email required' }, 400);
+    const changed = [];
+    for (const t of await listAll(env)) {
+      if (t.state !== 'active' || (reg && t.email !== reg) || !(t.cc || []).includes(email)) continue;
+      t.cc = t.cc.filter((e) => e !== email); await put(env, t); changed.push({ id: t.id, mbl: t.mbl, email: t.email, cc: t.cc });
+    }
+    return json({ ok: true, changed });
   }
 
   // ----- tracker (Claude scheduled task) -----

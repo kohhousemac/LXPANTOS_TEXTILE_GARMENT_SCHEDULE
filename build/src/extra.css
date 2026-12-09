@@ -160,6 +160,12 @@
 .lx-mbl-submit:hover { background: #c0103f; }
 .lx-mbl-submit:disabled { opacity: .55; cursor: wait; }
 .lx-mbl-submit:focus-visible { outline: 2px solid #1d1d1f; outline-offset: 2px; }
+.lx-mbl-stop { margin-top: .85rem; border-top: 1px solid var(--color-border-line); padding-top: .6rem; }
+.lx-mbl-stop summary { cursor: pointer; font-size: .76rem; font-weight: 600; color: var(--color-fg-muted); }
+.lx-mbl-stop summary:hover { color: var(--color-fg); }
+.lx-mbl-stop .lx-mbl-lead { margin: .45rem 0 .6rem; }
+.lx-mbl-submit.lx-mbl-stopbtn { background: #4a463f; height: 2.2rem; font-size: .82rem; }
+.lx-mbl-submit.lx-mbl-stopbtn:hover { background: #1d1d1f; }
 .lx-mbl-msg { margin: .6rem 0 0; font-size: .78rem; line-height: 1.45; }
 .lx-mbl-msg:empty { display: none; }
 .lx-mbl-msg.is-ok { color: #1f8a5b; }

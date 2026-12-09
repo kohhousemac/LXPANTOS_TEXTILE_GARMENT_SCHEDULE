@@ -111,5 +111,25 @@
       .catch(function () { say('서버에 연결하지 못했습니다. 잠시 후 다시 시도해 주세요.'); })
       .then(function () { btn.disabled = false; });
   });
+
+  // ---- stop request: mails a confirm link to the registrant / Cc address (2026-12-09) ----
+  var sf = document.getElementById('lx-mbl-stop'), smsg = document.getElementById('lx-mbl-stopmsg');
+  if (sf) {
+    var ssay = function (t, ok) { smsg.textContent = t || ''; smsg.className = 'lx-mbl-msg' + (t ? (ok ? ' is-ok' : ' is-err') : ''); };
+    var sb = document.getElementById('lx-mbl-stopbox');
+    if (sb) sb.addEventListener('toggle', function () { if (sb.open && !sf.email.value) { try { sf.email.value = localStorage.getItem('lxMblEmail') || ''; } catch (e) {} } });
+    sf.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var mbl = sf.mbl.value.toUpperCase().replace(/[\s-]+/g, ''), email = sf.email.value.trim().toLowerCase();
+      if (!/^[A-Z0-9]{6,25}$/.test(mbl)) return ssay('MBL 번호를 확인해 주세요 (영문·숫자 6~25자).');
+      if (!RE.test(email)) return ssay('메일은 ' + DOMS + ' 주소만 가능합니다.');
+      var b = sf.querySelector('button'); b.disabled = true; ssay('요청 중…', true);
+      call('/stop', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ mbl: mbl, email: email }) })
+        .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+        .then(function (x) { if (!x.ok) return ssay(x.j.error || '요청하지 못했습니다.'); ssay(x.j.message || '확인 메일을 보냈습니다.', true); sf.mbl.value = ''; })
+        .catch(function () { ssay('서버에 연결하지 못했습니다. 잠시 후 다시 시도해 주세요.'); })
+        .then(function () { b.disabled = false; });
+    });
+  }
 })();
 </script>
