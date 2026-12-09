@@ -1,0 +1,78 @@
+<script>
+// Vessel tracking (2026-12-09): top-bar "모선 추적" button opens a panel. LX Pantos addresses only.
+// The daily check reads the carrier's own vessel schedule; stop works like MBL tracking (confirm mail + button).
+(function () {
+  var f = document.getElementById('lx-vsl-form'), msg = document.getElementById('lx-vsl-msg');
+  var pop = document.getElementById('vsl-track'), tog = document.getElementById('lx-vsl-toggle');
+  if (!f || !pop || !tog) return;
+  var APIS = ['https://vessel-alert.pages.dev/api/vsl', 'https://staff.lxpantosfashion.co.kr/api/vsl'];
+  var API = APIS[0];
+  function call(path, opt) {
+    var list = [API].concat(APIS.filter(function (a) { return a !== API; }));
+    function attempt(i) {
+      return fetch(list[i] + path, opt).then(function (r) { API = list[i]; return r; }, function (e) {
+        if (i + 1 < list.length) return attempt(i + 1);
+        throw e;
+      });
+    }
+    return attempt(0);
+  }
+  var RE = /^[a-z0-9._%+-]+@lxpantos\.com$/;
+  function sayOn(el, t, ok) { el.textContent = t || ''; el.className = 'lx-mbl-msg' + (t ? (ok ? ' is-ok' : ' is-err') : ''); }
+  function say(t, ok) { sayOn(msg, t, ok); }
+  function stored(k) { try { return localStorage.getItem(k) || ''; } catch (e) { return ''; } }
+
+  function open(on) {
+    pop.hidden = !on;
+    tog.setAttribute('aria-expanded', on ? 'true' : 'false');
+    if (on) {
+      if (!f.email.value) f.email.value = /@lxpantos\.com$/.test(stored('lxMblEmail')) ? stored('lxMblEmail') : '';
+      if (!f.cc.value) f.cc.value = stored('lxVslCc');
+      setTimeout(function () { f.vessel.focus(); }, 30);
+    }
+  }
+  tog.addEventListener('click', function () { open(pop.hidden); });
+  pop.querySelector('.lx-mbl-close').addEventListener('click', function () { open(false); tog.focus(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !pop.hidden) { open(false); tog.focus(); } });
+  document.addEventListener('mousedown', function (e) { if (!pop.hidden && !pop.contains(e.target) && !tog.contains(e.target)) open(false); });
+
+  f.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var vessel = f.vessel.value.trim().toUpperCase().replace(/\s+/g, ' '), voyage = f.voyage.value.trim().toUpperCase().replace(/\s+/g, '');
+    var carrier = f.carrier.value, port = f.port.value.trim(), email = f.email.value.trim().toLowerCase(), memo = f.memo.value.trim();
+    var cc = f.cc.value.toLowerCase().split(/[,;\s]+/).filter(Boolean).filter(function (e) { return e !== email; });
+    if (vessel.length < 2) return say('모선명을 입력해 주세요.');
+    if (!carrier) return say('선사를 선택해 주세요.');
+    if (port.length < 2) return say('도착항을 입력해 주세요 (예: Ho Chi Minh).');
+    if (!RE.test(email)) return say('모선 추적 메일은 @lxpantos.com 주소만 가능합니다.');
+    var bad = cc.filter(function (e) { return !RE.test(e); });
+    if (bad.length) return say('CC도 @lxpantos.com 주소만 가능합니다: ' + bad.join(', '));
+    if (cc.length > 5) return say('CC는 5명까지 넣을 수 있습니다.');
+    var btn = f.querySelector('.lx-mbl-submit'); btn.disabled = true; say('등록 중…', true);
+    call('', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ vessel: vessel, voyage: voyage, carrier: carrier, port: port, email: email, cc: cc, memo: memo }) })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+      .then(function (x) {
+        if (!x.ok) return say(x.j.error || '등록하지 못했습니다.');
+        try { localStorage.setItem('lxMblEmail', email); localStorage.setItem('lxVslCc', cc.join(', ')); } catch (e) {}
+        say(x.j.already ? vessel + '은(는) 이미 추적 중입니다.' : vessel + (voyage ? ' ' + voyage : '') + ' 추적을 시작했습니다. 확인 메일을 보냈고, 내일 오전부터 매일 선사 스케줄 기준 보고 메일이 갑니다.', true);
+        f.vessel.value = ''; f.voyage.value = ''; f.port.value = ''; f.memo.value = '';
+      })
+      .catch(function () { say('서버에 연결하지 못했습니다. 잠시 후 다시 시도해 주세요.'); })
+      .then(function () { btn.disabled = false; });
+  });
+
+  var sf = document.getElementById('lx-vsl-stop'), smsg = document.getElementById('lx-vsl-stopmsg');
+  if (sf) sf.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var vessel = sf.vessel.value.trim().toUpperCase().replace(/\s+/g, ' '), email = sf.email.value.trim().toLowerCase();
+    if (vessel.length < 2) return sayOn(smsg, '모선명을 입력해 주세요.');
+    if (!RE.test(email)) return sayOn(smsg, '메일은 @lxpantos.com 주소만 가능합니다.');
+    var b = sf.querySelector('button'); b.disabled = true; sayOn(smsg, '요청 중…', true);
+    call('/stop', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ vessel: vessel, email: email }) })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+      .then(function (x) { if (!x.ok) return sayOn(smsg, x.j.error || '요청하지 못했습니다.'); sayOn(smsg, x.j.message || '확인 메일을 보냈습니다.', true); sf.vessel.value = ''; })
+      .catch(function () { sayOn(smsg, '서버에 연결하지 못했습니다. 잠시 후 다시 시도해 주세요.'); })
+      .then(function () { b.disabled = false; });
+  });
+})();
+</script>

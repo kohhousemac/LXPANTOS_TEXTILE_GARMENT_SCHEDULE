@@ -104,7 +104,7 @@ async function listAll(env) {
   return out;
 }
 
-const put = (env, t, ttlDays) => env.BOOKINGS.put('t:' + t.id, JSON.stringify(t),
+const put = (env, t, ttlDays) => env.BOOKINGS.put((t.kind === 'vsl' ? 'v:' : 't:') + t.id, JSON.stringify(t),
   ttlDays ? { expirationTtl: ttlDays * 86400 } : undefined);
 
 // ---------- mails (English) ----------
@@ -269,17 +269,23 @@ ${endNote ? `${gap(14)}<tr><td style="padding:0 28px"><table role="presentation"
 }
 
 // Plain page for the stop link.
-const page = (msg) => new Response(`<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>LX Pantos · MBL tracking</title><body style="font-family:${FONT};padding:40px 20px;color:#1d1d1f;max-width:560px;margin:0 auto;line-height:1.6"><p>${msg}</p><p style="margin-top:28px"><a href="https://lxpantosfashion.co.kr/" style="color:${RED}">lxpantosfashion.co.kr</a></p></body>`,
+const page = (msg) => new Response(`<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>LX Pantos · Tracking</title><body style="font-family:${FONT};padding:40px 20px;color:#1d1d1f;max-width:560px;margin:0 auto;line-height:1.6"><p>${msg}</p><p style="margin-top:28px"><a href="https://lxpantosfashion.co.kr/" style="color:${RED}">lxpantosfashion.co.kr</a></p></body>`,
   { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store' } });
 
-async function stopConfirmMail(env, email, mbl, owner, link) {
-  const what = owner ? `Tracking of MBL ${esc(mbl)} will end for you and everyone in Cc.` : `Your address (${esc(email)}) will be removed from Cc. Tracking continues for the others.`;
+async function stopConfirmMail(env, email, what0, owner, link) {
+  const what = owner ? `Tracking of ${esc(what0)} will end for you and everyone in Cc.` : `Your address (${esc(email)}) will be removed from Cc. Tracking continues for the others.`;
   const btn = `${gap(20)}<tr><td style="padding:0 28px"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="${RED}" style="background:${RED};border-radius:6px;padding:12px 22px"><a href="${link}" style="${f(14, '#ffffff', true, 'text-decoration:none')}">${owner ? 'Open stop page' : 'Open Cc removal page'}</a></td></tr></table>
 <div style="${f(12, MUTED, false, 'margin-top:10px')}">The page opens with a confirm button; nothing changes until you press it. The link works for ${STOP_KEY_HOURS} hours. If you did not ask for this, ignore this mail.</div></td></tr>`;
-  await sendMail(env, [email], `[LX Pantos] MBL ${mbl} — confirm stop request`, frame('Stop request', what, btn), []);
+  await sendMail(env, [email], `[LX Pantos] ${what0} — confirm stop request`, frame('Stop request', what, btn), []);
 }
 
 async function stoppedMail(env, t) {
+  if (t.kind === 'vsl') {
+    const name = [t.vessel, t.voyage].filter(Boolean).join(' ');
+    return sendMail(env, [t.email], `[LX Pantos] Vessel ${name} — tracking stopped`,
+      frame('Tracking stopped', `Tracking of this vessel was stopped at the request of ${esc(t.stoppedBy || t.email)}. No more mails will be sent.`,
+        section('Vessel', kv([['Vessel', esc(t.vessel)], t.voyage ? ['Voyage', esc(t.voyage)] : null, ['Carrier', esc(carrierEn(t.carrier))], ['Destination', esc(t.port)]]))), t.cc || []);
+  }
   await sendMail(env, [t.email], `[LX Pantos] MBL ${t.mbl}${hblText(t) ? ' / HBL ' + hblText(t) : ''} — tracking stopped`,
     frame('Tracking stopped', `Tracking of this MBL was stopped at the request of ${esc(t.stoppedBy || t.email)}. No more mails will be sent.`,
       section('Shipment', kv([['MBL', esc(t.mbl)], hblText(t) ? ['HBL', esc(hblText(t))] : null, ['Carrier', esc(carrierEn(t.carrier))]]))), t.cc || []);
@@ -362,9 +368,9 @@ export async function handleMbl(request, env, url) {
     const hits = (await listAll(env)).filter((t) => t.state === 'active' && t.mbl === mbl && (t.email === email || (t.cc || []).includes(email)));
     if (hits.length) {
       const key = [...crypto.getRandomValues(new Uint8Array(20))].map((b) => b.toString(16).padStart(2, '0')).join('');
-      await env.BOOKINGS.put('sk:' + key, JSON.stringify({ email, mbl, ids: hits.map((t) => t.id) }), { expirationTtl: STOP_KEY_HOURS * 3600 });
+      await env.BOOKINGS.put('sk:' + key, JSON.stringify({ kind: 'mbl', label: 'MBL ' + mbl, email, mbl, ids: hits.map((t) => t.id) }), { expirationTtl: STOP_KEY_HOURS * 3600 });
       const owner = hits.some((t) => t.email === email);
-      try { await stopConfirmMail(env, email, mbl, owner, `${new URL(request.url).origin}/mbl/stop?k=${key}`); } catch (e) { console.error('stop mail', e); }
+      try { await stopConfirmMail(env, email, 'MBL ' + mbl, owner, `${new URL(request.url).origin}/mbl/stop?k=${key}`); } catch (e) { console.error('stop mail', e); }
     }
     // Same answer either way, so the form can't be used to find out who tracks what.
     return json({ ok: true, message: '등록된 메일이면 확인 메일을 보냈습니다. 메일 안의 버튼을 눌러야 중단됩니다 (48시간 안).' }, 200, c);
@@ -375,13 +381,13 @@ export async function handleMbl(request, env, url) {
     if (request.method === 'POST') key = String((await request.formData().catch(() => new FormData())).get('k') || key);
     const rec = /^[0-9a-f]{40}$/.test(key) ? await env.BOOKINGS.get('sk:' + key, 'json') : null;
     if (!rec) return page(key ? '이 링크는 만료됐거나 이미 사용됐습니다. 홈페이지에서 다시 요청해 주세요.<br>This link has expired or was already used.'
-      : '추적 중단은 홈페이지(MBL 도착 추적 창 아래 "추적 중단 요청")에서 요청할 수 있습니다.<br>To stop tracking, use "Stop request" on the homepage.');
-    const list = (await Promise.all(rec.ids.map((id) => env.BOOKINGS.get('t:' + id, 'json')))).filter((t) => t && t.state === 'active');
+      : '추적 중단은 홈페이지(MBL 도착 추적·모선 추적 창 아래 "추적 중단 요청")에서 요청할 수 있습니다.<br>To stop tracking, use "Stop request" on the homepage.');
+    const list = (await Promise.all(rec.ids.map((id) => env.BOOKINGS.get((rec.kind === 'vsl' ? 'v:' : 't:') + id, 'json')))).filter((t) => t && t.state === 'active');
     const owner = list.some((t) => t.email === rec.email);
     if (request.method === 'GET') {
-      if (!list.length) return page(`MBL ${esc(rec.mbl)}: 이미 추적이 끝났습니다. / Tracking has already ended.`);
-      const what = owner ? `MBL ${esc(rec.mbl)} 추적을 <b>중단</b>합니다. 등록자와 CC 모두 더 이상 메일을 받지 않습니다.<br>Stop tracking MBL ${esc(rec.mbl)} for everyone.`
-        : `MBL ${esc(rec.mbl)} 추적 메일의 CC에서 <b>${esc(rec.email)}</b> 을(를) 뺍니다. 추적은 계속됩니다.<br>Remove ${esc(rec.email)} from Cc. Tracking continues.`;
+      if (!list.length) return page(`${esc(rec.label || 'MBL ' + rec.mbl)}: 이미 추적이 끝났습니다. / Tracking has already ended.`);
+      const what = owner ? `${esc(rec.label || 'MBL ' + rec.mbl)} 추적을 <b>중단</b>합니다. 등록자와 CC 모두 더 이상 메일을 받지 않습니다.<br>Stop tracking ${esc(rec.label || 'MBL ' + rec.mbl)} for everyone.`
+        : `${esc(rec.label || 'MBL ' + rec.mbl)} 추적 메일의 CC에서 <b>${esc(rec.email)}</b> 을(를) 뺍니다. 추적은 계속됩니다.<br>Remove ${esc(rec.email)} from Cc. Tracking continues.`;
       return page(`${what}<form method="post" action="/mbl/stop" style="margin-top:22px"><input type="hidden" name="k" value="${key}"><button type="submit" style="font:inherit;font-weight:bold;color:#fff;background:${RED};border:0;border-radius:8px;padding:12px 22px;cursor:pointer">${owner ? '추적 중단 확인 / Stop tracking' : 'CC에서 빼기 / Remove me from Cc'}</button></form>`);
     }
     await env.BOOKINGS.delete('sk:' + key);
@@ -395,7 +401,7 @@ export async function handleMbl(request, env, url) {
         await put(env, t);
       }
     }
-    return page(owner ? `MBL ${esc(rec.mbl)} 추적을 중단했습니다. / Tracking stopped.` : `MBL ${esc(rec.mbl)} 추적 메일 CC에서 ${esc(rec.email)} 을(를) 뺐습니다. / Removed from Cc.`);
+    return page(owner ? `${esc(rec.label || 'MBL ' + rec.mbl)} 추적을 중단했습니다. / Tracking stopped.` : `${esc(rec.label || 'MBL ' + rec.mbl)} 추적 메일 CC에서 ${esc(rec.email)} 을(를) 뺐습니다. / Removed from Cc.`);
   }
 
   // ----- admin (tracker token) -----
@@ -536,3 +542,7 @@ const MAP_JS = `window.lxVesselMap = async function (o) {
   g.fillStyle = 'rgba(255,255,255,.85)'; g.fillRect(W - aw - 10 * S, H - 16 * S, aw + 10 * S, 16 * S); g.fillStyle = '#555'; g.fillText(at, W - aw - 5 * S, H - 5 * S);
   return c.toDataURL('image/jpeg', 0.85);
 };`;
+
+// Shared with vessel.js (vessel tracking, 2026-12-09).
+export { frame, section, kv, f, gap, label, pill, page, json, tokenOk, kstDate, carrierEn, dayDiff, plural, fmtDate, stopConfirmMail,
+  RED, INK, MUTED, LINE, SOFT, FONT, KEEP_DONE_DAYS, STOP_KEY_HOURS, PER_IP_DAY, MAX_CC };

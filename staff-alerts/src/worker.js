@@ -7,6 +7,7 @@ import page from './page.html';
 import { evaluate, todayKST } from './logic.js';
 import { alertMail, sendMail } from './mail.js';
 import { handleMbl } from './mbl.js';
+import { handleVessel } from './vessel.js';
 import { handleAuth, loginWithEmpno, accountSession, isAdmin } from './auth.js';
 
 const json = (data, status = 200) => new Response(JSON.stringify(data), {
@@ -242,6 +243,9 @@ async function handle(request, env, ctx) {
   // MBL arrival tracking (homepage footer form, mail stop link, Claude tracker).
   const mblRes = await handleMbl(request, env, url);
   if (mblRes) return mblRes;
+  // Vessel tracking (homepage 모선 추적 panel, Claude tracker).
+  const vslRes = await handleVessel(request, env, url);
+  if (vslRes) return vslRes;
   const authRes = await handleAuth(request, env, url);
   if (authRes) return authRes;
   if (url.pathname === '/api/login' && request.method === 'POST') return login(request, env);

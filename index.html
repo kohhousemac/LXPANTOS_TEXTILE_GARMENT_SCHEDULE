@@ -512,6 +512,11 @@ button { font: inherit; }
 .lx-mbl-stop .lx-mbl-lead { margin: .45rem 0 .6rem; }
 .lx-mbl-submit.lx-mbl-stopbtn { background: #4a463f; height: 2.2rem; font-size: .82rem; }
 .lx-mbl-submit.lx-mbl-stopbtn:hover { background: #1d1d1f; }
+.lx-topbar-in .lx-mbl-toggle.lx-vsl-toggle { margin-left: .4rem; background: #fff; color: #a50034; }
+.lx-topbar-in .lx-mbl-toggle.lx-vsl-toggle .lx-mbl-dot { background: #a50034; box-shadow: 0 0 0 3px rgba(165,0,52,.18); }
+.lx-topbar-in .lx-mbl-toggle.lx-vsl-toggle:hover { background: #fbe9ee; }
+.lx-topbar-in .lx-mbl-toggle.lx-vsl-toggle[aria-expanded="true"] { background: #1d1d1f; border-color: #1d1d1f; color: #fff; }
+.lx-vsl-pop::before { display: none; }
 .lx-mbl-msg { margin: .6rem 0 0; font-size: .78rem; line-height: 1.45; }
 .lx-mbl-msg:empty { display: none; }
 .lx-mbl-msg.is-ok { color: #1f8a5b; }
@@ -794,6 +799,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
     <button type="button" class="lx-dl-link" id="lx-download-xlsx" aria-label="아시아 전체 스케쥴 엑셀 다운로드" title="아시아 전체 스케쥴 엑셀 다운로드">다운로드</button>
     <span class="lx-tb-break" aria-hidden="true"></span>
     <button type="button" class="lx-mbl-toggle" id="lx-mbl-toggle" aria-expanded="false" aria-controls="mbl-track"><span class="lx-mbl-dot" aria-hidden="true"></span>MBL<span class="lx-mbl-long"> 도착</span> 추적</button>
+    <button type="button" class="lx-mbl-toggle lx-vsl-toggle" id="lx-vsl-toggle" aria-expanded="false" aria-controls="vsl-track"><span class="lx-mbl-dot" aria-hidden="true"></span>모선 추적</button>
     <a class="lx-tool-link" href="https://www.tradlinx.com/ko/container-terminal-schedule" target="_blank" rel="noopener" title="한국 컨테이너 터미널 선석 스케줄 조회 (트레드링스)" aria-label="한국 터미널 조회 (새 창)"><svg class="lx-tool-ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5h12"/><path d="M4 9h16"/><path d="M14 9v4"/><rect x="11.5" y="13" width="5" height="3.5" rx=".5"/><path d="M2 21h20"/><path d="M8 5 4 9"/></svg><span class="lx-tool-txt">한국 터미널 조회</span></a>
     <a class="lx-tool-link" href="https://www.forwarder.kr/tariff/" target="_blank" rel="noopener" title="2026년 화물자동차 안전운임(컨테이너) 요율 확인" aria-label="한국 안전운임제 확인 (새 창)"><svg class="lx-tool-ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 6.5h12v10h-12z"/><path d="M13.5 10h4l3 3.2v3.3h-7"/><circle cx="6" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/><path d="m5 11.3 1.8 1.8 3.4-3.6"/></svg><span class="lx-tool-txt">한국 안전운임제 확인</span></a>
     <a class="lx-staff-link" href="https://vessel-alert.pages.dev/" target="_blank" rel="noopener" title="LX Pantos staff only">Staff login</a>
@@ -828,6 +834,37 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
           <button type="submit" class="lx-mbl-submit lx-mbl-stopbtn lx-mbl-wide">확인 메일 받기</button>
         </form>
         <p class="lx-mbl-msg" id="lx-mbl-stopmsg" role="status" aria-live="polite"></p>
+      </details>
+    </div>
+    <div class="lx-mbl-pop lx-vsl-pop" id="vsl-track" role="dialog" aria-label="모선 추적 메일" hidden>
+      <div class="lx-mbl-head">
+        <h3>모선 추적 메일</h3>
+        <button type="button" class="lx-mbl-close" aria-label="닫기">×</button>
+      </div>
+      <p class="lx-mbl-lead">모선·도착항을 넣으면 매일 오전 선사 홈페이지의 모선 스케줄(기항지별 도착·출항)을 메일로 보내 드리고, 도착항 입항이 확인되면 자동으로 끝납니다. LX Pantos 메일(@lxpantos.com)만 가능합니다.</p>
+      <form id="lx-vsl-form" class="lx-mbl-form" novalidate>
+        <label><span>모선명 Vessel</span><input name="vessel" required maxlength="40" autocomplete="off" spellcheck="false" placeholder="예) SITC DALIAN"></label>
+        <label><span>항차 Voyage <em>선택</em></span><input name="voyage" maxlength="20" autocomplete="off" spellcheck="false" placeholder="예) 2639N"></label>
+        <label><span>선사 Carrier</span><select name="carrier" required>
+          <option value="">선택하세요</option>
+          <option value="KMTC">KMTC (고려해운)</option><option value="SINOKOR">SINOKOR (장금상선)</option><option value="HEUNG-A">HEUNG-A (흥아라인)</option><option value="NAMSUNG">NAMSUNG (남성해운)</option><option value="PANOCEAN">PAN OCEAN (팬오션)</option><option value="DONGJIN">DONGJIN (동진상선)</option><option value="SM LINE">SM LINE (SM상선)</option><option value="HMM">HMM</option><option value="SITC">SITC</option><option value="EMC">EVERGREEN (EMC)</option><option value="WHL">WAN HAI (WHL)</option><option value="YML">YANG MING (YML)</option><option value="GSL">GOLD STAR LINE (GSL)</option><option value="CNC">CNC</option><option value="CMA CGM">CMA CGM</option><option value="MSC">MSC</option><option value="MSK">MAERSK (MSK)</option><option value="ZIM">ZIM</option><option value="HLC">HAPAG-LLOYD (HLC)</option><option value="OOCL">OOCL</option>
+        </select></label>
+        <label><span>도착항 Destination</span><input name="port" required maxlength="60" autocomplete="off" placeholder="예) Shanghai"></label>
+        <label class="lx-mbl-wide"><span>메일 E-mail</span><input name="email" type="email" required maxlength="80" autocomplete="email" placeholder="name@lxpantos.com"></label>
+        <label class="lx-mbl-wide"><span>참조 CC <em>선택 · 쉼표로 구분 · 최대 5명 · @lxpantos.com</em></span><input name="cc" maxlength="300" autocomplete="off" spellcheck="false" placeholder="name2@lxpantos.com, name3@lxpantos.com"></label>
+        <label class="lx-mbl-wide"><span>비고 Remark <em>선택 · 메일에 함께 표기</em></span><input name="memo" maxlength="300" autocomplete="off" placeholder="예) 바이어명, 관련 MBL 등"></label>
+        <button type="submit" class="lx-mbl-submit lx-mbl-wide">추적 시작</button>
+      </form>
+      <p class="lx-mbl-msg" id="lx-vsl-msg" role="status" aria-live="polite"></p>
+      <details class="lx-mbl-stop">
+        <summary>추적 중단 요청</summary>
+        <p class="lx-mbl-lead">등록한 메일로 요청하면 추적이 끝나고(CC 포함 전원), CC로 받는 분이 요청하면 그 주소만 CC에서 빠집니다. 보내 드리는 확인 메일의 버튼을 눌러야 적용됩니다.</p>
+        <form id="lx-vsl-stop" class="lx-mbl-form" novalidate>
+          <label><span>모선명 Vessel</span><input name="vessel" required maxlength="40" autocomplete="off" spellcheck="false" placeholder="예) SITC DALIAN"></label>
+          <label><span>내 메일 E-mail</span><input name="email" type="email" required maxlength="80" autocomplete="email" placeholder="name@lxpantos.com"></label>
+          <button type="submit" class="lx-mbl-submit lx-mbl-stopbtn lx-mbl-wide">확인 메일 받기</button>
+        </form>
+        <p class="lx-mbl-msg" id="lx-vsl-stopmsg" role="status" aria-live="polite"></p>
       </details>
     </div>
   </div>
@@ -6383,6 +6420,84 @@ window.lxMktMulti = function (el, rows) {
         .then(function () { b.disabled = false; });
     });
   }
+})();
+</script>
+<script>
+// Vessel tracking (2026-12-09): top-bar "모선 추적" button opens a panel. LX Pantos addresses only.
+// The daily check reads the carrier's own vessel schedule; stop works like MBL tracking (confirm mail + button).
+(function () {
+  var f = document.getElementById('lx-vsl-form'), msg = document.getElementById('lx-vsl-msg');
+  var pop = document.getElementById('vsl-track'), tog = document.getElementById('lx-vsl-toggle');
+  if (!f || !pop || !tog) return;
+  var APIS = ['https://vessel-alert.pages.dev/api/vsl', 'https://staff.lxpantosfashion.co.kr/api/vsl'];
+  var API = APIS[0];
+  function call(path, opt) {
+    var list = [API].concat(APIS.filter(function (a) { return a !== API; }));
+    function attempt(i) {
+      return fetch(list[i] + path, opt).then(function (r) { API = list[i]; return r; }, function (e) {
+        if (i + 1 < list.length) return attempt(i + 1);
+        throw e;
+      });
+    }
+    return attempt(0);
+  }
+  var RE = /^[a-z0-9._%+-]+@lxpantos\.com$/;
+  function sayOn(el, t, ok) { el.textContent = t || ''; el.className = 'lx-mbl-msg' + (t ? (ok ? ' is-ok' : ' is-err') : ''); }
+  function say(t, ok) { sayOn(msg, t, ok); }
+  function stored(k) { try { return localStorage.getItem(k) || ''; } catch (e) { return ''; } }
+
+  function open(on) {
+    pop.hidden = !on;
+    tog.setAttribute('aria-expanded', on ? 'true' : 'false');
+    if (on) {
+      if (!f.email.value) f.email.value = /@lxpantos\.com$/.test(stored('lxMblEmail')) ? stored('lxMblEmail') : '';
+      if (!f.cc.value) f.cc.value = stored('lxVslCc');
+      setTimeout(function () { f.vessel.focus(); }, 30);
+    }
+  }
+  tog.addEventListener('click', function () { open(pop.hidden); });
+  pop.querySelector('.lx-mbl-close').addEventListener('click', function () { open(false); tog.focus(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !pop.hidden) { open(false); tog.focus(); } });
+  document.addEventListener('mousedown', function (e) { if (!pop.hidden && !pop.contains(e.target) && !tog.contains(e.target)) open(false); });
+
+  f.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var vessel = f.vessel.value.trim().toUpperCase().replace(/\s+/g, ' '), voyage = f.voyage.value.trim().toUpperCase().replace(/\s+/g, '');
+    var carrier = f.carrier.value, port = f.port.value.trim(), email = f.email.value.trim().toLowerCase(), memo = f.memo.value.trim();
+    var cc = f.cc.value.toLowerCase().split(/[,;\s]+/).filter(Boolean).filter(function (e) { return e !== email; });
+    if (vessel.length < 2) return say('모선명을 입력해 주세요.');
+    if (!carrier) return say('선사를 선택해 주세요.');
+    if (port.length < 2) return say('도착항을 입력해 주세요 (예: Ho Chi Minh).');
+    if (!RE.test(email)) return say('모선 추적 메일은 @lxpantos.com 주소만 가능합니다.');
+    var bad = cc.filter(function (e) { return !RE.test(e); });
+    if (bad.length) return say('CC도 @lxpantos.com 주소만 가능합니다: ' + bad.join(', '));
+    if (cc.length > 5) return say('CC는 5명까지 넣을 수 있습니다.');
+    var btn = f.querySelector('.lx-mbl-submit'); btn.disabled = true; say('등록 중…', true);
+    call('', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ vessel: vessel, voyage: voyage, carrier: carrier, port: port, email: email, cc: cc, memo: memo }) })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+      .then(function (x) {
+        if (!x.ok) return say(x.j.error || '등록하지 못했습니다.');
+        try { localStorage.setItem('lxMblEmail', email); localStorage.setItem('lxVslCc', cc.join(', ')); } catch (e) {}
+        say(x.j.already ? vessel + '은(는) 이미 추적 중입니다.' : vessel + (voyage ? ' ' + voyage : '') + ' 추적을 시작했습니다. 확인 메일을 보냈고, 내일 오전부터 매일 선사 스케줄 기준 보고 메일이 갑니다.', true);
+        f.vessel.value = ''; f.voyage.value = ''; f.port.value = ''; f.memo.value = '';
+      })
+      .catch(function () { say('서버에 연결하지 못했습니다. 잠시 후 다시 시도해 주세요.'); })
+      .then(function () { btn.disabled = false; });
+  });
+
+  var sf = document.getElementById('lx-vsl-stop'), smsg = document.getElementById('lx-vsl-stopmsg');
+  if (sf) sf.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var vessel = sf.vessel.value.trim().toUpperCase().replace(/\s+/g, ' '), email = sf.email.value.trim().toLowerCase();
+    if (vessel.length < 2) return sayOn(smsg, '모선명을 입력해 주세요.');
+    if (!RE.test(email)) return sayOn(smsg, '메일은 @lxpantos.com 주소만 가능합니다.');
+    var b = sf.querySelector('button'); b.disabled = true; sayOn(smsg, '요청 중…', true);
+    call('/stop', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ vessel: vessel, email: email }) })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+      .then(function (x) { if (!x.ok) return sayOn(smsg, x.j.error || '요청하지 못했습니다.'); sayOn(smsg, x.j.message || '확인 메일을 보냈습니다.', true); sf.vessel.value = ''; })
+      .catch(function () { sayOn(smsg, '서버에 연결하지 못했습니다. 잠시 후 다시 시도해 주세요.'); })
+      .then(function () { b.disabled = false; });
+  });
 })();
 </script>
 

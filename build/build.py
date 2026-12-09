@@ -540,6 +540,7 @@ def main():
     <button type="button" class="lx-dl-link" id="lx-download-xlsx" aria-label="아시아 전체 스케쥴 엑셀 다운로드" title="아시아 전체 스케쥴 엑셀 다운로드">다운로드</button>
     <span class="lx-tb-break" aria-hidden="true"></span>
     <button type="button" class="lx-mbl-toggle" id="lx-mbl-toggle" aria-expanded="false" aria-controls="mbl-track"><span class="lx-mbl-dot" aria-hidden="true"></span>MBL<span class="lx-mbl-long"> 도착</span> 추적</button>
+    <button type="button" class="lx-mbl-toggle lx-vsl-toggle" id="lx-vsl-toggle" aria-expanded="false" aria-controls="vsl-track"><span class="lx-mbl-dot" aria-hidden="true"></span>모선 추적</button>
     <a class="lx-tool-link" href="https://www.tradlinx.com/ko/container-terminal-schedule" target="_blank" rel="noopener" title="한국 컨테이너 터미널 선석 스케줄 조회 (트레드링스)" aria-label="한국 터미널 조회 (새 창)"><svg class="lx-tool-ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5h12"/><path d="M4 9h16"/><path d="M14 9v4"/><rect x="11.5" y="13" width="5" height="3.5" rx=".5"/><path d="M2 21h20"/><path d="M8 5 4 9"/></svg><span class="lx-tool-txt">한국 터미널 조회</span></a>
     <a class="lx-tool-link" href="https://www.forwarder.kr/tariff/" target="_blank" rel="noopener" title="2026년 화물자동차 안전운임(컨테이너) 요율 확인" aria-label="한국 안전운임제 확인 (새 창)"><svg class="lx-tool-ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 6.5h12v10h-12z"/><path d="M13.5 10h4l3 3.2v3.3h-7"/><circle cx="6" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/><path d="m5 11.3 1.8 1.8 3.4-3.6"/></svg><span class="lx-tool-txt">한국 안전운임제 확인</span></a>
     <a class="lx-staff-link" href="https://vessel-alert.pages.dev/" target="_blank" rel="noopener" title="LX Pantos staff only">Staff login</a>
@@ -574,6 +575,37 @@ def main():
           <button type="submit" class="lx-mbl-submit lx-mbl-stopbtn lx-mbl-wide">확인 메일 받기</button>
         </form>
         <p class="lx-mbl-msg" id="lx-mbl-stopmsg" role="status" aria-live="polite"></p>
+      </details>
+    </div>
+    <div class="lx-mbl-pop lx-vsl-pop" id="vsl-track" role="dialog" aria-label="모선 추적 메일" hidden>
+      <div class="lx-mbl-head">
+        <h3>모선 추적 메일</h3>
+        <button type="button" class="lx-mbl-close" aria-label="닫기">×</button>
+      </div>
+      <p class="lx-mbl-lead">모선·도착항을 넣으면 매일 오전 선사 홈페이지의 모선 스케줄(기항지별 도착·출항)을 메일로 보내 드리고, 도착항 입항이 확인되면 자동으로 끝납니다. LX Pantos 메일(@lxpantos.com)만 가능합니다.</p>
+      <form id="lx-vsl-form" class="lx-mbl-form" novalidate>
+        <label><span>모선명 Vessel</span><input name="vessel" required maxlength="40" autocomplete="off" spellcheck="false" placeholder="예) SITC DALIAN"></label>
+        <label><span>항차 Voyage <em>선택</em></span><input name="voyage" maxlength="20" autocomplete="off" spellcheck="false" placeholder="예) 2639N"></label>
+        <label><span>선사 Carrier</span><select name="carrier" required>
+          <option value="">선택하세요</option>
+          {mbl_carrier_options}
+        </select></label>
+        <label><span>도착항 Destination</span><input name="port" required maxlength="60" autocomplete="off" placeholder="예) Shanghai"></label>
+        <label class="lx-mbl-wide"><span>메일 E-mail</span><input name="email" type="email" required maxlength="80" autocomplete="email" placeholder="name@lxpantos.com"></label>
+        <label class="lx-mbl-wide"><span>참조 CC <em>선택 · 쉼표로 구분 · 최대 5명 · @lxpantos.com</em></span><input name="cc" maxlength="300" autocomplete="off" spellcheck="false" placeholder="name2@lxpantos.com, name3@lxpantos.com"></label>
+        <label class="lx-mbl-wide"><span>비고 Remark <em>선택 · 메일에 함께 표기</em></span><input name="memo" maxlength="300" autocomplete="off" placeholder="예) 바이어명, 관련 MBL 등"></label>
+        <button type="submit" class="lx-mbl-submit lx-mbl-wide">추적 시작</button>
+      </form>
+      <p class="lx-mbl-msg" id="lx-vsl-msg" role="status" aria-live="polite"></p>
+      <details class="lx-mbl-stop">
+        <summary>추적 중단 요청</summary>
+        <p class="lx-mbl-lead">등록한 메일로 요청하면 추적이 끝나고(CC 포함 전원), CC로 받는 분이 요청하면 그 주소만 CC에서 빠집니다. 보내 드리는 확인 메일의 버튼을 눌러야 적용됩니다.</p>
+        <form id="lx-vsl-stop" class="lx-mbl-form" novalidate>
+          <label><span>모선명 Vessel</span><input name="vessel" required maxlength="40" autocomplete="off" spellcheck="false" placeholder="예) SITC DALIAN"></label>
+          <label><span>내 메일 E-mail</span><input name="email" type="email" required maxlength="80" autocomplete="email" placeholder="name@lxpantos.com"></label>
+          <button type="submit" class="lx-mbl-submit lx-mbl-stopbtn lx-mbl-wide">확인 메일 받기</button>
+        </form>
+        <p class="lx-mbl-msg" id="lx-vsl-stopmsg" role="status" aria-live="polite"></p>
       </details>
     </div>
   </div>
@@ -631,6 +663,7 @@ def main():
 {rd('mkt.html')}
 {rd('summary.html')}
 {rd('mbl.html')}
+{rd('vsl.html')}
 </body>
 </html>
 '''

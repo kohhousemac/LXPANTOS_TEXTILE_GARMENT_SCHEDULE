@@ -166,6 +166,11 @@
 .lx-mbl-stop .lx-mbl-lead { margin: .45rem 0 .6rem; }
 .lx-mbl-submit.lx-mbl-stopbtn { background: #4a463f; height: 2.2rem; font-size: .82rem; }
 .lx-mbl-submit.lx-mbl-stopbtn:hover { background: #1d1d1f; }
+.lx-topbar-in .lx-mbl-toggle.lx-vsl-toggle { margin-left: .4rem; background: #fff; color: #a50034; }
+.lx-topbar-in .lx-mbl-toggle.lx-vsl-toggle .lx-mbl-dot { background: #a50034; box-shadow: 0 0 0 3px rgba(165,0,52,.18); }
+.lx-topbar-in .lx-mbl-toggle.lx-vsl-toggle:hover { background: #fbe9ee; }
+.lx-topbar-in .lx-mbl-toggle.lx-vsl-toggle[aria-expanded="true"] { background: #1d1d1f; border-color: #1d1d1f; color: #fff; }
+.lx-vsl-pop::before { display: none; }
 .lx-mbl-msg { margin: .6rem 0 0; font-size: .78rem; line-height: 1.45; }
 .lx-mbl-msg:empty { display: none; }
 .lx-mbl-msg.is-ok { color: #1f8a5b; }
