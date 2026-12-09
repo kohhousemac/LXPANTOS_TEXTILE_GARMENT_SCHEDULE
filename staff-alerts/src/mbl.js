@@ -35,6 +35,7 @@ export const CARRIERS = {
   MSK: 'MAERSK (MSK)',
   ZIM: 'ZIM',
   HLC: 'HAPAG-LLOYD (HLC)',
+  OOCL: 'OOCL',
 };
 
 const ACTIVE_LIMIT = 300;          // all active requests together
