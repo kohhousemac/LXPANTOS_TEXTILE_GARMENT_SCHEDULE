@@ -417,6 +417,7 @@
         var eta = scheduleDate(r.eta);
         return !eta || (Date.now() - eta.getTime()) < ARRIVED_RETENTION_MS;
       });
+      rows = sfApply(id, rows);
       lastRendered[id] = rows;
       if (!rows.length) {
         var tr = document.createElement('tr');
@@ -435,6 +436,151 @@
   ROUTE_IDS.forEach(function (id) {
     dash.draw('rows-' + id, function (el) { renderTable(el, id); });
   });
+
+  // ---- Stage column: Excel-style sort + filter per table ----
+  // Click the "Stage" header of any lane table to sort by stage
+  // (Upcoming -> At sea -> Arrived, or reverse) and/or show only the
+  // checked stages. Settings are per table and remembered in this browser.
+  var SF_KEY = 'lx-stage-filter-v1';
+  var SF_ORDER = ['upcoming', 'transit', 'arrived'];
+  var sfMem;
+  function sfState() {
+    if (!sfMem) {
+      try { sfMem = JSON.parse(localStorage.getItem(SF_KEY) || '{}') || {}; } catch (e) { sfMem = {}; }
+    }
+    return sfMem;
+  }
+  function sfSave() { try { localStorage.setItem(SF_KEY, JSON.stringify(sfState())); } catch (e) {} }
+  function sfGet(id) {
+    var st = sfState()[id] || {};
+    return { sort: st.sort || '', hide: Array.isArray(st.hide) ? st.hide : [] };
+  }
+  function sfSet(id, st) {
+    if (!st.sort && !st.hide.length) delete sfState()[id]; else sfState()[id] = st;
+    sfSave();
+  }
+  function sfApply(id, rows) {
+    var st = sfGet(id);
+    if (st.hide.length) rows = rows.filter(function (r) { return st.hide.indexOf(rowStage(r)) === -1; });
+    if (st.sort) {
+      var dir = st.sort === 'desc' ? -1 : 1;
+      rows = rows.map(function (r, i) { return [r, i]; }).sort(function (a, b) {
+        return dir * (SF_ORDER.indexOf(rowStage(a[0])) - SF_ORDER.indexOf(rowStage(b[0]))) || a[1] - b[1];
+      }).map(function (x) { return x[0]; });
+    }
+    return rows;
+  }
+  var sfPop = null, sfPopFor = null;
+  function sfClose() { if (sfPop) sfPop.hidden = true; sfPopFor = null; }
+  function sfMark(btn, id) {
+    var st = sfGet(id);
+    btn.classList.toggle('is-active', !!(st.sort || st.hide.length));
+    var label = st.sort === 'asc' ? ' ↑' : st.sort === 'desc' ? ' ↓' : '';
+    btn.querySelector('.lx-sf-caret').textContent = (st.hide.length ? '⏷' : '▾') + label;
+    btn.title = 'Stage 정렬·필터' + (st.hide.length ? ' (숨김: ' + st.hide.map(function (k) { return STAGE_LABEL[k]; }).join(', ') + ')' : '');
+  }
+  function sfOpen(btn, id) {
+    if (!sfPop) {
+      sfPop = document.createElement('div');
+      sfPop.className = 'lx-sf-pop';
+      sfPop.setAttribute('role', 'dialog');
+      sfPop.setAttribute('aria-label', 'Stage 정렬·필터');
+      sfPop.addEventListener('click', function (e) { e.stopPropagation(); });
+      document.body.appendChild(sfPop);
+      document.addEventListener('click', sfClose);
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') sfClose(); });
+      window.addEventListener('scroll', sfClose, true);
+      window.addEventListener('resize', sfClose);
+    }
+    var st = sfGet(id);
+    var redraw = function () {
+      sfSet(id, st);
+      dash.draw('rows-' + id);
+      sfMark(btn, id);
+      sfOpen(btn, id);
+    };
+    var nodes = [];
+    var h1 = document.createElement('h4'); h1.textContent = '정렬'; nodes.push(h1);
+    [['', '기본 (ETD 순)'], ['asc', 'Upcoming → At sea → Arrived'], ['desc', 'Arrived → At sea → Upcoming']].forEach(function (o) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'lx-sf-opt' + (st.sort === o[0] ? ' is-on' : '');
+      b.textContent = (st.sort === o[0] ? '✓ ' : ' ') + o[1];
+      b.addEventListener('click', function () { st.sort = o[0]; redraw(); });
+      nodes.push(b);
+    });
+    nodes.push(document.createElement('hr'));
+    var h2 = document.createElement('h4'); h2.textContent = '표시할 Stage'; nodes.push(h2);
+    SF_ORDER.forEach(function (k) {
+      var lab = document.createElement('label');
+      lab.className = 'lx-sf-opt';
+      var cb = document.createElement('input');
+      cb.type = 'checkbox';
+      cb.checked = st.hide.indexOf(k) === -1;
+      cb.addEventListener('change', function () {
+        st.hide = st.hide.filter(function (x) { return x !== k; });
+        if (!cb.checked) st.hide.push(k);
+        redraw();
+      });
+      lab.appendChild(cb);
+      lab.appendChild(document.createTextNode(STAGE_LABEL[k]));
+      nodes.push(lab);
+    });
+    var foot = document.createElement('div');
+    foot.className = 'lx-sf-foot';
+    var reset = document.createElement('button');
+    reset.type = 'button';
+    reset.textContent = '초기화';
+    reset.addEventListener('click', function () { st = { sort: '', hide: [] }; redraw(); });
+    var close = document.createElement('button');
+    close.type = 'button';
+    close.textContent = '닫기';
+    close.addEventListener('click', sfClose);
+    foot.appendChild(reset); foot.appendChild(close);
+    nodes.push(foot);
+    sfPop.replaceChildren.apply(sfPop, nodes);
+    sfPop.hidden = false;
+    sfPopFor = btn;
+    var r = btn.getBoundingClientRect();
+    var w = sfPop.offsetWidth, hgt = sfPop.offsetHeight;
+    var left = Math.min(Math.max(8, r.right - w), window.innerWidth - w - 8);
+    var top = r.bottom + 4;
+    if (top + hgt > window.innerHeight - 8) top = Math.max(8, r.top - hgt - 4);
+    sfPop.style.left = left + 'px';
+    sfPop.style.top = top + 'px';
+  }
+  function sfBuild() {
+    Array.prototype.slice.call(document.querySelectorAll('tbody[data-draw^="rows-"]')).forEach(function (tb) {
+      var id = tb.getAttribute('data-draw').slice(5);
+      var table = tb.closest('table');
+      if (!table || ROUTE_IDS.indexOf(id) === -1) return;
+      var th = Array.prototype.slice.call(table.querySelectorAll('thead th')).filter(function (x) {
+        return x.textContent.trim() === 'Stage' || x.querySelector('.lx-sf-btn');
+      })[0];
+      if (!th) return;
+      var btn = th.querySelector('.lx-sf-btn');
+      if (!btn) {
+        btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'lx-sf-btn';
+        btn.setAttribute('aria-haspopup', 'dialog');
+        btn.appendChild(document.createTextNode('Stage'));
+        var caret = document.createElement('span');
+        caret.className = 'lx-sf-caret';
+        caret.setAttribute('aria-hidden', 'true');
+        btn.appendChild(caret);
+        btn.addEventListener('click', function (e) {
+          e.stopPropagation();
+          if (sfPopFor === btn && sfPop && !sfPop.hidden) { sfClose(); return; }
+          sfOpen(btn, id);
+        });
+        th.replaceChildren(btn);
+      }
+      sfMark(btn, id);
+    });
+  }
+  dash.onData(sfBuild);
+  sfBuild();
 
   // ---- Carrier filter (Asia POL groups): checkboxes under the POD tabs ----
   // Include filter: nothing checked = every carrier shown; once carriers are
