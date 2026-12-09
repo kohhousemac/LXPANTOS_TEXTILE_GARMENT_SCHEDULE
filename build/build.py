@@ -559,6 +559,9 @@ def main():
         <label class="lx-mbl-wide"><span>메일 E-mail</span><input name="email" type="email" required maxlength="80" autocomplete="email" placeholder="name@lxpantos.com"></label>
         <div class="lx-mbl-wide lx-mbl-ccwrap"><label for="lx-cc-input"><span>참조 CC <em>선택 · Enter로 추가 · 이 브라우저에 저장</em></span></label>
           <div class="lx-cc-box" id="lx-cc-box"><input id="lx-cc-input" autocomplete="off" spellcheck="false" inputmode="email"></div></div>
+        <label><span>PO No. <em>선택</em></span><input name="po" maxlength="200" autocomplete="off" spellcheck="false" placeholder="예) PO12345, PO12346"></label>
+        <label><span>Fashion No. <em>선택</em></span><input name="fashion" maxlength="200" autocomplete="off" spellcheck="false" placeholder="예) FS-2611-001"></label>
+        <label class="lx-mbl-wide"><span>비고 Remark <em>선택 · 메일에 함께 표기</em></span><input name="memo" maxlength="300" autocomplete="off" placeholder="예) 바이어명, 스타일, 수량 등"></label>
         <button type="submit" class="lx-mbl-submit lx-mbl-wide">추적 시작</button>
       </form>
       <p class="lx-mbl-msg" id="lx-mbl-msg" role="status" aria-live="polite"></p>

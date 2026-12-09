@@ -793,6 +793,9 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         <label class="lx-mbl-wide"><span>메일 E-mail</span><input name="email" type="email" required maxlength="80" autocomplete="email" placeholder="name@lxpantos.com"></label>
         <div class="lx-mbl-wide lx-mbl-ccwrap"><label for="lx-cc-input"><span>참조 CC <em>선택 · Enter로 추가 · 이 브라우저에 저장</em></span></label>
           <div class="lx-cc-box" id="lx-cc-box"><input id="lx-cc-input" autocomplete="off" spellcheck="false" inputmode="email"></div></div>
+        <label><span>PO No. <em>선택</em></span><input name="po" maxlength="200" autocomplete="off" spellcheck="false" placeholder="예) PO12345, PO12346"></label>
+        <label><span>Fashion No. <em>선택</em></span><input name="fashion" maxlength="200" autocomplete="off" spellcheck="false" placeholder="예) FS-2611-001"></label>
+        <label class="lx-mbl-wide"><span>비고 Remark <em>선택 · 메일에 함께 표기</em></span><input name="memo" maxlength="300" autocomplete="off" placeholder="예) 바이어명, 스타일, 수량 등"></label>
         <button type="submit" class="lx-mbl-submit lx-mbl-wide">추적 시작</button>
       </form>
       <p class="lx-mbl-msg" id="lx-mbl-msg" role="status" aria-live="polite"></p>
@@ -6167,19 +6170,19 @@ window.lxMktMulti = function (el, rows) {
   f.addEventListener('submit', function (ev) {
     ev.preventDefault();
     if (!commit()) return;
-    var mbl = f.mbl.value.toUpperCase().replace(/[\s-]+/g, ''), hbl = f.hbl ? f.hbl.value.trim() : '', carrier = f.carrier.value, email = f.email.value.trim().toLowerCase();
+    var mbl = f.mbl.value.toUpperCase().replace(/[\s-]+/g, ''), hbl = f.hbl ? f.hbl.value.trim() : '', po = f.po ? f.po.value.trim() : '', fashion = f.fashion ? f.fashion.value.trim() : '', memo = f.memo ? f.memo.value.trim() : '', carrier = f.carrier.value, email = f.email.value.trim().toLowerCase();
     if (!/^[A-Z0-9]{6,25}$/.test(mbl)) return say('MBL 번호를 확인해 주세요 (영문·숫자 6~25자).');
     if (!carrier) return say('선사를 선택해 주세요.');
     if (!RE.test(email)) return say('메일은 ' + DOMS + ' 주소만 가능합니다.');
     var list = cc.filter(function (e) { return e !== email; });
     var btn = f.querySelector('.lx-mbl-submit'); btn.disabled = true; say('등록 중…', true);
-    call('', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ mbl: mbl, hbl: hbl, carrier: carrier, email: email, cc: list }) })
+    call('', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ mbl: mbl, hbl: hbl, po: po, fashion: fashion, memo: memo, carrier: carrier, email: email, cc: list }) })
       .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
       .then(function (x) {
         if (!x.ok) return say(x.j.error || '등록하지 못했습니다.');
         try { localStorage.setItem('lxMblEmail', email); } catch (e) {}
         say(x.j.already ? 'MBL ' + mbl + '은(는) 이미 추적 중입니다' + (list.length ? ' (CC 추가 반영).' : '.') : 'MBL ' + mbl + ' 추적을 시작했습니다. 확인 메일을 보냈고(' + (list.length ? 'CC ' + list.length + '명 포함' : 'CC 없음') + '), 내일 오전부터 매일 보고 메일이 갑니다.', true);
-        f.mbl.value = ''; if (f.hbl) f.hbl.value = '';
+        f.mbl.value = ''; ['hbl', 'po', 'fashion', 'memo'].forEach(function (n) { if (f[n]) f[n].value = ''; });
       })
       .catch(function () { say('서버에 연결하지 못했습니다. 잠시 후 다시 시도해 주세요.'); })
       .then(function () { btn.disabled = false; });

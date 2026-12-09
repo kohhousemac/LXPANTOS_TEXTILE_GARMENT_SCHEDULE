@@ -84,6 +84,8 @@ export const normMbl = (s) => String(s || '').toUpperCase().replace(/[\s-]+/g, '
 // House B/L numbers (optional, several allowed): shown in mails only, tracking uses the MBL.
 const normHbls = (s) => [...new Set(String(s || '').toUpperCase().split(/[,;\s]+/).map(normMbl).filter(Boolean))];
 const hblText = (t) => (t.hbl || []).join(', ');
+// Optional reference fields shown in mails (2026-12-09 user: PO No., Fashion No., remark).
+const normRef = (s, max = 200) => String(s || '').replace(/[\u0000-\u001f\u007f]+/g, ' ').replace(/\s+/g, ' ').trim().slice(0, max);
 const kstDate = (d = new Date()) => new Date(d.getTime() + 9 * 3600e3).toISOString().slice(0, 10);
 
 async function listAll(env) {
@@ -148,6 +150,9 @@ export async function confirmMail(env, t) {
     section('Registration', kv([
       ['MBL', esc(t.mbl)],
       hblText(t) ? ['HBL', esc(hblText(t))] : null,
+      t.po ? ['PO No.', esc(t.po)] : null,
+      t.fashion ? ['Fashion No.', esc(t.fashion)] : null,
+      t.memo ? ['Remark', esc(t.memo)] : null,
       ['Carrier', esc(carrierEn(t.carrier))],
       ['To', esc(t.email)],
       (t.cc || []).length ? ['Cc', esc(t.cc.join(', '))] : null,
@@ -214,6 +219,9 @@ ${leg('To · POD', r.pod, r.ata ? 'Arrived' : 'ETA', dateBlock('eta', 'ata'))}
   const details = section('Shipment', kv([
     ['MBL', esc(t.mbl)],
     hblText(t) ? ['HBL', esc(hblText(t))] : null,
+    t.po ? ['PO No.', esc(t.po)] : null,
+    t.fashion ? ['Fashion No.', esc(t.fashion)] : null,
+    t.memo ? ['Remark', esc(t.memo)] : null,
     ['Carrier', esc(carrierEn(t.carrier))],
     ['Vessel / Voyage', esc([r.vessel, r.voyage].filter(Boolean).join(' / ') || '-')],
     r.transshipment ? ['Transshipment', esc(r.transshipment)] : null,
@@ -274,6 +282,7 @@ export async function handleMbl(request, env, url) {
     if (!CARRIERS[carrier]) return json({ error: '선사를 선택해 주세요.' }, 400, c);
     const hbl = normHbls(body.hbl);
     if (hbl.length > 10 || hbl.some((h) => !/^[A-Z0-9]{4,25}$/.test(h))) return json({ error: 'HBL 번호를 확인해 주세요 (영문·숫자, 쉼표로 구분, 최대 10개).' }, 400, c);
+    const po = normRef(body.po), fashion = normRef(body.fashion), memo = normRef(body.memo, 300);
     if (!MAIL_RE.test(email)) return json({ error: `메일은 ${MAIL_DOMAINS_TXT} 주소만 가능합니다.` }, 400, c);
     const ccIn = (Array.isArray(body.cc) ? body.cc : String(body.cc || '').split(/[,;\s]+/))
       .map((e) => String(e).trim().toLowerCase()).filter(Boolean);
@@ -291,14 +300,16 @@ export async function handleMbl(request, env, url) {
     if (dup) {
       const merged = [...new Set([...(dup.cc || []), ...cc])].slice(0, MAX_CC);
       const hbls = [...new Set([...(dup.hbl || []), ...hbl])].slice(0, 10);
-      if (merged.length !== (dup.cc || []).length || hbls.length !== (dup.hbl || []).length) { dup.cc = merged; dup.hbl = hbls; await put(env, dup); }
+      let refs = false;
+      for (const [k, v] of [['po', po], ['fashion', fashion], ['memo', memo]]) if (v && v !== dup[k]) { dup[k] = v; refs = true; }
+      if (refs || merged.length !== (dup.cc || []).length || hbls.length !== (dup.hbl || []).length) { dup.cc = merged; dup.hbl = hbls; await put(env, dup); }
       return json({ ok: true, already: true, id: dup.id, cc: dup.cc || [], message: '이미 추적 중인 MBL입니다.' }, 200, c);
     }
     if (all.length >= ACTIVE_LIMIT) return json({ error: '현재 추적 건수가 많아 잠시 후 다시 시도해 주세요.' }, 429, c);
     if (all.filter((t) => t.email === email).length >= PER_EMAIL_LIMIT) return json({ error: `한 사람당 ${PER_EMAIL_LIMIT}건까지 추적할 수 있습니다.` }, 429, c);
 
     const t = {
-      id: crypto.randomUUID(), mbl, hbl, carrier, email, cc, state: 'active',
+      id: crypto.randomUUID(), mbl, hbl, po, fashion, memo, carrier, email, cc, state: 'active',
       createdAt: new Date().toISOString(), lastReport: null, notFound: 0, reports: 0,
     };
     await put(env, t);
