@@ -78,7 +78,7 @@ export async function vesselReportMail(env, t, r, prev) {
 <table role="presentation" width="584" cellpadding="0" cellspacing="0" border="0" style="width:584px;border:1px solid ${LINE}"><tr><td style="padding:18px 18px 16px">
 ${label('Destination')}<div style="${f(15, INK, true, 'line-height:1.35;margin:0 0 12px')}">${esc(r.port || t.port)}</div>
 ${label(r.ata ? 'Arrived' : 'ETA')}<div style="${f(22, r.ata ? '#1f7a50' : INK, true, 'line-height:1.2')}">${fmtDate(r.ata || r.eta)}</div>
-<div style="${f(12, MUTED, false, 'margin-top:4px;line-height:1.5')}">${r.ata ? '<span style="color:#1f7a50;font-weight:bold">Actual</span>' : 'Estimated (carrier schedule)'}${first.eta && r.eta && first.eta !== r.eta && !r.ata ? ` · first reported <s style="color:#a59f95">${esc(first.eta)}</s>` : ''}${yest}</div>
+<div style="${f(12, MUTED, false, 'margin-top:4px;line-height:1.5')}">${r.ata ? (r.byPassedTime ? '<span style="color:#1f7a50;font-weight:bold">Arrived</span> (scheduled time on the carrier schedule has passed)' : '<span style="color:#1f7a50;font-weight:bold">Actual</span>') : 'Estimated (carrier schedule)'}${first.eta && r.eta && first.eta !== r.eta && !r.ata ? ` · first reported <s style="color:#a59f95">${esc(first.eta)}</s>` : ''}${yest}</div>
 </td></tr></table></td></tr>`;
 
   const calls = (r.calls || []).slice(0, 30);
@@ -96,7 +96,7 @@ ${calls.map((c) => { const isDest = destKey && String(c.port || '').toLowerCase(
     ['Carrier', esc(carrierEn(t.carrier))],
     t.memo ? ['Remark', esc(t.memo)] : null,
   ]));
-  const endNote = final ? `The carrier shows the vessel arrived at ${esc(r.port || t.port)}. Tracking is now finished.`
+  const endNote = final ? (r.byPassedTime ? `The scheduled arrival time at ${esc(r.port || t.port)} on the carrier's schedule has passed, so the vessel is treated as arrived. Tracking is now finished.` : `The carrier shows the vessel arrived at ${esc(r.port || t.port)}. Tracking is now finished.`)
     : stopped ? 'The carrier has not shown this vessel / voyage for several days, so tracking has ended. Please check the vessel name, voyage and carrier and register again.' : '';
   const body = `${gap(14)}<tr><td style="padding:0 28px">${pill(esc(STATUS_EN[r.status] || r.status), color, STATUS_BG[r.status] || '#fbe6e3')}${band}</td></tr>
 ${dest}${rot}${details}
@@ -211,9 +211,16 @@ export async function handleVessel(request, env, url) {
       sourceUrl: /^https:\/\//.test(b.sourceUrl || '') ? s(b.sourceUrl, 300) : '',
       checkedAt: new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 16).replace('T', ' '),
     };
+    // Arrival at the destination ends tracking (user 2026-12-09 "지정한 항구에 도착하면 메일 중단").
+    // Some carriers (e.g. Maersk vessel schedule) never mark a call as actual: if the destination
+    // arrival time on the carrier schedule is already 12 h in the past, treat the vessel as arrived.
+    if (r.status === 'en_route' && !r.ata && r.eta) {
+      const etaMs = Date.parse(r.eta.length > 10 ? r.eta.replace(' ', 'T') + ':00+09:00' : r.eta + 'T23:59:00+09:00');
+      if (!isNaN(etaMs) && Date.now() - etaMs > 12 * 3600e3) { r.status = 'arrived'; r.ata = r.eta; r.byPassedTime = true; }
+    }
     const prev = t.lastReport;
-    t.notFound = status === 'not_found' ? (t.notFound || 0) + 1 : 0;
-    if (status === 'arrived') { t.state = 'arrived'; t.arrivedAt = new Date().toISOString(); }
+    t.notFound = r.status === 'not_found' ? (t.notFound || 0) + 1 : 0;
+    if (r.status === 'arrived') { t.state = 'arrived'; t.arrivedAt = new Date().toISOString(); }
     else if (t.notFound >= NOT_FOUND_STOP) t.state = 'not_found';
     t.first = t.first || {};
     if (!t.first.eta && r.eta) t.first.eta = r.eta;
