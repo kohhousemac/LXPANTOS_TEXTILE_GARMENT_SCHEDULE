@@ -70,10 +70,10 @@
   "status": "departed"
  },
  {
-  "service": "PEX2",
   "carrier": "CMA CGM",
   "vessel": "CMA CGM CAPE COD",
   "voyage": "PEX0D0E19",
+  "service": "PEX2",
   "etd": "12-02 (Wed)",
   "eta": "01-18 (Mon)",
   "tt": 47,
@@ -84,10 +84,10 @@
   "status": "departed"
  },
  {
-  "service": "PEX2",
   "carrier": "CMA CGM",
   "vessel": "CMA CGM ANDROMAQUE",
   "voyage": "PEX0F0E19",
+  "service": "PEX2",
   "etd": "12-07 (Mon)",
   "eta": "01-25 (Mon)",
   "tt": 49,
@@ -95,48 +95,71 @@
   "prevEta": "01-25 (Mon)",
   "prevTt": 49,
   "changedFields": [],
-  "status": "same"
+  "status": "departed"
  },
  {
-  "service": "PEX2",
   "carrier": "CMA CGM",
   "vessel": "CMA CGM DIGNITY",
   "voyage": "PEX0H0E19",
+  "service": "PEX2",
   "etd": "12-14 (Mon)",
   "eta": "02-01 (Mon)",
   "tt": 49,
   "prevEtd": "12-14 (Mon)",
   "prevEta": "02-01 (Mon)",
   "prevTt": 49,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
-  "service": "PEX2",
   "carrier": "CMA CGM",
   "vessel": "CMA CGM CYRANO",
   "voyage": "PEX0J0E19",
+  "service": "PEX2",
   "etd": "12-21 (Mon)",
-  "eta": "02-07 (Sun)",
-  "tt": 48,
+  "eta": "02-08 (Mon)",
+  "tt": 49,
   "prevEtd": "12-21 (Mon)",
   "prevEta": "02-07 (Sun)",
   "prevTt": 48,
-  "changedFields": [],
-  "status": "same"
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  },
  {
-  "service": "PEX2",
   "carrier": "CMA CGM",
   "vessel": "CSCL ZEEBRUGGE",
   "voyage": "PEX0L0E19",
-  "etd": "12-28 (Mon)",
+  "service": "PEX2",
+  "etd": "12-29 (Tue)",
   "eta": "02-15 (Mon)",
-  "tt": 49,
+  "tt": 48,
   "prevEtd": "12-28 (Mon)",
   "prevEta": "02-15 (Mon)",
   "prevTt": 49,
-  "changedFields": [],
-  "status": "same"
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
+ },
+ {
+  "carrier": "CMA CGM",
+  "vessel": "SEASPAN GUATEMALA",
+  "voyage": "PEX0N0E19",
+  "service": "PEX2",
+  "etd": "01-05 (Tue)",
+  "eta": "02-22 (Mon)",
+  "tt": 48,
+  "prevEtd": "01-04 (Mon)",
+  "prevEta": "02-22 (Mon)",
+  "prevTt": 49,
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  }
 ]

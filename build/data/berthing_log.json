@@ -28,5 +28,85 @@
   "etb": "2026-11-23 21:05",
   "wait_hours": 19.75,
   "observedAt": "2026-11-27"
+ },
+ {
+  "routeId": "vnhph_krinc",
+  "pod": "Incheon",
+  "vessel": "DONGJIN CONTINENTAL",
+  "voyage": "0229E",
+  "eta": "2026-11-21 10:05",
+  "etb": "2026-11-22 00:20",
+  "wait_hours": 14.25,
+  "observedAt": "2026-12-05"
+ },
+ {
+  "routeId": "vnsgn_krpus",
+  "pod": "Busan",
+  "vessel": "PEGASUS PROTO",
+  "voyage": "2613N",
+  "eta": "2026-11-21 19:00",
+  "etb": "2026-11-22 08:00",
+  "wait_hours": 13.0,
+  "observedAt": "2026-12-05"
+ },
+ {
+  "routeId": "vnhph_krpus",
+  "pod": "Busan",
+  "vessel": "HEUNG-A YOUNG",
+  "voyage": "2618N",
+  "eta": "2026-11-23 16:00",
+  "etb": "2026-11-23 17:00",
+  "wait_hours": 1.0,
+  "observedAt": "2026-12-05"
+ },
+ {
+  "routeId": "vnhph_krinc",
+  "pod": "Incheon",
+  "vessel": "HEUNG-A YOUNG",
+  "voyage": "2618N",
+  "eta": "2026-11-25 19:00",
+  "etb": "2026-11-25 20:00",
+  "wait_hours": 1.0,
+  "observedAt": "2026-12-05"
+ },
+ {
+  "routeId": "krpus_idjkt",
+  "pod": "Jakarta",
+  "vessel": "TIANJIN VOYAGER",
+  "voyage": "2610S",
+  "eta": "2026-11-23 13:15",
+  "etb": "2026-11-23 17:42",
+  "wait_hours": 4.45,
+  "observedAt": "2026-12-05"
+ },
+ {
+  "routeId": "vnsgn_krpus",
+  "pod": "Busan",
+  "vessel": "KMTC SURABAYA",
+  "voyage": "2608N",
+  "eta": "2026-11-25 11:36",
+  "etb": "2026-11-26 00:35",
+  "wait_hours": 12.98,
+  "observedAt": "2026-12-05"
+ },
+ {
+  "routeId": "vnsgn_krinc",
+  "pod": "Incheon",
+  "vessel": "KMTC SURABAYA",
+  "voyage": "2608N",
+  "eta": "2026-11-22 17:00",
+  "etb": "2026-11-23 17:00",
+  "wait_hours": 24.0,
+  "observedAt": "2026-12-05"
+ },
+ {
+  "routeId": "idjkt_krinc",
+  "pod": "Incheon",
+  "vessel": "KMTC SURABAYA",
+  "voyage": "2608N",
+  "eta": "2026-11-22 17:00",
+  "etb": "2026-11-23 17:00",
+  "wait_hours": 24.0,
+  "observedAt": "2026-12-05"
  }
 ]

@@ -28,59 +28,69 @@
   "status": "departed"
  },
  {
-  "service": "PEX2",
   "carrier": "CMA CGM",
   "vessel": "CMA CGM CAPE COD",
   "voyage": "PEX0D0E19",
+  "service": "PEX2",
   "etd": "12-11 (Fri)",
   "eta": "01-18 (Mon)",
   "tt": 38,
-  "prevEtd": "12-11 (Fri)",
+  "prevEtd": "12-13 (Sun)",
   "prevEta": "01-18 (Mon)",
-  "prevTt": 38,
-  "changedFields": [],
-  "status": "same"
+  "prevTt": 36,
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
-  "service": "PEX2",
   "carrier": "CMA CGM",
   "vessel": "CMA CGM ANDROMAQUE",
   "voyage": "PEX0F0E19",
-  "etd": "12-15 (Tue)",
+  "service": "PEX2",
+  "etd": "12-14 (Mon)",
   "eta": "01-25 (Mon)",
-  "tt": 41,
+  "tt": 42,
   "prevEtd": "12-15 (Tue)",
   "prevEta": "01-25 (Mon)",
   "prevTt": 41,
-  "changedFields": [],
-  "status": "same"
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
-  "service": "PEX2",
   "carrier": "CMA CGM",
   "vessel": "CMA CGM DIGNITY",
   "voyage": "PEX0H0E19",
+  "service": "PEX2",
   "etd": "12-20 (Sun)",
   "eta": "02-01 (Mon)",
   "tt": 43,
   "prevEtd": "12-20 (Sun)",
   "prevEta": "02-01 (Mon)",
   "prevTt": 43,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
-  "service": "PEX2",
   "carrier": "CMA CGM",
   "vessel": "CMA CGM CYRANO",
   "voyage": "PEX0J0E19",
-  "etd": "12-27 (Sun)",
-  "eta": "02-07 (Sun)",
-  "tt": 42,
-  "prevEtd": "12-27 (Sun)",
+  "service": "PEX2",
+  "etd": "12-30 (Wed)",
+  "eta": "02-08 (Mon)",
+  "tt": 40,
+  "prevEtd": "12-26 (Sat)",
   "prevEta": "02-07 (Sun)",
-  "prevTt": 42,
-  "changedFields": [],
-  "status": "same"
+  "prevTt": 43,
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ]
  }
 ]

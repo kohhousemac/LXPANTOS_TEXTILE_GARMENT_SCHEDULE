@@ -133,41 +133,41 @@
   "routeId": "vnsgn_krpus",
   "pod": "Busan",
   "status": "collecting",
-  "calls": 0,
-  "avg_days": null,
-  "max_days": null,
+  "calls": 2,
+  "avg_days": 0.5,
+  "max_days": 0.5,
   "windowDays": 60,
-  "asOf": null
+  "asOf": "2026-12-05"
  },
  {
   "routeId": "vnsgn_krinc",
   "pod": "Incheon",
   "status": "collecting",
-  "calls": 0,
-  "avg_days": null,
-  "max_days": null,
+  "calls": 1,
+  "avg_days": 1.0,
+  "max_days": 1.0,
   "windowDays": 60,
-  "asOf": null
+  "asOf": "2026-12-05"
  },
  {
   "routeId": "vnhph_krpus",
   "pod": "Busan",
   "status": "collecting",
-  "calls": 0,
-  "avg_days": null,
-  "max_days": null,
+  "calls": 1,
+  "avg_days": 0.0,
+  "max_days": 0.0,
   "windowDays": 60,
-  "asOf": null
+  "asOf": "2026-12-05"
  },
  {
   "routeId": "vnhph_krinc",
   "pod": "Incheon",
   "status": "collecting",
-  "calls": 0,
-  "avg_days": null,
-  "max_days": null,
+  "calls": 2,
+  "avg_days": 0.3,
+  "max_days": 0.6,
   "windowDays": 60,
-  "asOf": null
+  "asOf": "2026-12-05"
  },
  {
   "routeId": "krpus_vnsgn",
@@ -177,17 +177,17 @@
   "avg_days": 0.4,
   "max_days": 0.8,
   "windowDays": 60,
-  "asOf": "2026-11-27"
+  "asOf": "2026-12-05"
  },
  {
   "routeId": "krpus_idjkt",
   "pod": "Jakarta",
   "status": "collecting",
-  "calls": 0,
-  "avg_days": null,
-  "max_days": null,
+  "calls": 1,
+  "avg_days": 0.2,
+  "max_days": 0.2,
   "windowDays": 60,
-  "asOf": null
+  "asOf": "2026-12-05"
  },
  {
   "routeId": "krpus_trist",
@@ -243,10 +243,10 @@
   "routeId": "idjkt_krinc",
   "pod": "Incheon",
   "status": "collecting",
-  "calls": 0,
-  "avg_days": null,
-  "max_days": null,
+  "calls": 1,
+  "avg_days": 1.0,
+  "max_days": 1.0,
   "windowDays": 60,
-  "asOf": null
+  "asOf": "2026-12-05"
  }
 ]
