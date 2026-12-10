@@ -14,10 +14,10 @@
   "changedFields": []
  },
  {
+  "service": "JTH",
   "carrier": "SITC",
   "vessel": "ERASMUS OASIS",
   "voyage": "2654S",
-  "service": "JTH",
   "etd": "11-25 (Wed)",
   "eta": "12-07 (Mon)",
   "tt": 12,
@@ -28,24 +28,24 @@
   "changedFields": []
  },
  {
+  "service": "JTH",
   "carrier": "SITC",
   "vessel": "M. ATLAS",
   "voyage": "2634S",
-  "service": "JTH",
   "etd": "12-03 (Thu)",
   "eta": "12-11 (Fri)",
   "tt": 8,
   "prevEtd": "12-03 (Thu)",
-  "prevEta": "12-12 (Sat)",
-  "prevTt": 9,
+  "prevEta": "12-11 (Fri)",
+  "prevTt": 8,
   "status": "departed",
   "changedFields": []
  },
  {
+  "service": "JTH",
   "carrier": "SITC",
   "vessel": "SITC LIANYUNGANG",
   "voyage": "2634S",
-  "service": "JTH",
   "etd": "12-09 (Wed)",
   "eta": "12-18 (Fri)",
   "tt": 9,
@@ -56,27 +56,24 @@
   "changedFields": []
  },
  {
+  "service": "JTH",
   "carrier": "SITC",
   "vessel": "ERASMUS OASIS",
   "voyage": "2656S",
-  "service": "JTH",
   "etd": "12-18 (Fri)",
   "eta": "12-26 (Sat)",
   "tt": 8,
   "prevEtd": "12-18 (Fri)",
-  "prevEta": "12-27 (Sun)",
-  "prevTt": 9,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
+  "prevEta": "12-26 (Sat)",
+  "prevTt": 8,
+  "status": "same",
+  "changedFields": []
  },
  {
+  "service": "JTH",
   "carrier": "SITC",
   "vessel": "M. ATLAS",
   "voyage": "2636S",
-  "service": "JTH",
   "etd": "12-23 (Wed)",
   "eta": "01-01 (Fri)",
   "tt": 9,
@@ -87,10 +84,10 @@
   "changedFields": []
  },
  {
+  "service": "JTH",
   "carrier": "SITC",
   "vessel": "SITC LIANYUNGANG",
   "voyage": "2636S",
-  "service": "JTH",
   "etd": "12-30 (Wed)",
   "eta": "01-08 (Fri)",
   "tt": 9,
@@ -101,27 +98,24 @@
   "changedFields": []
  },
  {
+  "service": "JTH",
   "carrier": "SITC",
   "vessel": "ERASMUS OASIS",
   "voyage": "2702S",
-  "service": "JTH",
   "etd": "01-06 (Wed)",
   "eta": "01-15 (Fri)",
   "tt": 9,
-  "prevEtd": "01-07 (Thu)",
+  "prevEtd": "01-06 (Wed)",
   "prevEta": "01-15 (Fri)",
-  "prevTt": 8,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 9,
+  "status": "same",
+  "changedFields": []
  },
  {
+  "service": "JTH",
   "carrier": "SITC",
   "vessel": "M. ATLAS",
   "voyage": "2702S",
-  "service": "JTH",
   "etd": "01-13 (Wed)",
   "eta": "01-22 (Fri)",
   "tt": 9,
@@ -132,10 +126,10 @@
   "changedFields": []
  },
  {
+  "service": "JTH",
   "carrier": "SITC",
   "vessel": "SITC LIANYUNGANG",
   "voyage": "2702S",
-  "service": "JTH",
   "etd": "01-20 (Wed)",
   "eta": "01-29 (Fri)",
   "tt": 9,

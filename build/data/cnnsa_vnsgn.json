@@ -14,10 +14,10 @@
   "status": "departed"
  },
  {
+  "service": "CVX1",
   "carrier": "COSCO",
   "vessel": "INSIGHT",
   "voyage": "054S",
-  "service": "CVX1",
   "etd": "11-29 (Sun)",
   "eta": "12-01 (Tue)",
   "tt": 2,
@@ -28,10 +28,10 @@
   "changedFields": []
  },
  {
+  "service": "CVX1",
   "carrier": "COSCO",
   "vessel": "MIYUNHE",
   "voyage": "493S",
-  "service": "CVX1",
   "etd": "12-07 (Mon)",
   "eta": "12-10 (Thu)",
   "tt": 3,
@@ -42,10 +42,10 @@
   "changedFields": []
  },
  {
+  "service": "CVX1",
   "carrier": "COSCO",
   "vessel": "INSIGHT",
   "voyage": "055S",
-  "service": "CVX1",
   "etd": "12-11 (Fri)",
   "eta": "12-15 (Tue)",
   "tt": 4,
@@ -56,10 +56,10 @@
   "changedFields": []
  },
  {
+  "service": "CVX1",
   "carrier": "COSCO",
   "vessel": "MIYUNHE",
   "voyage": "494S",
-  "service": "CVX1",
   "etd": "12-19 (Sat)",
   "eta": "12-22 (Tue)",
   "tt": 3,
@@ -70,10 +70,10 @@
   "changedFields": []
  },
  {
+  "service": "CVX1",
   "carrier": "COSCO",
   "vessel": "INSIGHT",
   "voyage": "056S",
-  "service": "CVX1",
   "etd": "12-25 (Fri)",
   "eta": "12-29 (Tue)",
   "tt": 4,

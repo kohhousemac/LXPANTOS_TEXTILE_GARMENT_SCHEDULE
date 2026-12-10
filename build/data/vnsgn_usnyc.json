@@ -120,147 +120,123 @@
   "prevTt": 45
  },
  {
+  "rotation": "Vung Tau → Yantian → Shanghai → Busan → Norfolk → New York",
+  "service": "CBX",
   "carrier": "CMA CGM",
   "vessel": "CMA CGM SYMI",
   "voyage": "CBX0S0E19",
-  "service": "CBX",
-  "rotation": "Vung Tau → Yantian → Shanghai → Busan → Norfolk → New York",
   "etd": "12-15 (Tue)",
   "eta": "01-30 (Sat)",
   "tt": 46,
   "prevEtd": "12-15 (Tue)",
-  "prevEta": "01-29 (Fri)",
-  "prevTt": 45,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
+  "prevEta": "01-30 (Sat)",
+  "prevTt": 46,
+  "status": "same",
+  "changedFields": []
  },
  {
+  "rotation": "Vung Tau → Singapore → New York",
+  "service": "AMERICA SERVICE",
   "carrier": "MSC",
   "vessel": "MSC MAEVA",
   "voyage": "GU648W",
-  "service": "AMERICA SERVICE",
-  "rotation": "Vung Tau → Singapore → New York",
   "etd": "12-16 (Wed)",
   "eta": "01-15 (Fri)",
   "tt": 30,
   "prevEtd": "12-16 (Wed)",
-  "prevEta": "01-14 (Thu)",
-  "prevTt": 29,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
+  "prevEta": "01-15 (Fri)",
+  "prevTt": 30,
+  "status": "same",
+  "changedFields": []
  },
  {
+  "rotation": "Vung Tau → Singapore → New York",
+  "service": "AMERICA SERVICE",
   "carrier": "MSC",
   "vessel": "MSC MAPUTO",
   "voyage": "GU649W",
-  "service": "AMERICA SERVICE",
-  "rotation": "Vung Tau → Singapore → New York",
   "etd": "12-20 (Sun)",
   "eta": "01-19 (Tue)",
   "tt": 30,
-  "prevEtd": "12-21 (Mon)",
-  "prevEta": "01-20 (Wed)",
+  "prevEtd": "12-20 (Sun)",
+  "prevEta": "01-19 (Tue)",
   "prevTt": 30,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
  },
  {
+  "rotation": "Vung Tau → Yantian → Shanghai → Busan → Norfolk → New York",
+  "service": "CBX",
   "carrier": "CMA CGM",
   "vessel": "APL SENTOSA",
   "voyage": "CBX0U0E19",
-  "service": "CBX",
-  "rotation": "Vung Tau → Yantian → Shanghai → Busan → Norfolk → New York",
   "etd": "12-22 (Tue)",
   "eta": "02-06 (Sat)",
   "tt": 46,
   "prevEtd": "12-22 (Tue)",
-  "prevEta": "02-03 (Wed)",
-  "prevTt": 43,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
+  "prevEta": "02-06 (Sat)",
+  "prevTt": 46,
+  "status": "same",
+  "changedFields": []
  },
  {
+  "rotation": "Vung Tau → Singapore → New York",
+  "service": "AMERICA SERVICE",
   "carrier": "MSC",
   "vessel": "MSC FAIRFIELD",
   "voyage": "GU650W",
-  "service": "AMERICA SERVICE",
-  "rotation": "Vung Tau → Singapore → New York",
   "etd": "12-25 (Fri)",
   "eta": "01-23 (Sat)",
   "tt": 29,
-  "prevEtd": "12-23 (Wed)",
-  "prevEta": "01-21 (Thu)",
+  "prevEtd": "12-25 (Fri)",
+  "prevEta": "01-23 (Sat)",
   "prevTt": 29,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
  },
  {
+  "rotation": "Vung Tau → Yantian → Shanghai → Busan → Norfolk → New York",
+  "service": "CBX",
   "carrier": "CMA CGM",
   "vessel": "CMA CGM J. MADISON",
   "voyage": "CBX0W0E19",
-  "service": "CBX",
-  "rotation": "Vung Tau → Yantian → Shanghai → Busan → Norfolk → New York",
   "etd": "01-03 (Sun)",
   "eta": "02-13 (Sat)",
   "tt": 41,
-  "prevEtd": "01-01 (Fri)",
-  "prevEta": "02-11 (Thu)",
+  "prevEtd": "01-03 (Sun)",
+  "prevEta": "02-13 (Sat)",
   "prevTt": 41,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
  },
  {
+  "rotation": "Vung Tau → Singapore → New York",
+  "service": "AMERICA SERVICE",
   "carrier": "MSC",
   "vessel": "MSC CRISTINA",
   "voyage": "GU652W",
-  "service": "AMERICA SERVICE",
   "etd": "01-05 (Tue)",
   "eta": "02-04 (Thu)",
   "tt": 30,
-  "prevEtd": "01-06 (Wed)",
+  "prevEtd": "01-05 (Tue)",
   "prevEta": "02-04 (Thu)",
-  "prevTt": 29,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "rotation": "Vung Tau → Singapore → New York"
+  "prevTt": 30,
+  "status": "same",
+  "changedFields": []
  },
  {
+  "rotation": "Vung Tau → Yantian → Shanghai → Busan → Norfolk → New York",
+  "service": "CBX",
   "carrier": "CMA CGM",
   "vessel": "CMA CGM J. ADAMS",
   "voyage": "CBX0Y0E19",
-  "service": "CBX",
-  "rotation": "Vung Tau → Yantian → Shanghai → Busan → Norfolk → New York",
   "etd": "01-06 (Wed)",
   "eta": "02-17 (Wed)",
   "tt": 42,
-  "prevEtd": "01-05 (Tue)",
+  "prevEtd": "01-06 (Wed)",
   "prevEta": "02-17 (Wed)",
-  "prevTt": 43,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 42,
+  "status": "same",
+  "changedFields": []
  }
 ]

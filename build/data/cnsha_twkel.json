@@ -1,9 +1,9 @@
 [
  {
+  "service": "HDT",
   "carrier": "CUL",
   "vessel": "CUL XIAMEN",
   "voyage": "2631E",
-  "service": "HDT",
   "etd": "11-26 (Thu)",
   "eta": "11-27 (Fri)",
   "tt": 1,
@@ -14,10 +14,10 @@
   "changedFields": []
  },
  {
+  "service": "HDT",
   "carrier": "CUL",
   "vessel": "CUL XIAMEN",
   "voyage": "2632E",
-  "service": "HDT",
   "etd": "12-08 (Tue)",
   "eta": "12-10 (Thu)",
   "tt": 2,
@@ -28,10 +28,10 @@
   "changedFields": []
  },
  {
+  "service": "HDT",
   "carrier": "CUL",
   "vessel": "CUL XIAMEN",
   "voyage": "2633E",
-  "service": "HDT",
   "etd": "12-16 (Wed)",
   "eta": "12-17 (Thu)",
   "tt": 1,
@@ -42,10 +42,10 @@
   "changedFields": []
  },
  {
+  "service": "HDT",
   "carrier": "CUL",
   "vessel": "CUL XIAMEN",
   "voyage": "2634E",
-  "service": "HDT",
   "etd": "12-23 (Wed)",
   "eta": "12-24 (Thu)",
   "tt": 1,
@@ -56,10 +56,10 @@
   "changedFields": []
  },
  {
+  "service": "HDT",
   "carrier": "CUL",
   "vessel": "CUL XIAMEN",
   "voyage": "2635E",
-  "service": "HDT",
   "etd": "12-30 (Wed)",
   "eta": "12-31 (Thu)",
   "tt": 1,

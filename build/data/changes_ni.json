@@ -2680,5 +2680,23 @@
   "change": "Removed",
   "old": "12-31 (Thu)",
   "new": ""
+ },
+ {
+  "id": "2026-12-10-0-Shanghai|NAVIOS DEVOTION",
+  "date": "2026-12-10",
+  "pol": "Shanghai",
+  "vessel": "NAVIOS DEVOTION",
+  "change": "ETD changed",
+  "old": "12-17 (Thu)",
+  "new": "12-18 (Fri)"
+ },
+ {
+  "id": "2026-12-10-1-Ho Chi Minh|SHIMANAMI BAY",
+  "date": "2026-12-10",
+  "pol": "Ho Chi Minh",
+  "vessel": "SHIMANAMI BAY",
+  "change": "Removed",
+  "old": "12-25 (Fri)",
+  "new": ""
  }
 ]

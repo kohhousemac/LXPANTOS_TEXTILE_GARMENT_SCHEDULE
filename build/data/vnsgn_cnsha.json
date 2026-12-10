@@ -1,9 +1,9 @@
 [
  {
+  "service": "VTX2",
   "carrier": "SITC",
   "vessel": "SUNRISE DRAGON",
   "voyage": "2627N",
-  "service": "VTX2",
   "etd": "11-21 (Sat)",
   "eta": "11-28 (Sat)",
   "tt": 7,
@@ -11,8 +11,7 @@
   "prevEta": "11-28 (Sat)",
   "prevTt": 7,
   "status": "departed",
-  "changedFields": [],
-  "bookingClosed": false
+  "changedFields": []
  },
  {
   "service": "CKI",
@@ -62,10 +61,10 @@
   "status": "departed"
  },
  {
+  "service": "VTX2",
   "carrier": "SITC",
   "vessel": "SITC WENDE",
   "voyage": "2625N",
-  "service": "VTX2",
   "etd": "12-05 (Sat)",
   "eta": "12-13 (Sun)",
   "tt": 8,
@@ -73,8 +72,7 @@
   "prevEta": "12-13 (Sun)",
   "prevTt": 8,
   "status": "departed",
-  "changedFields": [],
-  "bookingClosed": false
+  "changedFields": []
  },
  {
   "carrier": "SINOKOR",
@@ -107,22 +105,18 @@
   "changedFields": []
  },
  {
+  "service": "VTX2",
   "carrier": "SITC",
   "vessel": "SITC RUIDE",
   "voyage": "2625N",
-  "service": "VTX2",
   "etd": "12-11 (Fri)",
   "eta": "12-16 (Wed)",
   "tt": 5,
   "prevEtd": "12-11 (Fri)",
-  "prevEta": "12-15 (Tue)",
-  "prevTt": 4,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "bookingClosed": false
+  "prevEta": "12-16 (Wed)",
+  "prevTt": 5,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "SINOKOR",
@@ -141,43 +135,24 @@
   "changedFields": []
  },
  {
+  "service": "VTX2",
   "carrier": "SITC",
   "vessel": "SITC MINGDE",
   "voyage": "2625N",
-  "service": "VTX2",
   "etd": "12-18 (Fri)",
   "eta": "12-24 (Thu)",
   "tt": 6,
-  "prevEtd": "12-16 (Wed)",
-  "prevEta": "12-22 (Tue)",
+  "prevEtd": "12-18 (Fri)",
+  "prevEta": "12-24 (Thu)",
   "prevTt": 6,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "bookingClosed": false
- },
- {
-  "carrier": "SITC",
-  "vessel": "SITC RUIMING",
-  "voyage": "2619N",
-  "service": "CBX2",
-  "etd": "12-22 (Tue)",
-  "eta": "01-01 (Fri)",
-  "tt": 10,
-  "prevEtd": "12-22 (Tue)",
-  "prevEta": "01-01 (Fri)",
-  "prevTt": 10,
   "status": "same",
-  "changedFields": [],
-  "bookingClosed": false
+  "changedFields": []
  },
  {
+  "service": "VTX2",
   "carrier": "SITC",
   "vessel": "SUNRISE DRAGON",
   "voyage": "2629N",
-  "service": "VTX2",
   "etd": "12-23 (Wed)",
   "eta": "12-27 (Sun)",
   "tt": 4,
@@ -185,32 +160,28 @@
   "prevEta": "12-27 (Sun)",
   "prevTt": 4,
   "status": "same",
-  "changedFields": [],
-  "bookingClosed": false
+  "changedFields": []
  },
  {
+  "service": "CKI",
   "carrier": "KMTC",
   "vessel": "KMTC SHANGHAI",
   "voyage": "2610N",
-  "service": "CKI",
+  "bookingClosed": false,
   "etd": "12-24 (Thu)",
   "eta": "12-29 (Tue)",
   "tt": 5,
-  "bookingClosed": false,
   "prevEtd": "12-24 (Thu)",
-  "prevEta": "12-28 (Mon)",
-  "prevTt": 4,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
+  "prevEta": "12-29 (Tue)",
+  "prevTt": 5,
+  "status": "same",
+  "changedFields": []
  },
  {
+  "service": "VTX2",
   "carrier": "SITC",
   "vessel": "SITC RUIDE",
   "voyage": "2701N",
-  "service": "VTX2",
   "etd": "12-26 (Sat)",
   "eta": "01-03 (Sun)",
   "tt": 8,
@@ -218,18 +189,17 @@
   "prevEta": "01-03 (Sun)",
   "prevTt": 8,
   "status": "same",
-  "changedFields": [],
-  "bookingClosed": false
+  "changedFields": []
  },
  {
+  "service": "CKI",
   "carrier": "KMTC",
   "vessel": "KMTC INCHEON",
   "voyage": "2611N",
-  "service": "CKI",
+  "bookingClosed": false,
   "etd": "12-29 (Tue)",
   "eta": "01-03 (Sun)",
   "tt": 5,
-  "bookingClosed": false,
   "prevEtd": "12-29 (Tue)",
   "prevEta": "01-03 (Sun)",
   "prevTt": 5,
@@ -237,10 +207,10 @@
   "changedFields": []
  },
  {
+  "service": "VTX2",
   "carrier": "SITC",
   "vessel": "SITC WENDE",
   "voyage": "2701N",
-  "service": "VTX2",
   "etd": "01-02 (Sat)",
   "eta": "01-10 (Sun)",
   "tt": 8,
@@ -248,55 +218,49 @@
   "prevEta": "01-10 (Sun)",
   "prevTt": 8,
   "status": "same",
-  "changedFields": [],
-  "bookingClosed": false
+  "changedFields": []
  },
  {
+  "service": "CKI",
   "carrier": "KMTC",
   "vessel": "KMTC HAIPHONG",
   "voyage": "2610N",
-  "service": "CKI",
+  "bookingClosed": false,
   "etd": "01-07 (Thu)",
   "eta": "01-12 (Tue)",
   "tt": 5,
-  "bookingClosed": false,
-  "status": "new",
-  "changedFields": [],
   "prevEtd": "01-07 (Thu)",
   "prevEta": "01-12 (Tue)",
-  "prevTt": 5
+  "prevTt": 5,
+  "status": "same",
+  "changedFields": []
  },
  {
+  "service": "VTX2",
   "carrier": "SITC",
   "vessel": "SITC MINGDE",
   "voyage": "2701N",
-  "service": "VTX2",
   "etd": "01-13 (Wed)",
   "eta": "01-19 (Tue)",
   "tt": 6,
-  "prevEtd": "01-11 (Mon)",
-  "prevEta": "01-17 (Sun)",
+  "prevEtd": "01-13 (Wed)",
+  "prevEta": "01-19 (Tue)",
   "prevTt": 6,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "bookingClosed": false
+  "status": "same",
+  "changedFields": []
  },
  {
+  "service": "VTX2",
   "carrier": "SITC",
   "vessel": "TBN",
   "voyage": "2702SS",
-  "service": "VTX2",
   "etd": "01-16 (Sat)",
   "eta": "01-25 (Mon)",
   "tt": 9,
-  "bookingClosed": false,
-  "status": "new",
-  "changedFields": [],
   "prevEtd": "01-16 (Sat)",
   "prevEta": "01-25 (Mon)",
-  "prevTt": 9
+  "prevTt": 9,
+  "status": "same",
+  "changedFields": []
  }
 ]

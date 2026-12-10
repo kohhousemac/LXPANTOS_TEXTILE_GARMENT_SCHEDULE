@@ -48,15 +48,15 @@
   "changedFields": []
  },
  {
+  "service": "IHS1",
   "carrier": "KMTC",
   "vessel": "SUNNY KALMIA",
   "voyage": "2623S",
-  "service": "IHS1",
+  "closedCarriers": "KMTC",
+  "bookingClosed": true,
   "etd": "12-11 (Fri)",
   "eta": "12-12 (Sat)",
   "tt": 1,
-  "closedCarriers": "KMTC",
-  "bookingClosed": true,
   "prevEtd": "12-11 (Fri)",
   "prevEta": "12-12 (Sat)",
   "prevTt": 1,
@@ -64,15 +64,15 @@
   "changedFields": []
  },
  {
+  "service": "BIH",
   "carrier": "KMTC",
   "vessel": "STAR EXPLORER",
   "voyage": "2624S",
-  "service": "BIH",
+  "closedCarriers": "KMTC",
+  "bookingClosed": true,
   "etd": "12-18 (Fri)",
   "eta": "12-19 (Sat)",
   "tt": 1,
-  "closedCarriers": "KMTC",
-  "bookingClosed": true,
   "prevEtd": "12-18 (Fri)",
   "prevEta": "12-19 (Sat)",
   "prevTt": 1,
@@ -80,15 +80,15 @@
   "changedFields": []
  },
  {
+  "service": "IHS1",
   "carrier": "KMTC",
   "vessel": "STAR FRONTIER",
   "voyage": "2624S",
-  "service": "IHS1",
+  "closedCarriers": "KMTC",
+  "bookingClosed": true,
   "etd": "12-20 (Sun)",
   "eta": "12-21 (Mon)",
   "tt": 1,
-  "closedCarriers": "KMTC",
-  "bookingClosed": true,
   "prevEtd": "12-20 (Sun)",
   "prevEta": "12-21 (Mon)",
   "prevTt": 1,
@@ -96,29 +96,33 @@
   "changedFields": []
  },
  {
+  "service": "IHS1",
   "carrier": "KMTC",
   "vessel": "SUNNY KALMIA",
   "voyage": "2624S",
-  "service": "IHS1",
-  "etd": "12-24 (Thu)",
-  "eta": "12-26 (Sat)",
-  "tt": 2,
   "bookingClosed": false,
+  "etd": "12-27 (Sun)",
+  "eta": "12-28 (Mon)",
+  "tt": 1,
   "prevEtd": "12-24 (Thu)",
   "prevEta": "12-26 (Sat)",
   "prevTt": 2,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ]
  },
  {
+  "service": "BIH",
   "carrier": "KMTC",
   "vessel": "STAR EXPLORER",
   "voyage": "2625S",
-  "service": "BIH",
+  "bookingClosed": false,
   "etd": "12-31 (Thu)",
   "eta": "01-01 (Fri)",
   "tt": 1,
-  "bookingClosed": false,
   "prevEtd": "12-31 (Thu)",
   "prevEta": "01-01 (Fri)",
   "prevTt": 1,
@@ -126,36 +130,18 @@
   "changedFields": []
  },
  {
+  "service": "IHS1",
   "carrier": "KMTC",
   "vessel": "STAR FRONTIER",
   "voyage": "2625S",
-  "service": "IHS1",
+  "bookingClosed": false,
   "etd": "01-02 (Sat)",
   "eta": "01-03 (Sun)",
   "tt": 1,
-  "bookingClosed": false,
   "prevEtd": "01-02 (Sat)",
-  "prevEta": "01-04 (Mon)",
-  "prevTt": 2,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
- },
- {
-  "carrier": "KMTC",
-  "vessel": "SUNNY KALMIA",
-  "voyage": "2701S",
-  "service": "IHS1",
-  "etd": "01-07 (Thu)",
-  "eta": "01-08 (Fri)",
-  "tt": 1,
-  "bookingClosed": false,
-  "status": "new",
-  "changedFields": [],
-  "prevEtd": "01-07 (Thu)",
-  "prevEta": "01-08 (Fri)",
-  "prevTt": 1
+  "prevEta": "01-03 (Sun)",
+  "prevTt": 1,
+  "status": "same",
+  "changedFields": []
  }
 ]

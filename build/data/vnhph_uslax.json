@@ -120,11 +120,11 @@
   "status": "departed"
  },
  {
+  "rotation": "Haiphong → Los Angeles",
+  "service": "PEARL",
   "carrier": "MSC",
   "vessel": "TBN",
   "voyage": "GQ650N",
-  "service": "PEARL",
-  "rotation": "Haiphong → Los Angeles",
   "etd": "12-10 (Thu)",
   "eta": "12-30 (Wed)",
   "tt": 20,
@@ -135,29 +135,26 @@
   "changedFields": []
  },
  {
+  "rotation": "Haiphong → Yantian → Los Angeles",
+  "service": "PEARL",
   "carrier": "MSC",
   "vessel": "MSC GIULIA",
   "voyage": "GQ650N",
-  "service": "PEARL",
-  "rotation": "Haiphong → Yantian → Los Angeles",
   "etd": "12-13 (Sun)",
   "eta": "01-03 (Sun)",
   "tt": 21,
   "prevEtd": "12-13 (Sun)",
-  "prevEta": "01-02 (Sat)",
-  "prevTt": 20,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
+  "prevEta": "01-03 (Sun)",
+  "prevTt": 21,
+  "status": "same",
+  "changedFields": []
  },
  {
+  "rotation": "Haiphong → Los Angeles (직항)",
+  "service": "AP1",
   "carrier": "WHL",
   "vessel": "HYUNDAI NEPTUNE",
   "voyage": "E047",
-  "service": "AP1",
-  "rotation": "Haiphong → Los Angeles (직항)",
   "etd": "12-13 (Sun)",
   "eta": "01-09 (Sat)",
   "tt": 27,
@@ -168,47 +165,41 @@
   "changedFields": []
  },
  {
+  "rotation": "Haiphong → Yantian → Los Angeles",
+  "service": "PEARL",
   "carrier": "MSC",
   "vessel": "MSC SHAY",
   "voyage": "GQ651N",
-  "service": "PEARL",
-  "rotation": "Haiphong → Yantian → Los Angeles",
   "etd": "12-21 (Mon)",
   "eta": "01-11 (Mon)",
   "tt": 21,
   "prevEtd": "12-21 (Mon)",
-  "prevEta": "01-10 (Sun)",
-  "prevTt": 20,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
+  "prevEta": "01-11 (Mon)",
+  "prevTt": 21,
+  "status": "same",
+  "changedFields": []
  },
  {
+  "rotation": "Haiphong → Yantian → Los Angeles",
+  "service": "PEARL",
   "carrier": "MSC",
   "vessel": "MSC BIANCA",
   "voyage": "GQ652N",
-  "service": "PEARL",
-  "rotation": "Haiphong → Yantian → Los Angeles",
   "etd": "12-24 (Thu)",
   "eta": "01-12 (Tue)",
   "tt": 19,
-  "prevEtd": "12-26 (Sat)",
-  "prevEta": "01-14 (Thu)",
+  "prevEtd": "12-24 (Thu)",
+  "prevEta": "01-12 (Tue)",
   "prevTt": 19,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
  },
  {
+  "rotation": "Haiphong → Los Angeles (직항)",
+  "service": "AP1",
   "carrier": "WHL",
   "vessel": "WAN HAI A19",
   "voyage": "E010",
-  "service": "AP1",
-  "rotation": "Haiphong → Los Angeles (직항)",
   "etd": "12-25 (Fri)",
   "eta": "01-19 (Tue)",
   "tt": 25,
@@ -219,29 +210,26 @@
   "changedFields": []
  },
  {
+  "rotation": "Haiphong → Yantian → Los Angeles",
+  "service": "PEARL",
   "carrier": "MSC",
   "vessel": "EXPRESS ATHENS",
   "voyage": "GQ653N",
-  "service": "PEARL",
-  "rotation": "Haiphong → Yantian → Los Angeles",
   "etd": "12-31 (Thu)",
   "eta": "01-20 (Wed)",
   "tt": 20,
-  "prevEtd": "01-04 (Mon)",
-  "prevEta": "01-24 (Sun)",
+  "prevEtd": "12-31 (Thu)",
+  "prevEta": "01-20 (Wed)",
   "prevTt": 20,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
  },
  {
+  "rotation": "Haiphong → Los Angeles (직항)",
+  "service": "AP1",
   "carrier": "WHL",
   "vessel": "ONE SINGAPORE",
   "voyage": "E522",
-  "service": "AP1",
-  "rotation": "Haiphong → Los Angeles (직항)",
   "etd": "01-05 (Tue)",
   "eta": "01-30 (Sat)",
   "tt": 25,

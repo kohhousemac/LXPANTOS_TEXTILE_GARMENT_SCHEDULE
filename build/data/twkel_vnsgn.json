@@ -80,10 +80,10 @@
   "changedFields": []
  },
  {
+  "service": "TW-VN-SEA SERVICE",
   "carrier": "WHL",
   "vessel": "INTERASIA VISION",
   "voyage": "S109",
-  "service": "TW-VN-SEA SERVICE",
   "etd": "12-13 (Sun)",
   "eta": "12-17 (Thu)",
   "tt": 4,
@@ -94,10 +94,10 @@
   "changedFields": []
  },
  {
+  "service": "Japan Kansai-Vietnam Service",
   "carrier": "WHL",
   "vessel": "WAN HAI 288",
   "voyage": "S116",
-  "service": "Japan Kansai-Vietnam Service",
   "etd": "12-15 (Tue)",
   "eta": "12-21 (Mon)",
   "tt": 6,
@@ -108,10 +108,10 @@
   "changedFields": []
  },
  {
+  "service": "TW-VN-SEA SERVICE",
   "carrier": "WHL",
   "vessel": "WAN HAI 286",
   "voyage": "S118",
-  "service": "TW-VN-SEA SERVICE",
   "etd": "12-19 (Sat)",
   "eta": "12-23 (Wed)",
   "tt": 4,
@@ -122,10 +122,10 @@
   "changedFields": []
  },
  {
+  "service": "Japan Kansai-Vietnam Service",
   "carrier": "WHL",
   "vessel": "WAN HAI 292",
   "voyage": "S076",
-  "service": "Japan Kansai-Vietnam Service",
   "etd": "12-22 (Tue)",
   "eta": "12-27 (Sun)",
   "tt": 5,
@@ -136,10 +136,10 @@
   "changedFields": []
  },
  {
+  "service": "Korea-Vietnam Service",
   "carrier": "WHL",
   "vessel": "WAN HAI 308",
   "voyage": "S065",
-  "service": "Korea-Vietnam Service",
   "etd": "12-29 (Tue)",
   "eta": "01-03 (Sun)",
   "tt": 5,
@@ -150,10 +150,10 @@
   "changedFields": []
  },
  {
+  "service": "TW-VN-SEA SERVICE",
   "carrier": "WHL",
   "vessel": "WAN HAI 287",
   "voyage": "S082",
-  "service": "TW-VN-SEA SERVICE",
   "etd": "12-30 (Wed)",
   "eta": "01-03 (Sun)",
   "tt": 4,
@@ -164,10 +164,10 @@
   "changedFields": []
  },
  {
+  "service": "TW-VN-SEA SERVICE",
   "carrier": "WHL",
   "vessel": "INTERASIA VISION",
   "voyage": "S110",
-  "service": "TW-VN-SEA SERVICE",
   "etd": "01-03 (Sun)",
   "eta": "01-07 (Thu)",
   "tt": 4,
@@ -178,27 +178,24 @@
   "changedFields": []
  },
  {
+  "service": "Japan Kansai-Vietnam Service",
   "carrier": "WHL",
   "vessel": "WAN HAI 288",
   "voyage": "S117",
-  "service": "Japan Kansai-Vietnam Service",
   "etd": "01-05 (Tue)",
   "eta": "01-10 (Sun)",
   "tt": 5,
   "prevEtd": "01-05 (Tue)",
-  "prevEta": "01-08 (Fri)",
-  "prevTt": 3,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
+  "prevEta": "01-10 (Sun)",
+  "prevTt": 5,
+  "status": "same",
+  "changedFields": []
  },
  {
+  "service": "Korea-Vietnam Service",
   "carrier": "WHL",
   "vessel": "WAN HAI 359",
   "voyage": "S049",
-  "service": "Korea-Vietnam Service",
   "etd": "01-06 (Wed)",
   "eta": "01-11 (Mon)",
   "tt": 5,

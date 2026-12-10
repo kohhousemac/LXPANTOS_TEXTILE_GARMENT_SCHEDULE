@@ -7441,5 +7441,89 @@
   "pod": "New York",
   "note": "11월",
   "source": "US FAK"
+ },
+ {
+  "routeId": "idjkt_usnyc",
+  "label": "Jakarta → New York",
+  "terms": "CY-CY",
+  "period": "2026-12",
+  "date": "2026-12-01",
+  "ft40": 9900,
+  "carrier": "HMM",
+  "pod": "New York",
+  "note": "12월",
+  "source": "US FAK"
+ },
+ {
+  "routeId": "idjkt_uslgb",
+  "label": "Jakarta → LA / Long Beach",
+  "terms": "CY-CY",
+  "period": "2026-12",
+  "date": "2026-12-01",
+  "ft40": 7900,
+  "carrier": "HMM",
+  "pod": "Los Angeles",
+  "note": "12월",
+  "source": "US FAK"
+ },
+ {
+  "routeId": "vnhph_usnyc",
+  "label": "Haiphong → New York",
+  "terms": "CY-CY",
+  "period": "2026-12",
+  "date": "2026-12-01",
+  "ft40": 9800,
+  "carrier": "MSC",
+  "pod": "New York",
+  "note": "12월",
+  "source": "US FAK"
+ },
+ {
+  "routeId": "vnhph_uslax",
+  "label": "Haiphong → LA / Long Beach",
+  "terms": "CY-CY",
+  "period": "2026-12",
+  "date": "2026-12-01",
+  "ft40": 7800,
+  "carrier": "ZIM",
+  "pod": "Los Angeles",
+  "note": "12월",
+  "source": "US FAK"
+ },
+ {
+  "routeId": "vnhph_uslax",
+  "label": "Haiphong → LA / Long Beach",
+  "terms": "CY-CY",
+  "period": "2026-12",
+  "date": "2026-12-01",
+  "ft40": 6900,
+  "carrier": "MSC",
+  "pod": "Los Angeles",
+  "note": "12월",
+  "source": "US FAK"
+ },
+ {
+  "routeId": "vnsgn_usnyc",
+  "label": "Ho Chi Minh → New York",
+  "terms": "CY-CY",
+  "period": "2026-12",
+  "date": "2026-12-01",
+  "ft40": 10000,
+  "carrier": "MSC",
+  "pod": "New York",
+  "note": "12월",
+  "source": "US FAK"
+ },
+ {
+  "routeId": "vnsgn_uslgb",
+  "label": "Ho Chi Minh → LA / Long Beach",
+  "terms": "CY-CY",
+  "period": "2026-12",
+  "date": "2026-12-01",
+  "ft40": 7000,
+  "carrier": "MSC",
+  "pod": "Los Angeles",
+  "note": "12월",
+  "source": "US FAK"
  }
 ]

@@ -53,10 +53,10 @@
   "prevTt": 31
  },
  {
+  "service": "MD3",
   "carrier": "YANG MING",
   "vessel": "MSC OLIVER",
   "voyage": "MD32649W",
-  "service": "MD3",
   "etd": "12-20 (Sun)",
   "eta": "01-21 (Thu)",
   "tt": 32,
@@ -67,10 +67,10 @@
   "changedFields": []
  },
  {
+  "service": "MD3",
   "carrier": "YANG MING",
   "vessel": "MSC VIVIANA",
   "voyage": "MD32650W",
-  "service": "MD3",
   "etd": "12-22 (Tue)",
   "eta": "01-27 (Wed)",
   "tt": 36,
@@ -81,10 +81,10 @@
   "changedFields": []
  },
  {
+  "service": "MD3",
   "carrier": "YANG MING",
   "vessel": "MSC ANNA",
   "voyage": "MD32651W",
-  "service": "MD3",
   "etd": "12-26 (Sat)",
   "eta": "02-03 (Wed)",
   "tt": 39,
@@ -95,10 +95,10 @@
   "changedFields": []
  },
  {
+  "service": "MD3",
   "carrier": "YANG MING",
   "vessel": "MSC DITTE",
   "voyage": "MD32652W",
-  "service": "MD3",
   "etd": "01-05 (Tue)",
   "eta": "02-10 (Wed)",
   "tt": 36,
@@ -109,10 +109,10 @@
   "changedFields": []
  },
  {
+  "service": "MD3",
   "carrier": "YANG MING",
   "vessel": "MSC MAYA",
   "voyage": "MD32653W",
-  "service": "MD3",
   "etd": "01-13 (Wed)",
   "eta": "02-21 (Sun)",
   "tt": 39,
@@ -123,10 +123,10 @@
   "changedFields": []
  },
  {
+  "service": "MD3",
   "carrier": "YANG MING",
   "vessel": "TBN",
   "voyage": "MD32701W",
-  "service": "MD3",
   "etd": "01-16 (Sat)",
   "eta": "02-24 (Wed)",
   "tt": 39,
@@ -137,10 +137,10 @@
   "changedFields": []
  },
  {
+  "service": "MD3",
   "carrier": "YANG MING",
   "vessel": "MSC REEF",
   "voyage": "MD32702W",
-  "service": "MD3",
   "etd": "01-23 (Sat)",
   "eta": "03-03 (Wed)",
   "tt": 39,
@@ -151,10 +151,10 @@
   "changedFields": []
  },
  {
+  "service": "MD3",
   "carrier": "YANG MING",
   "vessel": "MSC ISTANBUL",
   "voyage": "MD32703W",
-  "service": "MD3",
   "etd": "01-30 (Sat)",
   "eta": "03-10 (Wed)",
   "tt": 39,
@@ -165,10 +165,10 @@
   "changedFields": []
  },
  {
+  "service": "MD3",
   "carrier": "YANG MING",
   "vessel": "MSC LONDON",
   "voyage": "MD32704W",
-  "service": "MD3",
   "etd": "02-06 (Sat)",
   "eta": "03-17 (Wed)",
   "tt": 39,

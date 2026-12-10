@@ -135,11 +135,11 @@
   "status": "departed"
  },
  {
+  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
+  "service": "Asia Shuttle 5",
   "carrier": "MSK",
   "vessel": "MAERSK VARNA",
   "voyage": "650S",
-  "service": "",
-  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
   "etd": "12-12 (Sat)",
   "eta": "01-09 (Sat)",
   "tt": 28,
@@ -150,11 +150,11 @@
   "changedFields": []
  },
  {
+  "rotation": "Busan → Ningbo (T/S) → Port Said East",
+  "service": "TP7",
   "carrier": "MSK",
   "vessel": "HUDSON EXPRESS",
   "voyage": "649E",
-  "service": "",
-  "rotation": "Busan → Ningbo (T/S) → Port Said East",
   "etd": "12-13 (Sun)",
   "eta": "01-09 (Sat)",
   "tt": 27,
@@ -165,30 +165,26 @@
   "changedFields": []
  },
  {
+  "rotation": "Busan → Ningbo (T/S) → Port Said East",
+  "service": "TP7",
   "carrier": "MSK",
   "vessel": "POTOMAC EXPRESS",
   "voyage": "650E",
-  "service": "",
-  "rotation": "Busan → Ningbo (T/S) → Port Said East",
   "etd": "12-18 (Fri)",
   "eta": "01-23 (Sat)",
   "tt": 36,
-  "prevEtd": "12-16 (Wed)",
-  "prevEta": "01-16 (Sat)",
-  "prevTt": 31,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ]
+  "prevEtd": "12-18 (Fri)",
+  "prevEta": "01-23 (Sat)",
+  "prevTt": 36,
+  "status": "same",
+  "changedFields": []
  },
  {
+  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
+  "service": "Asia Shuttle 5",
   "carrier": "MSK",
   "vessel": "MAERSK VALLVIK",
   "voyage": "651S",
-  "service": "",
-  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
   "etd": "12-19 (Sat)",
   "eta": "01-16 (Sat)",
   "tt": 28,
@@ -199,11 +195,11 @@
   "changedFields": []
  },
  {
+  "rotation": "Busan → Ningbo (T/S) → Port Said East",
+  "service": "TP7",
   "carrier": "MSK",
   "vessel": "MAERSK KINLOSS",
   "voyage": "651E",
-  "service": "",
-  "rotation": "Busan → Ningbo (T/S) → Port Said East",
   "etd": "12-22 (Tue)",
   "eta": "01-23 (Sat)",
   "tt": 32,
@@ -214,11 +210,11 @@
   "changedFields": []
  },
  {
+  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
+  "service": "Asia Shuttle 5",
   "carrier": "MSK",
   "vessel": "MAERSK VIGO",
   "voyage": "652S",
-  "service": "",
-  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
   "etd": "12-26 (Sat)",
   "eta": "01-23 (Sat)",
   "tt": 28,
@@ -229,11 +225,11 @@
   "changedFields": []
  },
  {
+  "rotation": "Busan → Ningbo (T/S) → Port Said East",
+  "service": "TP7",
   "carrier": "MSK",
   "vessel": "COLORADO EXPRESS",
   "voyage": "652E",
-  "service": "",
-  "rotation": "Busan → Ningbo (T/S) → Port Said East",
   "etd": "12-28 (Mon)",
   "eta": "01-30 (Sat)",
   "tt": 33,
@@ -244,11 +240,11 @@
   "changedFields": []
  },
  {
+  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
+  "service": "Asia Shuttle 5",
   "carrier": "MSK",
   "vessel": "MAERSK VARNA",
   "voyage": "653S",
-  "service": "",
-  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
   "etd": "01-02 (Sat)",
   "eta": "01-30 (Sat)",
   "tt": 28,
@@ -259,11 +255,11 @@
   "changedFields": []
  },
  {
+  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
+  "service": "Asia Shuttle 5",
   "carrier": "MSK",
   "vessel": "MAERSK VALLVIK",
   "voyage": "701S",
-  "service": "",
-  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
   "etd": "01-09 (Sat)",
   "eta": "02-06 (Sat)",
   "tt": 28,
@@ -274,11 +270,11 @@
   "changedFields": []
  },
  {
+  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
+  "service": "Asia Shuttle 5",
   "carrier": "MSK",
   "vessel": "MAERSK VIGO",
   "voyage": "702S",
-  "service": "",
-  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
   "etd": "01-16 (Sat)",
   "eta": "02-13 (Sat)",
   "tt": 28,
@@ -289,11 +285,11 @@
   "changedFields": []
  },
  {
+  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
+  "service": "Asia Shuttle 5",
   "carrier": "MSK",
   "vessel": "MAERSK VARNA",
   "voyage": "703S",
-  "service": "",
-  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
   "etd": "01-23 (Sat)",
   "eta": "02-20 (Sat)",
   "tt": 28,
@@ -304,11 +300,11 @@
   "changedFields": []
  },
  {
+  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
+  "service": "Asia Shuttle 5",
   "carrier": "MSK",
   "vessel": "MAERSK VALLVIK",
   "voyage": "704S",
-  "service": "",
-  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
   "etd": "01-30 (Sat)",
   "eta": "02-27 (Sat)",
   "tt": 28,
