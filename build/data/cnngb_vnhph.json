@@ -64,8 +64,8 @@
   "eta": "12-13 (Sun)",
   "tt": 8,
   "prevEtd": "12-05 (Sat)",
-  "prevEta": "12-12 (Sat)",
-  "prevTt": 7,
+  "prevEta": "12-13 (Sun)",
+  "prevTt": 8,
   "status": "departed",
   "changedFields": []
  },
@@ -119,15 +119,11 @@
   "etd": "12-20 (Sun)",
   "eta": "12-27 (Sun)",
   "tt": 7,
-  "prevEtd": "12-19 (Sat)",
-  "prevEta": "12-25 (Fri)",
-  "prevTt": 6,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ]
+  "prevEtd": "12-20 (Sun)",
+  "prevEta": "12-27 (Sun)",
+  "prevTt": 7,
+  "status": "same",
+  "changedFields": []
  },
  {
   "service": "CJV4",
@@ -165,10 +161,10 @@
   "etd": "12-29 (Tue)",
   "eta": "01-02 (Sat)",
   "tt": 4,
-  "prevEtd": "",
-  "prevEta": "",
-  "prevTt": null,
-  "status": "new",
+  "prevEtd": "12-29 (Tue)",
+  "prevEta": "01-02 (Sat)",
+  "prevTt": 4,
+  "status": "same",
   "changedFields": []
  },
  {
@@ -179,10 +175,10 @@
   "etd": "01-03 (Sun)",
   "eta": "01-09 (Sat)",
   "tt": 6,
-  "prevEtd": "",
-  "prevEta": "",
-  "prevTt": null,
-  "status": "new",
+  "prevEtd": "01-03 (Sun)",
+  "prevEta": "01-09 (Sat)",
+  "prevTt": 6,
+  "status": "same",
   "changedFields": []
  },
  {
@@ -207,10 +203,10 @@
   "etd": "01-06 (Wed)",
   "eta": "01-12 (Tue)",
   "tt": 6,
-  "prevEtd": "",
-  "prevEta": "",
-  "prevTt": null,
-  "status": "new",
+  "prevEtd": "01-06 (Wed)",
+  "prevEta": "01-12 (Tue)",
+  "prevTt": 6,
+  "status": "same",
   "changedFields": []
  },
  {
@@ -235,10 +231,10 @@
   "etd": "01-13 (Wed)",
   "eta": "01-19 (Tue)",
   "tt": 6,
-  "prevEtd": "",
-  "prevEta": "",
-  "prevTt": null,
-  "status": "new",
+  "prevEtd": "01-13 (Wed)",
+  "prevEta": "01-19 (Tue)",
+  "prevTt": 6,
+  "status": "same",
   "changedFields": []
  },
  {
@@ -291,10 +287,10 @@
   "etd": "01-20 (Wed)",
   "eta": "01-26 (Tue)",
   "tt": 6,
-  "prevEtd": "",
-  "prevEta": "",
-  "prevTt": null,
-  "status": "new",
+  "prevEtd": "01-20 (Wed)",
+  "prevEta": "01-26 (Tue)",
+  "prevTt": 6,
+  "status": "same",
   "changedFields": []
  }
 ]

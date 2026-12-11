@@ -88,14 +88,11 @@
   "etd": "12-27 (Sun)",
   "eta": "02-03 (Wed)",
   "tt": 38,
-  "prevEtd": "12-26 (Sat)",
+  "prevEtd": "12-27 (Sun)",
   "prevEta": "02-03 (Wed)",
-  "prevTt": 39,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 38,
+  "status": "same",
+  "changedFields": []
  },
  {
   "service": "MD3",

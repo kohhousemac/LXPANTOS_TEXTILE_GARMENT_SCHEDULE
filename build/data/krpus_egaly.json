@@ -61,74 +61,60 @@
   "carrier": "CMA CGM",
   "vessel": "CMA CGM APOLLON",
   "voyage": "PHX0I0W19",
-  "rotation": "Busan → Ningbo → Shekou → Singapore → Alexandria",
   "etd": "12-11 (Fri)",
   "eta": "01-08 (Fri)",
   "tt": 28,
+  "rotation": "Busan → Ningbo → Shekou → Singapore → Alexandria",
   "prevEtd": "12-11 (Fri)",
-  "prevEta": "01-09 (Sat)",
-  "prevTt": 29,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
+  "prevEta": "01-08 (Fri)",
+  "prevTt": 28,
+  "status": "same",
+  "changedFields": []
  },
  {
   "service": "BEX2",
   "carrier": "CMA CGM",
   "vessel": "CMA CGM PLATINUM",
   "voyage": "PHX0K0W19",
-  "rotation": "Busan → Ningbo → Shekou → Singapore → Alexandria",
   "etd": "12-19 (Sat)",
   "eta": "01-14 (Thu)",
   "tt": 26,
-  "prevEtd": "12-20 (Sun)",
-  "prevEta": "01-19 (Tue)",
-  "prevTt": 30,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ]
+  "rotation": "Busan → Ningbo → Shekou → Singapore → Alexandria",
+  "prevEtd": "12-19 (Sat)",
+  "prevEta": "01-14 (Thu)",
+  "prevTt": 26,
+  "status": "same",
+  "changedFields": []
  },
  {
   "service": "BEX2",
   "carrier": "CMA CGM",
   "vessel": "CMA CGM SAO PAULO",
   "voyage": "PHX0M0W19",
-  "rotation": "Busan → Ningbo → Shekou → Singapore → Alexandria",
   "etd": "12-24 (Thu)",
   "eta": "01-21 (Thu)",
   "tt": 28,
-  "prevEtd": "12-25 (Fri)",
-  "prevEta": "01-24 (Sun)",
-  "prevTt": 30,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ]
+  "rotation": "Busan → Ningbo → Shekou → Singapore → Alexandria",
+  "prevEtd": "12-24 (Thu)",
+  "prevEta": "01-21 (Thu)",
+  "prevTt": 28,
+  "status": "same",
+  "changedFields": []
  },
  {
   "service": "BEX2",
   "carrier": "CMA CGM",
   "vessel": "CMA CGM ALCESTE",
   "voyage": "PHX0O0W19",
-  "rotation": "Busan → Ningbo → Shekou → Singapore → Alexandria",
   "etd": "12-31 (Thu)",
   "eta": "01-28 (Thu)",
   "tt": 28,
-  "prevEtd": "01-02 (Sat)",
-  "prevEta": "01-30 (Sat)",
+  "rotation": "Busan → Ningbo → Shekou → Singapore → Alexandria",
+  "prevEtd": "12-31 (Thu)",
+  "prevEta": "01-28 (Thu)",
   "prevTt": 28,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
  },
  {
   "service": "BEX2",
@@ -138,10 +124,10 @@
   "etd": "01-08 (Fri)",
   "eta": "02-04 (Thu)",
   "tt": 27,
-  "prevEtd": "",
-  "prevEta": "",
-  "prevTt": null,
-  "status": "new",
+  "prevEtd": "01-08 (Fri)",
+  "prevEta": "02-04 (Thu)",
+  "prevTt": 27,
+  "status": "same",
   "changedFields": []
  }
 ]

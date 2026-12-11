@@ -36,8 +36,8 @@
   "eta": "12-10 (Thu)",
   "tt": 5,
   "prevEtd": "12-05 (Sat)",
-  "prevEta": "12-09 (Wed)",
-  "prevTt": 4,
+  "prevEta": "12-10 (Thu)",
+  "prevTt": 5,
   "status": "departed",
   "changedFields": []
  },
@@ -49,10 +49,10 @@
   "etd": "12-14 (Mon)",
   "eta": "12-24 (Thu)",
   "tt": 10,
-  "prevEtd": "",
-  "prevEta": "",
-  "prevTt": null,
-  "status": "new",
+  "prevEtd": "12-14 (Mon)",
+  "prevEta": "12-24 (Thu)",
+  "prevTt": 10,
+  "status": "same",
   "changedFields": []
  },
  {
@@ -74,14 +74,17 @@
   "carrier": "SITC",
   "vessel": "SITC RUIDE",
   "voyage": "2626S",
-  "etd": "12-19 (Sat)",
-  "eta": "12-24 (Thu)",
+  "etd": "12-20 (Sun)",
+  "eta": "12-25 (Fri)",
   "tt": 5,
   "prevEtd": "12-19 (Sat)",
   "prevEta": "12-24 (Thu)",
   "prevTt": 5,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "service": "VTX2",
@@ -130,12 +133,12 @@
   "carrier": "SITC",
   "vessel": "SITC HONGKONG",
   "voyage": "2640S",
-  "etd": "01-16 (Sat)",
+  "etd": "01-15 (Fri)",
   "eta": "01-25 (Mon)",
-  "tt": 9,
-  "prevEtd": "01-15 (Fri)",
+  "tt": 10,
+  "prevEtd": "01-16 (Sat)",
   "prevEta": "01-25 (Mon)",
-  "prevTt": 10,
+  "prevTt": 9,
   "status": "changed",
   "changedFields": [
    "etd",

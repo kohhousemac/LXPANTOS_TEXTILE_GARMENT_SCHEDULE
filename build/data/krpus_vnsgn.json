@@ -96,7 +96,8 @@
   "prevEta": "12-02 (Wed)",
   "prevTt": 7,
   "status": "departed",
-  "changedFields": []
+  "changedFields": [],
+  "rotation": ""
  },
  {
   "carrier": "KMTC",
@@ -112,7 +113,8 @@
   "prevEta": "12-03 (Thu)",
   "prevTt": 8,
   "status": "departed",
-  "changedFields": []
+  "changedFields": [],
+  "rotation": ""
  },
  {
   "carrier": "DONGJIN",
@@ -145,7 +147,8 @@
   "prevEta": "12-03 (Thu)",
   "prevTt": 7,
   "status": "departed",
-  "changedFields": []
+  "changedFields": [],
+  "rotation": ""
  },
  {
   "carrier": "KMTC",
@@ -161,7 +164,8 @@
   "prevEta": "12-05 (Sat)",
   "prevTt": 8,
   "status": "departed",
-  "changedFields": []
+  "changedFields": [],
+  "rotation": ""
  },
  {
   "carrier": "KMTC",
@@ -177,7 +181,8 @@
   "prevEta": "12-07 (Mon)",
   "prevTt": 10,
   "status": "departed",
-  "changedFields": []
+  "changedFields": [],
+  "rotation": ""
  },
  {
   "service": "KHS1",
@@ -227,7 +232,8 @@
   "prevEta": "12-08 (Tue)",
   "prevTt": 6,
   "status": "departed",
-  "changedFields": []
+  "changedFields": [],
+  "rotation": ""
  },
  {
   "carrier": "PANOCEAN",
@@ -243,7 +249,8 @@
   "prevEta": "12-11 (Fri)",
   "prevTt": 9,
   "status": "departed",
-  "changedFields": []
+  "changedFields": [],
+  "rotation": ""
  },
  {
   "service": "KHS1",
@@ -293,7 +300,8 @@
   "prevEta": "12-14 (Mon)",
   "prevTt": 11,
   "status": "departed",
-  "changedFields": []
+  "changedFields": [],
+  "rotation": ""
  },
  {
   "service": "KTS",
@@ -313,16 +321,16 @@
   "changedFields": []
  },
  {
-  "service": "KPX",
   "carrier": "KMTC",
   "vessel": "KMTC OSAKA",
   "voyage": "2613S",
-  "bookingClosed": true,
-  "closedCarriers": "KMTC",
-  "rotation": "Busan → North Manila → Ho Chi Minh",
   "etd": "12-12 (Sat)",
   "eta": "12-25 (Fri)",
+  "service": "KPX",
+  "closedCarriers": "KMTC",
+  "bookingClosed": true,
   "tt": 13,
+  "rotation": "Busan → North Manila → Ho Chi Minh",
   "prevEtd": "12-12 (Sat)",
   "prevEta": "12-25 (Fri)",
   "prevTt": 13,
@@ -330,53 +338,32 @@
   "changedFields": []
  },
  {
-  "service": "KST",
   "carrier": "DONGJIN / KMTC / PANOCEAN",
   "vessel": "SAWASDEE SPICA",
   "voyage": "2613S",
-  "bookingClosed": false,
-  "closedCarriers": "KMTC / PANOCEAN",
-  "rotation": "Busan → Ho Chi Minh",
   "etd": "12-12 (Sat)",
   "eta": "12-17 (Thu)",
+  "service": "KST",
+  "closedCarriers": "DONGJIN / KMTC / PANOCEAN",
+  "bookingClosed": true,
   "tt": 5,
+  "rotation": "Busan → Ho Chi Minh",
   "prevEtd": "12-12 (Sat)",
-  "prevEta": "12-16 (Wed)",
-  "prevTt": 4,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
- },
- {
-  "service": "VTS",
-  "carrier": "DONGJIN / KMTC",
-  "vessel": "KMTC TAIPEIS",
-  "voyage": "2615S",
-  "bookingClosed": false,
-  "closedCarriers": "KMTC",
-  "altDates": "KMTC 12-16→12-23",
-  "rotation": "Busan → Kwangyang → Hong Kong → Ho Chi Minh",
-  "etd": "12-14 (Mon)",
-  "eta": "12-21 (Mon)",
-  "tt": 7,
-  "prevEtd": "12-14 (Mon)",
-  "prevEta": "12-21 (Mon)",
-  "prevTt": 7,
+  "prevEta": "12-17 (Thu)",
+  "prevTt": 5,
   "status": "same",
   "changedFields": []
  },
  {
-  "service": "NTX1",
   "carrier": "DONGJIN",
   "vessel": "PEGASUS PROTO",
   "voyage": "2615S",
-  "bookingClosed": false,
-  "rotation": "",
   "etd": "12-15 (Tue)",
   "eta": "12-19 (Sat)",
+  "service": "NTX1",
+  "bookingClosed": false,
   "tt": 4,
+  "rotation": "",
   "prevEtd": "12-15 (Tue)",
   "prevEta": "12-19 (Sat)",
   "prevTt": 4,
@@ -384,16 +371,16 @@
   "changedFields": []
  },
  {
-  "service": "KTS",
   "carrier": "KMTC",
   "vessel": "KMTC JAKARTA",
   "voyage": "2614S",
-  "bookingClosed": true,
-  "closedCarriers": "KMTC",
-  "rotation": "Busan → Ulsan → Hong Kong → Ho Chi Minh",
   "etd": "12-20 (Sun)",
   "eta": "12-27 (Sun)",
+  "service": "KTS",
+  "closedCarriers": "KMTC",
+  "bookingClosed": true,
   "tt": 7,
+  "rotation": "Busan → Ulsan → Hong Kong → Ho Chi Minh",
   "prevEtd": "12-20 (Sun)",
   "prevEta": "12-27 (Sun)",
   "prevTt": 7,
@@ -401,19 +388,36 @@
   "changedFields": []
  },
  {
-  "service": "KHS1",
+  "carrier": "KMTC",
+  "vessel": "SAWASDEE ATLANTIC",
+  "voyage": "2613S",
+  "etd": "12-21 (Mon)",
+  "eta": "12-28 (Mon)",
+  "service": "KTS",
+  "closedCarriers": "KMTC",
+  "bookingClosed": true,
+  "rotation": "Busan → Ulsan → Hong Kong → Ho Chi Minh",
+  "tt": 7,
+  "prevEtd": "",
+  "prevEta": "",
+  "prevTt": null,
+  "status": "new",
+  "changedFields": []
+ },
+ {
   "carrier": "KMTC",
   "vessel": "KMTC BANGKOK",
   "voyage": "2615S",
-  "bookingClosed": true,
-  "closedCarriers": "KMTC",
-  "rotation": "Busan → Kwangyang → Ho Chi Minh",
   "etd": "12-22 (Tue)",
-  "eta": "12-27 (Sun)",
-  "tt": 5,
+  "eta": "12-28 (Mon)",
+  "service": "KHS1",
+  "closedCarriers": "KMTC",
+  "bookingClosed": true,
+  "tt": 6,
+  "rotation": "Busan → Kwangyang → Ho Chi Minh",
   "prevEtd": "12-22 (Tue)",
-  "prevEta": "12-28 (Mon)",
-  "prevTt": 6,
+  "prevEta": "12-27 (Sun)",
+  "prevTt": 5,
   "status": "changed",
   "changedFields": [
    "eta",
@@ -421,16 +425,16 @@
   ]
  },
  {
-  "service": "KPX",
   "carrier": "KMTC",
   "vessel": "STARSHIP DRACO",
   "voyage": "2613S",
-  "bookingClosed": true,
-  "closedCarriers": "KMTC",
-  "rotation": "Busan → Pyeongtaek → North Manila → Ho Chi Minh",
   "etd": "12-22 (Tue)",
   "eta": "01-01 (Fri)",
+  "service": "KPX",
+  "closedCarriers": "KMTC",
+  "bookingClosed": true,
   "tt": 10,
+  "rotation": "Busan → Pyeongtaek → North Manila → Ho Chi Minh",
   "prevEtd": "12-22 (Tue)",
   "prevEta": "01-01 (Fri)",
   "prevTt": 10,
@@ -438,35 +442,38 @@
   "changedFields": []
  },
  {
-  "service": "KST",
   "carrier": "DONGJIN / KMTC / PANOCEAN",
   "vessel": "KMTC ULSAN",
   "voyage": "2620S",
-  "bookingClosed": true,
+  "etd": "12-27 (Sun)",
+  "eta": "01-03 (Sun)",
+  "service": "KST",
+  "altDates": "KMTC 12-26→01-02",
   "closedCarriers": "DONGJIN / KMTC / PANOCEAN",
-  "altDates": "PANOCEAN 12-27→01-03",
-  "rotation": "Busan → Ho Chi Minh",
-  "etd": "12-26 (Sat)",
-  "eta": "01-02 (Sat)",
+  "bookingClosed": true,
   "tt": 7,
+  "rotation": "Busan → Ho Chi Minh",
   "prevEtd": "12-26 (Sat)",
   "prevEta": "01-02 (Sat)",
   "prevTt": 7,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
-  "service": "KST",
   "carrier": "DONGJIN / KMTC / PANOCEAN",
   "vessel": "SAWASDEE SPICA",
   "voyage": "2614S",
-  "bookingClosed": false,
-  "closedCarriers": "PANOCEAN",
-  "altDates": "PANOCEAN 01-02→01-08",
-  "rotation": "Busan → Ho Chi Minh",
   "etd": "01-02 (Sat)",
   "eta": "01-07 (Thu)",
+  "service": "KST",
+  "altDates": "PANOCEAN 01-02→01-08",
+  "closedCarriers": "PANOCEAN",
+  "bookingClosed": false,
   "tt": 5,
+  "rotation": "Busan → Ho Chi Minh",
   "prevEtd": "01-02 (Sat)",
   "prevEta": "01-07 (Thu)",
   "prevTt": 5,
@@ -474,49 +481,35 @@
   "changedFields": []
  },
  {
-  "service": "VTS",
-  "carrier": "DONGJIN / KMTC",
-  "vessel": "KMTC TAIPEIS",
-  "voyage": "2616S",
-  "bookingClosed": false,
-  "altDates": "KMTC 01-05→01-12",
-  "rotation": "Busan → Kwangyang → Hong Kong → Ho Chi Minh",
-  "etd": "01-03 (Sun)",
-  "eta": "01-09 (Sat)",
-  "tt": 6,
-  "prevEtd": "01-03 (Sun)",
-  "prevEta": "01-09 (Sat)",
-  "prevTt": 6,
-  "status": "same",
-  "changedFields": []
- },
- {
-  "service": "KPX",
   "carrier": "KMTC",
   "vessel": "KMTC LAEM CHABANG",
   "voyage": "2614S",
-  "bookingClosed": true,
+  "etd": "01-03 (Sun)",
+  "eta": "01-13 (Wed)",
+  "service": "KPX",
   "closedCarriers": "KMTC",
-  "rotation": "Busan → North Manila → Ho Chi Minh",
-  "etd": "01-04 (Mon)",
-  "eta": "01-14 (Thu)",
+  "bookingClosed": true,
   "tt": 10,
+  "rotation": "Busan → North Manila → Ho Chi Minh",
   "prevEtd": "01-04 (Mon)",
   "prevEta": "01-14 (Thu)",
   "prevTt": 10,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
-  "service": "NTX1",
   "carrier": "DONGJIN",
   "vessel": "PEGASUS PROTO",
   "voyage": "2616S",
-  "bookingClosed": false,
-  "rotation": "",
   "etd": "01-04 (Mon)",
   "eta": "01-09 (Sat)",
+  "service": "NTX1",
+  "bookingClosed": false,
   "tt": 5,
+  "rotation": "",
   "prevEtd": "01-04 (Mon)",
   "prevEta": "01-09 (Sat)",
   "prevTt": 5,
@@ -524,15 +517,36 @@
   "changedFields": []
  },
  {
-  "service": "KVT",
+  "carrier": "DONGJIN / KMTC",
+  "vessel": "KMTC TAIPEIS",
+  "voyage": "2616S",
+  "etd": "01-05 (Tue)",
+  "eta": "01-12 (Tue)",
+  "service": "VTS",
+  "altDates": "DONGJIN 01-05→01-11",
+  "bookingClosed": false,
+  "tt": 7,
+  "rotation": "Busan → Kwangyang → Hong Kong → Ho Chi Minh",
+  "prevEtd": "01-03 (Sun)",
+  "prevEta": "01-09 (Sat)",
+  "prevTt": 6,
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ]
+ },
+ {
   "carrier": "DONGJIN / KMTC",
   "vessel": "PANCON BRIDGE",
   "voyage": "2701S",
-  "bookingClosed": false,
-  "rotation": "Busan → Hong Kong → Ho Chi Minh",
   "etd": "01-05 (Tue)",
   "eta": "01-11 (Mon)",
+  "service": "KVT",
+  "bookingClosed": false,
   "tt": 6,
+  "rotation": "Busan → Hong Kong → Ho Chi Minh",
   "prevEtd": "01-05 (Tue)",
   "prevEta": "01-11 (Mon)",
   "prevTt": 6,
@@ -540,19 +554,22 @@
   "changedFields": []
  },
  {
-  "service": "KHS1",
   "carrier": "KMTC",
   "vessel": "SAWASDEE INCHEON",
   "voyage": "2615S",
-  "bookingClosed": false,
-  "rotation": "Busan → Ulsan → Kwangyang → Ho Chi Minh",
   "etd": "01-05 (Tue)",
-  "eta": "01-11 (Mon)",
-  "tt": 6,
+  "eta": "01-12 (Tue)",
+  "service": "KHS1",
+  "bookingClosed": false,
+  "tt": 7,
+  "rotation": "Busan → Ulsan → Kwangyang → Ho Chi Minh",
   "prevEtd": "01-05 (Tue)",
   "prevEta": "01-11 (Mon)",
   "prevTt": 6,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  }
 ]

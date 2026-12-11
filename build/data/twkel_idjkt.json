@@ -32,14 +32,17 @@
   "carrier": "WHL",
   "vessel": "WAN HAI 376",
   "voyage": "S038",
-  "etd": "12-20 (Sun)",
+  "etd": "12-21 (Mon)",
   "eta": "12-29 (Tue)",
-  "tt": 9,
+  "tt": 8,
   "prevEtd": "12-20 (Sun)",
   "prevEta": "12-29 (Tue)",
   "prevTt": 9,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "service": "Taiwan - PRC - Indonesia Service",

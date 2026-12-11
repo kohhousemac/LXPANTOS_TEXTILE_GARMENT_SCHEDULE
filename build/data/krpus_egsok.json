@@ -234,13 +234,10 @@
   "eta": "01-22 (Fri)",
   "tt": 42,
   "prevEtd": "12-11 (Fri)",
-  "prevEta": "01-29 (Fri)",
-  "prevTt": 49,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
+  "prevEta": "01-22 (Fri)",
+  "prevTt": 42,
+  "status": "same",
+  "changedFields": []
  },
  {
   "service": "IEX",
@@ -267,13 +264,10 @@
   "eta": "02-05 (Fri)",
   "tt": 50,
   "prevEtd": "12-17 (Thu)",
-  "prevEta": "02-02 (Tue)",
-  "prevTt": 47,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
+  "prevEta": "02-05 (Fri)",
+  "prevTt": 50,
+  "status": "same",
+  "changedFields": []
  },
  {
   "service": "IEX",
@@ -299,14 +293,11 @@
   "etd": "12-17 (Thu)",
   "eta": "02-05 (Fri)",
   "tt": 50,
-  "prevEtd": "12-19 (Sat)",
+  "prevEtd": "12-17 (Thu)",
   "prevEta": "02-05 (Fri)",
-  "prevTt": 48,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 50,
+  "status": "same",
+  "changedFields": []
  },
  {
   "service": "BEX2",
@@ -317,14 +308,11 @@
   "etd": "12-19 (Sat)",
   "eta": "02-05 (Fri)",
   "tt": 48,
-  "prevEtd": "12-20 (Sun)",
+  "prevEtd": "12-19 (Sat)",
   "prevEta": "02-05 (Fri)",
-  "prevTt": 47,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 48,
+  "status": "same",
+  "changedFields": []
  },
  {
   "service": "IEX",
@@ -381,13 +369,10 @@
   "eta": "02-12 (Fri)",
   "tt": 52,
   "prevEtd": "12-22 (Tue)",
-  "prevEta": "02-19 (Fri)",
-  "prevTt": 59,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
+  "prevEta": "02-12 (Fri)",
+  "prevTt": 52,
+  "status": "same",
+  "changedFields": []
  },
  {
   "service": "EX1APL",
@@ -399,13 +384,10 @@
   "eta": "02-05 (Fri)",
   "tt": 44,
   "prevEtd": "12-23 (Wed)",
-  "prevEta": "02-12 (Fri)",
-  "prevTt": 51,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
+  "prevEta": "02-05 (Fri)",
+  "prevTt": 44,
+  "status": "same",
+  "changedFields": []
  },
  {
   "service": "BEX2",
@@ -416,15 +398,11 @@
   "etd": "12-24 (Thu)",
   "eta": "02-05 (Fri)",
   "tt": 43,
-  "prevEtd": "12-25 (Fri)",
-  "prevEta": "02-12 (Fri)",
-  "prevTt": 49,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ]
+  "prevEtd": "12-24 (Thu)",
+  "prevEta": "02-05 (Fri)",
+  "prevTt": 43,
+  "status": "same",
+  "changedFields": []
  },
  {
   "service": "IEX",
@@ -465,15 +443,11 @@
   "etd": "12-28 (Mon)",
   "eta": "02-12 (Fri)",
   "tt": 46,
-  "prevEtd": "12-30 (Wed)",
-  "prevEta": "02-19 (Fri)",
-  "prevTt": 51,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ]
+  "prevEtd": "12-28 (Mon)",
+  "prevEta": "02-12 (Fri)",
+  "prevTt": 46,
+  "status": "same",
+  "changedFields": []
  },
  {
   "service": "BEX2",
@@ -484,15 +458,11 @@
   "etd": "12-31 (Thu)",
   "eta": "02-12 (Fri)",
   "tt": 43,
-  "prevEtd": "01-02 (Sat)",
-  "prevEta": "02-19 (Fri)",
-  "prevTt": 48,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ]
+  "prevEtd": "12-31 (Thu)",
+  "prevEta": "02-12 (Fri)",
+  "prevTt": 43,
+  "status": "same",
+  "changedFields": []
  },
  {
   "service": "EX1APL",
@@ -503,15 +473,11 @@
   "etd": "01-01 (Fri)",
   "eta": "02-19 (Fri)",
   "tt": 49,
-  "prevEtd": "01-03 (Sun)",
-  "prevEta": "02-26 (Fri)",
-  "prevTt": 54,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ]
+  "prevEtd": "01-01 (Fri)",
+  "prevEta": "02-19 (Fri)",
+  "prevTt": 49,
+  "status": "same",
+  "changedFields": []
  },
  {
   "service": "IEX",
@@ -567,10 +533,10 @@
   "etd": "01-08 (Fri)",
   "eta": "02-26 (Fri)",
   "tt": 49,
-  "prevEtd": "",
-  "prevEta": "",
-  "prevTt": null,
-  "status": "new",
+  "prevEtd": "01-08 (Fri)",
+  "prevEta": "02-26 (Fri)",
+  "prevTt": 49,
+  "status": "same",
   "changedFields": []
  }
 ]

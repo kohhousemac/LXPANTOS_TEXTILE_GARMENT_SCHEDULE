@@ -47,7 +47,8 @@
   "prevEta": "12-14 (Mon)",
   "prevTt": 17,
   "status": "departed",
-  "changedFields": []
+  "changedFields": [],
+  "rotation": ""
  },
  {
   "service": "CKI",
@@ -101,37 +102,40 @@
   "changedFields": []
  },
  {
-  "service": "KIS1",
   "carrier": "KMTC",
-  "vessel": "BELAWAN",
-  "voyage": "2612S",
-  "bookingClosed": true,
+  "vessel": "TIANJIN VOYAGER",
+  "voyage": "2611S",
+  "etd": "12-12 (Sat)",
+  "eta": "12-23 (Wed)",
+  "service": "KIS1",
   "closedCarriers": "KMTC",
+  "bookingClosed": true,
   "rotation": "Busan → Hong Kong → Singapore → Jakarta",
-  "etd": "12-22 (Tue)",
-  "eta": "01-03 (Sun)",
-  "tt": 12,
-  "prevEtd": "12-22 (Tue)",
-  "prevEta": "01-03 (Sun)",
-  "prevTt": 12,
-  "status": "same",
+  "tt": 11,
+  "prevEtd": "",
+  "prevEta": "",
+  "prevTt": null,
+  "status": "new",
   "changedFields": []
  },
  {
-  "service": "KIS1",
   "carrier": "KMTC",
   "vessel": "KMTC SHIMIZU",
   "voyage": "2612S",
-  "bookingClosed": true,
-  "closedCarriers": "KMTC",
+  "etd": "01-04 (Mon)",
+  "eta": "01-13 (Wed)",
+  "service": "KIS1",
+  "bookingClosed": false,
+  "tt": 9,
   "rotation": "Busan → Hong Kong → Singapore → Jakarta",
-  "etd": "01-02 (Sat)",
-  "eta": "01-12 (Tue)",
-  "tt": 10,
   "prevEtd": "01-02 (Sat)",
   "prevEta": "01-12 (Tue)",
   "prevTt": 10,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ]
  }
 ]

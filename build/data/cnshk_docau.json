@@ -133,14 +133,11 @@
   "etd": "12-28 (Mon)",
   "eta": "02-15 (Mon)",
   "tt": 49,
-  "prevEtd": "12-29 (Tue)",
+  "prevEtd": "12-28 (Mon)",
   "prevEta": "02-15 (Mon)",
-  "prevTt": 48,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 49,
+  "status": "same",
+  "changedFields": []
  },
  {
   "service": "PEX2",
@@ -150,13 +147,10 @@
   "etd": "01-04 (Mon)",
   "eta": "02-21 (Sun)",
   "tt": 48,
-  "prevEtd": "01-05 (Tue)",
-  "prevEta": "02-22 (Mon)",
+  "prevEtd": "01-04 (Mon)",
+  "prevEta": "02-21 (Sun)",
   "prevTt": 48,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
  }
 ]

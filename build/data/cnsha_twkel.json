@@ -35,14 +35,11 @@
   "etd": "12-15 (Tue)",
   "eta": "12-17 (Thu)",
   "tt": 2,
-  "prevEtd": "12-16 (Wed)",
+  "prevEtd": "12-15 (Tue)",
   "prevEta": "12-17 (Thu)",
-  "prevTt": 1,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 2,
+  "status": "same",
+  "changedFields": []
  },
  {
   "service": "HDT",

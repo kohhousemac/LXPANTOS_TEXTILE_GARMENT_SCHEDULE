@@ -189,10 +189,10 @@
   "etd": "01-01 (Fri)",
   "eta": "01-08 (Fri)",
   "tt": 7,
-  "prevEtd": "",
-  "prevEta": "",
-  "prevTt": null,
-  "status": "new",
+  "prevEtd": "01-01 (Fri)",
+  "prevEta": "01-08 (Fri)",
+  "prevTt": 7,
+  "status": "same",
   "changedFields": []
  },
  {

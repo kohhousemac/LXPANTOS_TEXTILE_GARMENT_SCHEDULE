@@ -77,10 +77,10 @@
   "etd": "01-01 (Fri)",
   "eta": "01-05 (Tue)",
   "tt": 4,
-  "prevEtd": "",
-  "prevEta": "",
-  "prevTt": null,
-  "status": "new",
+  "prevEtd": "01-01 (Fri)",
+  "prevEta": "01-05 (Tue)",
+  "prevTt": 4,
+  "status": "same",
   "changedFields": []
  },
  {
@@ -91,10 +91,10 @@
   "etd": "01-08 (Fri)",
   "eta": "01-12 (Tue)",
   "tt": 4,
-  "prevEtd": "",
-  "prevEta": "",
-  "prevTt": null,
-  "status": "new",
+  "prevEtd": "01-08 (Fri)",
+  "prevEta": "01-12 (Tue)",
+  "prevTt": 4,
+  "status": "same",
   "changedFields": []
  },
  {
@@ -105,10 +105,10 @@
   "etd": "01-15 (Fri)",
   "eta": "01-19 (Tue)",
   "tt": 4,
-  "prevEtd": "",
-  "prevEta": "",
-  "prevTt": null,
-  "status": "new",
+  "prevEtd": "01-15 (Fri)",
+  "prevEta": "01-19 (Tue)",
+  "prevTt": 4,
+  "status": "same",
   "changedFields": []
  },
  {
@@ -119,10 +119,10 @@
   "etd": "01-22 (Fri)",
   "eta": "01-26 (Tue)",
   "tt": 4,
-  "prevEtd": "",
-  "prevEta": "",
-  "prevTt": null,
-  "status": "new",
+  "prevEtd": "01-22 (Fri)",
+  "prevEta": "01-26 (Tue)",
+  "prevTt": 4,
+  "status": "same",
   "changedFields": []
  }
 ]

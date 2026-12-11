@@ -2734,5 +2734,14 @@
   "change": "Removed",
   "old": "01-01 (Fri)",
   "new": ""
+ },
+ {
+  "id": "2026-12-11-0-Yantian|TIANJIN MAERSK",
+  "date": "2026-12-11",
+  "pol": "Yantian",
+  "vessel": "TIANJIN MAERSK",
+  "change": "ETD changed",
+  "old": "12-13 (Sun)",
+  "new": "12-12 (Sat)"
  }
 ]

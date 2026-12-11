@@ -130,14 +130,11 @@
   "etd": "12-29 (Tue)",
   "eta": "01-02 (Sat)",
   "tt": 4,
-  "prevEtd": "12-30 (Wed)",
-  "prevEta": "01-03 (Sun)",
+  "prevEtd": "12-29 (Tue)",
+  "prevEta": "01-02 (Sat)",
   "prevTt": 4,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
  },
  {
   "service": "Korea-Vietnam Service",
@@ -161,14 +158,11 @@
   "etd": "01-02 (Sat)",
   "eta": "01-06 (Wed)",
   "tt": 4,
-  "prevEtd": "01-03 (Sun)",
-  "prevEta": "01-07 (Thu)",
+  "prevEtd": "01-02 (Sat)",
+  "prevEta": "01-06 (Wed)",
   "prevTt": 4,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
  },
  {
   "service": "Japan Kansai-Vietnam Service",
