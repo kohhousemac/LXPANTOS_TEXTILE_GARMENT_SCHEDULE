@@ -46,14 +46,17 @@
   "carrier": "CMA CGM",
   "vessel": "CMA CGM ANDROMAQUE",
   "voyage": "PEX0F0E19",
-  "etd": "12-14 (Mon)",
+  "etd": "12-13 (Sun)",
   "eta": "01-25 (Mon)",
-  "tt": 42,
+  "tt": 43,
   "prevEtd": "12-14 (Mon)",
   "prevEta": "01-25 (Mon)",
   "prevTt": 42,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "service": "PEX2",
@@ -74,13 +77,30 @@
   "carrier": "CMA CGM",
   "vessel": "CMA CGM CYRANO",
   "voyage": "PEX0J0E19",
-  "etd": "12-30 (Wed)",
+  "etd": "12-27 (Sun)",
   "eta": "02-08 (Mon)",
-  "tt": 40,
+  "tt": 43,
   "prevEtd": "12-30 (Wed)",
   "prevEta": "02-08 (Mon)",
   "prevTt": 40,
-  "status": "same",
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
+ },
+ {
+  "service": "PEX2",
+  "carrier": "CMA CGM",
+  "vessel": "CSCL ZEEBRUGGE",
+  "voyage": "PEX0L0E19",
+  "etd": "01-03 (Sun)",
+  "eta": "02-15 (Mon)",
+  "tt": 43,
+  "prevEtd": "",
+  "prevEta": "",
+  "prevTt": null,
+  "status": "new",
   "changedFields": []
  }
 ]

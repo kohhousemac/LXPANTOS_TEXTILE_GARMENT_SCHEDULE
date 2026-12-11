@@ -6,7 +6,7 @@
   "headline": "",
   "url": "",
   "holiday": "",
-  "updatedAt": "2026-12-09T11:06:50Z"
+  "updatedAt": "2026-12-10T11:15:00Z"
  },
  {
   "country": "니카라과",
@@ -15,24 +15,24 @@
   "headline": "",
   "url": "",
   "holiday": "",
-  "updatedAt": "2026-12-09T11:06:50Z"
+  "updatedAt": "2026-12-10T11:15:00Z"
  },
  {
   "country": "파나마",
   "flag": "🇵🇦",
-  "hasIssue": false,
-  "headline": "",
-  "url": "",
+  "hasIssue": true,
+  "headline": "파나마운하, 12/27부터 네오파나막스 갑문 최대 흘수 49피트로 하향 (11월 역대 최저 강수)",
+  "url": "https://logistica360.pe/ajuste-de-calado-en-el-canal-de-panama-regira-desde-el-27-de-diciembre/",
   "holiday": "",
-  "updatedAt": "2026-12-09T11:06:50Z"
+  "updatedAt": "2026-12-10T11:15:00Z"
  },
  {
   "country": "엘살바도르",
   "flag": "🇸🇻",
-  "hasIssue": true,
-  "headline": "라우니온항, 150톤급 이동식 항만크레인 2기 반입 — 하역능력 확충",
-  "url": "https://www.elsalvador.com/dinero-y-negocios/entorno-economico/buque-carga-pesada-bandera-liberia-puerto-la-union/1307724/2026/",
+  "hasIssue": false,
+  "headline": "",
+  "url": "",
   "holiday": "",
-  "updatedAt": "2026-12-09T11:06:50Z"
+  "updatedAt": "2026-12-10T11:15:00Z"
  }
 ]

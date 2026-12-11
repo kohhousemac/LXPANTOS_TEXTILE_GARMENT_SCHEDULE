@@ -111,20 +111,6 @@
   "changedFields": []
  },
  {
-  "service": "NCX",
-  "carrier": "CNC",
-  "vessel": "CNC CHEETAH",
-  "voyage": "NCX0C0S89",
-  "etd": "12-17 (Thu)",
-  "eta": "12-19 (Sat)",
-  "tt": 2,
-  "prevEtd": "12-17 (Thu)",
-  "prevEta": "12-19 (Sat)",
-  "prevTt": 2,
-  "status": "same",
-  "changedFields": []
- },
- {
   "service": "China-Vietnam Service",
   "carrier": "WHL",
   "vessel": "WAN HAI 377",
@@ -141,16 +127,36 @@
  {
   "service": "NCX",
   "carrier": "CNC",
+  "vessel": "CNC CHEETAH",
+  "voyage": "NCX0C0S89",
+  "etd": "12-19 (Sat)",
+  "eta": "12-21 (Mon)",
+  "tt": 2,
+  "prevEtd": "12-17 (Thu)",
+  "prevEta": "12-19 (Sat)",
+  "prevTt": 2,
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
+ },
+ {
+  "service": "NCX",
+  "carrier": "CNC",
   "vessel": "CNC PUMA",
   "voyage": "NCX0E0S89",
-  "etd": "12-24 (Thu)",
-  "eta": "12-26 (Sat)",
+  "etd": "12-25 (Fri)",
+  "eta": "12-27 (Sun)",
   "tt": 2,
   "prevEtd": "12-24 (Thu)",
   "prevEta": "12-26 (Sat)",
   "prevTt": 2,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "service": "CHINA-THAILAND-KAMPUCHEA",
@@ -227,14 +233,18 @@
   "carrier": "CNC",
   "vessel": "CNC CHEETAH",
   "voyage": "NCX0I0S89",
-  "etd": "01-05 (Tue)",
-  "eta": "01-07 (Thu)",
-  "tt": 2,
+  "etd": "01-06 (Wed)",
+  "eta": "01-09 (Sat)",
+  "tt": 3,
   "prevEtd": "01-05 (Tue)",
   "prevEta": "01-07 (Thu)",
   "prevTt": 2,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ]
  },
  {
   "service": "China-Vietnam Service",
@@ -269,26 +279,29 @@
   "carrier": "CNC",
   "vessel": "CNC PUMA",
   "voyage": "NCX0K0S89",
-  "etd": "01-12 (Tue)",
-  "eta": "01-14 (Thu)",
+  "etd": "01-13 (Wed)",
+  "eta": "01-15 (Fri)",
   "tt": 2,
   "prevEtd": "01-12 (Tue)",
   "prevEta": "01-14 (Thu)",
   "prevTt": 2,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
-  "service": "CHINA-THAILAND-KAMPUCHEA",
+  "service": "China-Vietnam Service",
   "carrier": "WHL",
-  "vessel": "WAN HAI 290",
-  "voyage": "S095",
+  "vessel": "INTERASIA FORWARD",
+  "voyage": "S195",
   "etd": "01-16 (Sat)",
-  "eta": "01-18 (Mon)",
-  "tt": 2,
+  "eta": "01-20 (Wed)",
+  "tt": 4,
   "prevEtd": "01-16 (Sat)",
-  "prevEta": "01-18 (Mon)",
-  "prevTt": 2,
+  "prevEta": "01-20 (Wed)",
+  "prevTt": 4,
   "status": "same",
   "changedFields": []
  },
@@ -307,16 +320,16 @@
   "changedFields": []
  },
  {
-  "service": "China-Vietnam Service",
+  "service": "CHINA-THAILAND-KAMPUCHEA",
   "carrier": "WHL",
-  "vessel": "INTERASIA FORWARD",
-  "voyage": "S195",
+  "vessel": "WAN HAI 290",
+  "voyage": "S095",
   "etd": "01-16 (Sat)",
-  "eta": "01-20 (Wed)",
-  "tt": 4,
+  "eta": "01-18 (Mon)",
+  "tt": 2,
   "prevEtd": "01-16 (Sat)",
-  "prevEta": "01-20 (Wed)",
-  "prevTt": 4,
+  "prevEta": "01-18 (Mon)",
+  "prevTt": 2,
   "status": "same",
   "changedFields": []
  },

@@ -154,20 +154,6 @@
   "changedFields": []
  },
  {
-  "service": "SH2",
-  "carrier": "MSK",
-  "vessel": "MAERSK VLADIVOSTOK",
-  "voyage": "624N",
-  "etd": "12-27 (Sun)",
-  "eta": "01-06 (Wed)",
-  "tt": 10,
-  "prevEtd": "12-27 (Sun)",
-  "prevEta": "01-06 (Wed)",
-  "prevTt": 10,
-  "status": "same",
-  "changedFields": []
- },
- {
   "service": "CJV6",
   "carrier": "SITC",
   "vessel": "SITC YANTAI",
@@ -198,15 +184,15 @@
  {
   "service": "SH2",
   "carrier": "MSK",
-  "vessel": "MCC DANANG",
-  "voyage": "622N",
-  "etd": "01-03 (Sun)",
-  "eta": "01-13 (Wed)",
-  "tt": 10,
-  "prevEtd": "01-03 (Sun)",
-  "prevEta": "01-13 (Wed)",
-  "prevTt": 10,
-  "status": "same",
+  "vessel": "MAERSK CHATTOGRAM",
+  "voyage": "638N",
+  "etd": "01-01 (Fri)",
+  "eta": "01-08 (Fri)",
+  "tt": 7,
+  "prevEtd": "",
+  "prevEta": "",
+  "prevTt": null,
+  "status": "new",
   "changedFields": []
  },
  {
@@ -238,6 +224,20 @@
   "changedFields": []
  },
  {
+  "service": "CJV6",
+  "carrier": "SITC",
+  "vessel": "SITC YANTAI",
+  "voyage": "2703N",
+  "etd": "01-19 (Tue)",
+  "eta": "02-02 (Tue)",
+  "tt": 14,
+  "prevEtd": "01-19 (Tue)",
+  "prevEta": "02-02 (Tue)",
+  "prevTt": 14,
+  "status": "same",
+  "changedFields": []
+ },
+ {
   "service": "VTX2",
   "carrier": "SITC",
   "vessel": "TBN",
@@ -250,22 +250,5 @@
   "prevTt": 6,
   "status": "same",
   "changedFields": []
- },
- {
-  "service": "CJV6",
-  "carrier": "SITC",
-  "vessel": "SITC YANTAI",
-  "voyage": "2703N",
-  "etd": "01-19 (Tue)",
-  "eta": "02-02 (Tue)",
-  "tt": 14,
-  "prevEtd": "01-18 (Mon)",
-  "prevEta": "02-02 (Tue)",
-  "prevTt": 15,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
  }
 ]

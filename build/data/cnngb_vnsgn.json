@@ -1,19 +1,5 @@
 [
  {
-  "carrier": "SITC",
-  "vessel": "SITC RUNDE",
-  "voyage": "2624S",
-  "service": "VTX6",
-  "etd": "11-16 (Mon)",
-  "eta": "11-26 (Thu)",
-  "tt": 10,
-  "prevEtd": "11-16 (Mon)",
-  "prevEta": "11-26 (Thu)",
-  "prevTt": 10,
-  "changedFields": [],
-  "status": "departed"
- },
- {
   "service": "VTX6",
   "carrier": "SITC",
   "vessel": "SITC XIN",
@@ -24,20 +10,6 @@
   "prevEtd": "11-27 (Fri)",
   "prevEta": "12-07 (Mon)",
   "prevTt": 10,
-  "status": "departed",
-  "changedFields": []
- },
- {
-  "service": "VTX2",
-  "carrier": "SITC",
-  "vessel": "SITC RUIDE",
-  "voyage": "2624S",
-  "etd": "12-05 (Sat)",
-  "eta": "12-09 (Wed)",
-  "tt": 4,
-  "prevEtd": "12-05 (Sat)",
-  "prevEta": "12-09 (Wed)",
-  "prevTt": 4,
   "status": "departed",
   "changedFields": []
  },
@@ -53,6 +25,34 @@
   "prevEta": "12-15 (Tue)",
   "prevTt": 10,
   "status": "departed",
+  "changedFields": []
+ },
+ {
+  "service": "VTX2",
+  "carrier": "SITC",
+  "vessel": "SITC RUIDE",
+  "voyage": "2624S",
+  "etd": "12-05 (Sat)",
+  "eta": "12-10 (Thu)",
+  "tt": 5,
+  "prevEtd": "12-05 (Sat)",
+  "prevEta": "12-09 (Wed)",
+  "prevTt": 4,
+  "status": "departed",
+  "changedFields": []
+ },
+ {
+  "service": "VTX6",
+  "carrier": "SITC",
+  "vessel": "SITC RUNDE",
+  "voyage": "2626S",
+  "etd": "12-14 (Mon)",
+  "eta": "12-24 (Thu)",
+  "tt": 10,
+  "prevEtd": "",
+  "prevEta": "",
+  "prevTt": null,
+  "status": "new",
   "changedFields": []
  },
  {
@@ -126,18 +126,21 @@
   "changedFields": []
  },
  {
+  "service": "VTX8",
   "carrier": "SITC",
   "vessel": "SITC HONGKONG",
   "voyage": "2640S",
-  "service": "VTX8",
-  "etd": "01-15 (Fri)",
+  "etd": "01-16 (Sat)",
   "eta": "01-25 (Mon)",
-  "tt": 10,
+  "tt": 9,
   "prevEtd": "01-15 (Fri)",
   "prevEta": "01-25 (Mon)",
   "prevTt": 10,
-  "status": "new",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "service": "VTX2",
@@ -147,14 +150,11 @@
   "etd": "01-17 (Sun)",
   "eta": "01-22 (Fri)",
   "tt": 5,
-  "prevEtd": "01-16 (Sat)",
+  "prevEtd": "01-17 (Sun)",
   "prevEta": "01-22 (Fri)",
-  "prevTt": 6,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 5,
+  "status": "same",
+  "changedFields": []
  },
  {
   "service": "VTX6",

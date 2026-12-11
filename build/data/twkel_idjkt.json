@@ -49,14 +49,11 @@
   "etd": "12-31 (Thu)",
   "eta": "01-05 (Tue)",
   "tt": 5,
-  "prevEtd": "12-29 (Tue)",
+  "prevEtd": "12-31 (Thu)",
   "prevEta": "01-05 (Tue)",
-  "prevTt": 7,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 5,
+  "status": "same",
+  "changedFields": []
  },
  {
   "service": "Taiwan - PRC - Indonesia Service",

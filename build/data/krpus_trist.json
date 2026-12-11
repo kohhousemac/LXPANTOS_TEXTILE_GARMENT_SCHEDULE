@@ -85,14 +85,17 @@
   "carrier": "YANG MING",
   "vessel": "MSC ANNA",
   "voyage": "MD32651W",
-  "etd": "12-26 (Sat)",
+  "etd": "12-27 (Sun)",
   "eta": "02-03 (Wed)",
-  "tt": 39,
+  "tt": 38,
   "prevEtd": "12-26 (Sat)",
   "prevEta": "02-03 (Wed)",
   "prevTt": 39,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "service": "MD3",

@@ -32,14 +32,17 @@
   "carrier": "CUL",
   "vessel": "CUL XIAMEN",
   "voyage": "2633E",
-  "etd": "12-16 (Wed)",
+  "etd": "12-15 (Tue)",
   "eta": "12-17 (Thu)",
-  "tt": 1,
+  "tt": 2,
   "prevEtd": "12-16 (Wed)",
   "prevEta": "12-17 (Thu)",
   "prevTt": 1,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "service": "HDT",

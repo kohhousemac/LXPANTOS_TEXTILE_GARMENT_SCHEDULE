@@ -168,20 +168,6 @@
   "changedFields": []
  },
  {
-  "carrier": "MSK",
-  "vessel": "OKEE CORNELIA",
-  "voyage": "652N",
-  "service": "IA15",
-  "etd": "12-27 (Sun)",
-  "eta": "01-04 (Mon)",
-  "tt": 8,
-  "prevEtd": "12-27 (Sun)",
-  "prevEta": "01-04 (Mon)",
-  "prevTt": 8,
-  "status": "same",
-  "changedFields": []
- },
- {
   "service": "JTH",
   "carrier": "SITC",
   "vessel": "ERASMUS OASIS",
@@ -192,6 +178,20 @@
   "prevEtd": "12-27 (Sun)",
   "prevEta": "01-05 (Tue)",
   "prevTt": 9,
+  "status": "same",
+  "changedFields": []
+ },
+ {
+  "carrier": "MSK",
+  "vessel": "OKEE CORNELIA",
+  "voyage": "652N",
+  "service": "IA15",
+  "etd": "12-27 (Sun)",
+  "eta": "01-04 (Mon)",
+  "tt": 8,
+  "prevEtd": "12-27 (Sun)",
+  "prevEta": "01-04 (Mon)",
+  "prevTt": 8,
   "status": "same",
   "changedFields": []
  },
@@ -210,20 +210,6 @@
   "changedFields": []
  },
  {
-  "service": "VMI",
-  "carrier": "EMC",
-  "vessel": "EVER CANDID",
-  "voyage": "0568-094N",
-  "etd": "01-02 (Sat)",
-  "eta": "01-08 (Fri)",
-  "tt": 6,
-  "prevEtd": "01-02 (Sat)",
-  "prevEta": "01-08 (Fri)",
-  "prevTt": 6,
-  "status": "same",
-  "changedFields": []
- },
- {
   "carrier": "MSK",
   "vessel": "ERASMUS LEO",
   "voyage": "653N",
@@ -234,6 +220,20 @@
   "prevEtd": "01-02 (Sat)",
   "prevEta": "01-11 (Mon)",
   "prevTt": 9,
+  "status": "same",
+  "changedFields": []
+ },
+ {
+  "service": "VMI",
+  "carrier": "EMC",
+  "vessel": "EVER CANDID",
+  "voyage": "0568-094N",
+  "etd": "01-02 (Sat)",
+  "eta": "01-08 (Fri)",
+  "tt": 6,
+  "prevEtd": "01-02 (Sat)",
+  "prevEta": "01-08 (Fri)",
+  "prevTt": 6,
   "status": "same",
   "changedFields": []
  },

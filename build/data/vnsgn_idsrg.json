@@ -1,20 +1,6 @@
 [
  {
   "carrier": "EMC",
-  "vessel": "EVER CHASTE",
-  "voyage": "0562-098S",
-  "service": "",
-  "etd": "11-15 (Sun)",
-  "eta": "11-26 (Thu)",
-  "tt": 11,
-  "prevEtd": "11-15 (Sun)",
-  "prevEta": "11-26 (Thu)",
-  "prevTt": 11,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "EMC",
   "vessel": "EVER CONSIST",
   "voyage": "0563-072S",
   "service": "",

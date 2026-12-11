@@ -2698,5 +2698,41 @@
   "change": "Removed",
   "old": "12-25 (Fri)",
   "new": ""
+ },
+ {
+  "id": "2026-12-11-0-Yantian|TIANJIN MAERSK",
+  "date": "2026-12-11",
+  "pol": "Yantian",
+  "vessel": "TIANJIN MAERSK",
+  "change": "ETD changed",
+  "old": "12-12 (Sat)",
+  "new": "12-13 (Sun)"
+ },
+ {
+  "id": "2026-12-11-1-Yantian|TIANJIN MAERSK",
+  "date": "2026-12-11",
+  "pol": "Yantian",
+  "vessel": "TIANJIN MAERSK",
+  "change": "ETA changed",
+  "old": "01-14 (Thu)",
+  "new": "01-21 (Thu)"
+ },
+ {
+  "id": "2026-12-11-2-Ho Chi Minh|SHIMANAMI BAY",
+  "date": "2026-12-11",
+  "pol": "Ho Chi Minh",
+  "vessel": "SHIMANAMI BAY",
+  "change": "New sailing",
+  "old": "",
+  "new": "01-08 (Fri)"
+ },
+ {
+  "id": "2026-12-11-3-Ho Chi Minh|AMALFI BAY",
+  "date": "2026-12-11",
+  "pol": "Ho Chi Minh",
+  "vessel": "AMALFI BAY",
+  "change": "Removed",
+  "old": "01-01 (Fri)",
+  "new": ""
  }
 ]
