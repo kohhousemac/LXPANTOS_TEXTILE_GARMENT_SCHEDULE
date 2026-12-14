@@ -1,21 +1,5 @@
 [
  {
-  "service": "VTS",
-  "carrier": "KMTC",
-  "vessel": "KMTC TAIPEIS",
-  "voyage": "2614S",
-  "bookingClosed": true,
-  "closedCarriers": "KMTC",
-  "etd": "11-26 (Thu)",
-  "eta": "11-28 (Sat)",
-  "tt": 2,
-  "prevEtd": "11-26 (Thu)",
-  "prevEta": "11-28 (Sat)",
-  "prevTt": 2,
-  "status": "departed",
-  "changedFields": []
- },
- {
   "service": "KVT",
   "carrier": "KMTC",
   "vessel": "PANCON BRIDGE",
@@ -139,7 +123,7 @@
   "prevEtd": "12-13 (Sun)",
   "prevEta": "12-15 (Tue)",
   "prevTt": 2,
-  "status": "same",
+  "status": "departed",
   "changedFields": []
  },
  {
@@ -149,8 +133,9 @@
   "etd": "12-14 (Mon)",
   "eta": "12-17 (Thu)",
   "service": "VTS",
-  "bookingClosed": false,
+  "bookingClosed": true,
   "tt": 3,
+  "closedCarriers": "KMTC",
   "prevEtd": "12-14 (Mon)",
   "prevEta": "12-17 (Thu)",
   "prevTt": 3,
@@ -161,16 +146,20 @@
   "carrier": "KMTC",
   "vessel": "STARSHIP URSA",
   "voyage": "2616S",
-  "etd": "12-14 (Mon)",
-  "eta": "12-16 (Wed)",
+  "etd": "12-15 (Tue)",
+  "eta": "12-17 (Thu)",
   "service": "KVT",
-  "bookingClosed": false,
+  "bookingClosed": true,
   "tt": 2,
+  "closedCarriers": "KMTC",
   "prevEtd": "12-14 (Mon)",
   "prevEta": "12-16 (Wed)",
   "prevTt": 2,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "KMTC",
@@ -210,8 +199,9 @@
   "etd": "12-20 (Sun)",
   "eta": "12-22 (Tue)",
   "service": "KVT",
-  "bookingClosed": false,
+  "bookingClosed": true,
   "tt": 2,
+  "closedCarriers": "KMTC",
   "prevEtd": "12-20 (Sun)",
   "prevEta": "12-22 (Tue)",
   "prevTt": 2,
@@ -251,40 +241,6 @@
  },
  {
   "carrier": "KMTC",
-  "vessel": "KMTC JAKARTA",
-  "voyage": "2614S",
-  "etd": "12-24 (Thu)",
-  "eta": "12-27 (Sun)",
-  "service": "KTS",
-  "bookingClosed": false,
-  "tt": 3,
-  "prevEtd": "12-24 (Thu)",
-  "prevEta": "12-27 (Sun)",
-  "prevTt": 3,
-  "status": "same",
-  "changedFields": []
- },
- {
-  "carrier": "KMTC",
-  "vessel": "SAWASDEE ATLANTIC",
-  "voyage": "2613S",
-  "etd": "12-25 (Fri)",
-  "eta": "12-28 (Mon)",
-  "service": "KTS",
-  "bookingClosed": false,
-  "tt": 3,
-  "prevEtd": "12-21 (Mon)",
-  "prevEta": "12-23 (Wed)",
-  "prevTt": 2,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ]
- },
- {
-  "carrier": "KMTC",
   "vessel": "HIRANYA BHUM",
   "voyage": "019S",
   "etd": "12-26 (Sat)",
@@ -298,6 +254,24 @@
   "prevTt": 3,
   "status": "same",
   "changedFields": []
+ },
+ {
+  "carrier": "KMTC",
+  "vessel": "SAWASDEE ATLANTIC",
+  "voyage": "2613S",
+  "etd": "12-26 (Sat)",
+  "eta": "12-28 (Mon)",
+  "service": "KTS",
+  "bookingClosed": false,
+  "tt": 2,
+  "prevEtd": "12-25 (Fri)",
+  "prevEta": "12-28 (Mon)",
+  "prevTt": 3,
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "carrier": "KMTC",
@@ -316,33 +290,39 @@
  },
  {
   "carrier": "KMTC",
-  "vessel": "SAWASDEE VEGA",
-  "voyage": "2616S",
-  "etd": "01-03 (Sun)",
-  "eta": "01-06 (Wed)",
-  "service": "VTS",
+  "vessel": "KMTC JAKARTA",
+  "voyage": "2614S",
+  "etd": "12-28 (Mon)",
+  "eta": "12-31 (Thu)",
+  "service": "KTS",
   "bookingClosed": false,
   "tt": 3,
-  "prevEtd": "01-03 (Sun)",
-  "prevEta": "01-06 (Wed)",
+  "prevEtd": "12-24 (Thu)",
+  "prevEta": "12-27 (Sun)",
   "prevTt": 3,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "KMTC",
-  "vessel": "STARSHIP URSA",
-  "voyage": "2617S",
+  "vessel": "SAWASDEE VEGA",
+  "voyage": "2616S",
   "etd": "01-04 (Mon)",
   "eta": "01-06 (Wed)",
-  "service": "KVT",
+  "service": "VTS",
   "bookingClosed": false,
   "tt": 2,
-  "prevEtd": "01-04 (Mon)",
+  "prevEtd": "01-03 (Sun)",
   "prevEta": "01-06 (Wed)",
-  "prevTt": 2,
-  "status": "same",
-  "changedFields": []
+  "prevTt": 3,
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "carrier": "KMTC",
@@ -361,6 +341,24 @@
  },
  {
   "carrier": "KMTC",
+  "vessel": "STARSHIP URSA",
+  "voyage": "2617S",
+  "etd": "01-05 (Tue)",
+  "eta": "01-07 (Thu)",
+  "service": "KVT",
+  "bookingClosed": false,
+  "tt": 2,
+  "prevEtd": "01-04 (Mon)",
+  "prevEta": "01-06 (Wed)",
+  "prevTt": 2,
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
+ },
+ {
+  "carrier": "KMTC",
   "vessel": "SYMEON P",
   "voyage": "040S",
   "etd": "01-05 (Tue)",
@@ -372,6 +370,52 @@
   "prevEta": "01-08 (Fri)",
   "prevTt": 3,
   "status": "same",
+  "changedFields": []
+ },
+ {
+  "carrier": "KMTC",
+  "vessel": "PANCON BRIDGE",
+  "voyage": "2701S",
+  "service": "KVT",
+  "bookingClosed": false,
+  "etd": "01-09 (Sat)",
+  "eta": "01-11 (Mon)",
+  "tt": 2,
+  "prevEtd": "",
+  "prevEta": "",
+  "prevTt": null,
+  "status": "new",
+  "changedFields": []
+ },
+ {
+  "carrier": "KMTC",
+  "vessel": "YM CREDIBILITY",
+  "voyage": "151S",
+  "service": "CT2",
+  "closedCarriers": "KMTC",
+  "bookingClosed": true,
+  "etd": "01-09 (Sat)",
+  "eta": "01-13 (Wed)",
+  "tt": 4,
+  "prevEtd": "",
+  "prevEta": "",
+  "prevTt": null,
+  "status": "new",
+  "changedFields": []
+ },
+ {
+  "carrier": "KMTC",
+  "vessel": "KMTC TAIPEIS",
+  "voyage": "2616S",
+  "service": "VTS",
+  "bookingClosed": false,
+  "etd": "01-10 (Sun)",
+  "eta": "01-12 (Tue)",
+  "tt": 2,
+  "prevEtd": "",
+  "prevEta": "",
+  "prevTt": null,
+  "status": "new",
   "changedFields": []
  }
 ]

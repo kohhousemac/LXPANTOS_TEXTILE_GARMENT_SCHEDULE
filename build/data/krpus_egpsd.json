@@ -146,7 +146,7 @@
   "prevEtd": "12-12 (Sat)",
   "prevEta": "01-09 (Sat)",
   "prevTt": 28,
-  "status": "same",
+  "status": "departed",
   "changedFields": []
  },
  {
@@ -161,7 +161,7 @@
   "prevEtd": "12-13 (Sun)",
   "prevEta": "01-09 (Sat)",
   "prevTt": 27,
-  "status": "same",
+  "status": "departed",
   "changedFields": []
  },
  {
@@ -171,13 +171,16 @@
   "voyage": "650E",
   "rotation": "Busan → Ningbo (T/S) → Port Said East",
   "etd": "12-18 (Fri)",
-  "eta": "01-23 (Sat)",
-  "tt": 36,
+  "eta": "01-16 (Sat)",
+  "tt": 29,
   "prevEtd": "12-18 (Fri)",
   "prevEta": "01-23 (Sat)",
   "prevTt": 36,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  },
  {
   "service": "Asia Shuttle 5",
@@ -312,6 +315,21 @@
   "prevEta": "02-27 (Sat)",
   "prevTt": 28,
   "status": "same",
+  "changedFields": []
+ },
+ {
+  "service": "Asia Shuttle 5",
+  "carrier": "MSK",
+  "vessel": "MAERSK VIGO",
+  "voyage": "705S",
+  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
+  "etd": "02-06 (Sat)",
+  "eta": "03-06 (Sat)",
+  "tt": 28,
+  "prevEtd": "",
+  "prevEta": "",
+  "prevTt": null,
+  "status": "new",
   "changedFields": []
  }
 ]

@@ -110,7 +110,7 @@
   "prevEtd": "12-11 (Fri)",
   "prevEta": "12-24 (Thu)",
   "prevTt": 13,
-  "status": "same",
+  "status": "departed",
   "changedFields": []
  },
  {
@@ -123,6 +123,7 @@
   "altDates": "NAMSUNG 12-17→12-28",
   "bookingClosed": false,
   "tt": 12,
+  "closedCarriers": "KMTC",
   "prevEtd": "12-16 (Wed)",
   "prevEta": "12-28 (Mon)",
   "prevTt": 12,
@@ -160,13 +161,12 @@
   "changedFields": []
  },
  {
-  "carrier": "KMTC / NAMSUNG",
+  "carrier": "KMTC",
   "vessel": "KMTC XIAMEN",
   "voyage": "2610N",
   "etd": "12-29 (Tue)",
   "eta": "01-08 (Fri)",
   "service": "ANX",
-  "altDates": "NAMSUNG 12-29→01-22",
   "bookingClosed": false,
   "tt": 10,
   "prevEtd": "12-29 (Tue)",
@@ -206,22 +206,7 @@
   "changedFields": []
  },
  {
-  "carrier": "NAMSUNG",
-  "vessel": "YEOSU VOYAGER",
-  "voyage": "2610N",
-  "etd": "01-06 (Wed)",
-  "eta": "01-31 (Sun)",
-  "service": "ANX",
-  "bookingClosed": false,
-  "tt": 25,
-  "prevEtd": "01-06 (Wed)",
-  "prevEta": "01-31 (Sun)",
-  "prevTt": 25,
-  "status": "same",
-  "changedFields": []
- },
- {
-  "carrier": "NAMSUNG",
+  "carrier": "KMTC / NAMSUNG",
   "vessel": "STARSHIP JUPITER",
   "voyage": "2610N",
   "etd": "01-08 (Fri)",
@@ -229,10 +214,26 @@
   "service": "ANX",
   "bookingClosed": false,
   "tt": 14,
+  "altDates": "KMTC 01-09→01-24",
   "prevEtd": "01-08 (Fri)",
   "prevEta": "01-22 (Fri)",
   "prevTt": 14,
   "status": "same",
+  "changedFields": []
+ },
+ {
+  "carrier": "KMTC",
+  "vessel": "YEOSU VOYAGER",
+  "voyage": "2610N",
+  "service": "ANX",
+  "bookingClosed": false,
+  "etd": "01-11 (Mon)",
+  "eta": "01-23 (Sat)",
+  "tt": 12,
+  "prevEtd": "",
+  "prevEta": "",
+  "prevTt": null,
+  "status": "new",
   "changedFields": []
  }
 ]

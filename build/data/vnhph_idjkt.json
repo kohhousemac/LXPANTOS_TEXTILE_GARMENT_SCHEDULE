@@ -1,19 +1,5 @@
 [
  {
-  "carrier": "SITC",
-  "vessel": "SITC LIANYUNGANG",
-  "voyage": "2632S",
-  "service": "JTH",
-  "etd": "11-19 (Thu)",
-  "eta": "11-27 (Fri)",
-  "tt": 8,
-  "prevEtd": "11-19 (Thu)",
-  "prevEta": "11-27 (Fri)",
-  "prevTt": 8,
-  "status": "departed",
-  "changedFields": []
- },
- {
   "service": "JTH",
   "carrier": "SITC",
   "vessel": "ERASMUS OASIS",

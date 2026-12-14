@@ -1,20 +1,5 @@
 [
  {
-  "carrier": "MSC",
-  "vessel": "EXPRESS ATHENS",
-  "voyage": "GQ645N",
-  "service": "",
-  "etd": "11-08 (Sun)",
-  "eta": "11-28 (Sat)",
-  "tt": 20,
-  "rotation": "Haiphong → Los Angeles (직항)",
-  "prevEtd": "11-08 (Sun)",
-  "prevEta": "11-28 (Sat)",
-  "prevTt": 20,
-  "changedFields": [],
-  "status": "departed"
- },
- {
   "carrier": "WHL",
   "vessel": "WAN HAI A01",
   "voyage": "E021",
@@ -131,7 +116,7 @@
   "prevEtd": "12-13 (Sun)",
   "prevEta": "01-03 (Sun)",
   "prevTt": 21,
-  "status": "same",
+  "status": "departed",
   "changedFields": []
  },
  {

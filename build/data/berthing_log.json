@@ -3,16 +3,6 @@
   "routeId": "krpus_vnsgn",
   "pod": "Ho Chi Minh",
   "vessel": "DONGJIN CONFIDENT",
-  "voyage": "0152",
-  "eta": "2026-10-07 16:30",
-  "etb": "2026-10-07 22:00",
-  "wait_hours": 5.5,
-  "observedAt": "2026-11-27"
- },
- {
-  "routeId": "krpus_vnsgn",
-  "pod": "Ho Chi Minh",
-  "vessel": "DONGJIN CONFIDENT",
   "voyage": "0153",
   "eta": "2026-10-31 01:00",
   "etb": "2026-10-31 06:50",
@@ -108,5 +98,95 @@
   "etb": "2026-11-23 17:00",
   "wait_hours": 24.0,
   "observedAt": "2026-12-05"
+ },
+ {
+  "routeId": "cnsha_krpus",
+  "pod": "Busan",
+  "vessel": "KMTC INCHEON",
+  "voyage": "2610N",
+  "eta": "2026-12-05 21:24",
+  "etb": "2026-12-06 23:15",
+  "wait_hours": 25.85,
+  "observedAt": "2026-12-12"
+ },
+ {
+  "routeId": "vnsgn_krpus",
+  "pod": "Busan",
+  "vessel": "STARSHIP URSA",
+  "voyage": "2615N",
+  "eta": "2026-12-09 19:30",
+  "etb": "2026-12-11 00:10",
+  "wait_hours": 28.67,
+  "observedAt": "2026-12-12"
+ },
+ {
+  "routeId": "vnsgn_krinc",
+  "pod": "Incheon",
+  "vessel": "STARSHIP AQUILA",
+  "voyage": "2613N",
+  "eta": "2026-12-10 20:00",
+  "etb": "2026-12-11 08:30",
+  "wait_hours": 12.5,
+  "observedAt": "2026-12-12"
+ },
+ {
+  "routeId": "vnhph_krpus",
+  "pod": "Busan",
+  "vessel": "SUNNY ACACIA",
+  "voyage": "2618N",
+  "eta": "2026-12-10 18:36",
+  "etb": "2026-12-11 21:00",
+  "wait_hours": 26.4,
+  "observedAt": "2026-12-12"
+ },
+ {
+  "routeId": "vnhph_krinc",
+  "pod": "Incheon",
+  "vessel": "SKY MOON",
+  "voyage": "2620N",
+  "eta": "2026-12-11 06:00",
+  "etb": "2026-12-11 22:00",
+  "wait_hours": 16.0,
+  "observedAt": "2026-12-12"
+ },
+ {
+  "routeId": "krpus_vnsgn",
+  "pod": "Ho Chi Minh",
+  "vessel": "HEUNG-A HOCHIMINH",
+  "voyage": "2614S",
+  "eta": "2026-12-11 02:30",
+  "etb": "2026-12-11 12:30",
+  "wait_hours": 10.0,
+  "observedAt": "2026-12-12"
+ },
+ {
+  "routeId": "krpus_idjkt",
+  "pod": "Jakarta",
+  "vessel": "BELAWAN",
+  "voyage": "2611S",
+  "eta": "2026-12-06 19:54",
+  "etb": "2026-12-08 12:02",
+  "wait_hours": 40.13,
+  "observedAt": "2026-12-12"
+ },
+ {
+  "routeId": "cnsha_krinc",
+  "pod": "Incheon",
+  "vessel": "SUNNY LAUREL",
+  "voyage": "2627N",
+  "eta": "2026-12-11 02:54",
+  "etb": "2026-12-11 19:06",
+  "wait_hours": 16.2,
+  "observedAt": "2026-12-12"
+ },
+ {
+  "routeId": "idjkt_krinc",
+  "pod": "Incheon",
+  "vessel": "KMTC XIAMEN",
+  "voyage": "2609N",
+  "eta": "2026-12-10 01:42",
+  "etb": "2026-12-11 02:00",
+  "wait_hours": 24.3,
+  "observedAt": "2026-12-12"
  }
 ]

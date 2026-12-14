@@ -1,21 +1,5 @@
 [
  {
-  "carrier": "KMTC",
-  "vessel": "KMTC HOCHIMINH",
-  "voyage": "2611S",
-  "service": "KIS1",
-  "etd": "11-19 (Thu)",
-  "eta": "11-27 (Fri)",
-  "tt": 8,
-  "closedCarriers": "KMTC",
-  "bookingClosed": true,
-  "prevEtd": "11-19 (Thu)",
-  "prevEta": "11-27 (Fri)",
-  "prevTt": 8,
-  "changedFields": [],
-  "status": "departed"
- },
- {
   "service": "KIS1",
   "carrier": "KMTC",
   "vessel": "BELAWAN",
@@ -89,31 +73,27 @@
   "closedCarriers": "KMTC",
   "bookingClosed": true,
   "tt": 8,
-  "prevEtd": "12-26 (Sat)",
-  "prevEta": "01-03 (Sun)",
+  "prevEtd": "12-27 (Sun)",
+  "prevEta": "01-04 (Mon)",
   "prevTt": 8,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",
   "vessel": "KMTC SHIMIZU",
   "voyage": "2612S",
-  "etd": "01-08 (Fri)",
+  "etd": "01-07 (Thu)",
   "eta": "01-13 (Wed)",
   "service": "KIS1",
   "bookingClosed": false,
-  "tt": 5,
-  "prevEtd": "01-06 (Wed)",
-  "prevEta": "01-12 (Tue)",
-  "prevTt": 6,
+  "tt": 6,
+  "prevEtd": "01-08 (Fri)",
+  "prevEta": "01-13 (Wed)",
+  "prevTt": 5,
   "status": "changed",
   "changedFields": [
    "etd",
-   "eta",
    "tt"
   ]
  }

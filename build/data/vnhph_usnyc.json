@@ -131,7 +131,7 @@
   "prevEtd": "12-12 (Sat)",
   "prevEta": "01-23 (Sat)",
   "prevTt": 42,
-  "status": "same",
+  "status": "departed",
   "changedFields": []
  },
  {
@@ -140,14 +140,17 @@
   "vessel": "MSC MAEVA",
   "voyage": "GU648W",
   "etd": "12-14 (Mon)",
-  "eta": "01-15 (Fri)",
-  "tt": 32,
-  "rotation": "Haiphong → Vung Tau → Singapore → New York",
+  "eta": "01-14 (Thu)",
+  "tt": 31,
+  "rotation": "Haiphong → Dong Nai → Singapore → New York",
   "prevEtd": "12-14 (Mon)",
   "prevEta": "01-15 (Fri)",
   "prevTt": 32,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  },
  {
   "service": "TWS",
@@ -214,14 +217,33 @@
   "carrier": "MSC",
   "vessel": "MSC CRISTINA",
   "voyage": "GU652W",
-  "etd": "01-03 (Sun)",
-  "eta": "02-04 (Thu)",
-  "tt": 32,
+  "etd": "01-04 (Mon)",
+  "eta": "02-07 (Sun)",
+  "tt": 34,
   "rotation": "Haiphong → Vung Tau → Singapore → New York",
   "prevEtd": "01-03 (Sun)",
   "prevEta": "02-04 (Thu)",
   "prevTt": 32,
-  "status": "same",
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ]
+ },
+ {
+  "service": "AMERICA SERVICE",
+  "carrier": "MSC",
+  "vessel": "MSC DENISSE X",
+  "voyage": "GU653W",
+  "rotation": "Haiphong → Vung Tau → Singapore → New York",
+  "etd": "01-10 (Sun)",
+  "eta": "02-11 (Thu)",
+  "tt": 32,
+  "prevEtd": "",
+  "prevEta": "",
+  "prevTt": null,
+  "status": "new",
   "changedFields": []
  }
 ]

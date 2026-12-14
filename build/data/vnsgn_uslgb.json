@@ -155,14 +155,17 @@
   "vessel": "MSC NEW YORK",
   "voyage": "FV649N",
   "etd": "12-16 (Wed)",
-  "eta": "01-05 (Tue)",
-  "tt": 20,
+  "eta": "01-06 (Wed)",
+  "tt": 21,
   "rotation": "Vung Tau → Yantian → Xiamen → Long Beach",
   "prevEtd": "12-16 (Wed)",
   "prevEta": "01-05 (Tue)",
   "prevTt": 20,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  },
  {
   "service": "AP1",
@@ -185,14 +188,17 @@
   "vessel": "MSC LENI",
   "voyage": "FV650N",
   "etd": "12-24 (Thu)",
-  "eta": "01-13 (Wed)",
-  "tt": 20,
+  "eta": "01-15 (Fri)",
+  "tt": 22,
   "rotation": "Vung Tau → Yantian → Xiamen → Long Beach",
   "prevEtd": "12-24 (Thu)",
   "prevEta": "01-13 (Wed)",
   "prevTt": 20,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  },
  {
   "service": "AP1",
@@ -214,30 +220,37 @@
   "carrier": "MSC",
   "vessel": "MSC HAMBURG",
   "voyage": "FV651N",
-  "etd": "12-30 (Wed)",
+  "etd": "12-31 (Thu)",
   "eta": "01-21 (Thu)",
-  "tt": 22,
+  "tt": 21,
   "rotation": "Vung Tau → Yantian → Xiamen → Long Beach",
   "prevEtd": "12-30 (Wed)",
   "prevEta": "01-21 (Thu)",
   "prevTt": 22,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "service": "SENTOSA",
   "carrier": "MSC",
   "vessel": "MSC CLARA",
   "voyage": "FV652N",
-  "etd": "01-06 (Wed)",
-  "eta": "01-26 (Tue)",
+  "etd": "01-07 (Thu)",
+  "eta": "01-28 (Thu)",
   "rotation": "Vung Tau → Yantian → Xiamen → Long Beach",
-  "tt": 20,
-  "prevEtd": "",
-  "prevEta": "",
-  "prevTt": null,
-  "status": "new",
-  "changedFields": []
+  "tt": 21,
+  "prevEtd": "01-06 (Wed)",
+  "prevEta": "01-26 (Tue)",
+  "prevTt": 20,
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ]
  },
  {
   "service": "AP1",
@@ -252,6 +265,21 @@
   "prevEta": "01-30 (Sat)",
   "prevTt": 22,
   "status": "same",
+  "changedFields": []
+ },
+ {
+  "service": "SENTOSA",
+  "carrier": "MSC",
+  "vessel": "MSC ARINA",
+  "voyage": "FV653N",
+  "rotation": "",
+  "etd": "01-11 (Mon)",
+  "eta": "02-02 (Tue)",
+  "tt": 22,
+  "prevEtd": "",
+  "prevEta": "",
+  "prevTt": null,
+  "status": "new",
   "changedFields": []
  }
 ]

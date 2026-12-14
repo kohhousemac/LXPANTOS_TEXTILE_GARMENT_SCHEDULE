@@ -14,20 +14,6 @@
   "changedFields": []
  },
  {
-  "carrier": "SITC",
-  "vessel": "YOUCAN",
-  "voyage": "2635N",
-  "service": "CJV7",
-  "etd": "11-22 (Sun)",
-  "eta": "11-28 (Sat)",
-  "tt": 6,
-  "prevEtd": "11-22 (Sun)",
-  "prevEta": "11-28 (Sat)",
-  "prevTt": 6,
-  "status": "departed",
-  "changedFields": []
- },
- {
   "service": "CJV6",
   "carrier": "SITC",
   "vessel": "SITC YIHE",
@@ -108,7 +94,7 @@
   "prevEtd": "12-13 (Sun)",
   "prevEta": "12-23 (Wed)",
   "prevTt": 10,
-  "status": "same",
+  "status": "departed",
   "changedFields": []
  },
  {
@@ -116,14 +102,17 @@
   "carrier": "SITC",
   "vessel": "SITC DALIAN",
   "voyage": "2641N",
-  "etd": "12-18 (Fri)",
+  "etd": "12-19 (Sat)",
   "eta": "12-24 (Thu)",
-  "tt": 6,
+  "tt": 5,
   "prevEtd": "12-18 (Fri)",
   "prevEta": "12-24 (Thu)",
   "prevTt": 6,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "service": "SH2",
@@ -158,14 +147,34 @@
   "carrier": "SITC",
   "vessel": "SITC YANTAI",
   "voyage": "2635N",
-  "etd": "12-28 (Mon)",
-  "eta": "01-12 (Tue)",
+  "etd": "12-29 (Tue)",
+  "eta": "01-13 (Wed)",
   "tt": 15,
   "prevEtd": "12-28 (Mon)",
   "prevEta": "01-12 (Tue)",
   "prevTt": 15,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
+ },
+ {
+  "service": "SH2",
+  "carrier": "MSK",
+  "vessel": "MAERSK CHATTOGRAM",
+  "voyage": "638N",
+  "etd": "12-30 (Wed)",
+  "eta": "01-06 (Wed)",
+  "tt": 7,
+  "prevEtd": "01-01 (Fri)",
+  "prevEta": "01-08 (Fri)",
+  "prevTt": 7,
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "service": "CJV3",
@@ -178,20 +187,6 @@
   "prevEtd": "12-30 (Wed)",
   "prevEta": "01-07 (Thu)",
   "prevTt": 8,
-  "status": "same",
-  "changedFields": []
- },
- {
-  "service": "SH2",
-  "carrier": "MSK",
-  "vessel": "MAERSK CHATTOGRAM",
-  "voyage": "638N",
-  "etd": "01-01 (Fri)",
-  "eta": "01-08 (Fri)",
-  "tt": 7,
-  "prevEtd": "01-01 (Fri)",
-  "prevEta": "01-08 (Fri)",
-  "prevTt": 7,
   "status": "same",
   "changedFields": []
  },
@@ -210,18 +205,35 @@
   "changedFields": []
  },
  {
+  "service": "SH2",
+  "carrier": "MSK",
+  "vessel": "MAERSK HAI PHONG",
+  "voyage": "701N",
+  "etd": "01-10 (Sun)",
+  "eta": "01-20 (Wed)",
+  "tt": 10,
+  "prevEtd": "",
+  "prevEta": "",
+  "prevTt": null,
+  "status": "new",
+  "changedFields": []
+ },
+ {
   "service": "CJV6",
   "carrier": "SITC",
   "vessel": "SITC QINGDAO",
   "voyage": "2701N",
-  "etd": "01-11 (Mon)",
+  "etd": "01-12 (Tue)",
   "eta": "01-26 (Tue)",
-  "tt": 15,
+  "tt": 14,
   "prevEtd": "01-11 (Mon)",
   "prevEta": "01-26 (Tue)",
   "prevTt": 15,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "service": "CJV6",
@@ -234,20 +246,6 @@
   "prevEtd": "01-19 (Tue)",
   "prevEta": "02-02 (Tue)",
   "prevTt": 14,
-  "status": "same",
-  "changedFields": []
- },
- {
-  "service": "VTX2",
-  "carrier": "SITC",
-  "vessel": "TBN",
-  "voyage": "2702SS",
-  "etd": "01-19 (Tue)",
-  "eta": "01-25 (Mon)",
-  "tt": 6,
-  "prevEtd": "01-19 (Tue)",
-  "prevEta": "01-25 (Mon)",
-  "prevTt": 6,
   "status": "same",
   "changedFields": []
  }

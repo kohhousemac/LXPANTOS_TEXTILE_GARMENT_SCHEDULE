@@ -1,20 +1,5 @@
 [
  {
-  "service": "VTX2",
-  "carrier": "SITC",
-  "vessel": "SUNRISE DRAGON",
-  "voyage": "2627N",
-  "etd": "11-21 (Sat)",
-  "eta": "11-28 (Sat)",
-  "tt": 7,
-  "bookingClosed": false,
-  "prevEtd": "11-21 (Sat)",
-  "prevEta": "11-28 (Sat)",
-  "prevTt": 7,
-  "status": "departed",
-  "changedFields": []
- },
- {
   "service": "CKI",
   "carrier": "KMTC",
   "vessel": "KMTC INCHEON",
@@ -67,12 +52,12 @@
   "vessel": "SITC WENDE",
   "voyage": "2625N",
   "etd": "12-05 (Sat)",
-  "eta": "12-12 (Sat)",
-  "tt": 7,
+  "eta": "12-13 (Sun)",
+  "tt": 8,
   "bookingClosed": false,
   "prevEtd": "12-05 (Sat)",
-  "prevEta": "12-13 (Sun)",
-  "prevTt": 8,
+  "prevEta": "12-12 (Sat)",
+  "prevTt": 7,
   "status": "departed",
   "changedFields": []
  },
@@ -103,7 +88,7 @@
   "prevEtd": "12-11 (Fri)",
   "prevEta": "12-16 (Wed)",
   "prevTt": 5,
-  "status": "same",
+  "status": "departed",
   "changedFields": []
  },
  {
@@ -118,7 +103,7 @@
   "prevEtd": "12-11 (Fri)",
   "prevEta": "12-16 (Wed)",
   "prevTt": 5,
-  "status": "same",
+  "status": "departed",
   "changedFields": []
  },
  {
@@ -157,15 +142,18 @@
   "carrier": "SITC",
   "vessel": "SITC RUIMING",
   "voyage": "2619N",
-  "etd": "12-22 (Tue)",
-  "eta": "01-01 (Fri)",
+  "etd": "12-23 (Wed)",
+  "eta": "01-02 (Sat)",
   "tt": 10,
   "bookingClosed": false,
   "prevEtd": "12-22 (Tue)",
   "prevEta": "01-01 (Fri)",
   "prevTt": 10,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "service": "VTX2",
@@ -206,29 +194,30 @@
   "eta": "01-03 (Sun)",
   "tt": 7,
   "bookingClosed": false,
-  "prevEtd": "12-26 (Sat)",
+  "prevEtd": "12-27 (Sun)",
   "prevEta": "01-03 (Sun)",
-  "prevTt": 8,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 7,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",
   "vessel": "KMTC INCHEON",
   "voyage": "2611N",
-  "etd": "12-29 (Tue)",
-  "eta": "01-03 (Sun)",
+  "etd": "01-01 (Fri)",
+  "eta": "01-05 (Tue)",
   "service": "CKI",
   "bookingClosed": false,
-  "tt": 5,
+  "tt": 4,
   "prevEtd": "12-29 (Tue)",
   "prevEta": "01-03 (Sun)",
   "prevTt": 5,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ]
  },
  {
   "service": "VTX2",
@@ -239,58 +228,56 @@
   "eta": "01-10 (Sun)",
   "tt": 7,
   "bookingClosed": false,
-  "prevEtd": "01-02 (Sat)",
+  "prevEtd": "01-03 (Sun)",
   "prevEta": "01-10 (Sun)",
-  "prevTt": 8,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 7,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",
   "vessel": "KMTC HAIPHONG",
   "voyage": "2610N",
-  "etd": "01-07 (Thu)",
-  "eta": "01-12 (Tue)",
+  "etd": "01-08 (Fri)",
+  "eta": "01-13 (Wed)",
   "service": "CKI",
   "bookingClosed": false,
   "tt": 5,
   "prevEtd": "01-07 (Thu)",
   "prevEta": "01-12 (Tue)",
   "prevTt": 5,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
-  "service": "VTX2",
   "carrier": "SITC",
   "vessel": "SITC MINGDE",
-  "voyage": "2701N",
-  "etd": "01-13 (Wed)",
-  "eta": "01-20 (Wed)",
-  "tt": 7,
-  "bookingClosed": false,
-  "prevEtd": "01-13 (Wed)",
-  "prevEta": "01-20 (Wed)",
-  "prevTt": 7,
-  "status": "same",
+  "voyage": "2703N",
+  "service": "VTX2",
+  "etd": "01-16 (Sat)",
+  "eta": "01-24 (Sun)",
+  "tt": 8,
+  "prevEtd": "",
+  "prevEta": "",
+  "prevTt": null,
+  "status": "new",
   "changedFields": []
  },
  {
-  "service": "VTX2",
   "carrier": "SITC",
-  "vessel": "TBN",
-  "voyage": "2702SS",
-  "etd": "01-16 (Sat)",
-  "eta": "01-25 (Mon)",
-  "tt": 9,
-  "bookingClosed": false,
-  "prevEtd": "01-16 (Sat)",
-  "prevEta": "01-25 (Mon)",
-  "prevTt": 9,
-  "status": "same",
+  "vessel": "SITC RUIDE",
+  "voyage": "2703N",
+  "service": "VTX2",
+  "etd": "01-23 (Sat)",
+  "eta": "01-31 (Sun)",
+  "tt": 8,
+  "prevEtd": "",
+  "prevEta": "",
+  "prevTt": null,
+  "status": "new",
   "changedFields": []
  }
 ]

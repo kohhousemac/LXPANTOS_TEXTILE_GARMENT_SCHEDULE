@@ -94,7 +94,7 @@
   "prevEtd": "12-11 (Fri)",
   "prevEta": "12-19 (Sat)",
   "prevTt": 8,
-  "status": "same",
+  "status": "departed",
   "changedFields": []
  },
  {
@@ -108,7 +108,7 @@
   "prevEtd": "12-12 (Sat)",
   "prevEta": "12-19 (Sat)",
   "prevTt": 7,
-  "status": "same",
+  "status": "departed",
   "changedFields": []
  },
  {
@@ -116,13 +116,13 @@
   "carrier": "SITC",
   "vessel": "M. ATLAS",
   "voyage": "2635N",
-  "etd": "12-12 (Sat)",
+  "etd": "12-13 (Sun)",
   "eta": "12-22 (Tue)",
-  "tt": 10,
+  "tt": 9,
   "prevEtd": "12-12 (Sat)",
   "prevEta": "12-22 (Tue)",
   "prevTt": 10,
-  "status": "same",
+  "status": "departed",
   "changedFields": []
  },
  {
@@ -158,14 +158,18 @@
   "carrier": "EMC",
   "vessel": "EVER CHASTE",
   "voyage": "0566-099N",
-  "etd": "12-21 (Mon)",
-  "eta": "12-29 (Tue)",
-  "tt": 8,
+  "etd": "12-24 (Thu)",
+  "eta": "12-31 (Thu)",
+  "tt": 7,
   "prevEtd": "12-21 (Mon)",
   "prevEta": "12-29 (Tue)",
   "prevTt": 8,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ]
  },
  {
   "service": "JTH",
@@ -224,20 +228,6 @@
   "changedFields": []
  },
  {
-  "service": "VMI",
-  "carrier": "EMC",
-  "vessel": "EVER CANDID",
-  "voyage": "0568-094N",
-  "etd": "01-02 (Sat)",
-  "eta": "01-08 (Fri)",
-  "tt": 6,
-  "prevEtd": "01-02 (Sat)",
-  "prevEta": "01-08 (Fri)",
-  "prevTt": 6,
-  "status": "same",
-  "changedFields": []
- },
- {
   "service": "JTH",
   "carrier": "SITC",
   "vessel": "M. ATLAS",
@@ -250,6 +240,23 @@
   "prevTt": 10,
   "status": "same",
   "changedFields": []
+ },
+ {
+  "service": "VMI",
+  "carrier": "EMC",
+  "vessel": "EVER CANDID",
+  "voyage": "0568-094N",
+  "etd": "01-03 (Sun)",
+  "eta": "01-08 (Fri)",
+  "tt": 5,
+  "prevEtd": "01-02 (Sat)",
+  "prevEta": "01-08 (Fri)",
+  "prevTt": 6,
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "service": "JTH",
@@ -266,6 +273,20 @@
   "changedFields": []
  },
  {
+  "carrier": "EMC",
+  "vessel": "EVER CHASTE",
+  "voyage": "0569-100N",
+  "service": "VMI",
+  "etd": "01-11 (Mon)",
+  "eta": "01-18 (Mon)",
+  "tt": 7,
+  "prevEtd": "",
+  "prevEta": "",
+  "prevTt": null,
+  "status": "new",
+  "changedFields": []
+ },
+ {
   "service": "JTH",
   "carrier": "SITC",
   "vessel": "ERASMUS OASIS",
@@ -277,6 +298,20 @@
   "prevEta": "01-26 (Tue)",
   "prevTt": 10,
   "status": "same",
+  "changedFields": []
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "M. ATLAS",
+  "voyage": "2703N",
+  "service": "JTH",
+  "etd": "01-23 (Sat)",
+  "eta": "02-02 (Tue)",
+  "tt": 10,
+  "prevEtd": "",
+  "prevEta": "",
+  "prevTt": null,
+  "status": "new",
   "changedFields": []
  }
 ]

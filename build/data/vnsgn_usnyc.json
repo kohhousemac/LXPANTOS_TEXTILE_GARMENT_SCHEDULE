@@ -143,14 +143,11 @@
   "eta": "01-18 (Mon)",
   "tt": 28,
   "rotation": "Vung Tau → Singapore → New York",
-  "prevEtd": "12-22 (Tue)",
-  "prevEta": "01-19 (Tue)",
+  "prevEtd": "12-21 (Mon)",
+  "prevEta": "01-18 (Mon)",
   "prevTt": 28,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
  },
  {
   "service": "CBX",
@@ -217,14 +214,18 @@
   "carrier": "MSC",
   "vessel": "MSC CRISTINA",
   "voyage": "GU652W",
-  "etd": "01-05 (Tue)",
-  "eta": "02-04 (Thu)",
-  "tt": 30,
+  "etd": "01-07 (Thu)",
+  "eta": "02-07 (Sun)",
+  "tt": 31,
   "rotation": "Vung Tau → Singapore → New York",
   "prevEtd": "01-05 (Tue)",
   "prevEta": "02-04 (Thu)",
   "prevTt": 30,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ]
  }
 ]

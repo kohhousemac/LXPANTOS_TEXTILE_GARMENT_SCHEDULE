@@ -123,71 +123,71 @@
   "routeId": "cnsha_krpus",
   "pod": "Busan",
   "status": "collecting",
-  "calls": 0,
-  "avg_days": null,
-  "max_days": null,
+  "calls": 1,
+  "avg_days": 1.1,
+  "max_days": 1.1,
   "windowDays": 60,
-  "asOf": null
+  "asOf": "2026-12-12"
  },
  {
   "routeId": "vnsgn_krpus",
   "pod": "Busan",
-  "status": "collecting",
-  "calls": 2,
-  "avg_days": 0.5,
-  "max_days": 0.5,
+  "status": "ok",
+  "calls": 3,
+  "avg_days": 0.8,
+  "max_days": 1.2,
   "windowDays": 60,
-  "asOf": "2026-12-05"
+  "asOf": "2026-12-12"
  },
  {
   "routeId": "vnsgn_krinc",
   "pod": "Incheon",
   "status": "collecting",
-  "calls": 1,
-  "avg_days": 1.0,
+  "calls": 2,
+  "avg_days": 0.8,
   "max_days": 1.0,
   "windowDays": 60,
-  "asOf": "2026-12-05"
+  "asOf": "2026-12-12"
  },
  {
   "routeId": "vnhph_krpus",
   "pod": "Busan",
   "status": "collecting",
-  "calls": 1,
-  "avg_days": 0.0,
-  "max_days": 0.0,
+  "calls": 2,
+  "avg_days": 0.6,
+  "max_days": 1.1,
   "windowDays": 60,
-  "asOf": "2026-12-05"
+  "asOf": "2026-12-12"
  },
  {
   "routeId": "vnhph_krinc",
   "pod": "Incheon",
-  "status": "collecting",
-  "calls": 2,
-  "avg_days": 0.3,
-  "max_days": 0.6,
+  "status": "ok",
+  "calls": 3,
+  "avg_days": 0.4,
+  "max_days": 0.7,
   "windowDays": 60,
-  "asOf": "2026-12-05"
+  "asOf": "2026-12-12"
  },
  {
   "routeId": "krpus_vnsgn",
   "pod": "Ho Chi Minh",
   "status": "ok",
   "calls": 3,
-  "avg_days": 0.4,
+  "avg_days": 0.5,
   "max_days": 0.8,
   "windowDays": 60,
-  "asOf": "2026-12-05"
+  "asOf": "2026-12-12"
  },
  {
   "routeId": "krpus_idjkt",
   "pod": "Jakarta",
   "status": "collecting",
-  "calls": 1,
-  "avg_days": 0.2,
-  "max_days": 0.2,
+  "calls": 2,
+  "avg_days": 0.9,
+  "max_days": 1.7,
   "windowDays": 60,
-  "asOf": "2026-12-05"
+  "asOf": "2026-12-12"
  },
  {
   "routeId": "krpus_trist",
@@ -233,20 +233,20 @@
   "routeId": "cnsha_krinc",
   "pod": "Incheon",
   "status": "collecting",
-  "calls": 0,
-  "avg_days": null,
-  "max_days": null,
+  "calls": 1,
+  "avg_days": 0.7,
+  "max_days": 0.7,
   "windowDays": 60,
-  "asOf": null
+  "asOf": "2026-12-12"
  },
  {
   "routeId": "idjkt_krinc",
   "pod": "Incheon",
   "status": "collecting",
-  "calls": 1,
+  "calls": 2,
   "avg_days": 1.0,
   "max_days": 1.0,
   "windowDays": 60,
-  "asOf": "2026-12-05"
+  "asOf": "2026-12-12"
  }
 ]

@@ -38,7 +38,7 @@
   "prevEtd": "12-11 (Fri)",
   "prevEta": "01-18 (Mon)",
   "prevTt": 38,
-  "status": "same",
+  "status": "departed",
   "changedFields": []
  },
  {
@@ -52,7 +52,7 @@
   "prevEtd": "12-13 (Sun)",
   "prevEta": "01-25 (Mon)",
   "prevTt": 43,
-  "status": "same",
+  "status": "departed",
   "changedFields": []
  },
  {
@@ -60,14 +60,17 @@
   "carrier": "CMA CGM",
   "vessel": "CMA CGM DIGNITY",
   "voyage": "PEX0H0E19",
-  "etd": "12-20 (Sun)",
+  "etd": "12-21 (Mon)",
   "eta": "02-01 (Mon)",
-  "tt": 43,
+  "tt": 42,
   "prevEtd": "12-20 (Sun)",
   "prevEta": "02-01 (Mon)",
   "prevTt": 43,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "service": "PEX2",
@@ -95,6 +98,20 @@
   "prevEta": "02-15 (Mon)",
   "prevTt": 43,
   "status": "same",
+  "changedFields": []
+ },
+ {
+  "carrier": "CMA CGM",
+  "vessel": "SEASPAN GUATEMALA",
+  "voyage": "PEX0N0E19",
+  "service": "PEX2",
+  "etd": "01-10 (Sun)",
+  "eta": "02-21 (Sun)",
+  "tt": 42,
+  "prevEtd": "",
+  "prevEta": "",
+  "prevTt": null,
+  "status": "new",
   "changedFields": []
  }
 ]
