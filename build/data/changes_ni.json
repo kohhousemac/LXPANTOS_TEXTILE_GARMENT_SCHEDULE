@@ -2860,5 +2860,59 @@
   "change": "ETA changed",
   "old": "02-18 (Thu)",
   "new": "03-18 (Thu)"
+ },
+ {
+  "id": "2026-12-15-0-Shanghai|NAVIOS DEVOTION",
+  "date": "2026-12-15",
+  "pol": "Shanghai",
+  "vessel": "NAVIOS DEVOTION",
+  "change": "ETD changed",
+  "old": "12-18 (Fri)",
+  "new": "12-20 (Sun)"
+ },
+ {
+  "id": "2026-12-15-1-Nansha|MAERSK MANAUS",
+  "date": "2026-12-15",
+  "pol": "Nansha",
+  "vessel": "MAERSK MANAUS",
+  "change": "ETA changed",
+  "old": "02-22 (Mon)",
+  "new": "02-11 (Thu)"
+ },
+ {
+  "id": "2026-12-15-2-Nansha|PHOENIX D",
+  "date": "2026-12-15",
+  "pol": "Nansha",
+  "vessel": "PHOENIX D",
+  "change": "ETA changed",
+  "old": "02-08 (Mon)",
+  "new": "01-28 (Thu)"
+ },
+ {
+  "id": "2026-12-15-3-Nansha|CHATHAM P",
+  "date": "2026-12-15",
+  "pol": "Nansha",
+  "vessel": "CHATHAM P",
+  "change": "ETA changed",
+  "old": "02-15 (Mon)",
+  "new": "02-04 (Thu)"
+ },
+ {
+  "id": "2026-12-15-4-Ho Chi Minh|MAERSK PORT KLANG",
+  "date": "2026-12-15",
+  "pol": "Ho Chi Minh",
+  "vessel": "MAERSK PORT KLANG",
+  "change": "ETA changed",
+  "old": "03-18 (Thu)",
+  "new": "03-04 (Thu)"
+ },
+ {
+  "id": "2026-12-15-5-Ho Chi Minh|MAERSK KEELUNG",
+  "date": "2026-12-15",
+  "pol": "Ho Chi Minh",
+  "vessel": "MAERSK KEELUNG",
+  "change": "ETA changed",
+  "old": "03-18 (Thu)",
+  "new": "02-25 (Thu)"
  }
 ]

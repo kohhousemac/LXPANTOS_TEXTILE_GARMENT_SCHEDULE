@@ -48,9 +48,9 @@
   "tt": 33,
   "status": "departed",
   "changedFields": [],
-  "prevEtd": "12-07 (Mon)",
-  "prevEta": "01-07 (Thu)",
-  "prevTt": 31
+  "prevEtd": "12-08 (Tue)",
+  "prevEta": "01-10 (Sun)",
+  "prevTt": 33
  },
  {
   "service": "MD3",
@@ -85,26 +85,12 @@
   "carrier": "YANG MING",
   "vessel": "MSC ANNA",
   "voyage": "MD32651W",
-  "etd": "12-27 (Sun)",
+  "etd": "12-28 (Mon)",
   "eta": "02-03 (Wed)",
-  "tt": 38,
-  "prevEtd": "12-27 (Sun)",
+  "tt": 37,
+  "prevEtd": "12-28 (Mon)",
   "prevEta": "02-03 (Wed)",
-  "prevTt": 38,
-  "status": "same",
-  "changedFields": []
- },
- {
-  "service": "MD3",
-  "carrier": "YANG MING",
-  "vessel": "MSC DITTE",
-  "voyage": "MD32652W",
-  "etd": "01-05 (Tue)",
-  "eta": "02-10 (Wed)",
-  "tt": 36,
-  "prevEtd": "01-05 (Tue)",
-  "prevEta": "02-10 (Wed)",
-  "prevTt": 36,
+  "prevTt": 37,
   "status": "same",
   "changedFields": []
  },
@@ -125,7 +111,7 @@
  {
   "service": "MD3",
   "carrier": "YANG MING",
-  "vessel": "TBN",
+  "vessel": "MSC MICHELLE",
   "voyage": "MD32701W",
   "etd": "01-16 (Sat)",
   "eta": "02-24 (Wed)",

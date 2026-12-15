@@ -1,20 +1,6 @@
 [
  {
   "carrier": "CMA CGM",
-  "vessel": "CMA CGM GALAPAGOS",
-  "voyage": "PEX030E19",
-  "service": "PEX2",
-  "etd": "11-03 (Tue)",
-  "eta": "12-14 (Mon)",
-  "tt": 41,
-  "prevEtd": "11-03 (Tue)",
-  "prevEta": "12-14 (Mon)",
-  "prevTt": 41,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "CMA CGM",
   "vessel": "CMA CGM BIG SUR",
   "voyage": "PEX050E19",
   "service": "PEX2",
@@ -108,7 +94,7 @@
   "prevEtd": "12-14 (Mon)",
   "prevEta": "02-01 (Mon)",
   "prevTt": 49,
-  "status": "same",
+  "status": "departed",
   "changedFields": []
  },
  {
@@ -154,17 +140,17 @@
   "changedFields": []
  },
  {
+  "service": "PEX2",
   "carrier": "CMA CGM",
   "vessel": "CMA CGM GREENLAND",
   "voyage": "PEX0P0E19",
-  "service": "PEX2",
   "etd": "01-11 (Mon)",
   "eta": "02-28 (Sun)",
   "tt": 48,
-  "prevEtd": "",
-  "prevEta": "",
-  "prevTt": null,
-  "status": "new",
+  "prevEtd": "01-11 (Mon)",
+  "prevEta": "02-28 (Sun)",
+  "prevTt": 48,
+  "status": "same",
   "changedFields": []
  }
 ]
