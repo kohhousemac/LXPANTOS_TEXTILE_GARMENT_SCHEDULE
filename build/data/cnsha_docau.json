@@ -56,59 +56,59 @@
   "changedFields": []
  },
  {
-  "service": "PEX2",
   "carrier": "CMA CGM",
   "vessel": "CMA CGM DIGNITY",
   "voyage": "PEX0H0E19",
+  "service": "PEX2",
   "etd": "12-21 (Mon)",
   "eta": "02-01 (Mon)",
   "tt": 42,
   "prevEtd": "12-21 (Mon)",
   "prevEta": "02-01 (Mon)",
   "prevTt": 42,
-  "status": "same",
-  "changedFields": []
+  "changedFields": [],
+  "status": "same"
  },
  {
-  "service": "PEX2",
   "carrier": "CMA CGM",
   "vessel": "CMA CGM CYRANO",
   "voyage": "PEX0J0E19",
+  "service": "PEX2",
   "etd": "12-27 (Sun)",
   "eta": "02-08 (Mon)",
   "tt": 43,
   "prevEtd": "12-27 (Sun)",
   "prevEta": "02-08 (Mon)",
   "prevTt": 43,
-  "status": "same",
-  "changedFields": []
+  "changedFields": [],
+  "status": "same"
  },
  {
-  "service": "PEX2",
   "carrier": "CMA CGM",
   "vessel": "CSCL ZEEBRUGGE",
   "voyage": "PEX0L0E19",
+  "service": "PEX2",
   "etd": "01-03 (Sun)",
   "eta": "02-15 (Mon)",
   "tt": 43,
   "prevEtd": "01-03 (Sun)",
   "prevEta": "02-15 (Mon)",
   "prevTt": 43,
-  "status": "same",
-  "changedFields": []
+  "changedFields": [],
+  "status": "same"
  },
  {
-  "service": "PEX2",
   "carrier": "CMA CGM",
   "vessel": "SEASPAN GUATEMALA",
   "voyage": "PEX0N0E19",
+  "service": "PEX2",
   "etd": "01-10 (Sun)",
   "eta": "02-21 (Sun)",
   "tt": 42,
   "prevEtd": "01-10 (Sun)",
   "prevEta": "02-21 (Sun)",
   "prevTt": 42,
-  "status": "same",
-  "changedFields": []
+  "changedFields": [],
+  "status": "same"
  }
 ]

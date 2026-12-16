@@ -6,7 +6,7 @@
   "headline": "",
   "url": "",
   "holiday": "",
-  "updatedAt": "2026-12-14T11:06:00Z"
+  "updatedAt": "2026-12-15T11:10:00Z"
  },
  {
   "country": "니카라과",
@@ -15,24 +15,24 @@
   "headline": "",
   "url": "",
   "holiday": "",
-  "updatedAt": "2026-12-14T11:06:00Z"
+  "updatedAt": "2026-12-15T11:10:00Z"
  },
  {
   "country": "파나마",
   "flag": "🇵🇦",
-  "hasIssue": false,
-  "headline": "",
-  "url": "",
+  "hasIssue": true,
+  "headline": "파나마 운하, 엘니뇨·염분 우려 속 일일 통항 최소 32척 유지 방침 (12/27부터 흘수 49피트)",
+  "url": "https://www.bloomberglinea.com/latinoamerica/panama/un-tiburon-en-el-canal-de-panama-evidencia-como-la-salinidad-amenaza-su-operacion-y-el-comercio-mundial/",
   "holiday": "",
-  "updatedAt": "2026-12-14T11:06:00Z"
+  "updatedAt": "2026-12-15T11:10:00Z"
  },
  {
   "country": "엘살바도르",
   "flag": "🇸🇻",
-  "hasIssue": false,
-  "headline": "",
-  "url": "",
+  "hasIssue": true,
+  "headline": "아카후틀라항, 연간 처리량 사상 첫 30만 TEU 돌파",
+  "url": "https://www.elsalvadortimes.com/negocios/puerto-acajutla-supera-primera-vez-300000-contenedores-movilizados-ano/20261214174648105817.html",
   "holiday": "",
-  "updatedAt": "2026-12-14T11:06:00Z"
+  "updatedAt": "2026-12-15T11:10:00Z"
  }
 ]
