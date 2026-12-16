@@ -205,13 +205,16 @@
   "voyage": "S127",
   "service": "CHINA-THAILAND-KAMPUCHEA",
   "etd": "01-09 (Sat)",
-  "eta": "01-11 (Mon)",
-  "tt": 2,
+  "eta": "01-12 (Tue)",
+  "tt": 3,
   "prevEtd": "01-09 (Sat)",
   "prevEta": "01-11 (Mon)",
   "prevTt": 2,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "CNC",

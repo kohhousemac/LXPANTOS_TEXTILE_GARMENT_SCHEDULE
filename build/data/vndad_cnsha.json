@@ -66,8 +66,8 @@
   "prevEtd": "12-07 (Mon)",
   "prevEta": "12-11 (Fri)",
   "prevTt": 4,
-  "status": "departed",
-  "changedFields": []
+  "changedFields": [],
+  "status": "departed"
  },
  {
   "carrier": "SITC",
@@ -78,10 +78,10 @@
   "eta": "12-24 (Thu)",
   "tt": 15,
   "prevEtd": "12-09 (Wed)",
-  "prevEta": "12-23 (Wed)",
-  "prevTt": 14,
-  "status": "departed",
-  "changedFields": []
+  "prevEta": "12-24 (Thu)",
+  "prevTt": 15,
+  "changedFields": [],
+  "status": "departed"
  },
  {
   "service": "SH2",

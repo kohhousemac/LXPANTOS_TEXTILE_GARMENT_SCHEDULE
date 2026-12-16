@@ -285,15 +285,12 @@
   "voyage": "2702S",
   "service": "CJV4",
   "etd": "01-27 (Wed)",
-  "eta": "02-01 (Mon)",
-  "tt": 5,
+  "eta": "01-29 (Fri)",
+  "tt": 2,
   "prevEtd": "01-27 (Wed)",
   "prevEta": "01-29 (Fri)",
   "prevTt": 2,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "new"
  }
 ]

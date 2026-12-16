@@ -38,8 +38,8 @@
   "prevEtd": "11-28 (Sat)",
   "prevEta": "12-09 (Wed)",
   "prevTt": 11,
-  "status": "departed",
-  "changedFields": []
+  "changedFields": [],
+  "status": "departed"
  },
  {
   "carrier": "EMC",
@@ -78,10 +78,10 @@
   "eta": "12-16 (Wed)",
   "tt": 9,
   "prevEtd": "12-07 (Mon)",
-  "prevEta": "12-17 (Thu)",
-  "prevTt": 10,
-  "status": "departed",
-  "changedFields": []
+  "prevEta": "12-16 (Wed)",
+  "prevTt": 9,
+  "changedFields": [],
+  "status": "departed"
  },
  {
   "carrier": "MSK",
@@ -122,8 +122,8 @@
   "prevEtd": "12-13 (Sun)",
   "prevEta": "12-22 (Tue)",
   "prevTt": 9,
-  "status": "departed",
-  "changedFields": []
+  "changedFields": [],
+  "status": "departed"
  },
  {
   "carrier": "SITC",
