@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MBL Tracking · Staff</title>
+<title>Booking Vessel Alerts</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 :root{--bg:#faf9f6;--panel:#fff;--fg:#1c1a17;--muted:#726d64;--line:#e6e1d8;--ok:#2f9e44;--warn:#c2760c;--bad:#c0392b;--accent:#a72b2a;--ink:#16171b;--ink-fg:#fff}
@@ -71,7 +71,7 @@ button.danger{color:var(--bad);border-color:color-mix(in srgb,var(--bad) 40%,var
 <div class="login" id="login">
   <div class="lbox">
     <p class="brand">LX Pantos · Staff only</p>
-    <h1>MBL Tracking</h1>
+    <h1>Booking Vessel Alerts</h1>
     <div id="pickWrap">
     <div id="ovsRow" hidden style="margin-top:18px">
       <p class="label">Name</p>
@@ -112,10 +112,10 @@ button.danger{color:var(--bad);border-color:color-mix(in srgb,var(--bad) 40%,var
 <main id="app" hidden>
   <p class="small" style="margin:0 0 10px"><a href="https://lxpantosfashion.co.kr" style="color:var(--muted);text-decoration:none">← lxpantosfashion.co.kr</a></p>
   <header>
-    <h1><span>LX Pantos</span> MBL Tracking</h1>
+    <h1><span>LX Pantos</span> Booking Vessel Alerts</h1>
     <div class="muted small whereami"><a href="#" id="signOut2">Sign out</a></div>
   </header>
-  <p class="muted" style="margin:0 0 20px">Pick the customer, check which HQ PICs should be copied, then upload the MBL list (Excel). Files are registered every <b>Mon / Wed / Fri morning (KST)</b>; after that each MBL gets a daily arrival report until it reaches the port of discharge.</p>
+  <p class="muted" style="margin:0 0 20px">Pick the customer, tick the HQ PICs who should get the alerts, then upload the booking list (Excel). Files are registered every <b>Mon / Wed / Fri morning (KST)</b>. Every day at 9:00 (KST) each booking is compared with the schedules on lxpantosfashion.co.kr; if another sailing on the same route arrives earlier than the booked vessel (for example after a delay), you and the ticked HQ PICs get a mail with the booking and B/L number. Bookings are removed once their vessel departs.</p>
 
   <section class="card">
     <p class="label"><b>1</b>Customer</p>
@@ -125,15 +125,15 @@ button.danger{color:var(--bad);border-color:color-mix(in srgb,var(--bad) 40%,var
   <section class="card">
     <details id="teamsBox">
       <summary><h2><b class="step-no">2</b> HQ PIC</h2><span class="muted small" id="picLine"></span><span class="arrow"><span class="lbl"></span><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></summary>
-      <p class="muted small" style="margin:12px 0 10px">Checked people are copied (Cc) on every mail for this upload: the summary mail and each daily report.</p>
+      <p class="muted small" style="margin:12px 0 10px">Ticked people get the vessel alerts for every booking in this upload, together with you.</p>
       <div class="chk" id="picChecks"></div>
       <div id="teams"></div>
     </details>
   </section>
 
   <section class="card">
-    <h2><b class="step-no">3</b> MBL Excel upload</h2>
-    <p class="muted small" style="margin:0 0 14px">.xlsx, .xls or .csv, any column layout (MBL, carrier, HBL, PO, Fashion No., requester e-mail…). Each requester gets one summary mail, then the daily arrival reports; rows without a requester e-mail go to you. You get a result mail listing rows that could not be registered. Processed files are deleted from the server; only files still waiting are listed below.</p>
+    <h2><b class="step-no">3</b> Booking list upload (Excel)</h2>
+    <p class="muted small" style="margin:0 0 14px">.xlsx, .xls or .csv, any column layout: booking no., B/L no., POL, POD, vessel, voyage (memo optional). The vessel must be on the schedule pages for that route. You get a result mail listing rows that could not be registered. Processed files are deleted from the server; only files still waiting are listed below.</p>
     <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
       <input type="file" id="upFile" accept=".xlsx,.xls,.csv" style="width:auto">
       <button class="primary" id="upSend">Upload</button>
@@ -342,10 +342,10 @@ $('adAdd').onclick = async () => {
   } catch (err) { $('adMsg').className = 'msg err small'; $('adMsg').textContent = err.message; }
 };
 
-// ---------- 3. MBL Excel upload ----------
+// ---------- 3. booking list upload ----------
 async function loadUploads() {
   try {
-    const list = await api('/api/mbl/uploads');
+    const list = await api('/api/uploads');
     $('upList').innerHTML = list.length ? list.map((u) => `<tr><td>${esc(u.name)}</td><td>${esc(u.customer || '-')}</td><td>${esc(u.by)}</td><td>${esc(new Date(u.at).toLocaleString())} · waiting for next run</td></tr>`).join('')
       : '<tr><td colspan="4" class="muted">No files waiting.</td></tr>';
   } catch (e) { $('upList').innerHTML = `<tr><td colspan="4" class="msg err">${esc(e.message)}</td></tr>`; }
@@ -357,7 +357,7 @@ $('upSend').onclick = async () => {
   if (!file) { msg.textContent = 'Please choose a file.'; return; }
   $('upSend').disabled = true;
   try {
-    const res = await fetch('/api/mbl/uploads', { method: 'POST', body: file, headers: {
+    const res = await fetch('/api/uploads', { method: 'POST', body: file, headers: {
       'x-filename': encodeURIComponent(file.name), 'x-customer': encodeURIComponent(customer), 'x-cc': picked().join(','),
     } });
     const data = await res.json().catch(() => ({}));
