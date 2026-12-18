@@ -195,7 +195,7 @@ async function approvedMail(env, rec) {
   await sendMail(env, [rec.email], 'Your LX Pantos staff page access is approved',
     `<div style="font-family:system-ui,sans-serif;font-size:14px;color:#1b1b1f">
 <p>Hello ${esc(rec.name || '')},</p>
-<p>Your access to the LX Pantos staff page (Booking Vessel Alerts) has been approved.</p>
+<p>Your access to the LX Pantos staff page (MBL Tracking) has been approved.</p>
 <table style="border-collapse:collapse;margin:12px 0">
 <tr><td style="padding:4px 12px 4px 0;color:#666">Page</td><td><a href="${esc(pageUrl(env))}">${esc(pageUrl(env))}</a></td></tr>
 <tr><td style="padding:4px 12px 4px 0;color:#666">Employee No.</td><td><b>${esc(rec.empno)}</b></td></tr>

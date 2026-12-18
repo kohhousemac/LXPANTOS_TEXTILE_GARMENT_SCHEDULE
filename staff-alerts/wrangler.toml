@@ -10,8 +10,9 @@ binding = "BOOKINGS"
 id = "2329f0c72d144f8a9266e2bdc814877c"
 
 # Check schedules once a day at 09:00 KST (00:00 UTC). Same alert is mailed only once.
+# No cron: the daily booking vessel check was removed 2026-12-18 (an empty list clears the old trigger).
 [triggers]
-crons = ["0 0 * * *"]
+crons = []
 
 [[rules]]
 type = "Text"
@@ -20,7 +21,6 @@ fallthrough = true
 
 [vars]
 ALLOWED_DOMAIN = "lxpantos.com"
-DATA_BASE = "https://raw.githubusercontent.com/kohhousemac/LXPANTOS_TEXTILE_GARMENT_SCHEDULE/main/build/data"
 PAGE_URL = "https://vessel-alert.pages.dev/"
 # "log" = print only, "gmail" = send from SMTP_USER via Gmail.
 MAIL_MODE = "gmail"

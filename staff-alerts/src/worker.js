@@ -1,11 +1,8 @@
-// Staff-only booking page + scheduled "faster vessel" check.
+// Staff-only page: customer + HQ PIC + MBL Excel upload (2026-12-18: booking vessel alerts removed).
 // - /api/* needs a signed-in, admin-approved account: employee no. + password (see auth.js).
-// - Bookings live in KV (never in the public GitHub repo).
-// - The cron trigger compares each booking with the homepage's schedule data.
+// - Also serves MBL / vessel arrival tracking (mbl.js, vessel.js) for the homepage forms.
 
 import page from './page.html';
-import { evaluate, todayKST } from './logic.js';
-import { alertMail, sendMail } from './mail.js';
 import { handleMbl, saveUpload, listUploads } from './mbl.js';
 import { handleVessel } from './vessel.js';
 import { handleAuth, loginWithEmpno, accountSession, isAdmin } from './auth.js';
@@ -13,10 +10,9 @@ import { handleAuth, loginWithEmpno, accountSession, isAdmin } from './auth.js';
 const json = (data, status = 200) => new Response(JSON.stringify(data), {
   status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' },
 });
-const ROUTE_RE = /^[a-z]{5}_[a-z]{5}$/;
-// Booker's office country -> POL country code in routeIds (vnsgn_..., idjkt_...).
+// Office countries (overseas staff sign in by name if they are on that country's list).
 export const COUNTRIES = { vn: 'Vietnam', id: 'Indonesia', cn: 'China', hk: 'Hong Kong', tw: 'Taiwan', kr: 'Korea' };
-export const CUSTOMERS = ['SAE-A', 'HANSOLL', 'YAKJIN', 'SHINWON', 'HANSAE', 'SSTS', 'NOBRAND'];
+export const CUSTOMERS = ['SAE-A', 'HANSOLL', 'YAKJIN', 'SHINWON', 'HANSAE', 'SSTS', 'NOBRAND', 'F&F'];
 
 // ---------- auth: employee number ----------
 // Everyone signs in with their employee number alone. The STAFF_PASSWORDS secret
@@ -95,34 +91,7 @@ const logout = () => new Response(JSON.stringify({ ok: true }), { headers: {
 
 const inDomain = (email, env) => email.endsWith('@' + env.ALLOWED_DOMAIN.toLowerCase());
 
-// ---------- schedule data (the homepage's published JSON) ----------
-async function getData(env, name) {
-  const res = await fetch(`${env.DATA_BASE}/${name}.json`, { cf: { cacheTtl: 300 } });
-  if (!res.ok) throw new Error(`data ${name}: ${res.status}`);
-  return res.json();
-}
-
-async function routeLabels(env) {
-  const meta = await getData(env, 'route_meta');
-  return Object.fromEntries(meta.map((m) => [m.routeId, m.label]));
-}
-
-// ---------- bookings (KV) ----------
-async function listBookings(env) {
-  const out = [];
-  let cursor;
-  do {
-    const page = await env.BOOKINGS.list({ prefix: 'b:', cursor });
-    const vals = await Promise.all(page.keys.map((k) => env.BOOKINGS.get(k.name, 'json')));
-    out.push(...vals.filter(Boolean));
-    cursor = page.list_complete ? null : page.cursor;
-  } while (cursor);
-  return out.sort((a, b) => (a.createdAt < b.createdAt ? 1 : -1));
-}
-
-const putBooking = (env, b, ttlDays) => env.BOOKINGS.put('b:' + b.id, JSON.stringify(b),
-  ttlDays ? { expirationTtl: ttlDays * 86400 } : undefined);
-
+// ---------- e-mail lists ----------
 function cleanEmails(input, user, env) {
   const list = (Array.isArray(input) ? input : String(input || '').split(/[,;\s]+/))
     .map((e) => String(e).trim().toLowerCase()).filter(Boolean);
@@ -131,8 +100,7 @@ function cleanEmails(input, user, env) {
   return { emails: all, bad };
 }
 
-// HQ ops staff per customer, edited on the page. Read at send time, so a team
-// change also applies to bookings registered earlier.
+// HQ ops staff per customer, edited on the page; checked ones are Cc'd on an Excel upload's mails.
 // Starting lists; once someone saves a team on the page, that version wins.
 const DEFAULT_TEAMS = {
   'SAE-A': ['miae.nam@lxpantos.com', 'yj.choi@lxpantos.com'],
@@ -142,6 +110,7 @@ const DEFAULT_TEAMS = {
   HANSAE: ['yj.choi@lxpantos.com', 'juri.oh@lxpantos.com'],
   SSTS: ['juri.oh@lxpantos.com'],
   NOBRAND: [],
+  'F&F': [],
 };
 
 async function getTeams(env) {
@@ -173,67 +142,6 @@ async function countryOf(env, email) {
   return Object.keys(COUNTRIES).find((cc) => cc !== 'kr' && bookers[cc].includes(email)) || 'kr';
 }
 
-const recipients = (b, teams) => [...new Set([...(b.notify || []), ...(teams[b.customer] || [])])];
-
-// Mail language per address: Korea side (every HQ PIC and the Korea list) gets
-// Korean; overseas bookers get their own language with English underneath.
-const COUNTRY_LANG = { vn: 'vi', id: 'id', cn: 'zh', tw: 'zht', hk: 'zht' };
-async function langMap(env, teams) {
-  const bookers = await getBookers(env);
-  const m = new Map();
-  for (const [cc, list] of Object.entries(bookers)) for (const e of list) m.set(e, COUNTRY_LANG[cc] || 'en');
-  for (const e of [...Object.values(teams).flat(), ...bookers.kr]) m.set(e, 'ko');
-  return m;
-}
-const langOf = (email, m) => m.get(email) || 'en';
-
-// ---------- checker ----------
-async function runCheck(env, { onlyId } = {}) {
-  const today = todayKST();
-  const bookings = (await listBookings(env)).filter((b) => b.state !== 'departed' && b.state !== 'cancelled' && (!onlyId || b.id === onlyId));
-  const labels = await routeLabels(env);
-  const teams = await getTeams(env);
-  const langs = await langMap(env, teams);
-  const lanes = {};
-  const log = [];
-  for (const b of bookings) {
-    try {
-      lanes[b.routeId] ??= await getData(env, b.routeId);
-      const ev = evaluate(b, lanes[b.routeId], today);
-      if (ev.state === 'departed') {
-        // Vessel has sailed: stop alerting and remove the booking.
-        await env.BOOKINGS.delete('b:' + b.id);
-        log.push(`departed ${b.bookingNo}: deleted`);
-        continue;
-      }
-      b.state = ev.state;
-      b.currentEta = ev.eta || null;
-      b.currentEtd = ev.etd || null;
-      b.delayDays = ev.delayDays ?? null;
-      b.candidates = ev.candidates.slice(0, 5);
-      b.lastCheckedAt = new Date().toISOString();
-      if (ev.state === 'alert' && ev.alertKey !== b.lastAlertKey) {
-        const to = recipients(b, teams);
-        const groups = {};
-        for (const e of to) (groups[langOf(e, langs)] ??= []).push(e);
-        for (const [lang, group] of Object.entries(groups)) {
-          const { subject, html } = alertMail(b, ev, labels[b.routeId] || b.routeId, env.PAGE_URL, lang);
-          await sendMail(env, group, subject, html);
-        }
-        b.lastAlertKey = ev.alertKey;
-        b.lastAlertAt = new Date().toISOString();
-        b.lastAlertTo = to;
-        log.push(`mail ${b.bookingNo} -> ${to.join(',')}`);
-      }
-      await putBooking(env, b);
-    } catch (e) {
-      log.push(`error ${b.bookingNo}: ${e.message}`);
-      console.error(e);
-    }
-  }
-  return { today, checked: bookings.length, log };
-}
-
 // ---------- HTTP ----------
 async function handle(request, env, ctx) {
   const url = new URL(request.url);
@@ -258,11 +166,16 @@ async function handle(request, env, ctx) {
 
   // MBL Excel bulk upload (processed Mon/Wed/Fri by the Claude task; see mbl.js).
   if (url.pathname === '/api/mbl/uploads' && request.method === 'POST') {
-    const [status, data] = await saveUpload(env, user, request.headers.get('x-filename'), await request.arrayBuffer());
+    const customer = decodeURIComponent(request.headers.get('x-customer') || '');
+    if (!CUSTOMERS.includes(customer)) return json({ error: 'Please select a customer.' }, 400);
+    // Checked HQ PICs → Cc on every mail of this upload.
+    const { emails: cc, bad } = cleanEmails(request.headers.get('x-cc'), null, env);
+    if (bad.length) return json({ error: `Only @${env.ALLOWED_DOMAIN} addresses can be copied: ${bad.join(', ')}` }, 400);
+    const [status, data] = await saveUpload(env, user, request.headers.get('x-filename'), await request.arrayBuffer(), { customer, cc: cc.slice(0, 5) });
     return json(data, status);
   }
   if (url.pathname === '/api/mbl/uploads' && request.method === 'GET') {
-    return json((await listUploads(env)).slice(0, 30).map((u) => ({ name: u.name, by: u.by, at: u.at, state: u.state, doneAt: u.doneAt, result: u.result && { added: u.result.added, merged: u.result.merged, errors: u.result.errors.length } })));
+    return json((await listUploads(env)).filter((u) => u.state === 'pending').map((u) => ({ name: u.name, customer: u.customer, by: u.by, at: u.at })));
   }
 
   if (url.pathname === '/api/teams' && request.method === 'GET') return json(await getTeams(env));
@@ -278,7 +191,9 @@ async function handle(request, env, ctx) {
     return json({ country: bk[1], emails });
   }
 
-  const team = /^\/api\/teams\/([A-Z-]+)$/.exec(url.pathname);
+  // Customer names may hold '&' (F&F), sent URL-encoded.
+  const team = /^\/api\/teams\/([A-Z0-9%&-]+)$/.exec(url.pathname);
+  if (team) team[1] = decodeURIComponent(team[1]);
   if (team && request.method === 'PUT') {
     if (!CUSTOMERS.includes(team[1])) return json({ error: 'Unknown customer.' }, 400);
     const body = await request.json().catch(() => ({}));
@@ -286,129 +201,6 @@ async function handle(request, env, ctx) {
     if (bad.length) return json({ error: `Only @${env.ALLOWED_DOMAIN} addresses can receive alerts: ${bad.join(', ')}` }, 400);
     await env.BOOKINGS.put('team:' + team[1], JSON.stringify({ emails, updatedBy: user || 'staff', updatedAt: new Date().toISOString() }));
     return json({ customer: team[1], emails });
-  }
-
-  if (url.pathname === '/api/routes') {
-    const meta = await getData(env, 'route_meta');
-    return json(meta.map((m) => ({ routeId: m.routeId, label: m.label, updateDate: m.updateDate })));
-  }
-
-  const lane = /^\/api\/lane\/([a-z_]+)$/.exec(url.pathname);
-  if (lane) {
-    if (!ROUTE_RE.test(lane[1])) return json({ error: 'Invalid route.' }, 400);
-    return json(await getData(env, lane[1]));
-  }
-
-  if (url.pathname === '/api/bookings' && request.method === 'GET') return json(await listBookings(env));
-
-  if (url.pathname === '/api/bookings' && request.method === 'POST') {
-    const body = await request.json().catch(() => ({}));
-    if (!CUSTOMERS.includes(body.customer)) return json({ error: 'Please select a customer.' }, 400);
-    // The signed-in person is the booker and gets the alerts.
-    const booker = user;
-    const country = await countryOf(env, user);
-    const bookingNo = String(body.bookingNo || '').trim().slice(0, 40);
-    if (!bookingNo) return json({ error: 'Please enter a booking number.' }, 400);
-    if (!ROUTE_RE.test(body.routeId || '')) return json({ error: 'Please select a route.' }, 400);
-
-    // Take the booked sailing from the live schedule so origEta is what the
-    // schedule said at booking time, not what was typed.
-    const rows = await getData(env, body.routeId);
-    const today = todayKST();
-    const ev = evaluate({ vessel: body.vessel, voyage: body.voyage }, rows, today);
-    if (ev.state === 'missing') return json({ error: 'The selected vessel is not in the current schedule.' }, 400);
-    if (ev.state === 'departed') return json({ error: 'This vessel has already departed.' }, 400);
-
-    const b = {
-      id: crypto.randomUUID(),
-      customer: body.customer,
-      country,
-      bookingNo,
-      memo: String(body.memo || '').trim().slice(0, 80),
-      routeId: body.routeId,
-      carrier: ev.carrier,
-      vessel: String(body.vessel).trim(),
-      voyage: String(body.voyage || '').trim(),
-      origEtd: ev.etd,
-      origEta: ev.eta,
-      notify: [booker],  // the booker; the customer's HQ PIC is added at send time
-      booker,
-      createdBy: booker,
-      createdAt: new Date().toISOString(),
-      state: 'ok',
-      currentEta: ev.eta,
-      currentEtd: ev.etd,
-      delayDays: 0,
-      candidates: [],
-    };
-    await putBooking(env, b);
-    return json(b, 201);
-  }
-
-  const one = /^\/api\/bookings\/([0-9a-f-]{36})\/(check|cancel|vessel)$/.exec(url.pathname);
-  if (one && request.method === 'POST') {
-    const [, id, action] = one;
-    if (action === 'check') return json(await runCheck(env, { onlyId: id }));
-
-    const b = await env.BOOKINGS.get('b:' + id, 'json');
-    if (!b) return json({ error: 'Booking not found.' }, 404);
-    if (b.state === 'cancelled') return json({ error: 'This booking is already cancelled.' }, 400);
-    const now = new Date().toISOString();
-    const by = user || 'staff';
-    b.history = b.history || [];
-
-    if (action === 'cancel') {
-      b.history.push({ at: now, by, action: 'cancelled', from: `${b.vessel} ${b.voyage}` });
-      b.state = 'cancelled';
-      b.cancelledBy = by;
-      b.cancelledAt = now;
-      b.candidates = [];
-      await putBooking(env, b, 30); // kept 30 days for reference, then expires
-      return json(b);
-    }
-
-    // action === 'vessel': rebook onto another sailing on the same route
-    const body = await request.json().catch(() => ({}));
-    const rows = await getData(env, b.routeId);
-    const ev = evaluate({ vessel: body.vessel, voyage: body.voyage }, rows, todayKST());
-    if (ev.state === 'missing') return json({ error: 'The selected vessel is not in the current schedule.' }, 400);
-    if (ev.state === 'departed') return json({ error: 'This vessel has already departed.' }, 400);
-    b.history.push({ at: now, by, action: 'vessel changed', from: `${b.vessel} ${b.voyage}`, to: `${body.vessel} ${body.voyage || ''}`.trim() });
-    Object.assign(b, {
-      carrier: ev.carrier,
-      vessel: String(body.vessel).trim(),
-      voyage: String(body.voyage || '').trim(),
-      origEtd: ev.etd, origEta: ev.eta,
-      currentEtd: ev.etd, currentEta: ev.eta,
-      state: 'ok', delayDays: 0, candidates: [],
-      lastAlertKey: null, lastAlertAt: null,
-      updatedBy: by, updatedAt: now,
-    });
-    await putBooking(env, b);
-    return json(b);
-  }
-
-  if (url.pathname === '/api/test-mail' && request.method === 'POST') {
-    if (!user) return json({ error: 'Pick your e-mail on the opening screen first.' }, 400);
-    const body = await request.json().catch(() => ({}));
-    if (body.sample) {
-      // A real-looking alert built from live data, without saving any booking.
-      const rows = await getData(env, 'vnsgn_idjkt');
-      const today = todayKST();
-      const pick = rows.find((r) => evaluate({ vessel: r.vessel, voyage: r.voyage, origEtd: '0000', origEta: '9999' }, rows, today).candidates.length);
-      if (!pick) return json({ error: 'No sample sailing available right now.' }, 400);
-      const ev0 = evaluate({ vessel: pick.vessel, voyage: pick.voyage }, rows, today);
-      const b = { customer: 'SAMPLE', bookingNo: 'SAMPLE-0001', memo: 'test only', carrier: pick.carrier,
-        vessel: pick.vessel, voyage: pick.voyage, origEtd: ev0.etd, origEta: ev0.eta };
-      const ev = evaluate(b, rows, today);
-      const lang = body.lang || langOf(user, await langMap(env, await getTeams(env)));
-      const { subject, html } = alertMail(b, ev, 'Ho Chi Minh → Jakarta', env.PAGE_URL, lang);
-      await sendMail(env, [user], subject, html);
-    } else {
-      await sendMail(env, [user], '[LX Pantos] Vessel alert test mail',
-        '<p>Vessel change alerts are being delivered correctly.</p>');
-    }
-    return json({ ok: true, to: user, mode: env.MAIL_MODE || 'log' });
   }
 
   return json({ error: 'not found' }, 404);
@@ -422,9 +214,5 @@ export default {
       console.error(e);
       return json({ error: e.message }, 500);
     }
-  },
-  async scheduled(event, env, ctx) {
-    const r = await runCheck(env);
-    console.log(JSON.stringify(r));
   },
 };

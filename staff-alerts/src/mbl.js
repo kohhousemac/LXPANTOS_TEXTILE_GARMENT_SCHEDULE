@@ -118,14 +118,14 @@ export async function listUploads(env) {
   return vals.filter(Boolean).sort((a, b) => b.at.localeCompare(a.at));
 }
 // Staff page → store the original file until the Mon/Wed/Fri task processes it.
-export async function saveUpload(env, by, name, bytes) {
+export async function saveUpload(env, by, name, bytes, { customer = '', cc = [] } = {}) {
   name = normRef(decodeURIComponent(name || ''), 120) || 'upload.xlsx';
   if (!/\.(xlsx|xls|csv)$/i.test(name)) return [400, { error: 'Please upload an Excel file (.xlsx, .xls or .csv).' }];
   if (!bytes.byteLength) return [400, { error: 'The file is empty.' }];
   if (bytes.byteLength > UPLOAD_MAX) return [400, { error: 'The file is larger than 5 MB.' }];
   const pending = (await listUploads(env)).filter((u) => u.state === 'pending');
   if (pending.length >= 20) return [429, { error: 'Too many files are waiting. Please try again after the next run.' }];
-  const up = { id: crypto.randomUUID(), name, size: bytes.byteLength, by, at: new Date().toISOString(), state: 'pending' };
+  const up = { id: crypto.randomUUID(), name, customer, cc, size: bytes.byteLength, by, at: new Date().toISOString(), state: 'pending' };
   await env.BOOKINGS.put('upf:' + up.id, bytes, { expirationTtl: 30 * 86400 });
   await env.BOOKINGS.put('up:' + up.id, JSON.stringify(up), { expirationTtl: 60 * 86400 });
   return [201, { ok: true, id: up.id }];
@@ -178,6 +178,7 @@ export async function confirmMail(env, t) {
     section('Registration', kv([
       ['MBL', esc(t.mbl)],
       hblText(t) ? ['HBL', esc(hblText(t))] : null,
+      t.customer ? ['Customer', esc(t.customer)] : null,
       t.po ? ['PO No.', esc(t.po)] : null,
       t.fashion ? ['Fashion No.', esc(t.fashion)] : null,
       t.memo ? ['Remark', esc(t.memo)] : null,
@@ -196,7 +197,7 @@ async function bulkSummaryMail(env, email, items) {
 <td style="padding:9px 12px;border-top:1px solid ${LINE};${f(12)}">${esc(carrierEn(t.carrier))}</td></tr>`).join('');
   const th = (x) => `<td style="padding:9px 12px;${f(11, MUTED, true)}">${x}</td>`;
   const html = frame(`Tracking started for ${items.length} MBL${items.length > 1 ? 's' : ''}`,
-    `These shipments were registered from an Excel upload. We'll check each carrier's tracking page every morning (Korea time) and send a daily report per MBL until arrival at the port of discharge.`,
+    `${items[0].customer ? `Customer: <b>${esc(items[0].customer)}</b>. ` : ''}These shipments were registered from an Excel upload. We'll check each carrier's tracking page every morning (Korea time) and send a daily report per MBL until arrival at the port of discharge.`,
     section('Registered', `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="${SOFT}" style="background:${SOFT}">
 <tr>${th('MBL')}${th('HBL')}${th('PO / FASHION NO.')}${th('CARRIER')}</tr>${rows}</table>`));
   const cc = [...new Set(items.flatMap((t) => t.cc || []))].filter((e) => e !== email).slice(0, MAX_CC);
@@ -207,7 +208,7 @@ async function bulkSummaryMail(env, email, items) {
 async function uploadResultMail(env, up) {
   const r = up.result;
   const list = (title, arr) => arr.length ? section(title, kv(arr.slice(0, 60).map((x) => [esc(x.row ? 'Row ' + x.row : ''), esc(`${x.mbl || ''} ${x.reason || ''}`.trim())]))) : '';
-  const html = frame(`Excel upload processed: ${esc(up.name)}`,
+  const html = frame(`Excel upload processed: ${esc(up.name)}${up.customer ? ` (${esc(up.customer)})` : ''}`,
     `${r.added} added · ${r.merged} already tracked (updated) · ${r.errors.length} not registered.`,
     list('Not registered', r.errors));
   await sendMail(env, [up.by], `[LX Pantos] MBL Excel upload processed — ${r.added} added, ${r.errors.length} not registered (${up.name})`, html);
@@ -272,6 +273,7 @@ ${leg('To · POD', r.pod, r.ata ? 'Arrived' : 'ETA', dateBlock('eta', 'ata'))}
   const details = section('Shipment', kv([
     ['MBL', esc(t.mbl)],
     hblText(t) ? ['HBL', esc(hblText(t))] : null,
+    t.customer ? ['Customer', esc(t.customer)] : null,
     t.po ? ['PO No.', esc(t.po)] : null,
     t.fashion ? ['Fashion No.', esc(t.fashion)] : null,
     t.memo ? ['Remark', esc(t.memo)] : null,
@@ -351,7 +353,7 @@ async function register(env, body, { bulk = false, ip = 'local', all = null } = 
   if (!CARRIERS[carrier]) return [400, { error: '선사를 선택해 주세요.' }];
   const hbl = normHbls(body.hbl);
   if (hbl.length > 10 || hbl.some((h) => !/^[A-Z0-9]{4,25}$/.test(h))) return [400, { error: 'HBL 번호를 확인해 주세요 (영문·숫자, 쉼표로 구분, 최대 10개).' }];
-  const po = normRef(body.po), fashion = normRef(body.fashion), memo = normRef(body.memo, 300);
+  const po = normRef(body.po), fashion = normRef(body.fashion), memo = normRef(body.memo, 300), customer = normRef(body.customer, 40);
   if (!MAIL_RE.test(email)) return [400, { error: `메일은 ${MAIL_DOMAINS_TXT} 주소만 가능합니다.` }];
   const ccIn = (Array.isArray(body.cc) ? body.cc : String(body.cc || '').split(/[,;\s]+/))
     .map((e) => String(e).trim().toLowerCase()).filter(Boolean);
@@ -370,7 +372,7 @@ async function register(env, body, { bulk = false, ip = 'local', all = null } = 
     const merged = [...new Set([...(dup.cc || []), ...cc])].slice(0, MAX_CC);
     const hbls = [...new Set([...(dup.hbl || []), ...hbl])].slice(0, 10);
     let refs = false;
-    for (const [k, v] of [['po', po], ['fashion', fashion], ['memo', memo]]) if (v && v !== dup[k]) { dup[k] = v; refs = true; }
+    for (const [k, v] of [['customer', customer], ['po', po], ['fashion', fashion], ['memo', memo]]) if (v && v !== dup[k]) { dup[k] = v; refs = true; }
     if (refs || merged.length !== (dup.cc || []).length || hbls.length !== (dup.hbl || []).length) { dup.cc = merged; dup.hbl = hbls; await put(env, dup); }
     return [200, { ok: true, already: true, id: dup.id, cc: dup.cc || [], message: '이미 추적 중인 MBL입니다.' }, dup];
   }
@@ -379,7 +381,7 @@ async function register(env, body, { bulk = false, ip = 'local', all = null } = 
   if (!bulk && all.filter((t) => t.email === email).length >= PER_EMAIL_LIMIT) return [429, { error: `한 사람당 ${PER_EMAIL_LIMIT}건까지 추적할 수 있습니다.` }];
 
   const t = {
-    id: crypto.randomUUID(), mbl, hbl, po, fashion, memo, carrier, email, cc, state: 'active',
+    id: crypto.randomUUID(), mbl, hbl, customer, po, fashion, memo, carrier, email, cc, state: 'active',
     createdAt: new Date().toISOString(), lastReport: null, notFound: 0, reports: 0,
   };
   await put(env, t);
@@ -513,7 +515,11 @@ export async function handleMbl(request, env, url) {
       let merged = 0;
       for (const row of rows) {
         // Requester column missing → the staff member who uploaded the file gets the mails.
-        const [status, data, t] = await register(env, { ...row, email: row.email || up.by }, { bulk: true, all });
+        // Upload's customer + checked HQ PICs apply to every row (Cc capped like the homepage form).
+        const rowCc = Array.isArray(row.cc) ? row.cc : String(row.cc || '').split(/[,;\s]+/);
+        const email = String(row.email || up.by).trim().toLowerCase();
+        const cc = [...new Set([...(up.cc || []), ...rowCc].map((e) => String(e).trim().toLowerCase()).filter((e) => e && e !== email))].slice(0, MAX_CC);
+        const [status, data, t] = await register(env, { ...row, email, cc, customer: up.customer }, { bulk: true, all });
         if (status === 201) added.set(t.email, [...(added.get(t.email) || []), t]);
         else if (status === 200) merged++;
         else errors.push({ row: Number(row.row) || 0, mbl: normMbl(row.mbl), reason: data.error });
@@ -523,9 +529,12 @@ export async function handleMbl(request, env, url) {
       }
       up.state = 'done'; up.doneAt = new Date().toISOString();
       up.result = { added: [...added.values()].reduce((n, a) => n + a.length, 0), merged, errors };
-      await env.BOOKINGS.put('up:' + up.id, JSON.stringify(up), { expirationTtl: 60 * 86400 });
+      // Processed uploads are removed entirely (2026-12-18 user: don't let old files pile up);
+      // the uploader keeps the result mail. Mark done first so a retry can't register twice.
+      await env.BOOKINGS.put('up:' + up.id, JSON.stringify(up), { expirationTtl: 86400 });
       await env.BOOKINGS.delete('upf:' + up.id);
       try { await uploadResultMail(env, up); } catch (e) { console.error('upload mail', e); }
+      await env.BOOKINGS.delete('up:' + up.id);
       return json({ ok: true, ...up.result });
     }
   }
