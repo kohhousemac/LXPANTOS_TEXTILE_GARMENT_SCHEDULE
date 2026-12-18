@@ -6,7 +6,7 @@
 import page from './page.html';
 import { evaluate, todayKST } from './logic.js';
 import { alertMail, sendMail } from './mail.js';
-import { handleMbl } from './mbl.js';
+import { handleMbl, saveUpload, listUploads } from './mbl.js';
 import { handleVessel } from './vessel.js';
 import { handleAuth, loginWithEmpno, accountSession, isAdmin } from './auth.js';
 
@@ -255,6 +255,15 @@ async function handle(request, env, ctx) {
   if (!user) return json({ error: 'login' }, 401);
 
   if (url.pathname === '/api/me') return json({ admin: isAdmin(env, (await accountSession(request, env))?.empno || ''), email: user, country: await countryOf(env, user), domain: env.ALLOWED_DOMAIN, customers: CUSTOMERS, countries: COUNTRIES });
+
+  // MBL Excel bulk upload (processed Mon/Wed/Fri by the Claude task; see mbl.js).
+  if (url.pathname === '/api/mbl/uploads' && request.method === 'POST') {
+    const [status, data] = await saveUpload(env, user, request.headers.get('x-filename'), await request.arrayBuffer());
+    return json(data, status);
+  }
+  if (url.pathname === '/api/mbl/uploads' && request.method === 'GET') {
+    return json((await listUploads(env)).slice(0, 30).map((u) => ({ name: u.name, by: u.by, at: u.at, state: u.state, doneAt: u.doneAt, result: u.result && { added: u.result.added, merged: u.result.merged, errors: u.result.errors.length } })));
+  }
 
   if (url.pathname === '/api/teams' && request.method === 'GET') return json(await getTeams(env));
   if (url.pathname === '/api/bookers' && request.method === 'GET') return json(await getBookers(env));

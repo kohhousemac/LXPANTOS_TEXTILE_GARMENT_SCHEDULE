@@ -9,6 +9,9 @@
 // GET/POST /mbl/stop?k=…  confirm page (GET shows a button, POST stops / removes from Cc).
 // Mails have no direct stop link (scanners opened it and stopped tracking).
 // Tracker (x-tracker-token): GET  /api/mbl/queue
+//                            GET  /api/mbl/uploads/pending, GET /api/mbl/uploads/<id>/file
+//                            POST /api/mbl/uploads/<id>/process {rows, skipped} → registers, mails
+// Staff page (signed in, worker.js): POST/GET /api/mbl/uploads  (Excel bulk upload, 2026-12-18)
 //                            GET  /api/mbl/admin/list, POST /api/mbl/admin/cc-remove
 //                            POST /api/mbl/<id>/report  {status, ...}
 
@@ -107,6 +110,27 @@ async function listAll(env) {
 const put = (env, t, ttlDays) => env.BOOKINGS.put((t.kind === 'vsl' ? 'v:' : 't:') + t.id, JSON.stringify(t),
   ttlDays ? { expirationTtl: ttlDays * 86400 } : undefined);
 
+// ---------- Excel uploads (staff page) ----------
+const UPLOAD_MAX = 5 * 1024 * 1024;
+export async function listUploads(env) {
+  const page = await env.BOOKINGS.list({ prefix: 'up:' });
+  const vals = await Promise.all(page.keys.map((k) => env.BOOKINGS.get(k.name, 'json')));
+  return vals.filter(Boolean).sort((a, b) => b.at.localeCompare(a.at));
+}
+// Staff page → store the original file until the Mon/Wed/Fri task processes it.
+export async function saveUpload(env, by, name, bytes) {
+  name = normRef(decodeURIComponent(name || ''), 120) || 'upload.xlsx';
+  if (!/\.(xlsx|xls|csv)$/i.test(name)) return [400, { error: 'Please upload an Excel file (.xlsx, .xls or .csv).' }];
+  if (!bytes.byteLength) return [400, { error: 'The file is empty.' }];
+  if (bytes.byteLength > UPLOAD_MAX) return [400, { error: 'The file is larger than 5 MB.' }];
+  const pending = (await listUploads(env)).filter((u) => u.state === 'pending');
+  if (pending.length >= 20) return [429, { error: 'Too many files are waiting. Please try again after the next run.' }];
+  const up = { id: crypto.randomUUID(), name, size: bytes.byteLength, by, at: new Date().toISOString(), state: 'pending' };
+  await env.BOOKINGS.put('upf:' + up.id, bytes, { expirationTtl: 30 * 86400 });
+  await env.BOOKINGS.put('up:' + up.id, JSON.stringify(up), { expirationTtl: 60 * 86400 });
+  return [201, { ok: true, id: up.id }];
+}
+
 // ---------- mails (English) ----------
 // Outlook-safe layout (Outlook desktop renders with Word): fixed-width tables, bgcolor attributes,
 // no div backgrounds / border-radius-dependent shapes / max-width; Malgun Gothic first (Windows), then Mac fonts.
@@ -162,6 +186,31 @@ export async function confirmMail(env, t) {
       (t.cc || []).length ? ['Cc', esc(t.cc.join(', '))] : null,
     ])));
   await sendMail(env, [t.email], `[LX Pantos] MBL ${t.mbl}${hblText(t) ? ' / HBL ' + hblText(t) : ''} — arrival tracking started (${carrierEn(t.carrier)})`, html, t.cc || []);
+}
+
+// Bulk (Excel) registration: one mail per requester listing every MBL added for them.
+async function bulkSummaryMail(env, email, items) {
+  const rows = items.map((t) => `<tr><td style="padding:9px 12px;border-top:1px solid ${LINE};${f(13, INK, true)}">${esc(t.mbl)}</td>
+<td style="padding:9px 12px;border-top:1px solid ${LINE};${f(12)}">${esc(hblText(t) || '-')}</td>
+<td style="padding:9px 12px;border-top:1px solid ${LINE};${f(12)}">${esc([t.po, t.fashion].filter(Boolean).join(' / ') || '-')}</td>
+<td style="padding:9px 12px;border-top:1px solid ${LINE};${f(12)}">${esc(carrierEn(t.carrier))}</td></tr>`).join('');
+  const th = (x) => `<td style="padding:9px 12px;${f(11, MUTED, true)}">${x}</td>`;
+  const html = frame(`Tracking started for ${items.length} MBL${items.length > 1 ? 's' : ''}`,
+    `These shipments were registered from an Excel upload. We'll check each carrier's tracking page every morning (Korea time) and send a daily report per MBL until arrival at the port of discharge.`,
+    section('Registered', `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="${SOFT}" style="background:${SOFT}">
+<tr>${th('MBL')}${th('HBL')}${th('PO / FASHION NO.')}${th('CARRIER')}</tr>${rows}</table>`));
+  const cc = [...new Set(items.flatMap((t) => t.cc || []))].filter((e) => e !== email).slice(0, MAX_CC);
+  await sendMail(env, [email], `[LX Pantos] Arrival tracking started — ${items.length} MBL${items.length > 1 ? 's' : ''} (${items.slice(0, 3).map((t) => t.mbl).join(', ')}${items.length > 3 ? ' …' : ''})`, html, cc);
+}
+
+// Result of an upload for the staff member who uploaded it.
+async function uploadResultMail(env, up) {
+  const r = up.result;
+  const list = (title, arr) => arr.length ? section(title, kv(arr.slice(0, 60).map((x) => [esc(x.row ? 'Row ' + x.row : ''), esc(`${x.mbl || ''} ${x.reason || ''}`.trim())]))) : '';
+  const html = frame(`Excel upload processed: ${esc(up.name)}`,
+    `${r.added} added · ${r.merged} already tracked (updated) · ${r.errors.length} not registered.`,
+    list('Not registered', r.errors));
+  await sendMail(env, [up.by], `[LX Pantos] MBL Excel upload processed — ${r.added} added, ${r.errors.length} not registered (${up.name})`, html);
 }
 
 const STATUS_EN = {
@@ -292,6 +341,55 @@ async function stoppedMail(env, t) {
 }
 
 // ---------- handlers ----------
+// Validates and stores one request → [status, data, tracking?]. bulk (Excel upload): no per-IP
+// limit, no confirm mail (one summary mail per requester instead), `all` shared across rows.
+async function register(env, body, { bulk = false, ip = 'local', all = null } = {}) {
+  const mbl = normMbl(body.mbl);
+  const carrier = String(body.carrier || '');
+  const email = String(body.email || '').trim().toLowerCase();
+  if (!/^[A-Z0-9]{6,25}$/.test(mbl)) return [400, { error: 'MBL 번호를 확인해 주세요 (영문·숫자 6~25자).' }];
+  if (!CARRIERS[carrier]) return [400, { error: '선사를 선택해 주세요.' }];
+  const hbl = normHbls(body.hbl);
+  if (hbl.length > 10 || hbl.some((h) => !/^[A-Z0-9]{4,25}$/.test(h))) return [400, { error: 'HBL 번호를 확인해 주세요 (영문·숫자, 쉼표로 구분, 최대 10개).' }];
+  const po = normRef(body.po), fashion = normRef(body.fashion), memo = normRef(body.memo, 300);
+  if (!MAIL_RE.test(email)) return [400, { error: `메일은 ${MAIL_DOMAINS_TXT} 주소만 가능합니다.` }];
+  const ccIn = (Array.isArray(body.cc) ? body.cc : String(body.cc || '').split(/[,;\s]+/))
+    .map((e) => String(e).trim().toLowerCase()).filter(Boolean);
+  const cc = [...new Set(ccIn)].filter((e) => e !== email);
+  const badCc = cc.filter((e) => !MAIL_RE.test(e));
+  if (badCc.length) return [400, { error: `CC도 ${MAIL_DOMAINS_TXT} 주소만 가능합니다: ${badCc.join(', ')}` }];
+  if (cc.length > MAX_CC) return [400, { error: `CC는 ${MAX_CC}명까지 넣을 수 있습니다.` }];
+
+  const ipKey = 'mrl:' + kstDate() + ':' + ip;
+  const n = bulk ? 0 : Number(await env.BOOKINGS.get(ipKey)) || 0;
+  if (n >= PER_IP_DAY) return [429, { error: '오늘 등록 가능 건수를 넘었습니다. 내일 다시 시도해 주세요.' }];
+
+  all = all || (await listAll(env)).filter((t) => t.state === 'active');
+  const dup = all.find((t) => t.mbl === mbl && t.email === email);
+  if (dup) {
+    const merged = [...new Set([...(dup.cc || []), ...cc])].slice(0, MAX_CC);
+    const hbls = [...new Set([...(dup.hbl || []), ...hbl])].slice(0, 10);
+    let refs = false;
+    for (const [k, v] of [['po', po], ['fashion', fashion], ['memo', memo]]) if (v && v !== dup[k]) { dup[k] = v; refs = true; }
+    if (refs || merged.length !== (dup.cc || []).length || hbls.length !== (dup.hbl || []).length) { dup.cc = merged; dup.hbl = hbls; await put(env, dup); }
+    return [200, { ok: true, already: true, id: dup.id, cc: dup.cc || [], message: '이미 추적 중인 MBL입니다.' }, dup];
+  }
+  if (all.length >= ACTIVE_LIMIT) return [429, { error: '현재 추적 건수가 많아 잠시 후 다시 시도해 주세요.' }];
+  // Excel uploads come from signed-in staff, so only the overall limit applies to them.
+  if (!bulk && all.filter((t) => t.email === email).length >= PER_EMAIL_LIMIT) return [429, { error: `한 사람당 ${PER_EMAIL_LIMIT}건까지 추적할 수 있습니다.` }];
+
+  const t = {
+    id: crypto.randomUUID(), mbl, hbl, po, fashion, memo, carrier, email, cc, state: 'active',
+    createdAt: new Date().toISOString(), lastReport: null, notFound: 0, reports: 0,
+  };
+  await put(env, t);
+  all.push(t);
+  if (bulk) return [201, { ok: true, id: t.id }, t];
+  await env.BOOKINGS.put(ipKey, String(n + 1), { expirationTtl: 2 * 86400 });
+  try { await confirmMail(env, t); } catch (e) { console.error('confirm mail', e); }
+  return [201, { ok: true, id: t.id }, t];
+}
+
 export async function handleMbl(request, env, url) {
   const c = cors(request);
 
@@ -301,48 +399,8 @@ export async function handleMbl(request, env, url) {
 
   // New request from the homepage footer.
   if (url.pathname === '/api/mbl' && request.method === 'POST') {
-    const body = await request.json().catch(() => ({}));
-    const mbl = normMbl(body.mbl);
-    const carrier = String(body.carrier || '');
-    const email = String(body.email || '').trim().toLowerCase();
-    if (!/^[A-Z0-9]{6,25}$/.test(mbl)) return json({ error: 'MBL 번호를 확인해 주세요 (영문·숫자 6~25자).' }, 400, c);
-    if (!CARRIERS[carrier]) return json({ error: '선사를 선택해 주세요.' }, 400, c);
-    const hbl = normHbls(body.hbl);
-    if (hbl.length > 10 || hbl.some((h) => !/^[A-Z0-9]{4,25}$/.test(h))) return json({ error: 'HBL 번호를 확인해 주세요 (영문·숫자, 쉼표로 구분, 최대 10개).' }, 400, c);
-    const po = normRef(body.po), fashion = normRef(body.fashion), memo = normRef(body.memo, 300);
-    if (!MAIL_RE.test(email)) return json({ error: `메일은 ${MAIL_DOMAINS_TXT} 주소만 가능합니다.` }, 400, c);
-    const ccIn = (Array.isArray(body.cc) ? body.cc : String(body.cc || '').split(/[,;\s]+/))
-      .map((e) => String(e).trim().toLowerCase()).filter(Boolean);
-    const cc = [...new Set(ccIn)].filter((e) => e !== email);
-    const badCc = cc.filter((e) => !MAIL_RE.test(e));
-    if (badCc.length) return json({ error: `CC도 ${MAIL_DOMAINS_TXT} 주소만 가능합니다: ${badCc.join(', ')}` }, 400, c);
-    if (cc.length > MAX_CC) return json({ error: `CC는 ${MAX_CC}명까지 넣을 수 있습니다.` }, 400, c);
-
-    const ipKey = 'mrl:' + kstDate() + ':' + (request.headers.get('cf-connecting-ip') || 'local');
-    const n = Number(await env.BOOKINGS.get(ipKey)) || 0;
-    if (n >= PER_IP_DAY) return json({ error: '오늘 등록 가능 건수를 넘었습니다. 내일 다시 시도해 주세요.' }, 429, c);
-
-    const all = (await listAll(env)).filter((t) => t.state === 'active');
-    const dup = all.find((t) => t.mbl === mbl && t.email === email);
-    if (dup) {
-      const merged = [...new Set([...(dup.cc || []), ...cc])].slice(0, MAX_CC);
-      const hbls = [...new Set([...(dup.hbl || []), ...hbl])].slice(0, 10);
-      let refs = false;
-      for (const [k, v] of [['po', po], ['fashion', fashion], ['memo', memo]]) if (v && v !== dup[k]) { dup[k] = v; refs = true; }
-      if (refs || merged.length !== (dup.cc || []).length || hbls.length !== (dup.hbl || []).length) { dup.cc = merged; dup.hbl = hbls; await put(env, dup); }
-      return json({ ok: true, already: true, id: dup.id, cc: dup.cc || [], message: '이미 추적 중인 MBL입니다.' }, 200, c);
-    }
-    if (all.length >= ACTIVE_LIMIT) return json({ error: '현재 추적 건수가 많아 잠시 후 다시 시도해 주세요.' }, 429, c);
-    if (all.filter((t) => t.email === email).length >= PER_EMAIL_LIMIT) return json({ error: `한 사람당 ${PER_EMAIL_LIMIT}건까지 추적할 수 있습니다.` }, 429, c);
-
-    const t = {
-      id: crypto.randomUUID(), mbl, hbl, po, fashion, memo, carrier, email, cc, state: 'active',
-      createdAt: new Date().toISOString(), lastReport: null, notFound: 0, reports: 0,
-    };
-    await put(env, t);
-    await env.BOOKINGS.put(ipKey, String(n + 1), { expirationTtl: 2 * 86400 });
-    try { await confirmMail(env, t); } catch (e) { console.error('confirm mail', e); }
-    return json({ ok: true, id: t.id }, 201, c);
+    const [status, data] = await register(env, await request.json().catch(() => ({})), { ip: request.headers.get('cf-connecting-ip') || 'local' });
+    return json(data, status, c);
   }
 
   // Map drawing helper for the tracker task (public, no data).
@@ -424,6 +482,52 @@ export async function handleMbl(request, env, url) {
       t.cc = t.cc.filter((e) => e !== email); await put(env, t); changed.push({ id: t.id, mbl: t.mbl, email: t.email, cc: t.cc });
     }
     return json({ ok: true, changed });
+  }
+
+  // ----- Excel bulk upload (tracker side) -----
+  // The staff page stores the original file ("up:<id>" meta, "upf:<id>" bytes). Mon/Wed/Fri the Claude
+  // task reads it, sends back the rows it understood plus the ones it couldn't, and this registers them.
+  if (url.pathname === '/api/mbl/uploads/pending' && request.method === 'GET') {
+    if (!tokenOk(request, env)) return json({ error: 'forbidden' }, 403);
+    const items = (await listUploads(env)).filter((u) => u.state === 'pending');
+    return json({ count: items.length, items, carriers: Object.keys(CARRIERS) });
+  }
+  const upf = /^\/api\/mbl\/uploads\/([0-9a-f-]{36})\/(file|process)$/.exec(url.pathname);
+  if (upf) {
+    if (!tokenOk(request, env)) return json({ error: 'forbidden' }, 403);
+    const up = await env.BOOKINGS.get('up:' + upf[1], 'json');
+    if (!up) return json({ error: 'not found' }, 404);
+    if (upf[2] === 'file' && request.method === 'GET') {
+      const bytes = await env.BOOKINGS.get('upf:' + up.id, 'arrayBuffer');
+      if (!bytes) return json({ error: 'file gone' }, 410);
+      return new Response(bytes, { headers: { 'content-type': 'application/octet-stream', 'x-filename': encodeURIComponent(up.name) } });
+    }
+    if (upf[2] === 'process' && request.method === 'POST') {
+      if (up.state !== 'pending') return json({ error: 'already ' + up.state }, 409);
+      const b = await request.json().catch(() => ({}));
+      const rows = Array.isArray(b.rows) ? b.rows.slice(0, 300) : [];
+      const errors = (Array.isArray(b.skipped) ? b.skipped : []).slice(0, 300)
+        .map((x) => ({ row: Number(x.row) || 0, mbl: normRef(x.mbl, 40), reason: normRef(x.reason, 120) }));
+      const all = (await listAll(env)).filter((t) => t.state === 'active');
+      const added = new Map();   // requester → new trackings
+      let merged = 0;
+      for (const row of rows) {
+        // Requester column missing → the staff member who uploaded the file gets the mails.
+        const [status, data, t] = await register(env, { ...row, email: row.email || up.by }, { bulk: true, all });
+        if (status === 201) added.set(t.email, [...(added.get(t.email) || []), t]);
+        else if (status === 200) merged++;
+        else errors.push({ row: Number(row.row) || 0, mbl: normMbl(row.mbl), reason: data.error });
+      }
+      for (const [email, items] of added) {
+        try { await bulkSummaryMail(env, email, items); } catch (e) { console.error('bulk mail', e); }
+      }
+      up.state = 'done'; up.doneAt = new Date().toISOString();
+      up.result = { added: [...added.values()].reduce((n, a) => n + a.length, 0), merged, errors };
+      await env.BOOKINGS.put('up:' + up.id, JSON.stringify(up), { expirationTtl: 60 * 86400 });
+      await env.BOOKINGS.delete('upf:' + up.id);
+      try { await uploadResultMail(env, up); } catch (e) { console.error('upload mail', e); }
+      return json({ ok: true, ...up.result });
+    }
   }
 
   // ----- tracker (Claude scheduled task) -----
