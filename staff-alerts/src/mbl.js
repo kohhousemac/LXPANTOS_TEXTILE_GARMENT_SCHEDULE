@@ -141,34 +141,43 @@ const INK = '#16171b', MUTED = '#77716a', LINE = '#e6e1d8', SOFT = '#f6f4f0', PA
 const f = (size, color = INK, bold = false, extra = '') => `font-family:${FONT};font-size:${size}px;line-height:1.45;color:${color};${bold ? 'font-weight:bold;' : ''}${extra}`;
 const label = (t) => `<div style="${f(11, MUTED, true, 'letter-spacing:1px;margin:0 0 4px')}">${t.toUpperCase()}</div>`;
 const gap = (h) => `<tr><td height="${h}" style="font-size:0;line-height:0">&nbsp;</td></tr>`;
-const section = (title, inner) => `${gap(22)}<tr><td style="padding:0 28px">
+const section = (title, inner) => `${gap(22)}<tr><td class="px" style="padding:0 28px">
 <div style="${f(13, INK, true, 'margin:0 0 8px')}">${title}</div>${inner}</td></tr>`;
 
+// Full document with charset + viewport (2026-12-18: mails looked broken on phones and some clients).
+// Card is fluid up to 640px; Outlook desktop (Word engine, no max-width) gets a fixed 640 table via MSO comments.
 function frame(heading, sub, body) {
-  return `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="${PAGE}" style="background:${PAGE}">
-<tr><td align="center" style="padding:24px 10px">
-<table role="presentation" width="640" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff" style="width:640px;background:#ffffff;border:1px solid ${LINE}">
+  return `<!doctype html><html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="x-apple-disable-message-reformatting">
+<style>@media only screen and (max-width:620px){.px{padding-left:16px!important;padding-right:16px!important}.outer{padding:0!important}}</style></head>
+<body style="margin:0;padding:0;background:${PAGE}">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="${PAGE}" style="background:${PAGE}">
+<tr><td align="center" class="outer" style="padding:24px 10px">
+<!--[if mso]><table role="presentation" width="640" cellpadding="0" cellspacing="0" border="0"><tr><td><![endif]-->
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff" style="width:100%;max-width:640px;background:#ffffff;border:1px solid ${LINE}">
 <tr><td height="6" bgcolor="${RED}" style="background:${RED};font-size:0;line-height:0">&nbsp;</td></tr>
-<tr><td style="padding:18px 28px 16px;border-bottom:1px solid ${LINE}">
+<tr><td class="px" style="padding:18px 28px 16px;border-bottom:1px solid ${LINE}">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
 <td valign="middle"><img src="${LOGO}" alt="LX Pantos" height="24" style="display:block;border:0;height:24px"></td>
 <td valign="middle" align="right" style="${f(11, MUTED, true, 'letter-spacing:1px')}">MBL ARRIVAL TRACKING</td>
 </tr></table></td></tr>
-${gap(24)}<tr><td style="padding:0 28px">
+${gap(24)}<tr><td class="px" style="padding:0 28px">
 <div style="${f(22, INK, true, 'line-height:1.3')}">${heading}</div>
 ${sub ? `<div style="${f(14, '#4a463f', false, 'margin:8px 0 0;line-height:1.55')}">${sub}</div>` : ''}
 </td></tr>
 ${body}
-${gap(26)}<tr><td style="padding:0 28px 24px">
+${gap(26)}<tr><td class="px" style="padding:0 28px 24px">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="border-top:1px solid ${LINE};padding-top:14px;${f(11, '#9a948a', false, 'line-height:1.6')}">
 LX Pantos Textile / Garment Schedule · MBL arrival tracking<br>
 Values are read from the carrier's public tracking page and may change at the carrier's discretion.</td></tr></table>
-</td></tr></table></td></tr></table>`;
+</td></tr></table>
+<!--[if mso]></td></tr></table><![endif]-->
+</td></tr></table></body></html>`;
 }
 
 // Key/value rows on a soft background.
 const kv = (rows) => `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="${SOFT}" style="background:${SOFT}">
-${rows.filter(Boolean).map(([k, v], i) => `<tr><td width="130" valign="top" style="padding:11px 16px;${i ? `border-top:1px solid ${LINE};` : ''}${f(12, MUTED)}">${k}</td><td valign="top" style="padding:11px 16px;${i ? `border-top:1px solid ${LINE};` : ''}${f(14, INK, true)}">${v}</td></tr>`).join('')}
+${rows.filter(Boolean).map(([k, v], i) => `<tr><td width="110" valign="top" style="padding:11px 14px;${i ? `border-top:1px solid ${LINE};` : ''}${f(12, MUTED)}">${k}</td><td valign="top" style="padding:11px 16px;${i ? `border-top:1px solid ${LINE};` : ''}${f(14, INK, true)}">${v}</td></tr>`).join('')}
 </table>`;
 
 const pill = (text, color, bg) => `<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="${bg}" style="background:${bg};padding:5px 14px;border-radius:12px;${f(12, color, true)}">${text}</td></tr></table>`;
@@ -191,15 +200,16 @@ export async function confirmMail(env, t) {
 
 // Bulk (Excel) registration: one mail per requester listing every MBL added for them.
 async function bulkSummaryMail(env, email, items) {
-  const rows = items.map((t) => `<tr><td style="padding:9px 12px;border-top:1px solid ${LINE};${f(13, INK, true)}">${esc(t.mbl)}</td>
-<td style="padding:9px 12px;border-top:1px solid ${LINE};${f(12)}">${esc(hblText(t) || '-')}</td>
-<td style="padding:9px 12px;border-top:1px solid ${LINE};${f(12)}">${esc([t.po, t.fashion].filter(Boolean).join(' / ') || '-')}</td>
-<td style="padding:9px 12px;border-top:1px solid ${LINE};${f(12)}">${esc(carrierEn(t.carrier))}</td></tr>`).join('');
-  const th = (x) => `<td style="padding:9px 12px;${f(11, MUTED, true)}">${x}</td>`;
+  // One block per MBL (a 4-column table was too narrow on phones).
+  const rows = items.map((t, i) => {
+    const refs = [hblText(t) && 'HBL ' + hblText(t), t.po && 'PO ' + t.po, t.fashion && 'Fashion ' + t.fashion].filter(Boolean).join(' · ');
+    return `<tr><td style="padding:11px 14px;${i ? `border-top:1px solid ${LINE};` : ''}">
+<div style="${f(14, INK, true)}">${esc(t.mbl)}<span style="${f(12, MUTED)}">&nbsp;&nbsp;${esc(carrierEn(t.carrier))}</span></div>
+${refs ? `<div style="${f(12, MUTED, false, 'margin-top:2px')}">${esc(refs)}</div>` : ''}</td></tr>`;
+  }).join('');
   const html = frame(`Tracking started for ${items.length} MBL${items.length > 1 ? 's' : ''}`,
     `${items[0].customer ? `Customer: <b>${esc(items[0].customer)}</b>. ` : ''}These shipments were registered from an Excel upload. We'll check each carrier's tracking page every morning (Korea time) and send a daily report per MBL until arrival at the port of discharge.`,
-    section('Registered', `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="${SOFT}" style="background:${SOFT}">
-<tr>${th('MBL')}${th('HBL')}${th('PO / FASHION NO.')}${th('CARRIER')}</tr>${rows}</table>`));
+    section('Registered', `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="${SOFT}" style="background:${SOFT}">${rows}</table>`));
   const cc = [...new Set(items.flatMap((t) => t.cc || []))].filter((e) => e !== email).slice(0, MAX_CC);
   await sendMail(env, [email], `[LX Pantos] Arrival tracking started — ${items.length} MBL${items.length > 1 ? 's' : ''} (${items.slice(0, 3).map((t) => t.mbl).join(', ')}${items.length > 3 ? ' …' : ''})`, html, cc);
 }
@@ -235,7 +245,7 @@ function posSection(r) {
   const now = [p.area, p.status].filter(Boolean).join(' · ');
   const note = `VesselFinder${p.received ? ' · ' + esc(p.received) : ''}${p.approx ? ' · approximate area' : ''}`;
   return section(`Vessel position&nbsp;&nbsp;<span style="${f(12, MUTED)}">${note}</span>`,
-    `${r.hasMap ? `<img src="cid:vesselmap" alt="Vessel position map" width="584" style="display:block;width:584px;max-width:100%;height:auto;border:1px solid ${LINE}"><div style="font-size:0;line-height:0;height:10px">&nbsp;</div>` : ''}
+    `${r.hasMap ? `<img src="cid:vesselmap" alt="Vessel position map" width="584" style="display:block;width:100%;max-width:584px;height:auto;border:1px solid ${LINE}"><div style="font-size:0;line-height:0;height:10px">&nbsp;</div>` : ''}
 ${kv([now ? ['Now', esc(now)] : null, p.destination ? ['Next port', esc(p.destination)] : null, p.lastPort ? ['Last port', esc(p.lastPort)] : null])}
 ${p.url ? `<div style="${f(12, RED, true, 'margin:10px 0 0')}"><a href="${esc(p.url)}" style="color:${RED};text-decoration:none">View on VesselFinder &rarr;</a></div>` : ''}`);
 }
@@ -247,7 +257,7 @@ export async function reportMail(env, t, r, prev, inline = []) {
     const now = r[key], orig = first[key], before = prev && prev.status !== 'blocked' ? prev[key] : '';
     let dateColor = INK;
     let note = r[actual] ? `<span style="color:#1f7a50;font-weight:bold">Actual</span>` : 'Estimated';
-    if (orig && now && orig !== now) {
+    if (orig && now && orig !== now && dayDiff(orig, now) !== 0) {
       const d = dayDiff(orig, now);
       const tagTxt = d == null ? 'changed' : d > 0 ? `delayed ${plural(d, 'day')}` : `${plural(-d, 'day')} earlier`;
       if (!r[actual]) dateColor = '#c0392b';
@@ -261,14 +271,14 @@ export async function reportMail(env, t, r, prev, inline = []) {
   const stopped = !final && t.state !== 'active';
   const color = STATUS_COLOR[r.status] || RED;
 
-  const leg = (title, port, dlabel, block) => `<td width="262" valign="top" style="padding:18px 18px 16px">${label(title)}
-<div style="${f(15, INK, true, 'line-height:1.35;margin:0 0 12px')}">${esc(port || '-')}</div>${label(dlabel)}${block}</td>`;
-  const route = `${gap(18)}<tr><td style="padding:0 28px">
-<table role="presentation" width="584" cellpadding="0" cellspacing="0" border="0" style="width:584px;border:1px solid ${LINE}"><tr>
+  // From / To stacked (side-by-side columns overflowed on phones).
+  const leg = (title, port, dlabel, block, top) => `<tr><td valign="top" style="padding:16px 18px;${top ? `border-top:1px solid ${LINE};` : ''}">${label(title)}
+<div style="${f(15, INK, true, 'line-height:1.35;margin:0 0 10px')}">${esc(port || '-')}</div>${label(dlabel)}${block}</td></tr>`;
+  const route = `${gap(18)}<tr><td class="px" class="px" style="padding:0 28px">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid ${LINE}">
 ${leg('From · POL', r.pol, r.atd ? 'Departed' : 'ETD', dateBlock('etd', 'atd'))}
-<td width="24" align="center" valign="middle" style="${f(22, RED, true)}">&rarr;</td>
-${leg('To · POD', r.pod, r.ata ? 'Arrived' : 'ETA', dateBlock('eta', 'ata'))}
-</tr></table></td></tr>`;
+${leg('To · POD', r.pod, r.ata ? 'Arrived' : 'ETA', dateBlock('eta', 'ata'), true)}
+</table></td></tr>`;
 
   const details = section('Shipment', kv([
     ['MBL', esc(t.mbl)],
@@ -299,17 +309,18 @@ ${evs.map((e, i) => `<tr>
     const orig = first[key], now = r[key];
     if (!orig || !now || orig === now || r[actual] || final) return null;
     const d = dayDiff(orig, now);
+    if (d === 0) return null;
     const what = d == null || d === 0 ? 'changed' : d > 0 ? `delayed ${plural(d, 'day')}` : `${plural(-d, 'day')} earlier`;
     return `${name} ${what}&nbsp;&nbsp;<s style="color:#a59f95;font-weight:normal">${shortD(orig)}</s> &rarr; ${shortD(now)}`;
   }).filter(Boolean);
   const topRow = `${pill(esc(STATUS_EN[r.status] || r.status), color, STATUS_BG[r.status] || '#fbe6e3')}${moves.length ? `<div style="font-size:0;line-height:0;height:10px">&nbsp;</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="#fbe6e3" style="background:#fbe6e3;border-left:4px solid #c0392b;padding:10px 14px;${f(15, '#c0392b', true, 'line-height:1.6')}">${moves.join('<br>')}</td></tr></table>` : ''}`;
-  const body = `${gap(14)}<tr><td style="padding:0 28px">${topRow}</td></tr>
+  const body = `${gap(14)}<tr><td class="px" style="padding:0 28px">${topRow}</td></tr>
 ${route}${details}${posSection(r)}${events}
-${gap(8)}<tr><td style="padding:0 28px;${f(12, MUTED)}">Checked ${esc(r.checkedAt || '')} KST${r.sourceUrl ? ` · <a href="${esc(r.sourceUrl)}" style="color:${RED};text-decoration:none;font-weight:bold">Carrier page &rarr;</a>` : ''}</td></tr>
-${endNote ? `${gap(14)}<tr><td style="padding:0 28px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="${final ? '#e2f3ea' : SOFT}" style="padding:12px 16px;${f(13, final ? '#1f6b47' : INK)}">${endNote}</td></tr></table></td></tr>` : ''}`;
+${gap(8)}<tr><td class="px" style="padding:0 28px;${f(12, MUTED)}">Checked ${esc(r.checkedAt || '')} KST${r.sourceUrl ? ` · <a href="${esc(r.sourceUrl)}" style="color:${RED};text-decoration:none;font-weight:bold">Carrier page &rarr;</a>` : ''}</td></tr>
+${endNote ? `${gap(14)}<tr><td class="px" style="padding:0 28px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="${final ? '#e2f3ea' : SOFT}" style="padding:12px 16px;${f(13, final ? '#1f6b47' : INK)}">${endNote}</td></tr></table></td></tr>` : ''}`;
 
-  const etaMoved = first.eta && r.eta && first.eta !== r.eta;
+  const etaMoved = first.eta && r.eta && first.eta !== r.eta && dayDiff(first.eta, r.eta) !== 0;
   const tag = final ? 'Arrived' : r.status === 'not_found' ? 'Not found' : r.status === 'blocked' ? 'Carrier site unavailable'
     : etaMoved ? (() => { const d = dayDiff(first.eta, r.eta); const w = d > 0 ? `ETA delayed ${plural(d, 'day')}` : d < 0 ? `ETA ${plural(-d, 'day')} earlier` : 'ETA changed';
       return `${w} ${first.eta.slice(5, 10)} → ${r.eta.slice(5, 10)}`; })()
@@ -325,7 +336,7 @@ const page = (msg) => new Response(`<!doctype html><meta charset="utf-8"><meta n
 
 async function stopConfirmMail(env, email, what0, owner, link) {
   const what = owner ? `Tracking of ${esc(what0)} will end for you and everyone in Cc.` : `Your address (${esc(email)}) will be removed from Cc. Tracking continues for the others.`;
-  const btn = `${gap(20)}<tr><td style="padding:0 28px"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="${RED}" style="background:${RED};border-radius:6px;padding:12px 22px"><a href="${link}" style="${f(14, '#ffffff', true, 'text-decoration:none')}">${owner ? 'Open stop page' : 'Open Cc removal page'}</a></td></tr></table>
+  const btn = `${gap(20)}<tr><td class="px" style="padding:0 28px"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="${RED}" style="background:${RED};border-radius:6px;padding:12px 22px"><a href="${link}" style="${f(14, '#ffffff', true, 'text-decoration:none')}">${owner ? 'Open stop page' : 'Open Cc removal page'}</a></td></tr></table>
 <div style="${f(12, MUTED, false, 'margin-top:10px')}">The page opens with a confirm button; nothing changes until you press it. The link works for ${STOP_KEY_HOURS} hours. If you did not ask for this, ignore this mail.</div></td></tr>`;
   await sendMail(env, [email], `[LX Pantos] ${what0} — confirm stop request`, frame('Stop request', what, btn), []);
 }
@@ -570,7 +581,7 @@ export async function handleMbl(request, env, url) {
     const s = (v, n = 80) => (v == null ? '' : String(v).slice(0, n));
     const r = {
       status, summary: s(b.summary, 200), vessel: s(b.vessel), voyage: s(b.voyage), pol: s(b.pol), pod: s(b.pod),
-      etd: s(b.etd, 20), atd: s(b.atd, 20), eta: s(b.eta, 20), ata: s(b.ata, 20), transshipment: s(b.transshipment, 120),
+      etd: s(b.etd, 20), atd: s(b.atd, 20), eta: s(b.eta, 20), ata: s(b.ata, 20), transshipment: s(b.transshipment, 300),
       sourceUrl: /^https:\/\//.test(b.sourceUrl || '') ? s(b.sourceUrl, 300) : '',
       events: (Array.isArray(b.events) ? b.events : []).slice(-20).map((e) => ({
         date: s(e.date, 20), location: s(e.location), event: s(e.event, 120), vessel: s(e.vessel), voyage: s(e.voyage, 30),

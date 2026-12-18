@@ -74,8 +74,8 @@ export async function vesselReportMail(env, t, r, prev) {
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="#fbe6e3" style="background:#fbe6e3;border-left:4px solid #c0392b;padding:10px 14px;${f(15, '#c0392b', true, 'line-height:1.6')}">ETA ${esc(r.port || t.port)} ${what}&nbsp;&nbsp;<s style="color:#a59f95;font-weight:normal">${shortD(first.eta)}</s> &rarr; ${shortD(r.eta)}</td></tr></table>`;
   }
   const yest = prev && prev.status !== 'blocked' && prev.eta && r.eta && prev.eta !== r.eta ? `<br>yesterday ${esc(prev.eta)}` : '';
-  const dest = `${gap(18)}<tr><td style="padding:0 28px">
-<table role="presentation" width="584" cellpadding="0" cellspacing="0" border="0" style="width:584px;border:1px solid ${LINE}"><tr><td style="padding:18px 18px 16px">
+  const dest = `${gap(18)}<tr><td class="px" style="padding:0 28px">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid ${LINE}"><tr><td style="padding:18px 18px 16px">
 ${label('Destination')}<div style="${f(15, INK, true, 'line-height:1.35;margin:0 0 12px')}">${esc(r.port || t.port)}</div>
 ${label(r.ata ? 'Arrived' : 'ETA')}<div style="${f(22, r.ata ? '#1f7a50' : INK, true, 'line-height:1.2')}">${fmtDate(r.ata || r.eta)}</div>
 <div style="${f(12, MUTED, false, 'margin-top:4px;line-height:1.5')}">${r.ata ? (r.byPassedTime ? '<span style="color:#1f7a50;font-weight:bold">Arrived</span> (scheduled time on the carrier schedule has passed)' : '<span style="color:#1f7a50;font-weight:bold">Actual</span>') : 'Estimated (carrier schedule)'}${first.eta && r.eta && first.eta !== r.eta && !r.ata ? ` · first reported <s style="color:#a59f95">${esc(first.eta)}</s>` : ''}${yest}</div>
@@ -98,11 +98,11 @@ ${calls.map((c) => { const isDest = destKey && String(c.port || '').toLowerCase(
   ]));
   const endNote = final ? (r.byPassedTime ? `The scheduled arrival time at ${esc(r.port || t.port)} on the carrier's schedule has passed, so the vessel is treated as arrived. Tracking is now finished.` : `The carrier shows the vessel arrived at ${esc(r.port || t.port)}. Tracking is now finished.`)
     : stopped ? 'The carrier has not shown this vessel / voyage for several days, so tracking has ended. Please check the vessel name, voyage and carrier and register again.' : '';
-  const body = `${gap(14)}<tr><td style="padding:0 28px">${pill(esc(STATUS_EN[r.status] || r.status), color, STATUS_BG[r.status] || '#fbe6e3')}${band}</td></tr>
+  const body = `${gap(14)}<tr><td class="px" style="padding:0 28px">${pill(esc(STATUS_EN[r.status] || r.status), color, STATUS_BG[r.status] || '#fbe6e3')}${band}</td></tr>
 ${dest}${rot}${details}
-${gap(8)}<tr><td style="padding:0 28px;${f(12, MUTED)}">Checked ${esc(r.checkedAt || '')} KST${r.sourceUrl ? ` · <a href="${esc(r.sourceUrl)}" style="color:${RED};text-decoration:none;font-weight:bold">Carrier page &rarr;</a>` : ''}</td></tr>
-${endNote ? `${gap(14)}<tr><td style="padding:0 28px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="${final ? '#e2f3ea' : SOFT}" style="padding:12px 16px;${f(13, final ? '#1f6b47' : INK)}">${endNote}</td></tr></table></td></tr>` : ''}
-${gap(10)}<tr><td style="padding:0 28px;${f(11, MUTED)}">To stop: homepage → 모선 추적 → 추적 중단 요청.</td></tr>`;
+${gap(8)}<tr><td class="px" style="padding:0 28px;${f(12, MUTED)}">Checked ${esc(r.checkedAt || '')} KST${r.sourceUrl ? ` · <a href="${esc(r.sourceUrl)}" style="color:${RED};text-decoration:none;font-weight:bold">Carrier page &rarr;</a>` : ''}</td></tr>
+${endNote ? `${gap(14)}<tr><td class="px" style="padding:0 28px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="${final ? '#e2f3ea' : SOFT}" style="padding:12px 16px;${f(13, final ? '#1f6b47' : INK)}">${endNote}</td></tr></table></td></tr>` : ''}
+${gap(10)}<tr><td class="px" style="padding:0 28px;${f(11, MUTED)}">To stop: homepage → 모선 추적 → 추적 중단 요청.</td></tr>`;
 
   const moved = first.eta && r.eta && first.eta !== r.eta && !final ? (() => { const d = dayDiff(first.eta, r.eta); return d ? ` · ETA ${d > 0 ? `delayed ${plural(d, 'day')}` : `${plural(-d, 'day')} earlier`}` : ''; })() : '';
   const tag = final ? 'Arrived' : r.status === 'not_found' ? 'Not found' : r.status === 'blocked' ? 'Carrier site unavailable' : `ETA ${r.eta ? shortD(r.eta) : '-'}${moved}`;

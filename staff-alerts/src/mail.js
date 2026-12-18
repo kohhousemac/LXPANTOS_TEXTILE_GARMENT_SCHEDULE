@@ -15,11 +15,25 @@ const b64 = (str) => {
   for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
   return btoa(bin);
 };
-const encWord = (str) => `=?UTF-8?B?${b64(str)}?=`;
+// RFC 2047: an encoded word is at most 75 chars, so long (Korean) subjects are split into
+// several words on character boundaries and folded; one giant word showed up garbled in some clients.
+function encWord(str) {
+  if (/^[\x20-\x7e]*$/.test(str)) return str;
+  const words = [];
+  let cur = '';
+  for (const ch of str) {
+    if (new TextEncoder().encode(cur + ch).length > 45) { words.push(cur); cur = ''; }
+    cur += ch;
+  }
+  if (cur) words.push(cur);
+  return words.map((w) => `=?UTF-8?B?${b64(w)}?=`).join('\r\n ');
+}
+// Every non-ASCII character as an HTML entity: renders the same even if a client or gateway ignores the charset.
+const asciiHtml = (html) => html.replace(/[^\x00-\x7f]/gu, (c) => `&#${c.codePointAt(0)};`);
 
 function buildMessage(from, fromName, to, subject, html, cc = [], inline = []) {
   const wrap = (x) => x.replace(/.{76}/g, '$&\r\n');
-  const body = wrap(b64(html));
+  const body = wrap(b64(asciiHtml(html)));
   // Inline images (e.g. the vessel position map) go in a multipart/related body, referenced as cid:...
   const parts = inline.length ? (() => {
     const bnd = 'lx-' + crypto.randomUUID();

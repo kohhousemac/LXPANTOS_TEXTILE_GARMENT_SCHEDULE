@@ -110,7 +110,7 @@ const DEFAULT_TEAMS = {
   HANSAE: ['yj.choi@lxpantos.com', 'juri.oh@lxpantos.com'],
   SSTS: ['juri.oh@lxpantos.com'],
   NOBRAND: [],
-  'F&F': [],
+  'F&F': ['juri.oh@lxpantos.com'],
 };
 
 async function getTeams(env) {
