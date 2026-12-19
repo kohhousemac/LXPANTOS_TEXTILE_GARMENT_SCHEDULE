@@ -77,9 +77,9 @@
   "pol": "Shanghai",
   "pod": "Keelung",
   "group": "cn",
-  "updateDate": "12/18",
+  "updateDate": "12/19",
   "newCount": 0,
-  "changedCount": 0,
+  "changedCount": 1,
   "excludedCount": 0,
   "vesselCount": 4
  },
@@ -365,11 +365,11 @@
   "pol": "Busan",
   "pod": "Ain Sukhna",
   "group": "med",
-  "updateDate": "12/18",
+  "updateDate": "12/19",
   "newCount": 4,
-  "changedCount": 7,
+  "changedCount": 15,
   "excludedCount": 0,
-  "vesselCount": 26
+  "vesselCount": 29
  },
  {
   "routeId": "krpus_egaly",
