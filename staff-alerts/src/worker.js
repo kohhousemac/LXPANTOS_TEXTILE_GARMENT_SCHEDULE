@@ -10,6 +10,7 @@ import { evaluate, todayKST } from './logic.js';
 import { alertMail, sendMail, esc } from './mail.js';
 import { handleMbl, tokenOk } from './mbl.js';
 import { handleVessel } from './vessel.js';
+import { handleMarket } from './market.js';
 import { handleAuth, loginWithEmpno, accountSession, isAdmin } from './auth.js';
 
 const json = (data, status = 200) => new Response(JSON.stringify(data), {
@@ -353,6 +354,12 @@ async function handle(request, env, ctx) {
   if (url.pathname.startsWith('/api/uploads/')) {
     if (!tokenOk(request, env)) return json({ error: 'forbidden' }, 403);
     return uploadApi(request, env, url);
+  }
+  // Market rate (40ft): public read for the homepage, admins enter / upload on the staff page.
+  if (url.pathname.startsWith('/api/mkt')) {
+    const who = url.pathname === '/api/mkt/public' ? null : await signedIn(request, env);
+    const admin = who ? isAdmin(env, (await accountSession(request, env))?.empno || '') : false;
+    return (await handleMarket(request, env, url, { user: who, admin })) || json({ error: 'not found' }, 404);
   }
   // Who is acting: the e-mail the session cookie was signed for.
   const user = await signedIn(request, env);

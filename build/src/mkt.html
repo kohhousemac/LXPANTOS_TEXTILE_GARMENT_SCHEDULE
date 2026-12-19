@@ -74,6 +74,8 @@ window.lxMktMulti = function (el, rows) {
     var rows = (g.data || []).filter(function (r) { return r.routeId === id && Number(r.ft40) > 0; })
       .map(function (r) { return { date: r.date, period: r.period, note: r.note || '', c: r.carrier || '', terms: r.terms, v: Number(r.ft40), t: new Date(r.date + 'T00:00:00').getTime() }; })
       .sort(function (a, b) { return a.t - b.t; });
+    var wrap = el.closest('.lx-mkt-wrap');
+    if (wrap && wrap.hasAttribute('data-mkt-optional')) wrap.style.display = rows.length ? '' : 'none';
     if (!rows.length) {
       var e = document.createElement('p'); e.className = 'lx-mkt-empty'; e.textContent = '—'; el.appendChild(e);
       return;
@@ -144,10 +146,31 @@ window.lxMktMulti = function (el, rows) {
       })
       .on('mouseleave', function () { tip.style.display = 'none'; dot.attr('display', 'none'); });
   }
+  var mktIds = [];
   Array.prototype.slice.call(document.querySelectorAll('[data-draw^="mkt-"]')).forEach(function (e) {
     var id = e.getAttribute('data-draw').slice(4);
+    if (mktIds.indexOf(id) < 0) mktIds.push(id);
     dash.draw('mkt-' + id, function (el) { mktDraw(el, id); });
   });
+  // Rates admins enter on the staff page (2026-12-19): laid over the built-in rows on load.
+  // A staff row replaces the built-in row with the same lane + date + carrier.
+  var MKT_APIS = ['https://vessel-alert.pages.dev/api/mkt/public', 'https://staff.lxpantosfashion.co.kr/api/mkt/public'];
+  function mktLive(i) {
+    if (i >= MKT_APIS.length || !window.fetch) return;
+    fetch(MKT_APIS[i], { credentials: 'omit' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (d) {
+      var live = (d && d.rows) || [];
+      if (!live.length) return;
+      var g = dash.data('market_rate_40');
+      if (g.status !== 'ok') return;
+      var key = function (r) { return r.routeId + '|' + r.date + '|' + String(r.carrier || '').toUpperCase(); };
+      var seen = {};
+      live.forEach(function (r) { seen[key(r)] = 1; });
+      var merged = (g.data || []).filter(function (r) { return !seen[key(r)]; }).concat(live);
+      g.data = merged; g.rows = merged;
+      mktIds.forEach(function (id) { dash.draw('mkt-' + id); });
+    }).catch(function () { mktLive(i + 1); });
+  }
+  mktLive(0);
 })();
 </script>
 

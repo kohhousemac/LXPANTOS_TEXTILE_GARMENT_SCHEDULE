@@ -62,6 +62,16 @@ Deploy it with `cd proxy && npx wrangler pages deploy --branch main`.
 The older front door, Pages project `lxpantosstaff` on staff.lxpantosfashion.co.kr
 (Gabia `staff CNAME lxpantosstaff.pages.dev.`), still works but is no longer linked.
 
+## Market rate entry (admins, 2026-12-19)
+
+Staff page card **시장가 입력** (admins only, `ADMIN_EMPNOS`). Replaces mailing the market-rate Excel around.
+- Type a rate (lane · period · 40ft USD · carrier optional · memo optional) or read an Excel in the browser: the US FAK mail file (셀링 sheet, same rules as `build/us_fak.py`, 40ft only) or any table with lane / period / 40ft columns (template CSV on the page). Rows go to a check list (shows the homepage's current value), then **Save**.
+- Period `2026-12` = monthly (note "12월"); `2026-12-14` = dated/weekly (note "W51", ISO week). Asia lanes: carrier blank; US lanes: one row per carrier.
+- Stored in KV `mkt:rows` (`src/market.js`, checks in `src/market-core.js`). A row replaces the homepage's built-in `market_rate_40` row with the same lane + date + carrier.
+- `GET /api/mkt/public` (anyone, CORS, 60 s cache) is fetched by the homepage (`build/src/mkt.html`) on load and laid over `market_rate_40`, so saved rates show within a minute without a rebuild. Lanes with no built-in rate get a hidden Market rate panel that appears once a rate exists.
+- Admin API: `GET /api/mkt` (rows, lanes, current values), `POST /api/mkt {rows}`, `POST /api/mkt/delete {keys}`. Deleting a row brings back the built-in value.
+- These rows are not copied into the dashboard artifact or `build/data/market_rate_40.json`.
+
 ## MBL arrival tracking (homepage footer)
 
 The footer of lxpantosfashion.co.kr has a form: **MBL No. + carrier + e-mail + optional CC (up to 5 addresses)**; allowed domains (2026-12-09): @lxpantos.com, @sae-a.com, @yakjin.com, @ssts.co.kr, @shinwon.com, @hansae.com (`MAIL_RE` in `src/mbl.js`, `RE` in `build/src/mbl.html`). Optional PO No., Fashion No. and Remark fields (2026-12-09) are stored on the tracking record (`po`, `fashion`, `memo`) and shown in the confirmation and daily mails; registering the same MBL + e-mail again updates them. CC people get every mail too (real Cc header); registering the same MBL + e-mail again adds the new CC addresses. The person gets a confirmation mail, then a report mail every morning until the carrier shows the cargo arrived at POD (then a final mail and tracking ends). Mails have no "Stop tracking" link (mail scanners kept opening it and stopping tracking seconds after registration); since 2026-12-09 the homepage panel has a **stop request** form (MBL + e-mail): if the address is the registrant or a Cc of an active tracking of that MBL it gets a mail with a `/mbl/stop?k=` link (48 h); the link opens a page with a confirm button and only the button's POST acts (registrant → tracking stopped + last mail to everyone; Cc → that address removed from Cc), so mail scanners opening links change nothing. Admin (tracker token): `GET /api/mbl/admin/list`, `POST /api/mbl/admin/cc-remove {email, registrant?}`.

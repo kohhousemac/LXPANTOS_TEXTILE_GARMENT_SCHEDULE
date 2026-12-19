@@ -39,14 +39,14 @@ table{border-collapse:collapse;width:100%}
 th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
 tr:last-child td{border-bottom:none}
 th{font-size:11px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.05em;background:color-mix(in srgb,var(--fg) 4%,var(--panel))}
-:is(#teamsBox,#adminBox,#upBox) summary{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none}
-:is(#teamsBox,#adminBox,#upBox) summary::-webkit-details-marker{display:none}
-:is(#teamsBox,#adminBox,#upBox) summary h2{margin:0}
-:is(#teamsBox,#adminBox,#upBox) .arrow{margin-left:auto;display:flex;align-items:center;gap:6px;font-size:12px;color:var(--muted)}
-:is(#teamsBox,#adminBox,#upBox) .arrow .lbl::before{content:"Show"}
-:is(#teamsBox,#adminBox,#upBox)[open] .arrow .lbl::before{content:"Hide"}
-:is(#teamsBox,#adminBox,#upBox) .arrow svg{transition:transform .25s}
-:is(#teamsBox,#adminBox,#upBox)[open] .arrow svg{transform:rotate(180deg)}
+:is(#teamsBox,#adminBox,#upBox,#mktBox) summary{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none}
+:is(#teamsBox,#adminBox,#upBox,#mktBox) summary::-webkit-details-marker{display:none}
+:is(#teamsBox,#adminBox,#upBox,#mktBox) summary h2{margin:0}
+:is(#teamsBox,#adminBox,#upBox,#mktBox) .arrow{margin-left:auto;display:flex;align-items:center;gap:6px;font-size:12px;color:var(--muted)}
+:is(#teamsBox,#adminBox,#upBox,#mktBox) .arrow .lbl::before{content:"Show"}
+:is(#teamsBox,#adminBox,#upBox,#mktBox)[open] .arrow .lbl::before{content:"Hide"}
+:is(#teamsBox,#adminBox,#upBox,#mktBox) .arrow svg{transition:transform .25s}
+:is(#teamsBox,#adminBox,#upBox,#mktBox)[open] .arrow svg{transform:rotate(180deg)}
 .step-no{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--accent);color:#fff;font-size:12px;margin-right:4px;vertical-align:1px}
 .team{display:grid;grid-template-columns:110px 1fr auto;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
 .team:last-child{border-bottom:none}
@@ -65,6 +65,14 @@ button.danger{color:var(--bad);border-color:color-mix(in srgb,var(--bad) 40%,var
 .lbox .who{margin:0 0 22px;font-size:13px}
 #enter{width:100%;padding:11px;font-size:15px;margin-top:20px}
 .whereami{display:inline-flex;align-items:center;gap:6px}
+/* market rate (admins) */
+select{padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg);font:inherit;max-width:100%}
+.mform{display:grid;grid-template-columns:minmax(200px,2fr) minmax(130px,1fr) minmax(110px,1fr) minmax(100px,1fr) minmax(110px,1fr) auto;gap:10px;align-items:end}
+@media (max-width:760px){.mform{grid-template-columns:1fr 1fr}.mform .wide{grid-column:1/-1}}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+.up{color:var(--bad)}.down{color:var(--ok)}
+td.err{color:var(--bad);font-size:12px}
+.sub2{font-size:13px;font-weight:700;margin:20px 0 8px}
 </style>
 </head>
 <body>
@@ -143,6 +151,48 @@ button.danger{color:var(--bad);border-color:color-mix(in srgb,var(--bad) 40%,var
       <thead><tr><th>File</th><th>Customer</th><th>Uploaded by</th><th>Uploaded</th></tr></thead>
       <tbody id="upList"><tr><td colspan="4" class="muted">—</td></tr></tbody>
     </table></div>
+  </section>
+
+  <section class="card" id="mktCard" hidden>
+    <details id="mktBox">
+      <summary><h2>시장가 입력 (Market rate · 40ft · USD)</h2><span class="muted small" id="mktLine"></span><span class="arrow"><span class="lbl"></span><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></summary>
+      <p class="muted small" style="margin:12px 0 14px">관리자만 보입니다. 저장하면 lxpantosfashion.co.kr 각 레인의 Market rate 차트에 <b>바로</b>(1분 이내) 반영됩니다. 같은 레인·기간·선사의 기존 값은 새 값으로 바뀝니다. 기간은 월별이면 <b>2026-12</b>, 주별이면 그 주 월요일 날짜 <b>2026-12-14</b>(W51로 표시)로 넣으세요. 아시아 레인은 선사를 비워 두고, 미국 레인(US FAK)은 선사별로 넣습니다.</p>
+
+      <p class="sub2">1. 직접 입력</p>
+      <div class="mform">
+        <div class="wide"><label for="mLane">레인</label><select id="mLane" style="width:100%"></select></div>
+        <div><label for="mPeriod">기간</label><input id="mPeriod" placeholder="2026-12 / 2026-12-14"></div>
+        <div><label for="mRate">40ft (USD)</label><input id="mRate" inputmode="numeric" placeholder="2300"></div>
+        <div><label for="mCarrier">선사 (선택)</label><input id="mCarrier" list="mCarriers" placeholder="MSC" autocapitalize="characters"></div>
+        <div><label for="mNote">메모 (선택)</label><input id="mNote" placeholder="자동: 12월 / W51"></div>
+        <div><button id="mAdd">목록에 추가</button></div>
+      </div>
+      <datalist id="mCarriers"><option>MSC</option><option>CMA CGM</option><option>MSK</option><option>HPL</option><option>WHL</option><option>YML</option><option>ONE</option><option>HMM</option><option>EMC</option><option>COSCO</option><option>OOCL</option><option>ZIM</option></datalist>
+      <p class="muted small" id="mLaneNow" style="margin:6px 0 0"></p>
+
+      <p class="sub2">2. 엑셀 업로드 (메일로 받은 시장가 표)</p>
+      <p class="muted small" style="margin:0 0 8px">.xlsx 또는 .csv. <b>US FAK 메일 엑셀</b>은 '셀링' 시트(월 | POL | POD | CARRIER | 20' | 40' | 45')를 그대로 읽습니다(40ft만, 바잉 시트는 읽지 않음). 그 밖의 표는 <a href="#" id="mTpl">입력 양식(CSV)</a>처럼 <b>레인 · 기간 · 40ft · 선사 · 메모</b> 열이 있으면 읽습니다. 레인 칸에는 <code>cnsha_vnsgn</code> 또는 <code>Shanghai → Ho Chi Minh</code>처럼 씁니다. 파일은 서버에 올라가지 않고 이 브라우저에서 읽어 아래 목록에 넣기만 합니다.</p>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:end">
+        <div><label for="mFile">파일</label><input type="file" id="mFile" accept=".xlsx,.csv" style="width:auto"></div>
+        <div><label for="mAsof">US FAK 메일 기준월</label><input type="month" id="mAsof" style="width:160px"></div>
+        <button id="mRead">읽기</button>
+      </div>
+      <p class="msg small" id="mFileMsg" style="margin:8px 0 0"></p>
+
+      <p class="sub2">3. 저장 전 확인 <span class="muted small" id="mPendLine" style="font-weight:400"></span></p>
+      <div class="tbl"><table>
+        <thead><tr><th>레인</th><th>기간</th><th class="num">40ft</th><th>선사</th><th>메모</th><th class="num">현재 홈페이지</th><th></th></tr></thead>
+        <tbody id="mPend"><tr><td colspan="7" class="muted">입력하거나 엑셀을 읽으면 여기에 나옵니다.</td></tr></tbody>
+      </table></div>
+      <div class="row" style="margin-top:10px"><button class="primary" id="mSave" disabled>저장</button><button id="mClear">목록 비우기</button><span class="msg small" id="mMsg"></span></div>
+
+      <p class="sub2">저장된 시장가 (이 페이지에서 입력한 것) <span class="muted small" id="mSavedLine" style="font-weight:400"></span></p>
+      <div style="margin:0 0 8px"><select id="mFilter"><option value="">전체 레인</option></select></div>
+      <div class="tbl"><table>
+        <thead><tr><th>레인</th><th>기간</th><th class="num">40ft</th><th>선사</th><th>메모</th><th>입력</th><th></th></tr></thead>
+        <tbody id="mSaved"><tr><td colspan="7" class="muted">—</td></tr></tbody>
+      </table></div>
+    </details>
   </section>
 
   <section class="card" id="adminCard" hidden>
@@ -268,7 +318,8 @@ async function loadApp() {
   teams = await api('/api/teams');
   drawCustomers(); drawPics();
   $('adminCard').hidden = !info.admin;
-  if (info.admin) loadAccess();
+  $('mktCard').hidden = !info.admin;
+  if (info.admin) { loadAccess(); loadMarket(); }
   loadUploads();
 }
 
@@ -367,6 +418,269 @@ $('upSend').onclick = async () => {
     $('upFile').value = ''; loadUploads();
   } catch (e) { msg.className = 'msg small err'; msg.textContent = e.message; }
   $('upSend').disabled = false;
+};
+
+// ---------- market rate (admins) ----------
+// Rates go to a "pending" list first (typed or read from Excel in this browser), are checked against
+// what the homepage shows now, then saved in one go (POST /api/mkt). Saved rows show on the homepage at once.
+let mkt = { rows: [], lanes: [], base: {}, latest: {} };
+let pend = [];
+const mKey = (r) => `${r.routeId}|${r.date}|${String(r.carrier || '').toUpperCase()}`;
+const laneOf = (id) => mkt.lanes.find((l) => l.routeId === id);
+const kstToday = () => new Date(Date.now() + 9 * 36e5).toISOString().slice(0, 10);
+function isoWeek(ymd) {
+  const d = new Date(ymd + 'T00:00:00Z');
+  d.setUTCDate(d.getUTCDate() + 4 - (d.getUTCDay() || 7));
+  return Math.ceil(((d - new Date(Date.UTC(d.getUTCFullYear(), 0, 1))) / 864e5 + 1) / 7);
+}
+// "2026-12" -> monthly, "2026-12-14" -> dated; same rules as the server (market-core.js).
+function periodInfo(p) {
+  p = String(p || '').trim().replace(/[./]/g, '-');
+  let m = /^(\d{4})-(\d{1,2})$/.exec(p);
+  if (m && +m[2] >= 1 && +m[2] <= 12) { const per = `${m[1]}-${String(m[2]).padStart(2, '0')}`; return { period: per, date: per + '-01', note: `${+m[2]}월` }; }
+  m = /^(\d{4})-(\d{1,2})-(\d{1,2})$/.exec(p);
+  if (m) {
+    const d = `${m[1]}-${String(m[2]).padStart(2, '0')}-${String(m[3]).padStart(2, '0')}`;
+    if (!Number.isNaN(Date.parse(d + 'T00:00:00Z')) && new Date(d + 'T00:00:00Z').toISOString().slice(0, 10) === d) return { period: d, date: d, note: 'W' + isoWeek(d) };
+  }
+  return null;
+}
+const money = (v) => (v == null || v === '' ? '' : '$' + Number(v).toLocaleString());
+
+async function loadMarket() {
+  try {
+    mkt = await api('/api/mkt');
+    const opts = mkt.lanes.map((l) => `<option value="${esc(l.routeId)}">${esc(l.label)}${l.hasRate ? '' : ' (시장가 없음)'}</option>`).join('');
+    const keep = $('mLane').value;
+    $('mLane').innerHTML = opts; if (keep) $('mLane').value = keep;
+    const fk = $('mFilter').value;
+    $('mFilter').innerHTML = '<option value="">전체 레인</option>' + opts; $('mFilter').value = fk;
+    laneHint(); drawSaved(); drawPend();
+    $('mktLine').textContent = mkt.rows.length ? `입력한 시장가 ${mkt.rows.length}건` : '';
+  } catch (e) { $('mSaved').innerHTML = `<tr><td colspan="7" class="msg err">${esc(e.message)}</td></tr>`; }
+}
+function laneHint() {
+  const id = $('mLane').value, l = mkt.latest[id], own = mkt.rows.filter((r) => r.routeId === id).sort((a, b) => a.date.localeCompare(b.date)).pop();
+  const last = own && (!l || own.date >= l.date) ? own : l;
+  $('mLaneNow').textContent = last ? `현재 홈페이지 최신값: ${last.note || last.date} ${last.carrier ? last.carrier + ' ' : ''}${money(last.ft40)} (${last.date})` : '이 레인은 아직 시장가가 없습니다. 저장하면 홈페이지 레인 아래에 Market rate 차트가 새로 생깁니다.';
+  if (!$('mPeriod').value && l) {   // weekly lanes -> this week's Monday, monthly -> this month
+    const t = kstToday(), d = new Date(t + 'T00:00:00Z');
+    if (/^W\d+/.test(l.note || '')) { d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7)); $('mPeriod').placeholder = d.toISOString().slice(0, 10); }
+    else $('mPeriod').placeholder = t.slice(0, 7);
+  }
+}
+$('mLane').onchange = () => { $('mPeriod').placeholder = '2026-12 / 2026-12-14'; laneHint(); };
+$('mFilter').onchange = drawSaved;
+
+function addPend(r) {
+  const pi = periodInfo(r.period);
+  const row = { routeId: r.routeId, period: pi ? pi.period : String(r.period || ''), date: pi ? pi.date : '', ft40: r.ft40, carrier: String(r.carrier || '').trim().toUpperCase(),
+    note: String(r.note || '').trim() || (pi ? pi.note : ''), pod: r.pod || '', source: r.source || '', laneText: r.laneText || '' };
+  const err = [];
+  if (!laneOf(row.routeId)) err.push('레인을 찾을 수 없음' + (r.laneText ? `: ${r.laneText}` : ''));
+  if (!pi) err.push('기간 형식 오류');
+  const v = Math.round(Number(String(row.ft40 ?? '').replace(/[$,\s]/g, '')));
+  if (!(v > 0 && v <= 100000)) err.push('40ft 금액 오류'); else row.ft40 = v;
+  row.err = err.join(', ');
+  pend = pend.filter((p) => p.err || row.err || mKey(p) !== mKey(row));   // same lane/period/carrier: keep the newest
+  pend.push(row);
+}
+$('mAdd').onclick = () => {
+  const period = $('mPeriod').value.trim() || $('mPeriod').placeholder;
+  addPend({ routeId: $('mLane').value, period: /^\d{4}-\d/.test(period) ? period : '', ft40: $('mRate').value, carrier: $('mCarrier').value, note: $('mNote').value });
+  $('mRate').value = $('mNote').value = '';
+  drawPend(); $('mRate').focus();
+};
+$('mRate').onkeydown = (e) => { if (e.key === 'Enter') $('mAdd').click(); };
+$('mClear').onclick = () => { pend = []; drawPend(); $('mMsg').textContent = ''; };
+
+function currentOf(r) {
+  const own = mkt.rows.find((x) => mKey(x) === mKey(r));
+  return own ? own.ft40 : mkt.base[mKey(r)] ?? null;
+}
+function drawPend() {
+  const ok = pend.filter((r) => !r.err).length;
+  $('mPendLine').textContent = pend.length ? `저장 가능 ${ok}건${pend.length > ok ? ` · 오류 ${pend.length - ok}건(저장 안 됨)` : ''}` : '';
+  $('mSave').disabled = !ok; $('mSave').textContent = ok ? `저장 (${ok}건)` : '저장';
+  $('mPend').innerHTML = pend.length ? pend.map((r, i) => {
+    const cur = r.err ? null : currentOf(r);
+    const diff = cur != null && cur !== r.ft40 ? ` <span class="${r.ft40 > cur ? 'up' : 'down'}">${r.ft40 > cur ? '▲' : '▼'}</span>` : '';
+    return `<tr><td>${esc(laneOf(r.routeId)?.label || r.laneText || r.routeId)}</td><td>${esc(r.period)}</td><td class="num"><b>${esc(money(r.ft40))}</b>${diff}</td><td>${esc(r.carrier || '-')}</td><td>${esc(r.note)}</td>
+      <td class="num muted">${cur == null ? (r.err ? '' : '신규') : esc(money(cur))}</td>
+      <td>${r.err ? `<span class="err">${esc(r.err)}</span> ` : ''}<button class="small" data-mdel="${i}">빼기</button></td></tr>`;
+  }).join('') : '<tr><td colspan="7" class="muted">입력하거나 엑셀을 읽으면 여기에 나옵니다.</td></tr>';
+}
+$('mPend').onclick = (e) => { const i = e.target.dataset.mdel; if (i == null) return; pend.splice(+i, 1); drawPend(); };
+
+$('mSave').onclick = async () => {
+  const rows = pend.filter((r) => !r.err).map(({ err, date, laneText, ...r }) => r);
+  if (!rows.length) return;
+  $('mSave').disabled = true; $('mMsg').className = 'msg small'; $('mMsg').textContent = '저장 중…';
+  try {
+    const r = await api('/api/mkt', { method: 'POST', body: JSON.stringify({ rows }) });
+    const bad = new Set(r.errors.map((x) => x.i));
+    const good = pend.filter((p) => !p.err);
+    pend = pend.filter((p) => p.err).concat(good.filter((_, i) => bad.has(i)).map((p, j) => ({ ...p, err: r.errors[j]?.error || '저장 안 됨' })));
+    $('mMsg').className = 'msg small ok';
+    $('mMsg').textContent = `${r.saved}건 저장했습니다. 홈페이지에는 1분 안에 보입니다.` + (r.errors.length ? ` (${r.errors.length}건은 저장되지 않음)` : '');
+    await loadMarket();
+  } catch (e) { $('mMsg').className = 'msg small err'; $('mMsg').textContent = e.message; drawPend(); }
+};
+
+function drawSaved() {
+  const f = $('mFilter').value;
+  const list = mkt.rows.filter((r) => !f || r.routeId === f).sort((a, b) => (b.at || '').localeCompare(a.at || '') || b.date.localeCompare(a.date));
+  $('mSavedLine').textContent = list.length ? `${list.length}건` : '';
+  $('mSaved').innerHTML = list.length ? list.slice(0, 300).map((r) => `<tr><td>${esc(r.label)}</td><td>${esc(r.period)}</td><td class="num">${esc(money(r.ft40))}</td><td>${esc(r.carrier || '-')}</td><td>${esc(r.note || '')}</td>
+    <td class="small muted">${esc((r.by || '').split('@')[0])} · ${esc(r.at ? new Date(r.at).toLocaleDateString() : '')}</td>
+    <td><button class="small danger" data-mrm="${esc(mKey(r))}">삭제</button></td></tr>`).join('')
+    : '<tr><td colspan="7" class="muted">아직 없습니다.</td></tr>';
+}
+$('mSaved').onclick = async (e) => {
+  const k = e.target.dataset.mrm; if (!k) return;
+  if (!confirm('이 시장가를 삭제할까요? 홈페이지는 원래 값(있으면)으로 돌아갑니다.')) return;
+  e.target.disabled = true;
+  try { await api('/api/mkt/delete', { method: 'POST', body: JSON.stringify({ keys: [k] }) }); await loadMarket(); }
+  catch (err) { alert(err.message); e.target.disabled = false; }
+};
+
+// ---- Excel / CSV, read here in the browser ----
+async function readXlsx(buf) {
+  const u8 = new Uint8Array(buf), dv = new DataView(buf), td = new TextDecoder();
+  let e = u8.length - 22;
+  while (e >= 0 && dv.getUint32(e, true) !== 0x06054b50) e--;
+  if (e < 0) throw new Error('엑셀(.xlsx) 파일이 아닙니다. 예전 .xls 형식이면 Excel에서 .xlsx로 저장한 뒤 올려 주세요.');
+  const files = {};
+  for (let i = 0, p = dv.getUint32(e + 16, true), n = dv.getUint16(e + 10, true); i < n; i++) {
+    const nl = dv.getUint16(p + 28, true), xl = dv.getUint16(p + 30, true), cl = dv.getUint16(p + 32, true);
+    files[td.decode(u8.subarray(p + 46, p + 46 + nl))] = { method: dv.getUint16(p + 10, true), size: dv.getUint32(p + 20, true), off: dv.getUint32(p + 42, true) };
+    p += 46 + nl + xl + cl;
+  }
+  const get = async (name) => {
+    const f = files[name]; if (!f) return null;
+    const start = f.off + 30 + dv.getUint16(f.off + 26, true) + dv.getUint16(f.off + 28, true);
+    const data = u8.subarray(start, start + f.size);
+    if (f.method === 0) return td.decode(data);
+    return new Response(new Blob([data]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).text();
+  };
+  const xml = (t) => new DOMParser().parseFromString(t, 'application/xml');
+  const text = (el) => [...el.getElementsByTagName('t')].map((t) => t.textContent).join('');
+  const ss = (await get('xl/sharedStrings.xml')) ? [...xml(await get('xl/sharedStrings.xml')).getElementsByTagName('si')].map(text) : [];
+  const rels = {};
+  for (const r of xml(await get('xl/_rels/workbook.xml.rels') || '<x/>').getElementsByTagName('Relationship')) rels[r.getAttribute('Id')] = r.getAttribute('Target');
+  const out = [];
+  for (const sh of xml(await get('xl/workbook.xml') || '<x/>').getElementsByTagName('sheet')) {
+    let target = rels[sh.getAttribute('r:id')] || '';
+    target = target.startsWith('/') ? target.slice(1) : 'xl/' + target.replace(/^\.\//, '');
+    const body = await get(target); if (!body) continue;
+    const rows = [];
+    for (const row of xml(body).getElementsByTagName('row')) {
+      const r = [];
+      for (const c of row.getElementsByTagName('c')) {
+        const ref = /^([A-Z]+)/.exec(c.getAttribute('r') || '')?.[1] || '';
+        const col = ref ? [...ref].reduce((a, ch) => a * 26 + ch.charCodeAt(0) - 64, 0) - 1 : r.length;
+        const t = c.getAttribute('t'), v = c.getElementsByTagName('v')[0]?.textContent;
+        r[col] = t === 's' ? ss[+v] : t === 'inlineStr' ? text(c) : t === 'str' || t === 'b' ? v : v != null && v !== '' && !Number.isNaN(+v) ? +v : v;
+      }
+      rows[(+row.getAttribute('r') || rows.length + 1) - 1] = r;
+    }
+    out.push({ name: sh.getAttribute('name') || '', rows: Array.from(rows, (r) => r || []) });
+  }
+  return out;
+}
+function readCsv(t) {
+  const rows = []; let row = [], cur = '', q = false;
+  t = t.replace(/^\uFEFF/, '');
+  for (let i = 0; i < t.length; i++) {
+    const ch = t[i];
+    if (q) { if (ch === '"' && t[i + 1] === '"') { cur += '"'; i++; } else if (ch === '"') q = false; else cur += ch; }
+    else if (ch === '"') q = true;
+    else if (ch === ',') { row.push(cur); cur = ''; }
+    else if (ch === '\n' || ch === '\r') { if (ch === '\r' && t[i + 1] === '\n') i++; row.push(cur); rows.push(row); row = []; cur = ''; }
+    else cur += ch;
+  }
+  if (cur || row.length) { row.push(cur); rows.push(row); }
+  return [{ name: 'csv', rows }];
+}
+const excelDate = (v) => (typeof v === 'number' && v > 30000 && v < 80000 ? new Date(Date.UTC(1899, 11, 30) + Math.round(v) * 864e5).toISOString().slice(0, 10) : String(v ?? '').trim());
+
+// US FAK mail (셀링 sheet): same rules as build/us_fak.py.
+const FAK_POL = { haiphong: 'vnhph', hochiminh: 'vnsgn', 'ho chi minh': 'vnsgn', jakarta: 'idjkt' };
+const FAK_WEST = { vnhph: 'vnhph_uslax', vnsgn: 'vnsgn_uslgb', idjkt: 'idjkt_uslgb' };
+const FAK_CAR = { 'WAN HAI': 'WHL', CMA: 'CMA CGM', MAERSK: 'MSK', HAPAG: 'HPL', 'HAPAG-LLOYD': 'HPL', 'YANG MING': 'YML' };
+function parseFak(rows, asof) {
+  const [ay, am] = asof.split('-').map(Number);
+  const out = []; let skipped = 0;
+  for (const r of rows.slice(2)) {
+    const [m, pol, pod, car, , f40] = r;
+    if (!m || !pol || !car) continue;
+    const p = FAK_POL[String(pol).split(',').pop().trim().toLowerCase()];
+    const d = String(pod || '').trim().toLowerCase();
+    if (!p || !['new york', 'los angeles', 'long beach'].includes(d)) { skipped++; continue; }
+    if (!(Number(f40) > 0)) continue;
+    const mo = parseInt(String(m).replace('월', ''), 10);
+    if (!(mo >= 1 && mo <= 12)) continue;
+    const year = mo <= am ? ay : ay - 1;   // months after the mail month belong to last year
+    const c = String(car).trim().toUpperCase();
+    out.push({ routeId: d === 'new york' ? p + '_usnyc' : FAK_WEST[p], period: `${year}-${String(mo).padStart(2, '0')}`, ft40: Math.round(Number(f40)),
+      carrier: FAK_CAR[c] || c, pod: String(pod).trim(), note: `${mo}월`, source: 'US FAK' });
+  }
+  return { rows: out, skipped };
+}
+// Any other table: header row with lane / period / 40ft (carrier, note optional).
+const normLane = (s) => String(s || '').toLowerCase().replace(/→|->|–|—|-|>|\/|\s|·/g, '');
+function findLane(v) {
+  const s = String(v || '').trim(); if (!s) return '';
+  if (laneOf(s.toLowerCase())) return s.toLowerCase();
+  const n = normLane(s);
+  return (mkt.lanes.find((l) => normLane(l.label) === n) || {}).routeId || '';
+}
+function parseTable(rows) {
+  for (let h = 0; h < Math.min(rows.length, 10); h++) {
+    const head = (rows[h] || []).map((x) => String(x ?? '').toLowerCase());
+    const col = (re, not = []) => head.findIndex((x, i) => re.test(x) && !not.includes(i));
+    const f40 = col(/40/), lane = col(/레인|lane|route|구간|노선/, [f40]);
+    const per = col(/기간|period|date|날짜|기준|월|주/, [f40, lane]);
+    if (f40 < 0 || lane < 0 || per < 0) continue;
+    const car = col(/선사|carrier/, [f40, lane, per]), note = col(/메모|note|비고/, [f40, lane, per, car]);
+    const out = [];
+    for (const r of rows.slice(h + 1)) {
+      if (!r || r.every((x) => x == null || x === '')) continue;
+      out.push({ routeId: findLane(r[lane]), laneText: String(r[lane] ?? ''), period: excelDate(r[per]), ft40: r[f40], carrier: car >= 0 ? r[car] : '', note: note >= 0 ? r[note] : '' });
+    }
+    return out;
+  }
+  return null;
+}
+$('mAsof').value = kstToday().slice(0, 7);
+$('mRead').onclick = async () => {
+  const f = $('mFile').files[0], msg = $('mFileMsg');
+  msg.className = 'msg small err'; msg.textContent = '';
+  if (!f) { msg.textContent = '파일을 고르세요.'; return; }
+  try {
+    const sheets = /\.csv$/i.test(f.name) ? readCsv(await f.text()) : await readXlsx(await f.arrayBuffer());
+    const fak = sheets.find((s) => s.name.includes('셀링'));
+    let rows, note = '';
+    if (fak) {
+      if (!/^\d{4}-\d{2}$/.test($('mAsof').value)) throw new Error('US FAK 메일 기준월을 고르세요.');
+      const r = parseFak(fak.rows, $('mAsof').value); rows = r.rows;
+      note = `US FAK 셀링 시트 · 40ft ${rows.length}건` + (r.skipped ? ` · 대상 레인이 없는 행 ${r.skipped}개 건너뜀(예: Semarang)` : '');
+    } else {
+      for (const s of sheets) { rows = parseTable(s.rows); if (rows) { note = `'${s.name}' 시트 · ${rows.length}행`; break; } }
+      if (!rows) throw new Error("읽을 수 있는 표를 찾지 못했습니다. '셀링' 시트(US FAK)나 레인 · 기간 · 40ft 열이 있는 표여야 합니다. 입력 양식(CSV)을 참고하세요.");
+    }
+    rows.forEach(addPend); drawPend();
+    msg.className = 'msg small ok'; msg.textContent = `${f.name}: ${note}. 아래 목록을 확인하고 저장하세요.`;
+    $('mFile').value = '';
+  } catch (e) { msg.textContent = e.message; }
+};
+$('mTpl').onclick = (e) => {
+  e.preventDefault();
+  const ex = mkt.lanes.filter((l) => l.hasRate).slice(0, 3);
+  const lines = ['레인,기간,40ft(USD),선사(선택),메모(선택)', ...ex.map((l, i) => `${l.routeId},${i ? kstToday().slice(0, 7) : '2026-12-14'},2300,,`), '"Shanghai → Ho Chi Minh",2026-12-14,2300,,레인은 이름으로 써도 됩니다'];
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob(['\uFEFF' + lines.join('\r\n')], { type: 'text/csv' }));
+  a.download = 'market_rate_template.csv'; a.click();
 };
 
 boot().catch((e) => { $('pwMsg').textContent = e.message; });
