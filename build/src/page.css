@@ -47,7 +47,7 @@
 .lx-lane-head h2 { margin: 0; font-family: var(--font-anthropic-sans); font-weight: var(--cds-font-weight-medium); font-size: var(--cds-font-size-heading); color: var(--color-fg); display: inline-flex; align-items: center; gap: .5rem; }
 .lx-arrow { color: var(--color-fg-muted); }
 
-.lx-badges { display: flex; gap: .5rem; flex-wrap: wrap; min-height: 1.6rem; align-items: center; }
+.lx-badges { display: none !important; }
 .lx-chip { display: inline-flex; align-items: center; gap: .35rem; font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-caption); padding: .2rem .6rem; border-radius: 999px; border: 1px solid var(--color-border-line); background: var(--color-panel); color: var(--color-fg-muted); }
 .lx-dot { width: .4rem; height: .4rem; border-radius: 50%; background: currentColor; display: inline-block; flex: none; }
 .lx-chip--ok { color: var(--color-ok); border-color: var(--color-ok); }
