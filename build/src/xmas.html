@@ -1,0 +1,86 @@
+<!-- Season theme: Christmas / New Year. Active only until 2026-12-31 23:59 KST, then does nothing. -->
+<style>
+html.lx-xmas .lx-topbar { box-shadow: 0 2px 0 0 transparent; }
+html.lx-xmas .lx-topbar::after { content: ""; position: absolute; left: 0; right: 0; bottom: -3px; height: 3px;
+  background: repeating-linear-gradient(90deg, #c8102e 0 18px, #f4f1ea 18px 24px, #1f7a4a 24px 42px, #f4f1ea 42px 48px); opacity: .9; }
+html.lx-xmas .lx-hero { background:
+  radial-gradient(1100px 420px at 85% -10%, rgba(200,16,46,.42), transparent 60%),
+  radial-gradient(800px 380px at 0% 120%, rgba(31,122,74,.40), transparent 60%),
+  #0f1416; }
+.lx-xmas-snow { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
+.lx-xmas-pill { display: flex; width: fit-content; align-items: center; gap: .5rem; margin: 0 0 1rem; padding: .35rem .8rem .35rem .55rem;
+  border-radius: 999px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18);
+  color: #fff; font-size: .8rem; font-weight: 600; letter-spacing: .02em; backdrop-filter: blur(6px); }
+.lx-xmas-pill svg { width: 18px; height: 18px; flex: none; }
+.lx-xmas-pill b { color: #ffd76a; font-weight: 700; }
+.lx-xmas-foot { margin: .5rem 0 0; font-size: .8rem; color: var(--color-fg-muted); }
+.lx-xmas-foot span { color: #c8102e; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .lx-xmas-foot span { color: #ff6b81; } }
+@media (max-width: 560px) { .lx-xmas-pill { font-size: .72rem; } }
+</style>
+<script>
+(function () {
+  // KST date check: show through 2026-12-31 23:59:59 (+09:00)
+  var END = Date.parse('2027-01-01T00:00:00+09:00');
+  if (Date.now() >= END) return;
+  document.documentElement.classList.add('lx-xmas');
+
+  var hero = document.querySelector('.lx-hero');
+  var heroIn = hero && hero.querySelector('.lx-hero-in');
+  if (heroIn) {
+    var pill = document.createElement('p');
+    pill.className = 'lx-xmas-pill';
+    pill.innerHTML =
+      '<svg viewBox="0 0 24 24" aria-hidden="true">' +
+        '<path d="M12 2l1.2 2.6 2.8.3-2.1 1.9.6 2.8L12 8.2 9.5 9.6l.6-2.8L8 4.9l2.8-.3z" fill="#ffd76a"/>' +
+        '<path d="M12 8l-4.5 5h2.5L6 17.5h3.2L5 22h14l-4.2-4.5H18L14 13h2.5z" fill="#2e9e62"/>' +
+        '<circle cx="10" cy="14.5" r=".9" fill="#ff4d6d"/><circle cx="14.2" cy="18.6" r=".9" fill="#ffd76a"/><circle cx="12.8" cy="11.6" r=".8" fill="#ff4d6d"/>' +
+      '</svg>' +
+      '<span>Merry Christmas &amp; Happy New Year <b>2027</b></span>';
+    heroIn.insertBefore(pill, heroIn.firstChild);
+  }
+
+  var foot = document.querySelector('.lx-footer-in > div');
+  if (foot) {
+    var p = document.createElement('p');
+    p.className = 'lx-xmas-foot';
+    p.innerHTML = '<span>♥</span> 한 해 동안 함께해 주셔서 감사합니다. 즐거운 성탄과 행복한 새해 보내세요. — LX Pantos';
+    foot.appendChild(p);
+  }
+
+  if (!hero || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var cv = document.createElement('canvas');
+  cv.className = 'lx-xmas-snow';
+  cv.setAttribute('aria-hidden', 'true');
+  hero.insertBefore(cv, hero.firstChild);
+  var ctx = cv.getContext('2d'), W = 0, H = 0, dpr = Math.min(window.devicePixelRatio || 1, 2), flakes = [], running = true, raf = 0;
+  function size() {
+    W = hero.clientWidth; H = hero.clientHeight;
+    cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    var n = Math.round(Math.min(90, W / 14));
+    while (flakes.length < n) flakes.push(mk(true));
+    flakes.length = n;
+  }
+  function mk(any) {
+    return { x: Math.random() * W, y: any ? Math.random() * H : -6, r: .8 + Math.random() * 2.2,
+      vy: .25 + Math.random() * .7, vx: -.2 + Math.random() * .4, ph: Math.random() * 6.28, a: .35 + Math.random() * .5 };
+  }
+  function tick() {
+    ctx.clearRect(0, 0, W, H);
+    for (var i = 0; i < flakes.length; i++) {
+      var f = flakes[i];
+      f.ph += .012; f.y += f.vy; f.x += f.vx + Math.sin(f.ph) * .25;
+      if (f.y > H + 6 || f.x < -8 || f.x > W + 8) { flakes[i] = mk(false); continue; }
+      ctx.beginPath(); ctx.arc(f.x, f.y, f.r, 0, 6.2832);
+      ctx.fillStyle = 'rgba(255,255,255,' + f.a + ')'; ctx.fill();
+    }
+    if (running) raf = requestAnimationFrame(tick);
+  }
+  size(); tick();
+  window.addEventListener('resize', size);
+  document.addEventListener('visibilitychange', function () {
+    running = !document.hidden;
+    if (running) { cancelAnimationFrame(raf); raf = requestAnimationFrame(tick); }
+  });
+})();
+</script>

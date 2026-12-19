@@ -664,6 +664,7 @@ def main():
 {rd('summary.html')}
 {rd('mbl.html')}
 {rd('vsl.html')}
+{rd('xmas.html')}
 </body>
 </html>
 '''
