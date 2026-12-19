@@ -15,20 +15,6 @@
  },
  {
   "carrier": "SITC",
-  "vessel": "SITC KANTO",
-  "voyage": "2628S",
-  "service": "VTX6",
-  "etd": "12-05 (Sat)",
-  "eta": "12-15 (Tue)",
-  "tt": 10,
-  "prevEtd": "12-05 (Sat)",
-  "prevEta": "12-15 (Tue)",
-  "prevTt": 10,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "SITC",
   "vessel": "SITC RUIDE",
   "voyage": "2624S",
   "service": "VTX2",
@@ -38,6 +24,20 @@
   "prevEtd": "12-05 (Sat)",
   "prevEta": "12-10 (Thu)",
   "prevTt": 5,
+  "changedFields": [],
+  "status": "departed"
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "SITC KANTO",
+  "voyage": "2628S",
+  "service": "VTX6",
+  "etd": "12-05 (Sat)",
+  "eta": "12-15 (Tue)",
+  "tt": 10,
+  "prevEtd": "12-05 (Sat)",
+  "prevEta": "12-15 (Tue)",
+  "prevTt": 10,
   "changedFields": [],
   "status": "departed"
  },
@@ -57,29 +57,32 @@
  },
  {
   "carrier": "SITC",
+  "vessel": "SUNRISE DRAGON",
+  "voyage": "2628S",
+  "service": "VTX2",
+  "etd": "12-19 (Sat)",
+  "eta": "12-23 (Wed)",
+  "tt": 4,
+  "prevEtd": "12-20 (Sun)",
+  "prevEta": "12-24 (Thu)",
+  "prevTt": 4,
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
+ },
+ {
+  "carrier": "SITC",
   "vessel": "SITC RUIDE",
   "voyage": "2626S",
   "service": "VTX2",
-  "etd": "12-20 (Sun)",
-  "eta": "12-25 (Fri)",
+  "etd": "12-21 (Mon)",
+  "eta": "12-26 (Sat)",
   "tt": 5,
   "prevEtd": "12-20 (Sun)",
   "prevEta": "12-25 (Fri)",
   "prevTt": 5,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "SITC",
-  "vessel": "SUNRISE DRAGON",
-  "voyage": "2628S",
-  "service": "VTX2",
-  "etd": "12-20 (Sun)",
-  "eta": "12-24 (Thu)",
-  "tt": 4,
-  "prevEtd": "12-17 (Thu)",
-  "prevEta": "12-21 (Mon)",
-  "prevTt": 4,
   "changedFields": [
    "etd",
    "eta"
@@ -106,13 +109,16 @@
   "voyage": "2626S",
   "service": "VTX2",
   "etd": "01-09 (Sat)",
-  "eta": "01-16 (Sat)",
-  "tt": 7,
+  "eta": "01-13 (Wed)",
+  "tt": 4,
   "prevEtd": "01-09 (Sat)",
   "prevEta": "01-16 (Sat)",
   "prevTt": 7,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",

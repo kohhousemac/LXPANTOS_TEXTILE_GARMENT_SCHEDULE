@@ -57,29 +57,12 @@
   "vessel": "MSC OLIVER",
   "voyage": "MD32649W",
   "service": "MD3",
-  "etd": "12-23 (Wed)",
-  "eta": "01-21 (Thu)",
-  "tt": 29,
-  "prevEtd": "12-20 (Sun)",
+  "etd": "12-26 (Sat)",
+  "eta": "01-28 (Thu)",
+  "tt": 33,
+  "prevEtd": "12-23 (Wed)",
   "prevEta": "01-21 (Thu)",
-  "prevTt": 32,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
- },
- {
-  "carrier": "YANG MING",
-  "vessel": "MSC VIVIANA",
-  "voyage": "MD32650W",
-  "service": "MD3",
-  "etd": "12-25 (Fri)",
-  "eta": "01-29 (Fri)",
-  "tt": 35,
-  "prevEtd": "12-22 (Tue)",
-  "prevEta": "01-27 (Wed)",
-  "prevTt": 36,
+  "prevTt": 29,
   "changedFields": [
    "etd",
    "eta",
@@ -95,31 +78,11 @@
   "etd": "12-27 (Sun)",
   "eta": "02-03 (Wed)",
   "tt": 38,
-  "prevEtd": "12-28 (Mon)",
+  "prevEtd": "12-27 (Sun)",
   "prevEta": "02-03 (Wed)",
-  "prevTt": 37,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
- },
- {
-  "carrier": "YANG MING",
-  "vessel": "MSC MAYA",
-  "voyage": "MD32653W",
-  "service": "MD3",
-  "etd": "01-13 (Wed)",
-  "eta": "02-17 (Wed)",
-  "tt": 35,
-  "prevEtd": "01-13 (Wed)",
-  "prevEta": "02-21 (Sun)",
-  "prevTt": 39,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 38,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "YANG MING",
@@ -134,6 +97,24 @@
   "prevTt": 39,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "YANG MING",
+  "vessel": "MSC MAYA",
+  "voyage": "MD32653W",
+  "service": "MD3",
+  "etd": "01-17 (Sun)",
+  "eta": "02-19 (Fri)",
+  "tt": 33,
+  "prevEtd": "01-13 (Wed)",
+  "prevEta": "02-17 (Wed)",
+  "prevTt": 35,
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "YANG MING",
@@ -189,6 +170,6 @@
   "prevEta": "03-24 (Wed)",
   "prevTt": 39,
   "changedFields": [],
-  "status": "new"
+  "status": "same"
  }
 ]

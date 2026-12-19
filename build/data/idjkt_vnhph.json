@@ -1,33 +1,5 @@
 [
  {
-  "service": "JTH",
-  "carrier": "SITC",
-  "vessel": "M. ATLAS",
-  "voyage": "2633N",
-  "etd": "11-22 (Sun)",
-  "eta": "12-02 (Wed)",
-  "tt": 10,
-  "prevEtd": "11-22 (Sun)",
-  "prevEta": "12-02 (Wed)",
-  "prevTt": 10,
-  "status": "departed",
-  "changedFields": []
- },
- {
-  "carrier": "MSK",
-  "vessel": "ERASMUS LEO",
-  "voyage": "647N",
-  "service": "IA15",
-  "etd": "11-25 (Wed)",
-  "eta": "12-03 (Thu)",
-  "tt": 8,
-  "prevEtd": "11-25 (Wed)",
-  "prevEta": "12-03 (Thu)",
-  "prevTt": 8,
-  "changedFields": [],
-  "status": "departed"
- },
- {
   "carrier": "SITC",
   "vessel": "SITC LIANYUNGANG",
   "voyage": "2633N",
@@ -75,11 +47,11 @@
   "voyage": "2655N",
   "service": "JTH",
   "etd": "12-07 (Mon)",
-  "eta": "12-16 (Wed)",
-  "tt": 9,
+  "eta": "12-17 (Thu)",
+  "tt": 10,
   "prevEtd": "12-07 (Mon)",
-  "prevEta": "12-16 (Wed)",
-  "prevTt": 9,
+  "prevEta": "12-17 (Thu)",
+  "prevTt": 10,
   "changedFields": [],
   "status": "departed"
  },
@@ -140,20 +112,6 @@
   "status": "same"
  },
  {
-  "carrier": "MSK",
-  "vessel": "BIG BREEZY",
-  "voyage": "651N",
-  "service": "IA15",
-  "etd": "12-22 (Tue)",
-  "eta": "12-31 (Thu)",
-  "tt": 9,
-  "prevEtd": "12-22 (Tue)",
-  "prevEta": "12-31 (Thu)",
-  "prevTt": 9,
-  "changedFields": [],
-  "status": "same"
- },
- {
   "carrier": "EMC",
   "vessel": "EVER CHASTE",
   "voyage": "0566-099N",
@@ -161,14 +119,25 @@
   "etd": "12-24 (Thu)",
   "eta": "12-31 (Thu)",
   "tt": 7,
-  "prevEtd": "12-23 (Wed)",
+  "prevEtd": "12-24 (Thu)",
   "prevEta": "12-31 (Thu)",
-  "prevTt": 8,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 7,
+  "changedFields": [],
+  "status": "same"
+ },
+ {
+  "carrier": "MSK",
+  "vessel": "BIG BREEZY",
+  "voyage": "651N",
+  "service": "IA15",
+  "etd": "12-26 (Sat)",
+  "eta": "01-04 (Mon)",
+  "tt": 9,
+  "prevEtd": "12-26 (Sat)",
+  "prevEta": "01-04 (Mon)",
+  "prevTt": 9,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "SITC",
@@ -269,15 +238,29 @@
   "status": "same"
  },
  {
+  "carrier": "EMC",
+  "vessel": "EVER CHASTE",
+  "voyage": "0570-100N",
+  "service": "VMI",
+  "etd": "01-14 (Thu)",
+  "eta": "01-20 (Wed)",
+  "tt": 6,
+  "prevEtd": "01-14 (Thu)",
+  "prevEta": "01-20 (Wed)",
+  "prevTt": 6,
+  "changedFields": [],
+  "status": "same"
+ },
+ {
   "carrier": "MSK",
   "vessel": "BIG BREEZY",
   "voyage": "701N",
   "service": "IA15",
-  "etd": "01-10 (Sun)",
-  "eta": "01-19 (Tue)",
+  "etd": "01-14 (Thu)",
+  "eta": "01-23 (Sat)",
   "tt": 9,
-  "prevEtd": "01-10 (Sun)",
-  "prevEta": "01-19 (Tue)",
+  "prevEtd": "01-14 (Thu)",
+  "prevEta": "01-23 (Sat)",
   "prevTt": 9,
   "changedFields": [],
   "status": "same"

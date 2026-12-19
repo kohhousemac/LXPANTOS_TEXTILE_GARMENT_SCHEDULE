@@ -57,20 +57,6 @@
  },
  {
   "carrier": "CMA CGM",
-  "vessel": "CMA CGM DIGNITY",
-  "voyage": "PEX0H0E19",
-  "service": "PEX2",
-  "etd": "12-21 (Mon)",
-  "eta": "02-01 (Mon)",
-  "tt": 42,
-  "prevEtd": "12-21 (Mon)",
-  "prevEta": "02-01 (Mon)",
-  "prevTt": 42,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "CMA CGM",
   "vessel": "CMA CGM CYRANO",
   "voyage": "PEX0J0E19",
   "service": "PEX2",

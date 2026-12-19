@@ -1,2657 +1,5 @@
 [
  {
-  "vessel": "DONGJIN CONTINENTAL",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/05 07:55",
-  "atb": "2026/10/05 07:55",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHEKOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SUNNY LILAC",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/05 08:05",
-  "atb": "2026/10/05 08:05",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHEKOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "PEGASUS DREAM",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/05 08:48",
-  "atb": "2026/10/05 08:48",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "XIAMEN",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SUNNY LAUREL",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/06 06:30",
-  "atb": "2026/10/06 06:30",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "부산",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "STARSHIP TAURUS",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/06 10:36",
-  "atb": "2026/10/06 10:36",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHEKOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "PANCON GLORY",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/07 00:55",
-  "atb": "2026/10/07 00:55",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHANGHAI",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SKY HOPE",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/08 10:00",
-  "atb": "2026/10/08 10:00",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHEKOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KMTC POHANG",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/08 15:50",
-  "atb": "2026/10/08 15:50",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHEKOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SKY TIARA",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/09 07:50",
-  "atb": "2026/10/09 07:50",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "XIAMEN",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SKY CHALLENGE",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/09 18:12",
-  "atb": "2026/10/09 18:12",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "HO CHI MINH CITY",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "POS YOKOHAMA",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/09 19:18",
-  "atb": "2026/10/09 19:18",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHANTOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KMTC LAEM CHABANG",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/09 19:42",
-  "atb": "2026/10/09 19:42",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "HONG KONG",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KOBE TRADER",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/10 03:12",
-  "atb": "2026/10/10 03:12",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHEKOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "INTERASIA ENGAGE",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/10 23:30",
-  "atb": "2026/10/10 23:30",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "부산",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "YEOSU VOYAGER",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/10 23:48",
-  "atb": "2026/10/10 23:48",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "울산",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "STARSHIP JUPITER",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/11 20:50",
-  "atb": "2026/10/11 20:50",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHEKOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "STAR FRONTIER",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/12 02:24",
-  "atb": "2026/10/12 02:24",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "XIAMEN",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "POS QINGDAO",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/12 16:54",
-  "atb": "2026/10/12 16:54",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "HAIPHONG",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "STAR EXPLORER",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/13 10:06",
-  "atb": "2026/10/13 10:06",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "광양",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "PANCON GLORY",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/13 20:05",
-  "atb": "2026/10/13 20:05",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHANGHAI",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SM TOKYO",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/14 07:50",
-  "atb": "2026/10/14 07:50",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "XIAMEN",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KMTC OSAKA",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/14 08:00",
-  "atb": "2026/10/14 08:00",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHEKOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "TS KAOHSIUNG",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/14 15:50",
-  "atb": "2026/10/14 15:50",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "QINGDAO",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "PEGASUS TERA",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/14 16:30",
-  "atb": "2026/10/14 16:30",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "부산",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SUNNY LAUREL",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/15 06:55",
-  "atb": "2026/10/15 06:55",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHANGHAI",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KMTC NAGOYA",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/16 05:36",
-  "atb": "2026/10/16 05:36",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "HO CHI MINH CITY",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SKY MOON",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/16 11:00",
-  "atb": "2026/10/16 11:00",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "XIAMEN",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "HEUNG-A SARAH",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/16 18:40",
-  "atb": "2026/10/16 18:40",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "부산",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "YOKOHAMA TRADER",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/17 00:30",
-  "atb": "2026/10/17 00:30",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "여수",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "POS GUANGZHOU",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/17 10:48",
-  "atb": "2026/10/17 10:48",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHANTOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SUNNY KALMIA",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/17 16:15",
-  "atb": "2026/10/17 16:15",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "평택.당진",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SUNNY LILAC",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/18 07:45",
-  "atb": "2026/10/18 07:45",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHEKOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KMTC SURABAYA",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/18 18:10",
-  "atb": "2026/10/18 18:10",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHEKOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "DONGJIN CONTINENTAL",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/19 10:40",
-  "atb": "2026/10/19 10:40",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "HONG KONG",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "HEUNG-A YOUNG",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/19 17:10",
-  "atb": "2026/10/19 17:10",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "부산",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "POS SINGAPORE",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/19 18:42",
-  "atb": "2026/10/19 18:42",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "HO CHI MINH CITY",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "STARSHIP AQUILA",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/20 20:45",
-  "atb": "2026/10/20 20:45",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "HO CHI MINH CITY",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SKY HOPE",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/21 08:00",
-  "atb": "2026/10/21 08:00",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHEKOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KMTC DALIAN",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/22 04:40",
-  "atb": "2026/10/22 04:40",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "부산",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "PEGASUS DREAM",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/22 05:48",
-  "atb": "2026/10/22 05:48",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "XIAMEN",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "STARSHIP VENUS",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/22 06:55",
-  "atb": "2026/10/22 06:55",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "부산",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "PANCON GLORY",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/22 08:40",
-  "atb": "2026/10/22 08:40",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHANGHAI",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "STARSHIP MERCURY",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/23 00:00",
-  "atb": "2026/10/23 00:00",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "부산",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "DONGJIN CONFIDENT",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/23 00:50",
-  "atb": "2026/10/23 00:50",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "평택.당진",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "PEGASUS TERA",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/23 07:54",
-  "atb": "2026/10/23 07:54",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "NINGBO",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KOTA GAYA",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/23 17:55",
-  "atb": "2026/10/23 17:55",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "부산",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SUNNY LAUREL",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/24 12:45",
-  "atb": "2026/10/24 12:45",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHANGHAI",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KMTC POHANG",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/27 09:00",
-  "atb": "2026/10/27 09:00",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHEKOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SKY SUNSHINE",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/27 17:06",
-  "atb": "2026/10/27 17:06",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "HO CHI MINH CITY",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "PEGASUS PROTO",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/27 18:00",
-  "atb": "2026/10/27 18:00",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "HO CHI MINH CITY",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SKY RAINBOW",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/27 18:30",
-  "atb": "2026/10/27 18:30",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "HO CHI MINH CITY",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "STARSHIP DRACO",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/27 21:18",
-  "atb": "2026/10/27 21:18",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHEKOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "PANCON CHAMPION",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/27 23:24",
-  "atb": "2026/10/27 23:24",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "HO CHI MINH CITY",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "STARSHIP TAURUS",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/28 07:24",
-  "atb": "2026/10/28 07:24",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHEKOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KMTC ULSAN",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/28 07:50",
-  "atb": "2026/10/28 07:50",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "HO CHI MINH CITY",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SKY TIARA",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/28 12:15",
-  "atb": "2026/10/28 12:15",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "XIAMEN",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "POS YOKOHAMA",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/28 23:42",
-  "atb": "2026/10/28 23:42",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHANTOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "POS QINGDAO",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/29 06:36",
-  "atb": "2026/10/29 06:36",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHEKOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KOBE TRADER",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/29 07:42",
-  "atb": "2026/10/29 07:42",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHEKOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SAWASDEE BALTIC",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/29 12:00",
-  "atb": "2026/10/29 12:00",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "평택.당진",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KMTC PENANG",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/30 02:40",
-  "atb": "2026/10/30 02:40",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "부산",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SM TOKYO",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/30 03:50",
-  "atb": "2026/10/30 03:50",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "XIAMEN",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "STAR EXPLORER",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/30 09:30",
-  "atb": "2026/10/30 09:30",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "광양",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "STAR FRONTIER",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/30 15:42",
-  "atb": "2026/10/30 15:42",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "평택.당진",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "PANCON HARMONY",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/30 17:45",
-  "atb": "2026/10/30 17:45",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "광양",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SITC DECHENG",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/30 21:10",
-  "atb": "2026/10/30 21:10",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "부산",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "AS CASPRIA",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/30 22:20",
-  "atb": "2026/10/30 22:20",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "부산",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KMTC XIAMEN",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/10/31 15:42",
-  "atb": "2026/10/31 15:42",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHEKOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "HEUNG-A SARAH",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/01 00:55",
-  "atb": "2026/11/01 00:55",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "부산",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "YOKOHAMA TRADER",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/02 01:40",
-  "atb": "2026/11/02 01:40",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHEKOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "TS NAGOYA",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/02 07:10",
-  "atb": "2026/11/02 07:10",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "부산",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "PEGASUS TERA",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/02 08:00",
-  "atb": "2026/11/02 08:00",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHANGHAI",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "LOS ANDES BRIDGE",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/02 13:40",
-  "atb": "2026/11/02 13:40",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "부산",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SUNNY LAUREL",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/02 17:35",
-  "atb": "2026/11/02 17:35",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHANGHAI",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SUNNY LILAC",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/02 18:54",
-  "atb": "2026/11/02 18:54",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHANTOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SUNNY KALMIA",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/03 06:40",
-  "atb": "2026/11/03 06:40",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "평택.당진",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "PANCON GLORY",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/03 09:20",
-  "atb": "2026/11/03 09:20",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHANGHAI",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SKY CHALLENGE",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/05 10:00",
-  "atb": "2026/11/05 10:00",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "HO CHI MINH CITY",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "PEGASUS DREAM",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/06 07:48",
-  "atb": "2026/11/06 07:48",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "XIAMEN",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "POS GUANGZHOU",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/06 14:36",
-  "atb": "2026/11/06 14:36",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHANTOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SKY HOPE",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/06 18:54",
-  "atb": "2026/11/06 18:54",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHEKOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "DONGJIN CONTINENTAL",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/07 00:30",
-  "atb": "2026/11/07 00:30",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "HAIPHONG",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KMTC LAEM CHABANG",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/07 00:35",
-  "atb": "2026/11/07 00:35",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHEKOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SKY MOON",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/07 06:30",
-  "atb": "2026/11/07 06:30",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "XIAMEN",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "INTERASIA ENGAGE",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/08 02:55",
-  "atb": "2026/11/08 02:55",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "부산",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KMTC NAGOYA",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/08 10:55",
-  "atb": "2026/11/08 10:55",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "HO CHI MINH CITY",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "HEUNG-A YOUNG",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/08 17:50",
-  "atb": "2026/11/08 17:50",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "부산",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "YEOSU VOYAGER",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/09 00:00",
-  "atb": "2026/11/09 00:00",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHEKOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SUNNY LAUREL",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/11 11:45",
-  "atb": "2026/11/11 11:45",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHANGHAI",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KMTC POHANG",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/12 01:00",
-  "atb": "2026/11/12 01:00",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHEKOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "POS SINGAPORE",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/12 06:50",
-  "atb": "2026/11/12 06:50",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "HO CHI MINH CITY",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "POS YOKOHAMA",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/12 13:30",
-  "atb": "2026/11/12 13:30",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHANTOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "TS KAOHSIUNG",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/13 07:55",
-  "atb": "2026/11/13 07:55",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "부산",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "STAR FRONTIER",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/13 16:42",
-  "atb": "2026/11/13 16:42",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "XIAMEN",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "STARSHIP TAURUS",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/13 17:06",
-  "atb": "2026/11/13 17:06",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "HAIPHONG",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "POS QINGDAO",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/13 19:42",
-  "atb": "2026/11/13 19:42",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHEKOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "STAR EXPLORER",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/13 23:00",
-  "atb": "2026/11/13 23:00",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "광양",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "PEGASUS TERA",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/14 07:36",
-  "atb": "2026/11/14 07:36",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHANGHAI",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SKY TIARA",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/14 11:25",
-  "atb": "2026/11/14 11:25",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "XIAMEN",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "PANCON CHAMPION",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/14 17:00",
-  "atb": "2026/11/14 17:00",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "HO CHI MINH CITY",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "DONGJIN CONFIDENT",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/15 06:50",
-  "atb": "2026/11/15 06:50",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "평택.당진",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SUNNY LILAC",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/15 08:42",
-  "atb": "2026/11/15 08:42",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHANTOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SM TOKYO",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/15 17:35",
-  "atb": "2026/11/15 17:35",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "XIAMEN",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "STARSHIP AQUILA",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/15 18:55",
-  "atb": "2026/11/15 18:55",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "HO CHI MINH CITY",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KMTC OSAKA",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/15 23:15",
-  "atb": "2026/11/15 23:15",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "평택.당진",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "HEUNG-A SARAH",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/16 18:06",
-  "atb": "2026/11/16 18:06",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "부산",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "PANCON GLORY",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/16 20:45",
-  "atb": "2026/11/16 20:45",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHANGHAI",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "YOKOHAMA TRADER",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/17 00:54",
-  "atb": "2026/11/17 00:54",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHEKOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SAWASDEE SPICA",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/17 16:00",
-  "atb": "2026/11/17 16:00",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "HO CHI MINH CITY",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "PANCON HARMONY",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/18 06:50",
-  "atb": "2026/11/18 06:50",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "광양",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "PEGASUS PROTO",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/18 09:36",
-  "atb": "2026/11/18 09:36",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "HO CHI MINH CITY",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "STARSHIP JUPITER",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/18 13:10",
-  "atb": "2026/11/18 13:10",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHEKOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KMTC ULSAN",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/18 18:50",
-  "atb": "2026/11/18 18:50",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "HO CHI MINH CITY",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SKY RAINBOW",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/20 06:50",
-  "atb": "2026/11/20 06:50",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "HO CHI MINH CITY",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SUNNY KALMIA",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/20 07:55",
-  "atb": "2026/11/20 07:55",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "평택.당진",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SUNNY LAUREL",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/20 12:00",
-  "atb": "2026/11/20 12:00",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHANGHAI",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "PEGASUS DREAM",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/21 12:42",
-  "atb": "2026/11/21 12:42",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "XIAMEN",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "DONGJIN CONTINENTAL",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/22 00:20",
-  "atb": "2026/11/22 00:20",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "HONG KONG",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SKY SUNSHINE",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/22 05:40",
-  "atb": "2026/11/22 05:40",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "HO CHI MINH CITY",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "STARSHIP VENUS",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/22 06:40",
-  "atb": "2026/11/22 06:40",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "부산",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KMTC QINGDAO",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/22 19:20",
-  "atb": "2026/11/22 19:20",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "부산",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SAWASDEE BALTIC",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/23 02:42",
-  "atb": "2026/11/23 02:42",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "평택.당진",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SKY HOPE",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/23 07:05",
-  "atb": "2026/11/23 07:05",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHEKOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "POS GUANGZHOU",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/23 10:54",
-  "atb": "2026/11/23 10:54",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHANTOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KMTC SURABAYA",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/23 17:00",
-  "atb": "2026/11/23 17:00",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHEKOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SKY MOON",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/23 18:10",
-  "atb": "2026/11/23 18:10",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "XIAMEN",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "PEGASUS TERA",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/23 22:18",
-  "atb": "2026/11/23 22:18",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "NINGBO",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "STARSHIP DRACO",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/24 08:12",
-  "atb": "2026/11/24 08:12",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHEKOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KOTA GAYA",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/24 19:20",
-  "atb": "2026/11/24 19:20",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "부산",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "HEUNG-A YOUNG",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/25 20:48",
-  "atb": "2026/11/25 20:48",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "부산",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KMTC DALIAN",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/26 07:05",
-  "atb": "2026/11/26 07:05",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "부산",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "STARSHIP MERCURY",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/26 08:00",
-  "atb": "2026/11/26 08:00",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "부산",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "PANCON GLORY",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/26 10:45",
-  "atb": "2026/11/26 10:45",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHANGHAI",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KMTC POHANG",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/27 10:30",
-  "atb": "2026/11/27 10:30",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHEKOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SUNNY LILAC",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/28 07:20",
-  "atb": "2026/11/28 07:20",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHANTOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "STARSHIP TAURUS",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/28 07:42",
-  "atb": "2026/11/28 07:42",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "HAIPHONG",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "POS YOKOHAMA",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/28 11:12",
-  "atb": "2026/11/28 11:12",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHANTOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KMTC PENANG",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/28 21:30",
-  "atb": "2026/11/28 21:30",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "부산",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "STAR FRONTIER",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/29 20:06",
-  "atb": "2026/11/29 20:06",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "평택.당진",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "STAR EXPLORER",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/29 21:42",
-  "atb": "2026/11/29 21:42",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "광양",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SKY TIARA",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/30 06:55",
-  "atb": "2026/11/30 06:55",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "XIAMEN",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "PANCON CHAMPION",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/30 07:00",
-  "atb": "2026/11/30 07:00",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "HO CHI MINH CITY",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "POS QINGDAO",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/11/30 07:54",
-  "atb": "2026/11/30 07:54",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHEKOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SKY CHALLENGE",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/12/01 03:30",
-  "atb": "2026/12/01 03:30",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "HO CHI MINH CITY",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SM TOKYO",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/12/01 06:55",
-  "atb": "2026/12/01 06:55",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "XIAMEN",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KMTC NAGOYA",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/12/02 09:00",
-  "atb": "2026/12/02 09:00",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "HO CHI MINH CITY",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "PEGASUS TERA",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/12/02 17:00",
-  "atb": "2026/12/02 17:00",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHANGHAI",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KMTC LAEM CHABANG",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/12/02 21:50",
-  "atb": "2026/12/02 21:50",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHEKOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "HEUNG-A SARAH",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/12/03 07:48",
-  "atb": "2026/12/03 07:48",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "부산",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "YOKOHAMA TRADER",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/12/03 17:42",
-  "atb": "2026/12/03 17:42",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHEKOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "PANCON GLORY",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/12/03 17:45",
-  "atb": "2026/12/03 17:45",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHANGHAI",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SUNNY LAUREL",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/12/03 19:00",
-  "atb": "2026/12/03 19:00",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHANGHAI",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "PANCON HARMONY",
-  "port": "INCHEON",
-  "portCode": "KRINC",
-  "ata": "2026/12/04 23:00",
-  "atb": "2026/12/04 23:00",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "광양",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SAWASDEE BALTIC",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/05 04:54",
-  "atb": "2026/10/05 04:54",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "광양",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "POS LAEMCHABANG",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/05 06:54",
-  "atb": "2026/10/05 06:54",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHANGHAI",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "PEGASUS TERA",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/05 10:48",
-  "atb": "2026/10/05 10:48",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "YANTAI",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "CALLAO BRIDGE",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/05 13:36",
-  "atb": "2026/10/05 13:36",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHEKOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "PEGASUS PROTO",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/05 16:20",
-  "atb": "2026/10/05 16:20",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "광양",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "STARSHIP DRACO",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/05 23:10",
-  "atb": "2026/10/05 23:10",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "광양",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SM JAKARTA",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/06 01:54",
-  "atb": "2026/10/06 01:54",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "광양",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "STARSHIP URSA",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/06 07:10",
-  "atb": "2026/10/06 07:10",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "광양",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KMTC MANILA",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/06 15:05",
-  "atb": "2026/10/06 15:05",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "NINGBO",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "PANCON BRIDGE",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/07 00:09",
-  "atb": "2026/10/07 00:09",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "광양",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "POS GUANGZHOU",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/07 02:00",
-  "atb": "2026/10/07 02:00",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "광양",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "PANCON SUNSHINE",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/07 03:25",
-  "atb": "2026/10/07 03:25",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "울산",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SKY SUNSHINE",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/07 04:01",
-  "atb": "2026/10/07 04:01",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "인천",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SKY VICTORIA",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/07 04:06",
-  "atb": "2026/10/07 04:06",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHANGHAI",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "PEGASUS DREAM",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/07 12:42",
-  "atb": "2026/10/07 12:42",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "광양",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KMTC JAKARTA",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/07 13:30",
-  "atb": "2026/10/07 13:30",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "KEELUNG (CHILUNG)",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "PROSRICH",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/08 02:20",
-  "atb": "2026/10/08 02:20",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "DALIAN",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SUNNY LAVENDER",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/08 04:40",
-  "atb": "2026/10/08 04:40",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "울산",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "INTERASIA ENGAGE",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/08 07:00",
-  "atb": "2026/10/08 07:00",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHEKOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "STAR PIONEER",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/08 14:40",
-  "atb": "2026/10/08 14:40",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHANGHAI",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SUNNY LILAC",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/08 17:20",
-  "atb": "2026/10/08 17:20",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "광양",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "STARSHIP TAURUS",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/08 19:50",
-  "atb": "2026/10/08 19:50",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "인천",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "CA MANILA",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/09 03:15",
-  "atb": "2026/10/09 03:15",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "KEELUNG (CHILUNG)",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SUNNY ROSE",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/09 07:12",
-  "atb": "2026/10/09 07:12",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "DA CHAN BAY",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "JI YONG",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/09 20:40",
-  "atb": "2026/10/09 20:40",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "NAGOYA, AICHI",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SUNNY ACACIA",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/10 00:55",
-  "atb": "2026/10/10 00:55",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "FUQING",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "STAR CHASER",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/10 08:50",
-  "atb": "2026/10/10 08:50",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "광양",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "STAR RANGER",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/10 11:00",
-  "atb": "2026/10/10 11:00",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SAKAIMINATO",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "ZHONG GU PENG LAI",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/10 12:25",
-  "atb": "2026/10/10 12:25",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHANGHAI",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KMTC POHANG",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/10 16:12",
-  "atb": "2026/10/10 16:12",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "인천",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "STAR EXPLORER",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/10 17:40",
-  "atb": "2026/10/10 17:40",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "HAIPHONG",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "PANCON HARMONY",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/10 21:40",
-  "atb": "2026/10/10 21:40",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "HONG KONG",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "DONGJIN ENTERPRISE",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/11 01:45",
-  "atb": "2026/10/11 01:45",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "HIBIKISHINKO",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "YM COOPERATION",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/12 00:18",
-  "atb": "2026/10/12 00:18",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "ZHOUSHAN",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SKY TIARA",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/12 03:03",
-  "atb": "2026/10/12 03:03",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "군산",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "LOS ANDES BRIDGE",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/12 09:53",
-  "atb": "2026/10/12 09:53",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "XIAMEN",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KMTC BANGKOK",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/12 10:50",
-  "atb": "2026/10/12 10:50",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "HO CHI MINH CITY",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "EASLINE KWANGYANG",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/12 12:30",
-  "atb": "2026/10/12 12:30",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "LIANYUNGANG",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SKY CHALLENGE",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/12 14:12",
-  "atb": "2026/10/12 14:12",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "광양",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "PEGASUS TERA",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/12 19:00",
-  "atb": "2026/10/12 19:00",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "NAGOYA, AICHI",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KWANGYANG VOYAGER",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/12 19:07",
-  "atb": "2026/10/12 19:07",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHANGHAI",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "POS YOKOHAMA",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/13 00:48",
-  "atb": "2026/10/13 00:48",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "광양",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SUNNY ROSE",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/13 16:00",
-  "atb": "2026/10/13 16:00",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "영일만항",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SKY JADE",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/13 18:30",
-  "atb": "2026/10/13 18:30",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "울산",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "STARSHIP JUPITER",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/14 02:10",
-  "atb": "2026/10/14 02:10",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "인천",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KMTC HOCHIMINH",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/14 04:22",
-  "atb": "2026/10/14 04:22",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "울산",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "HEUNG-A HOCHIMINH",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/14 11:24",
-  "atb": "2026/10/14 11:24",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "VLADIVOSTOK",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "HEUNG-A SARAH",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/14 18:50",
-  "atb": "2026/10/14 18:50",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "NANSHA",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KMTC LAEM CHABANG",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/15 00:38",
-  "atb": "2026/10/15 00:38",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "영일만항",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KMTC PUSAN",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/15 23:50",
-  "atb": "2026/10/15 23:50",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "광양",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "TS KAOHSIUNG",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/16 10:49",
-  "atb": "2026/10/16 10:49",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "인천",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SM TOKYO",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/16 12:19",
-  "atb": "2026/10/16 12:19",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "광양",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "STARSHIP PEGASUS",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/16 20:50",
-  "atb": "2026/10/16 20:50",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "광양",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "HEUNG-A YOUNG",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/17 04:36",
-  "atb": "2026/10/17 04:36",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "NANSHA",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SUNNY DAISY",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/17 08:36",
-  "atb": "2026/10/17 08:36",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SAKAIMINATO",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "STAR PIONEER",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/17 12:40",
-  "atb": "2026/10/17 12:40",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHANGHAI",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KMTC NINGBO",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/17 16:44",
-  "atb": "2026/10/19 09:40",
-  "wait_days": 1.71,
-  "anchored": true,
-  "prevPort": "NINGBO",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "QINGDAO VOYAGER",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/18 11:52",
-  "atb": "2026/10/18 11:52",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHANGHAI",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KMTC NAGOYA",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/18 15:11",
-  "atb": "2026/10/18 15:11",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "광양",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "JI YONG",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/18 15:15",
-  "atb": "2026/10/18 15:15",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "TOKYO",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "SKY MOON",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/18 16:54",
-  "atb": "2026/10/18 16:54",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "군산",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "PANCON SUNSHINE",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/18 23:55",
-  "atb": "2026/10/18 23:55",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHANGHAI",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "STAR CHASER",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/19 00:10",
-  "atb": "2026/10/19 00:10",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "NINGBO",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "STAR SKIPPER",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/19 10:10",
-  "atb": "2026/10/19 10:10",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "AKITA",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "STARSHIP VENUS",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/19 15:30",
-  "atb": "2026/10/19 15:30",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHEKOU",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "EASLINE KWANGYANG",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/19 16:33",
-  "atb": "2026/10/19 16:33",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "SHANGHAI",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "KMTC OSAKA",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/19 18:42",
-  "atb": "2026/10/19 18:42",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "영일만항",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "POS GUANGZHOU",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/19 20:00",
-  "atb": "2026/10/19 20:00",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "인천",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
   "vessel": "STAR RANGER",
   "port": "BUSAN",
   "portCode": "KRPUS",
@@ -2661,7 +9,7 @@
   "anchored": false,
   "prevPort": "NINGBO",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KMTC DALIAN",
@@ -2673,7 +21,7 @@
   "anchored": false,
   "prevPort": "PASIR GUDANG, JOHOR",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SAWASDEE SPICA",
@@ -2685,7 +33,7 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "STARSHIP MERCURY",
@@ -2697,7 +45,7 @@
   "anchored": false,
   "prevPort": "SHEKOU",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "PROSRICH",
@@ -2709,7 +57,7 @@
   "anchored": false,
   "prevPort": "NINGBO",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KMTC KEELUNG",
@@ -2721,7 +69,19 @@
   "anchored": false,
   "prevPort": "PENANG (GEORGETOWN)",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "STARSHIP AQUILA",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/10/20 20:45",
+  "atb": "2026/10/20 20:45",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "HO CHI MINH CITY",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KOTA GAYA",
@@ -2733,7 +93,7 @@
   "anchored": false,
   "prevPort": "CAT LAI",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "BELAWAN",
@@ -2745,7 +105,7 @@
   "anchored": false,
   "prevPort": "울산",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KMTC SURABAYA",
@@ -2757,7 +117,7 @@
   "anchored": false,
   "prevPort": "인천",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SUNNY LILAC",
@@ -2769,19 +129,79 @@
   "anchored": false,
   "prevPort": "대산",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SKY HOPE",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/10/21 08:00",
+  "atb": "2026/10/21 08:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHEKOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "JAKARTA VOYAGER",
   "port": "BUSAN",
   "portCode": "KRPUS",
   "ata": "2026/10/21 23:12",
-  "atb": "2026/10/21 23:12",
+  "atb": "2026/10/25 07:20",
+  "wait_days": 3.34,
+  "anchored": true,
+  "prevPort": "SHANGHAI",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "KMTC DALIAN",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/10/22 04:40",
+  "atb": "2026/10/22 04:40",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "부산",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "PEGASUS DREAM",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/10/22 05:48",
+  "atb": "2026/10/22 05:48",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "XIAMEN",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "STARSHIP VENUS",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/10/22 06:55",
+  "atb": "2026/10/22 06:55",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "부산",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "PANCON GLORY",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/10/22 08:40",
+  "atb": "2026/10/22 08:40",
   "wait_days": 0.0,
   "anchored": false,
   "prevPort": "SHANGHAI",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "POS SINGAPORE",
@@ -2793,7 +213,7 @@
   "anchored": false,
   "prevPort": "인천",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "STARSHIP URSA",
@@ -2805,7 +225,19 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "RACINE",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/10/22 21:22",
+  "atb": "2026/10/22 21:22",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "PORT KLANG (PELABUHAN KLANG)",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SKY IRIS",
@@ -2817,7 +249,7 @@
   "anchored": false,
   "prevPort": "FUZHOU",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SKY JADE",
@@ -2829,7 +261,43 @@
   "anchored": false,
   "prevPort": "SHANGHAI",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "STARSHIP MERCURY",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/10/23 00:00",
+  "atb": "2026/10/23 00:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "부산",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "DONGJIN CONFIDENT",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/10/23 00:50",
+  "atb": "2026/10/23 00:50",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "평택.당진",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "PEGASUS TERA",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/10/23 07:54",
+  "atb": "2026/10/23 07:54",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "NINGBO",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KMTC SEOUL",
@@ -2841,7 +309,19 @@
   "anchored": false,
   "prevPort": "SHEKOU",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "KOTA GAYA",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/10/23 17:55",
+  "atb": "2026/10/23 17:55",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "부산",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "POS LAEMCHABANG",
@@ -2853,7 +333,7 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "DONGJIN ENTERPRISE",
@@ -2865,7 +345,7 @@
   "anchored": false,
   "prevPort": "HIBIKISHINKO",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "STARSHIP AQUILA",
@@ -2877,7 +357,7 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SAWASDEE ATLANTIC",
@@ -2889,7 +369,19 @@
   "anchored": false,
   "prevPort": "KEELUNG (CHILUNG)",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SUNNY LAUREL",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/10/24 12:45",
+  "atb": "2026/10/24 12:45",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANGHAI",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "ZHONG GU YING KOU",
@@ -2901,7 +393,7 @@
   "anchored": false,
   "prevPort": "SHANGHAI",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "PEGASUS DREAM",
@@ -2913,7 +405,7 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "DONGJIN CONFIDENT",
@@ -2925,7 +417,7 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "STAR PIONEER",
@@ -2937,7 +429,7 @@
   "anchored": false,
   "prevPort": "SHANGHAI",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "PROSRICH",
@@ -2949,7 +441,7 @@
   "anchored": false,
   "prevPort": "YANTAI",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KMTC SHANGHAI",
@@ -2961,7 +453,19 @@
   "anchored": false,
   "prevPort": "SHANGHAI",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "KMTC POHANG",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/10/27 09:00",
+  "atb": "2026/10/27 09:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHEKOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KMTC PENANG",
@@ -2973,7 +477,7 @@
   "anchored": false,
   "prevPort": "HO CHI MINH CITY",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "AS CASPRIA",
@@ -2985,7 +489,19 @@
   "anchored": false,
   "prevPort": "SHEKOU",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SKY SUNSHINE",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/10/27 17:06",
+  "atb": "2026/10/27 17:06",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "HO CHI MINH CITY",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "PANCON HARMONY",
@@ -2997,7 +513,31 @@
   "anchored": false,
   "prevPort": "HONG KONG",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "PEGASUS PROTO",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/10/27 18:00",
+  "atb": "2026/10/27 18:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "HO CHI MINH CITY",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SKY RAINBOW",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/10/27 18:30",
+  "atb": "2026/10/27 18:30",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "HO CHI MINH CITY",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "STAR EXPLORER",
@@ -3009,7 +549,19 @@
   "anchored": false,
   "prevPort": "HONG KONG",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "STARSHIP DRACO",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/10/27 21:18",
+  "atb": "2026/10/27 21:18",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHEKOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "PANCON SUNSHINE",
@@ -3021,7 +573,19 @@
   "anchored": false,
   "prevPort": "KANAZAWA",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "PANCON CHAMPION",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/10/27 23:24",
+  "atb": "2026/10/27 23:24",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "HO CHI MINH CITY",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SM JAKARTA",
@@ -3033,7 +597,43 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "STARSHIP TAURUS",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/10/28 07:24",
+  "atb": "2026/10/28 07:24",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHEKOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "KMTC ULSAN",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/10/28 07:50",
+  "atb": "2026/10/28 07:50",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "HO CHI MINH CITY",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SKY TIARA",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/10/28 12:15",
+  "atb": "2026/10/28 12:15",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "XIAMEN",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SUNNY LAVENDER",
@@ -3045,7 +645,19 @@
   "anchored": false,
   "prevPort": "SHEKOU",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "POS YOKOHAMA",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/10/28 23:42",
+  "atb": "2026/10/28 23:42",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANTOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "PANCON BRIDGE",
@@ -3057,7 +669,7 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "JI YONG",
@@ -3069,7 +681,31 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "POS QINGDAO",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/10/29 06:36",
+  "atb": "2026/10/29 06:36",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHEKOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "KOBE TRADER",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/10/29 07:42",
+  "atb": "2026/10/29 07:42",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHEKOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KMTC POHANG",
@@ -3081,7 +717,7 @@
   "anchored": false,
   "prevPort": "인천",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SUNNY DAISY",
@@ -3093,7 +729,19 @@
   "anchored": false,
   "prevPort": "NINGBO",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SAWASDEE BALTIC",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/10/29 12:00",
+  "atb": "2026/10/29 12:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "평택.당진",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SITC DECHENG",
@@ -3105,7 +753,7 @@
   "anchored": false,
   "prevPort": "ZHOUSHAN",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SKY RAINBOW",
@@ -3117,7 +765,7 @@
   "anchored": false,
   "prevPort": "인천",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "HEUNG-A SARAH",
@@ -3129,7 +777,7 @@
   "anchored": false,
   "prevPort": "NANSHA",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SAWASDEE INCHEON",
@@ -3141,7 +789,7 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "ZHONG GU YING KOU",
@@ -3153,19 +801,7 @@
   "anchored": false,
   "prevPort": "울산",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
- },
- {
-  "vessel": "PANCON CHAMPION",
-  "port": "BUSAN",
-  "portCode": "KRPUS",
-  "ata": "2026/10/29 20:00",
-  "atb": "2026/10/29 20:00",
-  "wait_days": 0.0,
-  "anchored": false,
-  "prevPort": "인천",
-  "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "TS NAGOYA",
@@ -3177,7 +813,31 @@
   "anchored": false,
   "prevPort": "SHEKOU",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "KMTC PENANG",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/10/30 02:40",
+  "atb": "2026/10/30 02:40",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "부산",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SM TOKYO",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/10/30 03:50",
+  "atb": "2026/10/30 03:50",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "XIAMEN",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SKY SUNSHINE",
@@ -3189,19 +849,31 @@
   "anchored": false,
   "prevPort": "인천",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "STAR EXPLORER",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/10/30 09:30",
+  "atb": "2026/10/30 09:30",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "광양",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "STARSHIP TAURUS",
   "port": "BUSAN",
   "portCode": "KRPUS",
   "ata": "2026/10/30 09:40",
-  "atb": "2026/10/30 09:40",
-  "wait_days": 0.0,
-  "anchored": false,
+  "atb": "2026/10/31 14:18",
+  "wait_days": 1.19,
+  "anchored": true,
   "prevPort": "인천",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "PEGASUS PROTO",
@@ -3213,7 +885,7 @@
   "anchored": false,
   "prevPort": "평택.당진",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KMTC INCHEON",
@@ -3225,7 +897,31 @@
   "anchored": false,
   "prevPort": "SHANGHAI",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "STAR FRONTIER",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/10/30 15:42",
+  "atb": "2026/10/30 15:42",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "평택.당진",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "PANCON HARMONY",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/10/30 17:45",
+  "atb": "2026/10/30 17:45",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "광양",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KMTC ULSAN",
@@ -3237,7 +933,43 @@
   "anchored": false,
   "prevPort": "인천",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SITC DECHENG",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/10/30 21:10",
+  "atb": "2026/10/30 21:10",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "부산",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "AS CASPRIA",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/10/30 22:20",
+  "atb": "2026/10/30 22:20",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "부산",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "NINGBO VOYAGER",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/10/31 03:56",
+  "atb": "2026/10/31 03:56",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANGHAI",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KMTC SHIMIZU",
@@ -3249,19 +981,19 @@
   "anchored": false,
   "prevPort": "울산",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SUNNY ROSE",
   "port": "BUSAN",
   "portCode": "KRPUS",
   "ata": "2026/10/31 13:30",
-  "atb": "2026/10/31 13:30",
-  "wait_days": 0.0,
-  "anchored": false,
+  "atb": "2026/11/01 08:24",
+  "wait_days": 0.79,
+  "anchored": true,
   "prevPort": "MANILA SOUTH HARBOUR",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "LOS ANDES BRIDGE",
@@ -3273,7 +1005,7 @@
   "anchored": false,
   "prevPort": "ZHOUSHAN",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SUNNY ACACIA",
@@ -3285,7 +1017,19 @@
   "anchored": false,
   "prevPort": "FUQING",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "KMTC XIAMEN",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/10/31 15:42",
+  "atb": "2026/10/31 15:42",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHEKOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SKY TIARA",
@@ -3297,7 +1041,7 @@
   "anchored": false,
   "prevPort": "군산",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "EASLINE KWANGYANG",
@@ -3309,7 +1053,7 @@
   "anchored": false,
   "prevPort": "SHANGHAI",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KMTC JAKARTA",
@@ -3321,19 +1065,31 @@
   "anchored": false,
   "prevPort": "KEELUNG (CHILUNG)",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "HEUNG-A SARAH",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/01 00:55",
+  "atb": "2026/11/01 00:55",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "부산",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "STARSHIP DRACO",
   "port": "BUSAN",
   "portCode": "KRPUS",
   "ata": "2026/11/01 05:40",
-  "atb": "2026/11/01 05:40",
-  "wait_days": 0.0,
-  "anchored": false,
+  "atb": "2026/11/01 14:54",
+  "wait_days": 0.38,
+  "anchored": true,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "POS YOKOHAMA",
@@ -3345,7 +1101,7 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SAWASDEE BALTIC",
@@ -3357,7 +1113,7 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "PROSRICH",
@@ -3369,7 +1125,43 @@
   "anchored": false,
   "prevPort": "SHANGHAI",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "YOKOHAMA TRADER",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/02 01:40",
+  "atb": "2026/11/02 01:40",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHEKOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "TS NAGOYA",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/02 07:10",
+  "atb": "2026/11/02 07:10",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "부산",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "PEGASUS TERA",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/02 08:00",
+  "atb": "2026/11/02 08:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANGHAI",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SM TOKYO",
@@ -3381,7 +1173,31 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "LOS ANDES BRIDGE",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/02 13:40",
+  "atb": "2026/11/02 13:40",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "부산",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SUNNY LAUREL",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/02 17:35",
+  "atb": "2026/11/02 17:35",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANGHAI",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SKY JADE",
@@ -3393,7 +1209,19 @@
   "anchored": false,
   "prevPort": "울산",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SUNNY LILAC",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/02 18:54",
+  "atb": "2026/11/02 18:54",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANTOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KMTC XIAMEN",
@@ -3405,7 +1233,19 @@
   "anchored": false,
   "prevPort": "인천",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SUNNY KALMIA",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/03 06:40",
+  "atb": "2026/11/03 06:40",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "평택.당진",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "CALLAO BRIDGE",
@@ -3417,7 +1257,19 @@
   "anchored": false,
   "prevPort": "LAEM CHABANG",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "PANCON GLORY",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/03 09:20",
+  "atb": "2026/11/03 09:20",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANGHAI",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "DONGJIN ENTERPRISE",
@@ -3429,7 +1281,7 @@
   "anchored": false,
   "prevPort": "HIBIKISHINKO",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KMTC HAIPHONG",
@@ -3441,7 +1293,7 @@
   "anchored": false,
   "prevPort": "SHANGHAI",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KMTC BANGKOK",
@@ -3453,7 +1305,7 @@
   "anchored": false,
   "prevPort": "HO CHI MINH CITY",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "STARSHIP PEGASUS",
@@ -3465,7 +1317,19 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SKY CHALLENGE",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/05 10:00",
+  "atb": "2026/11/05 10:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "HO CHI MINH CITY",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "PANCON SUNSHINE",
@@ -3477,7 +1341,7 @@
   "anchored": false,
   "prevPort": "SHANGHAI",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SUNNY LILAC",
@@ -3489,7 +1353,7 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "INTERASIA ENGAGE",
@@ -3501,7 +1365,7 @@
   "anchored": false,
   "prevPort": "SHEKOU",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "CA MANILA",
@@ -3513,7 +1377,19 @@
   "anchored": false,
   "prevPort": "SHEKOU",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "PEGASUS DREAM",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/06 07:48",
+  "atb": "2026/11/06 07:48",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "XIAMEN",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "STAR SKIPPER",
@@ -3525,7 +1401,31 @@
   "anchored": false,
   "prevPort": "AKITA",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "MUMBAI BRIDGE",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/11/06 14:00",
+  "atb": "2026/11/06 14:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "PORT KLANG (PELABUHAN KLANG)",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "POS GUANGZHOU",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/06 14:36",
+  "atb": "2026/11/06 14:36",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANTOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "HEUNG-A YOUNG",
@@ -3537,7 +1437,19 @@
   "anchored": false,
   "prevPort": "NANSHA",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SKY HOPE",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/06 18:54",
+  "atb": "2026/11/06 18:54",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHEKOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "JI YONG",
@@ -3549,7 +1461,43 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "DONGJIN CONTINENTAL",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/07 00:30",
+  "atb": "2026/11/07 00:30",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "HAIPHONG",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "KMTC LAEM CHABANG",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/07 00:35",
+  "atb": "2026/11/07 00:35",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHEKOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SKY MOON",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/07 06:30",
+  "atb": "2026/11/07 06:30",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "XIAMEN",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "STAR CHASER",
@@ -3561,7 +1509,7 @@
   "anchored": false,
   "prevPort": "SAKAIMINATO",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "TIANJIN VOYAGER",
@@ -3573,7 +1521,7 @@
   "anchored": false,
   "prevPort": "울산",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KMTC PUSAN",
@@ -3585,19 +1533,43 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "INTERASIA ENGAGE",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/08 02:55",
+  "atb": "2026/11/08 02:55",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "부산",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "PEGASUS DREAM",
   "port": "BUSAN",
   "portCode": "KRPUS",
   "ata": "2026/11/08 10:35",
-  "atb": "2026/11/08 10:35",
-  "wait_days": 0.0,
-  "anchored": false,
+  "atb": "2026/11/09 01:54",
+  "wait_days": 0.64,
+  "anchored": true,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "KMTC NAGOYA",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/08 10:55",
+  "atb": "2026/11/08 10:55",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "HO CHI MINH CITY",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "HEUNG-A HOCHIMINH",
@@ -3609,7 +1581,7 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KMTC JEBEL ALI",
@@ -3621,7 +1593,19 @@
   "anchored": false,
   "prevPort": "QINGDAO",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "HEUNG-A YOUNG",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/08 17:50",
+  "atb": "2026/11/08 17:50",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "부산",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "MARIA C",
@@ -3633,19 +1617,31 @@
   "anchored": false,
   "prevPort": "SHEKOU",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "YEOSU VOYAGER",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/09 00:00",
+  "atb": "2026/11/09 00:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHEKOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "STAR PIONEER",
   "port": "BUSAN",
   "portCode": "KRPUS",
   "ata": "2026/11/09 04:00",
-  "atb": "2026/11/09 04:00",
-  "wait_days": 0.0,
-  "anchored": false,
+  "atb": "2026/11/09 23:48",
+  "wait_days": 0.82,
+  "anchored": true,
   "prevPort": "SHANGHAI",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SKY CHALLENGE",
@@ -3657,7 +1653,7 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "POS GUANGZHOU",
@@ -3669,7 +1665,7 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "POS LAEMCHABANG",
@@ -3681,7 +1677,7 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SKY MOON",
@@ -3693,7 +1689,7 @@
   "anchored": false,
   "prevPort": "군산",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "PROSRICH",
@@ -3705,7 +1701,7 @@
   "anchored": false,
   "prevPort": "SHANGHAI",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "EASLINE KWANGYANG",
@@ -3717,7 +1713,7 @@
   "anchored": false,
   "prevPort": "SHANGHAI",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KMTC LAEM CHABANG",
@@ -3729,7 +1725,7 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "TS KAOHSIUNG",
@@ -3741,7 +1737,7 @@
   "anchored": false,
   "prevPort": "SHEKOU",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "STAR EXPLORER",
@@ -3753,7 +1749,19 @@
   "anchored": false,
   "prevPort": "HONG KONG",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SUNNY LAUREL",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/11 11:45",
+  "atb": "2026/11/11 11:45",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANGHAI",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "STAR RANGER",
@@ -3765,7 +1773,7 @@
   "anchored": false,
   "prevPort": "SAKAIMINATO",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KMTC NAGOYA",
@@ -3777,7 +1785,19 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "KMTC POHANG",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/12 01:00",
+  "atb": "2026/11/12 01:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHEKOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SKY IRIS",
@@ -3789,7 +1809,7 @@
   "anchored": false,
   "prevPort": "FUZHOU",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "YEOSU VOYAGER",
@@ -3801,7 +1821,31 @@
   "anchored": false,
   "prevPort": "인천",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "POS SINGAPORE",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/12 06:50",
+  "atb": "2026/11/12 06:50",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "HO CHI MINH CITY",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "POS YOKOHAMA",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/12 13:30",
+  "atb": "2026/11/12 13:30",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANTOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SKY VICTORIA",
@@ -3813,7 +1857,7 @@
   "anchored": false,
   "prevPort": "NINGBO",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KMTC HOCHIMINH",
@@ -3825,7 +1869,7 @@
   "anchored": false,
   "prevPort": "울산",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SKY JADE",
@@ -3837,7 +1881,55 @@
   "anchored": false,
   "prevPort": "SHANGHAI",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "TS KAOHSIUNG",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/13 07:55",
+  "atb": "2026/11/13 07:55",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "부산",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "STAR FRONTIER",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/13 16:42",
+  "atb": "2026/11/13 16:42",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "XIAMEN",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "STARSHIP TAURUS",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/13 17:06",
+  "atb": "2026/11/13 17:06",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "HAIPHONG",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "POS QINGDAO",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/13 19:42",
+  "atb": "2026/11/13 19:42",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHEKOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KWANGYANG VOYAGER",
@@ -3849,7 +1941,19 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "STAR EXPLORER",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/13 23:00",
+  "atb": "2026/11/13 23:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "광양",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KMTC POHANG",
@@ -3861,7 +1965,7 @@
   "anchored": false,
   "prevPort": "인천",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "PANCON SUNSHINE",
@@ -3873,7 +1977,7 @@
   "anchored": false,
   "prevPort": "울산",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "YM COOPERATION",
@@ -3885,7 +1989,31 @@
   "anchored": false,
   "prevPort": "SHEKOU",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "PEGASUS TERA",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/14 07:36",
+  "atb": "2026/11/14 07:36",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANGHAI",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SKY TIARA",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/14 11:25",
+  "atb": "2026/11/14 11:25",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "XIAMEN",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "POS SINGAPORE",
@@ -3897,7 +2025,7 @@
   "anchored": false,
   "prevPort": "인천",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "HEUNG-A SARAH",
@@ -3909,7 +2037,19 @@
   "anchored": false,
   "prevPort": "NANSHA",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "PANCON CHAMPION",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/14 17:00",
+  "atb": "2026/11/14 17:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "HO CHI MINH CITY",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SUNNY LAVENDER",
@@ -3921,7 +2061,7 @@
   "anchored": false,
   "prevPort": "XIAMEN",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "PANCON HARMONY",
@@ -3933,7 +2073,31 @@
   "anchored": false,
   "prevPort": "HONG KONG",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "DONGJIN CONFIDENT",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/15 06:50",
+  "atb": "2026/11/15 06:50",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "평택.당진",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SUNNY LILAC",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/15 08:42",
+  "atb": "2026/11/15 08:42",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANTOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "STARSHIP TAURUS",
@@ -3945,7 +2109,7 @@
   "anchored": false,
   "prevPort": "인천",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "JI YONG",
@@ -3957,7 +2121,43 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SM TOKYO",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/15 17:35",
+  "atb": "2026/11/15 17:35",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "XIAMEN",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "STARSHIP AQUILA",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/15 18:55",
+  "atb": "2026/11/15 18:55",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "HO CHI MINH CITY",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "KMTC OSAKA",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/15 23:15",
+  "atb": "2026/11/15 23:15",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "평택.당진",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "DONGJIN ENTERPRISE",
@@ -3969,7 +2169,7 @@
   "anchored": false,
   "prevPort": "HIBIKISHINKO",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SUNNY DAISY",
@@ -3981,7 +2181,7 @@
   "anchored": false,
   "prevPort": "SAKAIMINATO",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "PANCON CHAMPION",
@@ -3993,7 +2193,7 @@
   "anchored": false,
   "prevPort": "인천",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "PROSRICH",
@@ -4005,7 +2205,7 @@
   "anchored": false,
   "prevPort": "SHANGHAI",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "STAR CHASER",
@@ -4017,7 +2217,7 @@
   "anchored": false,
   "prevPort": "NINGBO",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "POS YOKOHAMA",
@@ -4029,7 +2229,31 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "HEUNG-A SARAH",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/16 18:06",
+  "atb": "2026/11/16 18:06",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "부산",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "PANCON GLORY",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/16 20:45",
+  "atb": "2026/11/16 20:45",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANGHAI",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "LAEM CHABANG VOYAGER",
@@ -4041,7 +2265,19 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "YOKOHAMA TRADER",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/17 00:54",
+  "atb": "2026/11/17 00:54",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHEKOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SM JAKARTA",
@@ -4053,7 +2289,7 @@
   "anchored": false,
   "prevPort": "여수",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "DONGJIN CONFIDENT",
@@ -4065,7 +2301,7 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SKY TIARA",
@@ -4077,7 +2313,19 @@
   "anchored": false,
   "prevPort": "군산",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SAWASDEE SPICA",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/17 16:00",
+  "atb": "2026/11/17 16:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "HO CHI MINH CITY",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "STARSHIP URSA",
@@ -4089,7 +2337,7 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "ZHONG GU PENG LAI",
@@ -4101,7 +2349,19 @@
   "anchored": false,
   "prevPort": "SHANGHAI",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "PANCON HARMONY",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/18 06:50",
+  "atb": "2026/11/18 06:50",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "광양",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SUNNY LAVENDER",
@@ -4113,7 +2373,19 @@
   "anchored": false,
   "prevPort": "영일만항",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "PEGASUS PROTO",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/18 09:36",
+  "atb": "2026/11/18 09:36",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "HO CHI MINH CITY",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SM TOKYO",
@@ -4125,7 +2397,7 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SUNNY LILAC",
@@ -4137,7 +2409,19 @@
   "anchored": false,
   "prevPort": "대산",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "STARSHIP JUPITER",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/18 13:10",
+  "atb": "2026/11/18 13:10",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHEKOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SUNNY ACACIA",
@@ -4149,19 +2433,31 @@
   "anchored": false,
   "prevPort": "FUQING",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "KMTC ULSAN",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/18 18:50",
+  "atb": "2026/11/18 18:50",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "HO CHI MINH CITY",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "STAR PIONEER",
   "port": "BUSAN",
   "portCode": "KRPUS",
   "ata": "2026/11/19 02:50",
-  "atb": "2026/11/19 02:50",
-  "wait_days": 0.0,
-  "anchored": false,
+  "atb": "2026/11/19 18:24",
+  "wait_days": 0.65,
+  "anchored": true,
   "prevPort": "SHANGHAI",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "STARSHIP AQUILA",
@@ -4173,7 +2469,7 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KMTC OSAKA",
@@ -4185,7 +2481,7 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SAWASDEE SPICA",
@@ -4197,7 +2493,7 @@
   "anchored": false,
   "prevPort": "인천",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "STARSHIP VENUS",
@@ -4209,7 +2505,7 @@
   "anchored": false,
   "prevPort": "SHEKOU",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KMTC KEELUNG",
@@ -4221,7 +2517,7 @@
   "anchored": false,
   "prevPort": "SHANGHAI",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "STAR SKIPPER",
@@ -4233,7 +2529,43 @@
   "anchored": false,
   "prevPort": "KANAZAWA",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SKY RAINBOW",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/20 06:50",
+  "atb": "2026/11/20 06:50",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "HO CHI MINH CITY",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SUNNY KALMIA",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/20 07:55",
+  "atb": "2026/11/20 07:55",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "평택.당진",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SUNNY LAUREL",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/20 12:00",
+  "atb": "2026/11/20 12:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANGHAI",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KMTC ULSAN",
@@ -4245,7 +2577,7 @@
   "anchored": false,
   "prevPort": "인천",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "STARSHIP JUPITER",
@@ -4257,7 +2589,7 @@
   "anchored": false,
   "prevPort": "인천",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KMTC QINGDAO",
@@ -4269,7 +2601,7 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "PANCON SUNSHINE",
@@ -4281,7 +2613,7 @@
   "anchored": false,
   "prevPort": "SHANGHAI",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "BELAWAN",
@@ -4293,7 +2625,19 @@
   "anchored": false,
   "prevPort": "울산",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "PEGASUS DREAM",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/21 12:42",
+  "atb": "2026/11/21 12:42",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "XIAMEN",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "ZHONG GU PENG LAI",
@@ -4305,7 +2649,7 @@
   "anchored": false,
   "prevPort": "울산",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SKY RAINBOW",
@@ -4317,7 +2661,19 @@
   "anchored": false,
   "prevPort": "인천",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "DONGJIN CONTINENTAL",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/22 00:20",
+  "atb": "2026/11/22 00:20",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "HONG KONG",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SAWASDEE INCHEON",
@@ -4329,7 +2685,7 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KOTA GAYA",
@@ -4341,7 +2697,7 @@
   "anchored": false,
   "prevPort": "CAT LAI",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SAWASDEE ATLANTIC",
@@ -4353,7 +2709,31 @@
   "anchored": false,
   "prevPort": "KEELUNG (CHILUNG)",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SKY SUNSHINE",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/22 05:40",
+  "atb": "2026/11/22 05:40",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "HO CHI MINH CITY",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "STARSHIP VENUS",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/22 06:40",
+  "atb": "2026/11/22 06:40",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "부산",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "PEGASUS PROTO",
@@ -4365,7 +2745,7 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KMTC MANILA",
@@ -4377,7 +2757,7 @@
   "anchored": false,
   "prevPort": "NINGBO",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SUNNY ROSE",
@@ -4389,7 +2769,19 @@
   "anchored": false,
   "prevPort": "DA CHAN BAY",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "KMTC QINGDAO",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/22 19:20",
+  "atb": "2026/11/22 19:20",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "부산",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "QINGDAO VOYAGER",
@@ -4401,7 +2793,7 @@
   "anchored": false,
   "prevPort": "SHANGHAI",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KMTC SEOUL",
@@ -4413,7 +2805,31 @@
   "anchored": false,
   "prevPort": "SHEKOU",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SAWASDEE BALTIC",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/23 02:42",
+  "atb": "2026/11/23 02:42",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "평택.당진",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SKY HOPE",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/23 07:05",
+  "atb": "2026/11/23 07:05",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHEKOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "STARSHIP MERCURY",
@@ -4425,7 +2841,19 @@
   "anchored": false,
   "prevPort": "SHEKOU",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "POS GUANGZHOU",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/23 10:54",
+  "atb": "2026/11/23 10:54",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANTOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "STAR RANGER",
@@ -4437,7 +2865,7 @@
   "anchored": false,
   "prevPort": "NINGBO",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "EASLINE KWANGYANG",
@@ -4449,7 +2877,7 @@
   "anchored": false,
   "prevPort": "SHANGHAI",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "HEUNG-A YOUNG",
@@ -4461,19 +2889,43 @@
   "anchored": false,
   "prevPort": "NANSHA",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "PEGASUS DREAM",
   "port": "BUSAN",
   "portCode": "KRPUS",
   "ata": "2026/11/23 16:24",
-  "atb": "2026/11/23 16:24",
-  "wait_days": 0.0,
-  "anchored": false,
+  "atb": "2026/11/24 14:48",
+  "wait_days": 0.93,
+  "anchored": true,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "KMTC SURABAYA",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/23 17:00",
+  "atb": "2026/11/23 17:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHEKOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SKY MOON",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/23 18:10",
+  "atb": "2026/11/23 18:10",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "XIAMEN",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KMTC DALIAN",
@@ -4485,7 +2937,19 @@
   "anchored": false,
   "prevPort": "SHEKOU",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "PEGASUS TERA",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/23 22:18",
+  "atb": "2026/11/23 22:18",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "NINGBO",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "PANCON BRIDGE",
@@ -4497,7 +2961,19 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "STARSHIP DRACO",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/24 08:12",
+  "atb": "2026/11/24 08:12",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHEKOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SKY VICTORIA",
@@ -4509,7 +2985,19 @@
   "anchored": false,
   "prevPort": "NINGBO",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "KOTA GAYA",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/24 19:20",
+  "atb": "2026/11/24 19:20",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "부산",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "JI YONG",
@@ -4521,7 +3009,7 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SKY SUNSHINE",
@@ -4533,7 +3021,7 @@
   "anchored": false,
   "prevPort": "인천",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SAWASDEE BALTIC",
@@ -4545,7 +3033,19 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "HEUNG-A YOUNG",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/25 20:48",
+  "atb": "2026/11/25 20:48",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "부산",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KMTC SURABAYA",
@@ -4557,7 +3057,7 @@
   "anchored": false,
   "prevPort": "인천",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KMTC JAKARTA",
@@ -4569,31 +3069,43 @@
   "anchored": false,
   "prevPort": "KEELUNG (CHILUNG)",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SKY JADE",
   "port": "BUSAN",
   "portCode": "KRPUS",
   "ata": "2026/11/26 02:18",
-  "atb": "2026/11/26 02:18",
-  "wait_days": 0.0,
-  "anchored": false,
+  "atb": "2026/11/27 00:00",
+  "wait_days": 0.9,
+  "anchored": true,
   "prevPort": "울산",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SKY MOON",
   "port": "BUSAN",
   "portCode": "KRPUS",
   "ata": "2026/11/26 05:00",
-  "atb": "2026/11/26 05:00",
-  "wait_days": 0.0,
-  "anchored": false,
+  "atb": "2026/11/27 01:44",
+  "wait_days": 0.86,
+  "anchored": true,
   "prevPort": "군산",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "KMTC DALIAN",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/26 07:05",
+  "atb": "2026/11/26 07:05",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "부산",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KMTC PENANG",
@@ -4605,7 +3117,31 @@
   "anchored": false,
   "prevPort": "HO CHI MINH CITY",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "STARSHIP MERCURY",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/26 08:00",
+  "atb": "2026/11/26 08:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "부산",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "PANCON GLORY",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/26 10:45",
+  "atb": "2026/11/26 10:45",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANGHAI",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KOBE TRADER",
@@ -4617,7 +3153,7 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "STAR EXPLORER",
@@ -4629,7 +3165,7 @@
   "anchored": false,
   "prevPort": "HONG KONG",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "POS GUANGZHOU",
@@ -4641,7 +3177,19 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "KMTC POHANG",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/27 10:30",
+  "atb": "2026/11/27 10:30",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHEKOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "PROSRICH",
@@ -4653,7 +3201,31 @@
   "anchored": false,
   "prevPort": "SHANGHAI",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SUNNY LILAC",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/28 07:20",
+  "atb": "2026/11/28 07:20",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANTOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "STARSHIP TAURUS",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/28 07:42",
+  "atb": "2026/11/28 07:42",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "HAIPHONG",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KMTC BANGKOK",
@@ -4665,7 +3237,19 @@
   "anchored": false,
   "prevPort": "HO CHI MINH CITY",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "POS YOKOHAMA",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/28 11:12",
+  "atb": "2026/11/28 11:12",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANTOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "JAKARTA VOYAGER",
@@ -4677,7 +3261,7 @@
   "anchored": false,
   "prevPort": "SHANGHAI",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "STARSHIP DRACO",
@@ -4689,7 +3273,19 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "KMTC PENANG",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/28 21:30",
+  "atb": "2026/11/28 21:30",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "부산",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KMTC POHANG",
@@ -4701,7 +3297,7 @@
   "anchored": false,
   "prevPort": "인천",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KMTC SHANGHAI",
@@ -4713,7 +3309,7 @@
   "anchored": false,
   "prevPort": "SHANGHAI",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "DONGJIN ENTERPRISE",
@@ -4725,7 +3321,19 @@
   "anchored": false,
   "prevPort": "HIBIKISHINKO",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "STAR FRONTIER",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/29 20:06",
+  "atb": "2026/11/29 20:06",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "평택.당진",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SKY IRIS",
@@ -4737,7 +3345,7 @@
   "anchored": false,
   "prevPort": "FUZHOU",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "STARSHIP TAURUS",
@@ -4749,7 +3357,19 @@
   "anchored": false,
   "prevPort": "인천",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "STAR EXPLORER",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/29 21:42",
+  "atb": "2026/11/29 21:42",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "광양",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "ZHONG GU YING KOU",
@@ -4761,7 +3381,43 @@
   "anchored": false,
   "prevPort": "SHANGHAI",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SKY TIARA",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/30 06:55",
+  "atb": "2026/11/30 06:55",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "XIAMEN",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "PANCON CHAMPION",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/30 07:00",
+  "atb": "2026/11/30 07:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "HO CHI MINH CITY",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "POS QINGDAO",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/11/30 07:54",
+  "atb": "2026/11/30 07:54",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHEKOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "PANCON SUNSHINE",
@@ -4773,7 +3429,7 @@
   "anchored": false,
   "prevPort": "울산",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SUNNY DAISY",
@@ -4785,7 +3441,7 @@
   "anchored": false,
   "prevPort": "NINGBO",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "PANCON HARMONY",
@@ -4797,7 +3453,7 @@
   "anchored": false,
   "prevPort": "HONG KONG",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "HEUNG-A HOCHIMINH",
@@ -4812,6 +3468,18 @@
   "collectedAt": "2026-12-04"
  },
  {
+  "vessel": "HEUNG-A HOCHIMINH",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/01 00:24",
+  "atb": "2026/12/02 03:30",
+  "wait_days": 1.13,
+  "anchored": true,
+  "prevPort": "HO CHI MINH CITY",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
   "vessel": "STARSHIP PEGASUS",
   "port": "BUSAN",
   "portCode": "KRPUS",
@@ -4821,7 +3489,7 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "HEUNG-A SARAH",
@@ -4833,7 +3501,31 @@
   "anchored": false,
   "prevPort": "NANSHA",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SKY CHALLENGE",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/01 03:30",
+  "atb": "2026/12/01 03:30",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "HO CHI MINH CITY",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SM TOKYO",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/01 06:55",
+  "atb": "2026/12/01 06:55",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "XIAMEN",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "STAR PIONEER",
@@ -4845,7 +3537,7 @@
   "anchored": false,
   "prevPort": "SHANGHAI",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "KMTC PUSAN",
@@ -4857,7 +3549,7 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "POS YOKOHAMA",
@@ -4869,7 +3561,7 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "PANCON CHAMPION",
@@ -4881,7 +3573,7 @@
   "anchored": false,
   "prevPort": "인천",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SUNNY LILAC",
@@ -4893,7 +3585,31 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "KMTC NAGOYA",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/02 09:00",
+  "atb": "2026/12/02 09:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "HO CHI MINH CITY",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "PEGASUS TERA",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/02 17:00",
+  "atb": "2026/12/02 17:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANGHAI",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "POS LAEMCHABANG",
@@ -4905,7 +3621,31 @@
   "anchored": false,
   "prevPort": "광양",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "KMTC LAEM CHABANG",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/02 21:50",
+  "atb": "2026/12/02 21:50",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHEKOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "HEUNG-A SARAH",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/03 07:48",
+  "atb": "2026/12/03 07:48",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "부산",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SKY TIARA",
@@ -4917,7 +3657,31 @@
   "anchored": false,
   "prevPort": "군산",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "YOKOHAMA TRADER",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/03 17:42",
+  "atb": "2026/12/03 17:42",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHEKOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "PANCON GLORY",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/03 17:45",
+  "atb": "2026/12/03 17:45",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANGHAI",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SITC DECHENG",
@@ -4929,7 +3693,43 @@
   "anchored": false,
   "prevPort": "SHEKOU",
   "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SUNNY LAUREL",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/03 18:40",
+  "atb": "2026/12/03 18:40",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANGHAI",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SUNNY LAUREL",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/03 19:00",
+  "atb": "2026/12/03 19:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANGHAI",
+  "source": "PORT-MIS",
   "collectedAt": "2026-12-04"
+ },
+ {
+  "vessel": "SM TOKYO",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/03 20:28",
+  "atb": "2026/12/03 20:28",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "광양",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "SM TOKYO",
@@ -4956,6 +3756,18 @@
   "collectedAt": "2026-12-04"
  },
  {
+  "vessel": "SKY CHALLENGE",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/04 12:16",
+  "atb": "2026/12/04 12:16",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "광양",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
   "vessel": "KMTC SHIMIZU",
   "port": "BUSAN",
   "portCode": "KRPUS",
@@ -4965,7 +3777,7 @@
   "anchored": false,
   "prevPort": "울산",
   "source": "PORT-MIS",
-  "collectedAt": "2026-12-04"
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "JI YONG",
@@ -4978,6 +3790,30 @@
   "prevPort": "광양",
   "source": "PORT-MIS",
   "collectedAt": "2026-12-04"
+ },
+ {
+  "vessel": "JI YONG",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/04 15:40",
+  "atb": "2026/12/04 15:40",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "광양",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "LOS ANDES BRIDGE",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/04 15:55",
+  "atb": "2026/12/04 15:55",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHEKOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  },
  {
   "vessel": "LOS ANDES BRIDGE",
@@ -5001,6 +3837,1194 @@
   "anchored": false,
   "prevPort": "SHANGHAI",
   "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "PANCON HARMONY",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/04 23:00",
+  "atb": "2026/12/04 23:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "광양",
+  "source": "PORT-MIS",
   "collectedAt": "2026-12-04"
+ },
+ {
+  "vessel": "PANCON HARMONY",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/04 23:05",
+  "atb": "2026/12/04 23:05",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "광양",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "STAR CHASER",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/05 10:20",
+  "atb": "2026/12/05 10:20",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SAKAIMINATO",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SKY VICTORIA",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/05 12:54",
+  "atb": "2026/12/05 12:54",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "NINGBO",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "CA MANILA",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/05 13:00",
+  "atb": "2026/12/05 13:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHEKOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SITC DECHENG",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/05 13:10",
+  "atb": "2026/12/05 13:10",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "부산",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SUNNY LAVENDER",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/05 15:21",
+  "atb": "2026/12/05 15:21",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "DA CHAN BAY",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "KMTC INCHEON",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/05 21:24",
+  "atb": "2026/12/05 21:24",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANGHAI",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "CALLAO BRIDGE",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/06 06:36",
+  "atb": "2026/12/06 06:36",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "LAEM CHABANG",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "POS SINGAPORE",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/06 08:40",
+  "atb": "2026/12/06 08:40",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "HO CHI MINH CITY",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "DONGJIN CONFIDENT",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/06 13:00",
+  "atb": "2026/12/06 13:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "HO CHI MINH CITY",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "TS NAGOYA",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/06 14:00",
+  "atb": "2026/12/06 14:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHEKOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "KMTC NINGBO",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/06 19:03",
+  "atb": "2026/12/06 19:03",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "NINGBO",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "PEGASUS DREAM",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/06 20:24",
+  "atb": "2026/12/06 20:24",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "XIAMEN",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "STAR SKIPPER",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/06 20:40",
+  "atb": "2026/12/06 20:40",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "AKITA",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "JAKARTA VOYAGER",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/06 23:35",
+  "atb": "2026/12/06 23:35",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "VLADIVOSTOK",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SUNNY KALMIA",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/06 23:45",
+  "atb": "2026/12/06 23:45",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "평택.당진",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "EASLINE KWANGYANG",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/07 01:30",
+  "atb": "2026/12/07 01:30",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANGHAI",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "KMTC NAGOYA",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/07 03:20",
+  "atb": "2026/12/07 03:20",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "광양",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "KMTC OSAKA",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/07 06:30",
+  "atb": "2026/12/07 06:30",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHEKOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SUNNY ROSE",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/07 08:54",
+  "atb": "2026/12/07 08:54",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "MANILA SOUTH HARBOUR",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "LOS ANDES BRIDGE",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/07 12:05",
+  "atb": "2026/12/07 12:05",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "부산",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "AS CASPRIA",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/07 16:00",
+  "atb": "2026/12/07 16:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHEKOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "STAR RANGER",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/08 03:30",
+  "atb": "2026/12/08 03:30",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SAKAIMINATO",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "PROSRICH",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/08 03:32",
+  "atb": "2026/12/08 03:32",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANGHAI",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "DONGJIN CONTINENTAL",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/08 07:32",
+  "atb": "2026/12/08 07:32",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHEKOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "KMTC ULSAN",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/08 13:20",
+  "atb": "2026/12/08 13:20",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "HO CHI MINH CITY",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "TS NAGOYA",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/09 02:44",
+  "atb": "2026/12/09 02:44",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "부산",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "KMTC LAEM CHABANG",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/09 06:27",
+  "atb": "2026/12/09 06:27",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "광양",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SAWASDEE SPICA",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/09 08:00",
+  "atb": "2026/12/09 08:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "HO CHI MINH CITY",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "STAR SKIPPER",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/09 14:50",
+  "atb": "2026/12/09 14:50",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "광양",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SM JAKARTA",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/09 15:42",
+  "atb": "2026/12/09 15:42",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "광양",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "STARSHIP URSA",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/09 20:48",
+  "atb": "2026/12/09 20:48",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "광양",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "DONGJIN CONFIDENT",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/09 21:25",
+  "atb": "2026/12/09 21:25",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "광양",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "PEGASUS DREAM",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/09 23:00",
+  "atb": "2026/12/09 23:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "광양",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "AS CASPRIA",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/09 23:45",
+  "atb": "2026/12/09 23:45",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "부산",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "KMTC XIAMEN",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/10 01:45",
+  "atb": "2026/12/10 01:45",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHEKOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "TIANJIN VOYAGER",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/10 07:30",
+  "atb": "2026/12/10 07:30",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "울산",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "KMTC ULSAN",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/10 07:36",
+  "atb": "2026/12/10 07:36",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "인천",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "POS SINGAPORE",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/10 12:25",
+  "atb": "2026/12/10 12:25",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "인천",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "HEUNG-A YOUNG",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/10 16:36",
+  "atb": "2026/12/10 16:36",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "NANSHA",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SUNNY ACACIA",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/10 18:36",
+  "atb": "2026/12/10 18:36",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "FUQING",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "STARSHIP AQUILA",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/10 20:12",
+  "atb": "2026/12/10 20:12",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "HO CHI MINH CITY",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SKY RAINBOW",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/10 23:45",
+  "atb": "2026/12/10 23:45",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "HO CHI MINH CITY",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SUNNY LAUREL",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/11 02:55",
+  "atb": "2026/12/11 02:55",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANGHAI",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "PEGASUS PROTO",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/11 10:48",
+  "atb": "2026/12/11 10:48",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "HO CHI MINH CITY",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SKY HOPE",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/11 11:05",
+  "atb": "2026/12/11 11:05",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHEKOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "KMTC OSAKA",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/11 13:09",
+  "atb": "2026/12/11 13:09",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "광양",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SAWASDEE SPICA",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/11 17:18",
+  "atb": "2026/12/11 17:18",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "인천",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SKY MOON",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/12 04:40",
+  "atb": "2026/12/12 04:40",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "XIAMEN",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "STAR EXPLORER",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/12 06:00",
+  "atb": "2026/12/12 06:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "HONG KONG",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "MARIA C",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/12 12:15",
+  "atb": "2026/12/12 12:15",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHEKOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "KMTC XIAMEN",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/12 15:10",
+  "atb": "2026/12/12 15:10",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "인천",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "HEUNG-A YOUNG",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/12 18:06",
+  "atb": "2026/12/12 18:06",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "부산",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SUNNY LAVENDER",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/12 18:20",
+  "atb": "2026/12/13 16:14",
+  "wait_days": 0.91,
+  "anchored": true,
+  "prevPort": "영일만항",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SUNNY ROSE",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/12 22:18",
+  "atb": "2026/12/14 03:06",
+  "wait_days": 1.2,
+  "anchored": true,
+  "prevPort": "영일만항",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SKY RAINBOW",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/13 02:37",
+  "atb": "2026/12/13 02:37",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "인천",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SKY JADE",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/13 02:48",
+  "atb": "2026/12/13 02:48",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "울산",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "STARSHIP AQUILA",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/13 16:00",
+  "atb": "2026/12/14 10:24",
+  "wait_days": 0.77,
+  "anchored": true,
+  "prevPort": "광양",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "JI YONG",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/14 06:45",
+  "atb": "2026/12/14 06:45",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "광양",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "POS GUANGZHOU",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/14 09:54",
+  "atb": "2026/12/14 09:54",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANTOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "STAR EXPLORER",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/14 14:30",
+  "atb": "2026/12/14 14:30",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "광양",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SKY MOON",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/15 11:00",
+  "atb": "2026/12/15 11:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "군산",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "KMTC POHANG",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/15 17:35",
+  "atb": "2026/12/15 17:35",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHEKOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SKY SUNSHINE",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/16 00:35",
+  "atb": "2026/12/16 00:35",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "HO CHI MINH CITY",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SAWASDEE BALTIC",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/16 02:12",
+  "atb": "2026/12/16 02:12",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "평택.당진",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "PEGASUS PROTO",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/16 02:40",
+  "atb": "2026/12/16 02:40",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "광양",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "STAR PIONEER",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/16 03:40",
+  "atb": "2026/12/16 03:40",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANGHAI",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "INTERASIA ENGAGE",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/16 08:00",
+  "atb": "2026/12/16 08:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHEKOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "STARSHIP TAURUS",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/16 10:10",
+  "atb": "2026/12/16 10:10",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHEKOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "PANCON SUNSHINE",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/16 11:45",
+  "atb": "2026/12/16 11:45",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANGHAI",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SAWASDEE INCHEON",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/16 12:10",
+  "atb": "2026/12/16 12:10",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "광양",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "KMTC HAIPHONG",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/16 14:27",
+  "atb": "2026/12/16 14:27",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANGHAI",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "TS KAOHSIUNG",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/16 21:50",
+  "atb": "2026/12/16 21:50",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHEKOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "PANCON BRIDGE",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/16 23:00",
+  "atb": "2026/12/16 23:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "광양",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "POS QINGDAO",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/17 03:30",
+  "atb": "2026/12/17 03:30",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHEKOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SM TOKYO",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/17 07:42",
+  "atb": "2026/12/17 07:42",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "XIAMEN",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "POS GUANGZHOU",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/17 08:42",
+  "atb": "2026/12/17 08:42",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "광양",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "PEGASUS TERA",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/17 09:18",
+  "atb": "2026/12/17 09:18",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANGHAI",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "KMTC POHANG",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/17 12:10",
+  "atb": "2026/12/17 12:10",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "인천",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "KMTC HOCHIMINH",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/17 13:30",
+  "atb": "2026/12/17 13:30",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "울산",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "INTERASIA ENGAGE",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/18 01:00",
+  "atb": "2026/12/18 01:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "부산",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "STAR CHASER",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/18 06:00",
+  "atb": "2026/12/18 06:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "NINGBO",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "KOBE TRADER",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/18 06:12",
+  "atb": "2026/12/18 06:12",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "VLADIVOSTOK",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SKY TIARA",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/18 08:00",
+  "atb": "2026/12/18 08:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "XIAMEN",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SUNNY LILAC",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/18 09:00",
+  "atb": "2026/12/18 09:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANTOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "HEUNG-A SARAH",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/18 12:00",
+  "atb": "2026/12/18 12:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "NANSHA",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "NINGBO VOYAGER",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/18 18:00",
+  "atb": "2026/12/18 18:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "PORT KLANG (PELABUHAN KLANG)",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SUNNY LAUREL",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/18 19:00",
+  "atb": "2026/12/18 19:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANGHAI",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "STAR RANGER",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/18 19:00",
+  "atb": "2026/12/18 19:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANGHAI",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "PANCON GLORY",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/18 19:05",
+  "atb": "2026/12/18 19:05",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANGHAI",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "TS KAOHSIUNG",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/18 19:05",
+  "atb": "2026/12/18 19:05",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "부산",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SAWASDEE BALTIC",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/19 01:00",
+  "atb": "2026/12/19 01:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "광양",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SKY SUNSHINE",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/19 07:25",
+  "atb": "2026/12/19 07:25",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "인천",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "SKY VICTORIA",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/19 11:00",
+  "atb": "2026/12/19 11:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "NINGBO",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "STAR FRONTIER",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/19 13:00",
+  "atb": "2026/12/19 13:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "평택.당진",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "KMTC KEELUNG",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/19 15:00",
+  "atb": "2026/12/19 15:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANGHAI",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "PROSRICH",
+  "port": "BUSAN",
+  "portCode": "KRPUS",
+  "ata": "2026/12/19 19:00",
+  "atb": "2026/12/19 19:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANGHAI",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
+ },
+ {
+  "vessel": "POS YOKOHAMA",
+  "port": "INCHEON",
+  "portCode": "KRINC",
+  "ata": "2026/12/19 20:00",
+  "atb": "2026/12/19 20:00",
+  "wait_days": 0.0,
+  "anchored": false,
+  "prevPort": "SHANTOU",
+  "source": "PORT-MIS",
+  "collectedAt": "2026-12-19"
  }
 ]

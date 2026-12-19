@@ -59,17 +59,14 @@
   "vessel": "WAN HAI 288",
   "voyage": "S116",
   "service": "Japan Kansai-Vietnam Service",
-  "etd": "12-16 (Wed)",
+  "etd": "12-17 (Thu)",
   "eta": "12-22 (Tue)",
-  "tt": 6,
+  "tt": 5,
+  "status": "departed",
   "prevEtd": "12-16 (Wed)",
-  "prevEta": "12-21 (Mon)",
-  "prevTt": 5,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEta": "12-22 (Tue)",
+  "prevTt": 6,
+  "changedFields": []
  },
  {
   "carrier": "WHL",
@@ -79,12 +76,12 @@
   "etd": "12-20 (Sun)",
   "eta": "12-24 (Thu)",
   "tt": 4,
-  "prevEtd": "12-19 (Sat)",
+  "prevEtd": "12-20 (Sun)",
   "prevEta": "12-23 (Wed)",
-  "prevTt": 4,
+  "prevTt": 3,
   "changedFields": [
-   "etd",
-   "eta"
+   "eta",
+   "tt"
   ],
   "status": "changed"
  },
@@ -93,14 +90,17 @@
   "vessel": "WAN HAI 292",
   "voyage": "S076",
   "service": "Japan Kansai-Vietnam Service",
-  "etd": "12-23 (Wed)",
-  "eta": "12-28 (Mon)",
+  "etd": "12-24 (Thu)",
+  "eta": "12-29 (Tue)",
   "tt": 5,
   "prevEtd": "12-23 (Wed)",
   "prevEta": "12-28 (Mon)",
   "prevTt": 5,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "WHL",
@@ -152,14 +152,11 @@
   "etd": "01-03 (Sun)",
   "eta": "01-08 (Fri)",
   "tt": 5,
-  "prevEtd": "01-06 (Wed)",
-  "prevEta": "01-11 (Mon)",
+  "prevEtd": "01-03 (Sun)",
+  "prevEta": "01-08 (Fri)",
   "prevTt": 5,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "WHL",
@@ -169,14 +166,11 @@
   "etd": "01-11 (Mon)",
   "eta": "01-15 (Fri)",
   "tt": 4,
-  "prevEtd": "01-10 (Sun)",
-  "prevEta": "01-14 (Thu)",
+  "prevEtd": "01-11 (Mon)",
+  "prevEta": "01-15 (Fri)",
   "prevTt": 4,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "WHL",

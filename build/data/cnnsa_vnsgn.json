@@ -110,5 +110,19 @@
   "prevTt": 4,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "COSCO",
+  "vessel": "MIYUNHE",
+  "voyage": "497S",
+  "service": "CVX1",
+  "etd": "01-29 (Fri)",
+  "eta": "02-02 (Tue)",
+  "tt": 4,
+  "prevEtd": "01-29 (Fri)",
+  "prevEta": "02-02 (Tue)",
+  "prevTt": 4,
+  "changedFields": [],
+  "status": "new"
  }
 ]

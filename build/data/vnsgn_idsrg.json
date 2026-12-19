@@ -35,14 +35,14 @@
   "etd": "12-18 (Fri)",
   "eta": "12-26 (Sat)",
   "tt": 8,
-  "extra": {
-   "service": "VMI"
-  },
   "prevEtd": "12-18 (Fri)",
   "prevEta": "12-26 (Sat)",
   "prevTt": 8,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "extra": {
+   "service": "VMI"
+  }
  },
  {
   "carrier": "EMC",
@@ -52,14 +52,14 @@
   "etd": "12-24 (Thu)",
   "eta": "01-01 (Fri)",
   "tt": 8,
-  "extra": {
-   "service": "VMI"
-  },
   "prevEtd": "12-24 (Thu)",
   "prevEta": "01-01 (Fri)",
   "prevTt": 8,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "extra": {
+   "service": "VMI"
+  }
  },
  {
   "carrier": "EMC",
@@ -69,14 +69,14 @@
   "etd": "01-04 (Mon)",
   "eta": "01-11 (Mon)",
   "tt": 7,
-  "extra": {
-   "service": "VMI"
-  },
   "prevEtd": "01-04 (Mon)",
   "prevEta": "01-11 (Mon)",
   "prevTt": 7,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "extra": {
+   "service": "VMI"
+  }
  },
  {
   "carrier": "EMC",
@@ -86,13 +86,27 @@
   "etd": "01-08 (Fri)",
   "eta": "01-17 (Sun)",
   "tt": 9,
-  "extra": {
-   "service": "VMI"
-  },
   "prevEtd": "01-08 (Fri)",
   "prevEta": "01-17 (Sun)",
   "prevTt": 9,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "extra": {
+   "service": "VMI"
+  }
+ },
+ {
+  "carrier": "EMC",
+  "vessel": "EVER CANDID",
+  "voyage": "0572-095S",
+  "service": "VMI",
+  "etd": "01-15 (Fri)",
+  "eta": "01-24 (Sun)",
+  "tt": 9,
+  "prevEtd": "01-15 (Fri)",
+  "prevEta": "01-24 (Sun)",
+  "prevTt": 9,
+  "changedFields": [],
+  "status": "new"
  }
 ]

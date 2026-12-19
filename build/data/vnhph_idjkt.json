@@ -88,12 +88,12 @@
   "vessel": "ERASMUS OASIS",
   "voyage": "2702S",
   "service": "JTH",
-  "etd": "01-06 (Wed)",
+  "etd": "01-07 (Thu)",
   "eta": "01-15 (Fri)",
-  "tt": 9,
-  "prevEtd": "01-06 (Wed)",
+  "tt": 8,
+  "prevEtd": "01-07 (Thu)",
   "prevEta": "01-15 (Fri)",
-  "prevTt": 9,
+  "prevTt": 8,
   "changedFields": [],
   "status": "same"
  },
@@ -137,6 +137,6 @@
   "prevEta": "02-05 (Fri)",
   "prevTt": 9,
   "changedFields": [],
-  "status": "new"
+  "status": "same"
  }
 ]
