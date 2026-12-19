@@ -339,7 +339,7 @@
           tag.appendChild(document.createTextNode(i % 2 === 0 ? ' /' : ' / '));
           if (i % 2 === 0) tag.appendChild(document.createElement('br'));
         }
-        var site = String(v.carrier).indexOf('/') === -1 ? carrierUrl(c, routeId) : '';
+        var site = carrierUrl(c, routeId);
         if (site) {
           var link = document.createElement('a');
           link.className = 'lx-carrier-link';
