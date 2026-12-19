@@ -425,6 +425,15 @@
     // Joint-service row: carriers that publish a slightly different date for the same vessel/voyage.
     if (v.altDates) tag.title = '선사별 일정 차이: ' + v.altDates;
     tdCarrier.appendChild(tag);
+    // Maersk rows: gentle cancellation-fee reminder on hover (shown in the Asia network only, via CSS)
+    if (/(^|\/)\s*(MSK|MAERSK)\s*($|\/)/i.test(String(v.carrier))) {
+      tr.classList.add('lx-msk-row');
+      var tip = document.createElement('span');
+      tip.className = 'lx-msk-tip';
+      tip.setAttribute('role', 'note');
+      tip.textContent = '⚠️ MSK · 캔슬피를 주의하세요';
+      tdCarrier.appendChild(tip);
+    }
     if (v.bookingClosed === true && !closedList) {
       var bk = document.createElement('span');
       bk.className = 'lx-bkg-closed';

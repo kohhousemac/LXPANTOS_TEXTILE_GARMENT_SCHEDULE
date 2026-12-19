@@ -269,4 +269,13 @@ a.lx-holiday-grow:hover { background: color-mix(in srgb, var(--hc) 10%, transpar
 @media (prefers-reduced-motion: reduce) {
   .lx-chip--warn, .lx-chip--bad, .lx-row-reveal, .lx-pop { animation: none !important; }
 }
+/* MSK cancellation-fee reminder (Asia network) */
+.lx-msk-tip { display: none; }
+#net-asia tr.lx-msk-row > td:first-child { position: relative; }
+#net-asia .lx-msk-tip { display: block; position: absolute; left: .4rem; bottom: calc(100% - .35rem); z-index: 30; padding: .3rem .6rem; border-radius: .45rem; background: #fff7e6; color: #9a5b00; border: 1px solid #f3c66b; font-family: var(--font-anthropic-sans); font-size: .72rem; font-weight: 600; white-space: nowrap; box-shadow: 0 4px 14px -6px rgba(154, 91, 0, .45); pointer-events: none; opacity: 0; transform: translateY(4px); transition: opacity .18s ease, transform .18s ease; }
+#net-asia .lx-msk-tip::after { content: ""; position: absolute; left: .9rem; top: 100%; border: 5px solid transparent; border-top-color: #f3c66b; }
+#net-asia tr.lx-msk-row:hover .lx-msk-tip, #net-asia tr.lx-msk-row:focus-within .lx-msk-tip { opacity: 1; transform: translateY(0); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) #net-asia .lx-msk-tip { background: #3a2a0c; color: #ffd27a; border-color: #8a6420; } :root:not([data-theme="light"]) #net-asia .lx-msk-tip::after { border-top-color: #8a6420; } }
+:root[data-theme="dark"] #net-asia .lx-msk-tip { background: #3a2a0c; color: #ffd27a; border-color: #8a6420; }
+:root[data-theme="dark"] #net-asia .lx-msk-tip::after { border-top-color: #8a6420; }
 </style>
