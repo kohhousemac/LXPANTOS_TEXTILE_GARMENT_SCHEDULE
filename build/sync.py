@@ -115,10 +115,16 @@ def track_changes(ds, old, new):
 
 DATA = Path(__file__).resolve().parent / 'data'
 
+STATE = Path(__file__).resolve().parent / 'sync_state.json'
+
 def main(pairs):
     ok, skipped = [], []
+    state = json.loads(STATE.read_text(encoding='utf-8')) if STATE.exists() else {}
     for pair in pairs:
         ds, _, src = pair.partition('=')
+        blob = ''
+        if '@' in src:  # id=path@blob_id -> remember which blob this copy came from
+            src, _, blob = src.rpartition('@')
         try:
             v = json.loads(Path(src).read_text(encoding='utf-8'))
             if isinstance(v, dict):
@@ -138,8 +144,11 @@ def main(pairs):
                 print(f'{ds}: {n} change(s) logged to {TRACK[ds]}.json')
             target.write_text(json.dumps(v, ensure_ascii=False, indent=1), encoding='utf-8')
             ok.append(ds)
+            if blob:
+                state[ds] = blob
         except Exception as e:  # keep the previous copy
             skipped.append(f'{ds} ({e})')
+    STATE.write_text(json.dumps(dict(sorted(state.items())), indent=1) + '\n', encoding='utf-8')
     print('updated:', ', '.join(ok) or '-')
     print('kept previous:', ', '.join(skipped) or '-')
 
