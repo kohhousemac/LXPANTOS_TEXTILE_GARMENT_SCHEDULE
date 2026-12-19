@@ -129,30 +129,88 @@
       var WD = ['일', '월', '화', '수', '목', '금', '토'];
       function mk(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
       function dt(iso) { return new Date(iso + 'T00:00:00'); }
-      el.replaceChildren.apply(el, upcoming.map(function (h) {
-        var s = dt(h.start), e = dt(h.end);
-        var days = Math.round((e - s) / 86400000) + 1;
-        var dd = Math.round((s - today) / 86400000);
-        var card = mk(h.url ? 'a' : 'div', 'lx-holiday-chip');
-        if (h.url) { card.href = h.url; card.target = '_blank'; card.rel = 'noopener noreferrer'; }
-        card.setAttribute('data-cc', h.code || '');
-        card.title = h.country + ' · ' + h.name;
-        var flag = mk('span', 'lx-holiday-flag', h.flag);
-        flag.setAttribute('aria-hidden', 'true');
-        var body = mk('span', 'lx-holiday-body');
-        var top = mk('span', 'lx-holiday-top');
-        top.appendChild(mk('span', 'lx-holiday-country', h.country));
-        var badge = mk('span', 'lx-holiday-dday' + (dd <= 0 ? ' is-now' : dd <= 7 ? ' is-soon' : ''),
-          dd <= 0 ? '휴무 중' : 'D-' + dd);
-        top.appendChild(badge);
-        body.appendChild(top);
-        body.appendChild(mk('span', 'lx-holiday-name', h.name));
-        var when = fmtHolidayDate(h.start, h.end) + ' (' + WD[s.getDay()] + (days > 1 ? '–' + WD[e.getDay()] : '') + ')';
-        if (days > 1) when += ' · ' + days + '일';
-        body.appendChild(mk('span', 'lx-holiday-date', when));
-        card.appendChild(flag);
-        card.appendChild(body);
-        return card;
+      function whenOf(h) {
+        var s = dt(h.start), e = dt(h.end), days = Math.round((e - s) / 86400000) + 1;
+        var w = fmtHolidayDate(h.start, h.end) + ' (' + WD[s.getDay()] + (days > 1 ? '–' + WD[e.getDay()] : '') + ')';
+        return days > 1 ? w + ' · ' + days + '일' : w;
+      }
+      function ddBadge(startIso) {
+        var dd = Math.round((dt(startIso) - today) / 86400000);
+        return mk('span', 'lx-holiday-dday' + (dd <= 0 ? ' is-now' : dd <= 7 ? ' is-soon' : ''), dd <= 0 ? '휴무 중' : 'D-' + dd);
+      }
+      // Shared holidays (same festival in several countries) are gathered into one card
+      var CATS = [
+        { key: 'xmas', label: 'Christmas', icon: '🎄', re: /christmas/i },
+        { key: 'lunar', label: 'Lunar New Year · 설 연휴', icon: '🧧', re: /lunar|tet\b|seollal|spring festival|imlek|chinese new year/i },
+        { key: 'newyear', label: "New Year's Day · 신정", icon: '🎉', re: /new year/i, not: /lunar|chinese|balinese|nyepi|tet\b|seollal/i },
+        { key: 'labour', label: 'Labour Day · 노동절', icon: '🛠️', re: /labou?r day|may day|international workers/i },
+        { key: 'autumn', label: 'Mid-Autumn · 추석', icon: '🌕', re: /mid-autumn|chuseok|moon festival/i }
+      ];
+      function catOf(h) {
+        for (var i = 0; i < CATS.length; i++) {
+          var c = CATS[i];
+          if (c.re.test(h.name) && !(c.not && c.not.test(h.name))) return c;
+        }
+        return null;
+      }
+      var cards = [];
+      upcoming.forEach(function (h) {
+        var c = catOf(h);
+        if (c) {
+          var g = null;
+          for (var i = 0; i < cards.length; i++) {
+            var k = cards[i];
+            if (k.cat === c && Math.abs(dt(h.start) - dt(k.items[0].start)) <= 10 * 86400000) { g = k; break; }
+          }
+          if (g) { g.items.push(h); return; }
+        }
+        cards.push({ cat: c, items: [h] });
+      });
+      el.replaceChildren.apply(el, cards.map(function (k) {
+        var h = k.items[0];
+        if (k.items.length === 1) {
+          var card = mk(h.url ? 'a' : 'div', 'lx-holiday-chip');
+          if (h.url) { card.href = h.url; card.target = '_blank'; card.rel = 'noopener noreferrer'; }
+          card.setAttribute('data-cc', h.code || '');
+          card.title = h.country + ' · ' + h.name;
+          var flag = mk('span', 'lx-holiday-flag', h.flag);
+          flag.setAttribute('aria-hidden', 'true');
+          var body = mk('span', 'lx-holiday-body');
+          var top = mk('span', 'lx-holiday-top');
+          top.appendChild(mk('span', 'lx-holiday-country', h.country));
+          top.appendChild(ddBadge(h.start));
+          body.appendChild(top);
+          body.appendChild(mk('span', 'lx-holiday-name', h.name));
+          body.appendChild(mk('span', 'lx-holiday-date', whenOf(h)));
+          card.appendChild(flag);
+          card.appendChild(body);
+          return card;
+        }
+        // Group card
+        var earliest = k.items.reduce(function (m, x) { return x.start < m ? x.start : m; }, h.start);
+        var gc = mk('div', 'lx-holiday-chip lx-holiday-group is-wide');
+        gc.setAttribute('data-cat', k.cat.key);
+        var head = mk('div', 'lx-holiday-ghead');
+        head.appendChild(mk('span', 'lx-holiday-gicon', k.cat.icon));
+        var ht = mk('span', 'lx-holiday-gtitle');
+        ht.appendChild(mk('span', 'lx-holiday-country', k.items.length + '개국 공통'));
+        ht.appendChild(mk('span', 'lx-holiday-name', k.cat.label));
+        head.appendChild(ht);
+        head.appendChild(ddBadge(earliest));
+        gc.appendChild(head);
+        var list = mk('div', 'lx-holiday-glist');
+        k.items.slice().sort(function (x, y) { return x.start < y.start ? -1 : x.start > y.start ? 1 : 0; }).forEach(function (x) {
+          var row = mk(x.url ? 'a' : 'span', 'lx-holiday-grow');
+          if (x.url) { row.href = x.url; row.target = '_blank'; row.rel = 'noopener noreferrer'; }
+          row.setAttribute('data-cc', x.code || '');
+          row.title = x.country + ' · ' + x.name;
+          row.appendChild(mk('span', 'lx-holiday-gflag', x.flag));
+          row.appendChild(mk('span', 'lx-holiday-gcountry', x.country));
+          row.appendChild(mk('span', 'lx-holiday-gdate', whenOf(x)));
+          list.appendChild(row);
+        });
+        gc.appendChild(list);
+        return gc;
       }));
     });
   }

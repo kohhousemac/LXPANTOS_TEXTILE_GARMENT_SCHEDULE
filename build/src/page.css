@@ -55,7 +55,7 @@
 .lx-chip--bad { color: var(--color-bad); border-color: var(--color-bad); }
 
 #lx-holidays-group:has(.lx-holidays:empty) { display: none; }
-.lx-holidays { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: .6rem; min-height: 1.6rem; }
+.lx-holidays { display: grid; grid-auto-flow: row dense; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: .6rem; min-height: 1.6rem; }
 .lx-holiday-chip { --hc: var(--color-warn); position: relative; display: flex; align-items: center; gap: .75rem; padding: .7rem .9rem .7rem 1rem; border-radius: .75rem; border: 1px solid color-mix(in srgb, var(--hc) 28%, var(--color-border-line)); background: linear-gradient(135deg, color-mix(in srgb, var(--hc) 9%, var(--color-panel)), var(--color-panel) 70%); color: var(--color-fg); text-decoration: none; font-family: var(--font-anthropic-sans); overflow: hidden; transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease; }
 .lx-holiday-chip::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--hc); }
 a.lx-holiday-chip:hover { transform: translateY(-2px); box-shadow: 0 6px 18px -8px color-mix(in srgb, var(--hc) 60%, transparent); border-color: color-mix(in srgb, var(--hc) 55%, var(--color-border-line)); }
@@ -73,6 +73,23 @@ a.lx-holiday-chip:hover { transform: translateY(-2px); box-shadow: 0 6px 18px -8
 .lx-holiday-dday.is-now { background: var(--hc); color: #fff; }
 .lx-holiday-name { font-size: .92rem; font-weight: 600; color: var(--color-fg); line-height: 1.25; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .lx-holiday-date { font-size: .76rem; color: var(--color-fg-muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.lx-holiday-group { flex-direction: column; align-items: stretch; gap: .55rem; }
+.lx-holiday-group.is-wide { grid-column: span 2; }
+.lx-holiday-group[data-cat="xmas"] { --hc: #1f8a4c; }
+.lx-holiday-group[data-cat="newyear"] { --hc: #c98a12; }
+.lx-holiday-group[data-cat="lunar"] { --hc: #c8282e; }
+.lx-holiday-group[data-cat="labour"] { --hc: #5a6b85; }
+.lx-holiday-group[data-cat="autumn"] { --hc: #b8792a; }
+.lx-holiday-ghead { display: flex; align-items: center; gap: .6rem; }
+.lx-holiday-gicon { font-size: 1.7rem; line-height: 1; flex: none; }
+.lx-holiday-gtitle { display: flex; flex-direction: column; gap: .1rem; flex: 1; min-width: 0; }
+.lx-holiday-ghead .lx-holiday-dday { align-self: flex-start; }
+.lx-holiday-glist { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 12.5rem), 1fr)); gap: .3rem .5rem; padding-top: .45rem; border-top: 1px dashed color-mix(in srgb, var(--hc) 30%, var(--color-border-line)); }
+.lx-holiday-grow { display: flex; align-items: center; gap: .4rem; min-width: 0; padding: .2rem .35rem; border-radius: .4rem; color: var(--color-fg); text-decoration: none; font-size: .78rem; }
+a.lx-holiday-grow:hover { background: color-mix(in srgb, var(--hc) 10%, transparent); }
+.lx-holiday-gflag { font-size: 1.05rem; line-height: 1; flex: none; }
+.lx-holiday-gcountry { font-weight: 600; flex: none; }
+.lx-holiday-gdate { color: var(--color-fg-muted); font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 @media (max-width: 560px) {
   .lx-holidays { grid-template-columns: 1fr 1fr; gap: .45rem; }
   .lx-holiday-chip { flex-direction: column; align-items: flex-start; gap: .3rem; padding: .55rem .6rem .55rem .8rem; }
@@ -80,6 +97,9 @@ a.lx-holiday-chip:hover { transform: translateY(-2px); box-shadow: 0 6px 18px -8
   .lx-holiday-body { width: 100%; }
   .lx-holiday-name { font-size: .8rem; white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; padding-right: 1.6rem; }
   .lx-holiday-date { font-size: .7rem; white-space: normal; padding-right: 1.6rem; }
+  .lx-holiday-group, .lx-holiday-group.is-wide { grid-column: 1 / -1; align-items: stretch; }
+  .lx-holiday-group .lx-holiday-name { padding-right: 0; }
+  .lx-holiday-glist { grid-template-columns: 1fr; }
 }
 
 .lx-table-wrap { overflow-x: auto; border-radius: var(--cds-radius); }
