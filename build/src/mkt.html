@@ -158,7 +158,23 @@ window.lxMktMulti = function (el, rows) {
   function mktLive(i) {
     if (i >= MKT_APIS.length || !window.fetch) return;
     fetch(MKT_APIS[i], { credentials: 'omit' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (d) {
-      var live = (d && d.rows) || [];
+      var all = (d && d.rows) || [];
+      // Guatemala (Shanghai → Puerto Quetzal) goes to its own chart (freight_rate), keyed by date.
+      var gt = all.filter(function (r) { return r.routeId === 'cnsha_gtpqz'; });
+      var live = all.filter(function (r) { return r.routeId !== 'cnsha_gtpqz'; });
+      if (gt.length) {
+        var fr = dash.data('freight_rate');
+        if (fr.status === 'ok') {
+          var gd = {}, oldNote = {};
+          gt.forEach(function (r) { gd[r.date] = 1; });
+          (fr.data || []).forEach(function (r) { if (r.note) oldNote[r.date] = r.note; });
+          var fm = (fr.data || []).filter(function (r) { return !gd[r.date]; })
+            .concat(gt.map(function (r) { return { period: r.period, date: r.date, ft40: r.ft40, note: r.note || oldNote[r.date] || '' }; }))
+            .sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; });
+          fr.data = fm; fr.rows = fm;
+          if (window.gtRedraw && window.gtRedraw.freight) window.gtRedraw.freight();
+        }
+      }
       if (!live.length) return;
       var g = dash.data('market_rate_40');
       if (g.status !== 'ok') return;

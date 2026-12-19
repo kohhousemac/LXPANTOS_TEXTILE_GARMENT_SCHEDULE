@@ -1,0 +1,381 @@
+[
+ {
+  "net": "Asia",
+  "l1": "POL",
+  "l2": "POD",
+  "groups": [
+   {
+    "name": "Ho Chi Minh",
+    "items": [
+     {
+      "name": "Jakarta",
+      "routeId": "vnsgn_idjkt"
+     },
+     {
+      "name": "Semarang",
+      "routeId": "vnsgn_idsrg"
+     },
+     {
+      "name": "Busan",
+      "routeId": "vnsgn_krpus"
+     },
+     {
+      "name": "Incheon",
+      "routeId": "vnsgn_krinc"
+     },
+     {
+      "name": "Shanghai",
+      "routeId": "vnsgn_cnsha"
+     }
+    ]
+   },
+   {
+    "name": "Haiphong",
+    "items": [
+     {
+      "name": "Jakarta",
+      "routeId": "vnhph_idjkt"
+     },
+     {
+      "name": "Busan",
+      "routeId": "vnhph_krpus"
+     },
+     {
+      "name": "Incheon",
+      "routeId": "vnhph_krinc"
+     },
+     {
+      "name": "Shanghai",
+      "routeId": "vnhph_cnsha"
+     }
+    ]
+   },
+   {
+    "name": "Da Nang",
+    "items": [
+     {
+      "name": "Shanghai",
+      "routeId": "vndad_cnsha"
+     }
+    ]
+   },
+   {
+    "name": "Jakarta",
+    "items": [
+     {
+      "name": "Haiphong",
+      "routeId": "idjkt_vnhph"
+     },
+     {
+      "name": "Shanghai",
+      "routeId": "idjkt_cnsha"
+     },
+     {
+      "name": "Incheon",
+      "routeId": "idjkt_krinc"
+     },
+     {
+      "name": "Busan",
+      "routeId": "idjkt_krpus"
+     }
+    ]
+   },
+   {
+    "name": "Busan",
+    "items": [
+     {
+      "name": "Ho Chi Minh",
+      "routeId": "krpus_vnsgn"
+     },
+     {
+      "name": "Jakarta",
+      "routeId": "krpus_idjkt"
+     }
+    ]
+   },
+   {
+    "name": "Incheon",
+    "items": [
+     {
+      "name": "Haiphong",
+      "routeId": "krinc_vnhph"
+     }
+    ]
+   },
+   {
+    "name": "Shanghai",
+    "items": [
+     {
+      "name": "Haiphong",
+      "routeId": "cnsha_vnhph"
+     },
+     {
+      "name": "Ho Chi Minh",
+      "routeId": "cnsha_vnsgn"
+     },
+     {
+      "name": "Busan",
+      "routeId": "cnsha_krpus"
+     },
+     {
+      "name": "Incheon",
+      "routeId": "cnsha_krinc"
+     },
+     {
+      "name": "Keelung",
+      "routeId": "cnsha_twkel"
+     }
+    ],
+    "break": true
+   },
+   {
+    "name": "Ningbo",
+    "items": [
+     {
+      "name": "Haiphong",
+      "routeId": "cnngb_vnhph"
+     },
+     {
+      "name": "Ho Chi Minh",
+      "routeId": "cnngb_vnsgn"
+     }
+    ]
+   },
+   {
+    "name": "Shekou",
+    "items": [
+     {
+      "name": "Ho Chi Minh",
+      "routeId": "cnshk_vnsgn"
+     },
+     {
+      "name": "Incheon",
+      "routeId": "cnshk_krinc"
+     },
+     {
+      "name": "Busan",
+      "routeId": "cnshk_krpus"
+     }
+    ]
+   },
+   {
+    "name": "Nansha",
+    "items": [
+     {
+      "name": "Ho Chi Minh",
+      "routeId": "cnnsa_vnsgn"
+     }
+    ]
+   },
+   {
+    "name": "Keelung",
+    "items": [
+     {
+      "name": "Ho Chi Minh",
+      "routeId": "twkel_vnsgn"
+     },
+     {
+      "name": "Haiphong",
+      "routeId": "twkel_vnhph"
+     },
+     {
+      "name": "Jakarta",
+      "routeId": "twkel_idjkt"
+     }
+    ]
+   },
+   {
+    "name": "Hong Kong",
+    "items": [
+     {
+      "name": "Haiphong",
+      "routeId": "hkhkg_vnhph"
+     },
+     {
+      "name": "Ho Chi Minh",
+      "routeId": "hkhkg_vnsgn"
+     },
+     {
+      "name": "Jakarta",
+      "routeId": "hkhkg_idjkt"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "net": "USA",
+  "l1": "POL",
+  "l2": "POD",
+  "groups": [
+   {
+    "name": "Haiphong",
+    "items": [
+     {
+      "name": "LA / Long Beach",
+      "routeId": "vnhph_uslax"
+     },
+     {
+      "name": "New York",
+      "routeId": "vnhph_usnyc"
+     }
+    ]
+   },
+   {
+    "name": "Ho Chi Minh (Vung Tau)",
+    "items": [
+     {
+      "name": "LA / Long Beach",
+      "routeId": "vnsgn_uslgb"
+     },
+     {
+      "name": "New York",
+      "routeId": "vnsgn_usnyc"
+     }
+    ]
+   },
+   {
+    "name": "Jakarta",
+    "items": [
+     {
+      "name": "LA / Long Beach",
+      "routeId": "idjkt_uslgb"
+     },
+     {
+      "name": "New York",
+      "routeId": "idjkt_usnyc"
+     }
+    ]
+   },
+   {
+    "name": "Phnom Penh",
+    "items": [
+     {
+      "name": "LA / Long Beach",
+      "routeId": "khpnh_uslgb"
+     },
+     {
+      "name": "New York",
+      "routeId": "khpnh_usnyc"
+     }
+    ]
+   },
+   {
+    "name": "Busan",
+    "items": [
+     {
+      "name": "LA / Long Beach",
+      "routeId": "krpus_uslgb"
+     },
+     {
+      "name": "Oakland",
+      "routeId": "krpus_usoak"
+     },
+     {
+      "name": "Seattle",
+      "routeId": "krpus_ussea"
+     },
+     {
+      "name": "New York",
+      "routeId": "krpus_usnyc"
+     },
+     {
+      "name": "Savannah",
+      "routeId": "krpus_ussav"
+     },
+     {
+      "name": "Baltimore",
+      "routeId": "krpus_usbal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "net": "C.America",
+  "l1": "POD",
+  "l2": "POL",
+  "groups": [
+   {
+    "name": "Guatemala",
+    "items": [
+     {
+      "name": "Shanghai",
+      "routeId": "cnsha_gtpqz"
+     }
+    ]
+   },
+   {
+    "name": "Caucedo (DO)",
+    "items": [
+     {
+      "name": "Shenzhen (Shekou)",
+      "routeId": "cnshk_docau"
+     },
+     {
+      "name": "Shanghai",
+      "routeId": "cnsha_docau"
+     }
+    ]
+   },
+   {
+    "name": "Corinto (NI)",
+    "items": [
+     {
+      "name": "Shanghai",
+      "routeId": "cnsha_nicto"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "net": "Mediterranean",
+  "l1": "POL",
+  "l2": "POD",
+  "groups": [
+   {
+    "name": "Busan",
+    "items": [
+     {
+      "name": "Istanbul",
+      "routeId": "krpus_trist"
+     },
+     {
+      "name": "Ain Sokhna",
+      "routeId": "krpus_egsok"
+     },
+     {
+      "name": "Alexandria",
+      "routeId": "krpus_egaly"
+     },
+     {
+      "name": "Port Said",
+      "routeId": "krpus_egpsd"
+     }
+    ]
+   },
+   {
+    "name": "Shanghai",
+    "items": [
+     {
+      "name": "Damietta",
+      "routeId": "cnsha_egdam"
+     },
+     {
+      "name": "Ain Sokhna",
+      "routeId": "cnsha_egsok"
+     },
+     {
+      "name": "Alexandria",
+      "routeId": "cnsha_egaly"
+     },
+     {
+      "name": "Port Said",
+      "routeId": "cnsha_egpsd"
+     }
+    ]
+   }
+  ]
+ }
+]

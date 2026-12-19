@@ -483,6 +483,28 @@ SHIM = r'''<script>
 })();
 </script>'''
 
+def lane_nav():
+    """Lane picker for the staff page's market-rate entry, in the homepage's own tab order
+    (network → POL → POD; C.America is POD → POL like its page). Written to build/data/lane_nav.json,
+    read by the staff Worker (GET /api/mkt). Guatemala is one entry (Shanghai → Puerto Quetzal, user 2026-12-19:
+    only Shanghai rates are published); it feeds the single Shanghai–Guatemala chart (freight_rate)."""
+    def grp(name, items, brk=False):
+        g = {'name': name, 'items': [{'name': n, 'routeId': r} for n, r in items]}
+        if brk: g['break'] = True
+        return g
+    row2 = [p for p in POL_ROW2 if any(p == q for q, _ in ASIA)]
+    order = [p for p, _ in ASIA if p not in row2] + row2
+    pods = dict(ASIA)
+    asia = [grp(PORT[p], [(PORT[d], r) for d, r in pods[p]], bool(row2) and p == row2[0]) for p in order]
+    usa = [grp(name, [(USA_POD[k], r) for k, r in lanes if (DATA / f'{r}.json').exists()]) for _, name, lanes in USA]
+    ca = [grp('Guatemala', [('Shanghai', 'cnsha_gtpqz')]),
+          grp('Caucedo (DO)', [(n, r) for n, r in (('Shenzhen (Shekou)', 'cnshk_docau'), ('Shanghai', 'cnsha_docau')) if (DATA / f'{r}.json').exists()]),
+          grp('Corinto (NI)', [('Shanghai', 'cnsha_nicto')])]
+    med = [grp(PORT[p], [(PORT[d], r) for d, r in lanes]) for p, lanes in MED]
+    nets = [('Asia', 'POL', 'POD', asia), ('USA', 'POL', 'POD', usa), ('C.America', 'POD', 'POL', ca), ('Mediterranean', 'POL', 'POD', med)]
+    return [{'net': n, 'l1': a, 'l2': b, 'groups': [g for g in gs if g['items']]} for n, a, b, gs in nets]
+
+
 MBL_CARRIERS = [('KMTC','KMTC (고려해운)'),('SINOKOR','SINOKOR (장금상선)'),('HEUNG-A','HEUNG-A (흥아라인)'),('NAMSUNG','NAMSUNG (남성해운)'),('PANOCEAN','PAN OCEAN (팬오션)'),('DONGJIN','DONGJIN (동진상선)'),('SM LINE','SM LINE (SM상선)'),('HMM','HMM'),('SITC','SITC'),('EMC','EVERGREEN (EMC)'),('WHL','WAN HAI (WHL)'),('YML','YANG MING (YML)'),('GSL','GOLD STAR LINE (GSL)'),('CNC','CNC'),('CMA CGM','CMA CGM'),('MSC','MSC'),('MSK','MAERSK (MSK)'),('ZIM','ZIM'),('HLC','HAPAG-LLOYD (HLC)'),('OOCL','OOCL')]
 
 
@@ -491,7 +513,7 @@ def main():
     TT.update(tt_stats.stats(tt_stats.update()))
     data = {}
     for p in sorted(DATA.glob('*.json')):
-        if p.stem == 'tt_history':  # build-time only (average T/T), not shipped to the page
+        if p.stem in ('tt_history', 'lane_nav'):  # build-time / staff page only, not shipped to the page
             continue
         v = json.loads(p.read_text(encoding='utf-8'))
         if isinstance(v, dict):
@@ -502,6 +524,7 @@ def main():
     data_js = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
 
     merge_new_lanes()
+    (DATA / 'lane_nav.json').write_text(json.dumps(lane_nav(), ensure_ascii=False, indent=1), encoding='utf-8')
     route_ids = [r for _, pods in ASIA for _, r in pods] + usa_routes() + med_routes() + [r for r in CC_IDS if (DATA / f'{r}.json').exists()] + GT_IDS
     gt = rd('gt.html')
     marker = '  // ---- POL/POD port flags ----'

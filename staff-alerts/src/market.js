@@ -7,7 +7,7 @@
 // KV "mkt:rows" = {rows:[{routeId, label, terms, period, date, ft40, carrier?, pod?, note, source, by, at}], updatedAt}
 //
 // GET  /api/mkt/public            anyone (homepage, CORS)      -> {rows, updatedAt}
-// GET  /api/mkt                   admins                       -> {rows, lanes, base, latest}
+// GET  /api/mkt                   admins                       -> {rows, lanes, nav, base, latest}
 // POST /api/mkt         {rows}    admins: add or replace       -> {saved, errors:[{i, error}]}
 // POST /api/mkt/delete  {keys}    admins: remove rows by key   -> {removed}
 
@@ -16,6 +16,7 @@ import { rowKey, cleanRow, upsert } from './market-core.js';
 
 const KEY = 'mkt:rows';
 const MAX_ROWS = 3000;
+const GT_ROUTE = 'cnsha_gtpqz';
 const ROUTE_RE = /^[a-z]{5}_[a-z]{5}$/;
 
 const json = (data, status = 200, extra = {}) => new Response(JSON.stringify(data), {
@@ -36,14 +37,29 @@ async function getJson(env, name) {
 // market rates on the homepage (e.g. Shanghai → Corinto). Label and terms come from the latest
 // market rate row when there is one, so new figures continue the same line.
 export async function marketLanes(env, out = {}) {
-  const [meta, mkt] = await Promise.all([getJson(env, 'route_meta').catch(() => []), getJson(env, 'market_rate_40').catch(() => [])]);
-  out.base = mkt;
+  const [meta, mkt, nav, gt] = await Promise.all([getJson(env, 'route_meta').catch(() => []), getJson(env, 'market_rate_40').catch(() => []),
+    getJson(env, 'lane_nav').catch(() => null), getJson(env, 'freight_rate').catch(() => [])]);
+  // Guatemala: one entry (Shanghai → Puerto Quetzal) feeding the homepage's Shanghai–Guatemala chart (freight_rate).
+  const gtRows = gt.filter((r) => r && r.date).map((r) => ({ ...r, routeId: GT_ROUTE }));
+  out.base = mkt.concat(gtRows);
+  out.nav = Array.isArray(nav) ? nav : null;
   const lanes = {};
   for (const m of meta) if (ROUTE_RE.test(m.routeId || '')) lanes[m.routeId] = { routeId: m.routeId, label: m.label || m.routeId, terms: 'CY-CY', hasRate: false };
   for (const r of [...mkt].sort((a, b) => String(a.date).localeCompare(String(b.date)))) {
     if (!ROUTE_RE.test(r.routeId || '')) continue;
     lanes[r.routeId] = { routeId: r.routeId, label: r.label || lanes[r.routeId]?.label || r.routeId, terms: r.terms || 'CY-CY', hasRate: true };
   }
+  lanes[GT_ROUTE] = { routeId: GT_ROUTE, label: 'Shanghai → Puerto Quetzal (Guatemala)', terms: 'CY-CY', hasRate: gtRows.length > 0, plainNote: true };
+  // Lanes on the homepage's tabs (lane_nav.json, written by build.py) that route_meta does not list.
+  for (const n of out.nav || []) for (const g of n.groups || []) for (const it of g.items || []) {
+    if (!ROUTE_RE.test(it.routeId || '') || lanes[it.routeId]) continue;
+    const [pol, pod] = n.l1 === 'POD' ? [it.name, g.name] : [g.name, it.name];
+    lanes[it.routeId] = { routeId: it.routeId, label: `${pol} → ${pod}`, terms: 'CY-CY', hasRate: false };
+  }
+  // Lanes with no rate yet take the terms of a lane to the same POD that has one (Caucedo = CY-DOOR).
+  const podTerms = {};
+  for (const l of Object.values(lanes)) if (l.hasRate) podTerms[l.routeId.slice(6)] ??= l.terms;
+  for (const l of Object.values(lanes)) if (!l.hasRate && podTerms[l.routeId.slice(6)]) l.terms = podTerms[l.routeId.slice(6)];
   return lanes;
 }
 
@@ -71,7 +87,7 @@ export async function handleMarket(request, env, url, { user, admin }) {
       base[rowKey(r)] = Number(r.ft40) || null;
       if (!latest[r.routeId] || latest[r.routeId].date <= r.date) latest[r.routeId] = { date: r.date, note: r.note || '', ft40: Number(r.ft40) || null, carrier: r.carrier || '' };
     }
-    return json({ rows: d.rows, updatedAt: d.updatedAt, base, latest, lanes: Object.values(lanes).sort((a, b) => a.label.localeCompare(b.label)) });
+    return json({ rows: d.rows, updatedAt: d.updatedAt, base, latest, nav: extra.nav, lanes: Object.values(lanes).sort((a, b) => a.label.localeCompare(b.label)) });
   }
   if (url.pathname === '/api/mkt' && request.method === 'POST') {
     const body = await request.json().catch(() => ({}));
