@@ -69,7 +69,7 @@
           updEl.textContent = last.period + ' ($' + last.ft40.toLocaleString() + ')';
         }
 
-        const W = box.clientWidth || 640, top = 10, bottom = 26, left = 54, right = 16;
+        const W = box.clientWidth || 640, top = 10, bottom = 26, left = 54, right = 20;
         const H = 220;
         const svg = d3.select(box).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', 'Shanghai to Guatemala market rate over time, 40ft containers');
         const tMin = rows[0].t, tMax = rows[rows.length - 1].t;
@@ -88,7 +88,7 @@
           for (const r of rows) { const diff = Math.abs(r.t - target); if (diff < bestDiff) { bestDiff = diff; best = r; } }
           if (!xTickRows.length || xTickRows[xTickRows.length - 1] !== best) xTickRows.push(best);
         }
-        g.selectAll('text.xtick').data(xTickRows).join('text').attr('x', (r) => x(r.t)).attr('y', H - 8).attr('text-anchor', 'middle').attr('font-size', 11).attr('fill', 'var(--color-fg-muted)').text((r) => r.period.slice(0, 7).replace('-', '/'));
+        g.selectAll('text.xtick').data(xTickRows).join('text').attr('x', (r) => x(r.t)).attr('y', H - 8).attr('text-anchor', (r) => x(r.t) > W - right - 32 ? 'end' : x(r.t) < left + 24 ? 'start' : 'middle').attr('font-size', 11).attr('fill', 'var(--color-fg-muted)').text((r) => r.period.slice(0, 7).replace('-', '/'));
 
         const tip = d3.select(box).append('div').attr('class', 'tip').style('display', 'none');
         const line = d3.line().x((r) => x(r.t)).y((r) => y(r.ft40));
