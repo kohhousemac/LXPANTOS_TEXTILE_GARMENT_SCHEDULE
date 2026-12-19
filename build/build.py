@@ -196,13 +196,8 @@ def asia_markup():
   </div>
   <div class="lx-infostrip">
   <div class="lx-group" id="lx-holidays-group">
-    <p class="lx-group-label">Upcoming holidays (ID · VN · KR · TW · CN)</p>
+    <p class="lx-group-label">🗓️ Upcoming holidays · 45일 이내 (ID · VN · KR · TW · CN)</p>
     <div class="lx-holidays" id="lx-holidays" data-draw="holidays-banner" data-source="holidays" aria-label="Upcoming Asia port-country holidays"></div>
-  </div>
-
-  <div class="lx-group">
-    <p class="lx-group-label">Carrier colors · ⛔ = 선사 스케줄에서 부킹 불가(빨간색) 모선</p>
-    <div class="lx-legend" id="lx-legend" aria-label="Carrier color key"></div>
   </div>
   </div>
 

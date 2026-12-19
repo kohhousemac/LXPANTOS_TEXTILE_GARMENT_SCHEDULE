@@ -55,12 +55,32 @@
 .lx-chip--bad { color: var(--color-bad); border-color: var(--color-bad); }
 
 #lx-holidays-group:has(.lx-holidays:empty) { display: none; }
-.lx-holidays { display: flex; gap: .5rem; flex-wrap: wrap; min-height: 1.6rem; align-items: center; }
-.lx-holiday-chip { display: inline-flex; align-items: baseline; gap: .4rem; font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-caption); padding: .3rem .7rem; border-radius: 999px; border: 1px solid var(--color-warn); background: var(--color-panel); color: var(--color-fg); }
-.lx-holiday-chip .lx-holiday-date { font-variant-numeric: tabular-nums; color: var(--color-warn); font-weight: var(--cds-font-weight-medium); white-space: nowrap; }
-.lx-holiday-chip .lx-holiday-name { color: var(--color-fg-muted); white-space: nowrap; }
-.lx-holiday-chip a.lx-holiday-name { text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--color-fg-muted) 40%, transparent); }
-.lx-holiday-chip a.lx-holiday-name:hover { color: var(--color-fg); }
+.lx-holidays { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: .6rem; min-height: 1.6rem; }
+.lx-holiday-chip { --hc: var(--color-warn); position: relative; display: flex; align-items: center; gap: .75rem; padding: .7rem .9rem .7rem 1rem; border-radius: .75rem; border: 1px solid color-mix(in srgb, var(--hc) 28%, var(--color-border-line)); background: linear-gradient(135deg, color-mix(in srgb, var(--hc) 9%, var(--color-panel)), var(--color-panel) 70%); color: var(--color-fg); text-decoration: none; font-family: var(--font-anthropic-sans); overflow: hidden; transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease; }
+.lx-holiday-chip::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--hc); }
+a.lx-holiday-chip:hover { transform: translateY(-2px); box-shadow: 0 6px 18px -8px color-mix(in srgb, var(--hc) 60%, transparent); border-color: color-mix(in srgb, var(--hc) 55%, var(--color-border-line)); }
+.lx-holiday-chip[data-cc="KR"] { --hc: #2f6fde; }
+.lx-holiday-chip[data-cc="VN"] { --hc: #d6372b; }
+.lx-holiday-chip[data-cc="ID"] { --hc: #c62f4a; }
+.lx-holiday-chip[data-cc="CN"] { --hc: #e0531f; }
+.lx-holiday-chip[data-cc="TW"] { --hc: #2d5bb8; }
+.lx-holiday-flag { font-size: 1.9rem; line-height: 1; flex: none; filter: drop-shadow(0 1px 1px rgba(0,0,0,.15)); }
+.lx-holiday-body { display: flex; flex-direction: column; gap: .15rem; min-width: 0; flex: 1; }
+.lx-holiday-top { display: flex; align-items: center; justify-content: space-between; gap: .5rem; }
+.lx-holiday-country { font-size: .68rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--hc); }
+.lx-holiday-dday { font-size: .68rem; font-weight: 700; font-variant-numeric: tabular-nums; padding: .1rem .45rem; border-radius: 999px; background: color-mix(in srgb, var(--color-fg-muted) 14%, transparent); color: var(--color-fg-muted); white-space: nowrap; }
+.lx-holiday-dday.is-soon { background: color-mix(in srgb, var(--color-warn) 18%, transparent); color: var(--color-warn); }
+.lx-holiday-dday.is-now { background: var(--hc); color: #fff; }
+.lx-holiday-name { font-size: .92rem; font-weight: 600; color: var(--color-fg); line-height: 1.25; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lx-holiday-date { font-size: .76rem; color: var(--color-fg-muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+@media (max-width: 560px) {
+  .lx-holidays { grid-template-columns: 1fr 1fr; gap: .45rem; }
+  .lx-holiday-chip { flex-direction: column; align-items: flex-start; gap: .3rem; padding: .55rem .6rem .55rem .8rem; }
+  .lx-holiday-flag { font-size: 1.35rem; position: absolute; right: .55rem; bottom: .5rem; opacity: .9; }
+  .lx-holiday-body { width: 100%; }
+  .lx-holiday-name { font-size: .8rem; white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; padding-right: 1.6rem; }
+  .lx-holiday-date { font-size: .7rem; white-space: normal; padding-right: 1.6rem; }
+}
 
 .lx-table-wrap { overflow-x: auto; border-radius: var(--cds-radius); }
 .lx-table { width: 100%; min-width: 38rem; border-collapse: collapse; font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-body); }

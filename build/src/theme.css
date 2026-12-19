@@ -94,7 +94,6 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
 .lx-vessel { font-weight: 650; }
 .lx-table tbody tr:hover td { background: color-mix(in srgb, var(--lx-red) 5%, transparent); }
 .lx-btn { border-radius: 999px; }
-.lx-holiday-chip { border-radius: .5rem; }
 .lx-head { display: none; }
 .lx-ca-news { border-radius: var(--cds-radius); }
 .gt .card, .gt .tile { border-radius: var(--cds-radius); }

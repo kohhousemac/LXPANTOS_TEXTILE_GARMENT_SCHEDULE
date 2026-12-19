@@ -126,28 +126,33 @@
         el.replaceChildren();
         return;
       }
+      var WD = ['일', '월', '화', '수', '목', '금', '토'];
+      function mk(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
+      function dt(iso) { return new Date(iso + 'T00:00:00'); }
       el.replaceChildren.apply(el, upcoming.map(function (h) {
-        var chipEl = document.createElement('span');
-        chipEl.className = 'lx-holiday-chip';
-        var dateEl = document.createElement('span');
-        dateEl.className = 'lx-holiday-date';
-        dateEl.textContent = h.flag + ' ' + fmtHolidayDate(h.start, h.end);
-        chipEl.appendChild(dateEl);
-        if (h.url) {
-          var nameLink = document.createElement('a');
-          nameLink.className = 'lx-holiday-name';
-          nameLink.href = h.url;
-          nameLink.target = '_blank';
-          nameLink.rel = 'noopener noreferrer';
-          nameLink.textContent = h.country + ' · ' + h.name;
-          chipEl.appendChild(nameLink);
-        } else {
-          var nameEl = document.createElement('span');
-          nameEl.className = 'lx-holiday-name';
-          nameEl.textContent = h.country + ' · ' + h.name;
-          chipEl.appendChild(nameEl);
-        }
-        return chipEl;
+        var s = dt(h.start), e = dt(h.end);
+        var days = Math.round((e - s) / 86400000) + 1;
+        var dd = Math.round((s - today) / 86400000);
+        var card = mk(h.url ? 'a' : 'div', 'lx-holiday-chip');
+        if (h.url) { card.href = h.url; card.target = '_blank'; card.rel = 'noopener noreferrer'; }
+        card.setAttribute('data-cc', h.code || '');
+        card.title = h.country + ' · ' + h.name;
+        var flag = mk('span', 'lx-holiday-flag', h.flag);
+        flag.setAttribute('aria-hidden', 'true');
+        var body = mk('span', 'lx-holiday-body');
+        var top = mk('span', 'lx-holiday-top');
+        top.appendChild(mk('span', 'lx-holiday-country', h.country));
+        var badge = mk('span', 'lx-holiday-dday' + (dd <= 0 ? ' is-now' : dd <= 7 ? ' is-soon' : ''),
+          dd <= 0 ? '휴무 중' : 'D-' + dd);
+        top.appendChild(badge);
+        body.appendChild(top);
+        body.appendChild(mk('span', 'lx-holiday-name', h.name));
+        var when = fmtHolidayDate(h.start, h.end) + ' (' + WD[s.getDay()] + (days > 1 ? '–' + WD[e.getDay()] : '') + ')';
+        if (days > 1) when += ' · ' + days + '일';
+        body.appendChild(mk('span', 'lx-holiday-date', when));
+        card.appendChild(flag);
+        card.appendChild(body);
+        return card;
       }));
     });
   }
