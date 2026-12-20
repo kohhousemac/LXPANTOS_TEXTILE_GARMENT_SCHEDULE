@@ -3175,5 +3175,131 @@
   "change": "Removed",
   "old": "01-08 (Fri)",
   "new": ""
+ },
+ {
+  "id": "2026-12-21-0-Busan|MAERSK ENSENADA",
+  "date": "2026-12-21",
+  "pol": "Busan",
+  "vessel": "MAERSK ENSENADA",
+  "change": "ETD changed",
+  "old": "12-26 (Sat)",
+  "new": "12-27 (Sun)"
+ },
+ {
+  "id": "2026-12-21-1-Busan|MAERSK EL ALTO",
+  "date": "2026-12-21",
+  "pol": "Busan",
+  "vessel": "MAERSK EL ALTO",
+  "change": "ETD changed",
+  "old": "01-04 (Mon)",
+  "new": "01-02 (Sat)"
+ },
+ {
+  "id": "2026-12-21-2-Busan|MAERSK EVORA",
+  "date": "2026-12-21",
+  "pol": "Busan",
+  "vessel": "MAERSK EVORA",
+  "change": "ETD changed",
+  "old": "01-11 (Mon)",
+  "new": "01-09 (Sat)"
+ },
+ {
+  "id": "2026-12-21-3-Busan|MAERSK EDINBURGH",
+  "date": "2026-12-21",
+  "pol": "Busan",
+  "vessel": "MAERSK EDINBURGH",
+  "change": "New sailing",
+  "old": "",
+  "new": "01-16 (Sat)"
+ },
+ {
+  "id": "2026-12-21-4-Shanghai|SEASPAN GLORY",
+  "date": "2026-12-21",
+  "pol": "Shanghai",
+  "vessel": "SEASPAN GLORY",
+  "change": "T/S changed",
+  "old": "Busan → Lazaro Cardenas",
+  "new": "Busan"
+ },
+ {
+  "id": "2026-12-21-5-Shanghai|MAERSK ESSEX",
+  "date": "2026-12-21",
+  "pol": "Shanghai",
+  "vessel": "MAERSK ESSEX",
+  "change": "T/S changed",
+  "old": "Busan → Lazaro Cardenas",
+  "new": "Busan"
+ },
+ {
+  "id": "2026-12-21-6-Shanghai|MAERSK EUREKA",
+  "date": "2026-12-21",
+  "pol": "Shanghai",
+  "vessel": "MAERSK EUREKA",
+  "change": "ETD changed",
+  "old": "01-12 (Tue)",
+  "new": "01-08 (Fri)"
+ },
+ {
+  "id": "2026-12-21-7-Shanghai|MAERSK EUREKA",
+  "date": "2026-12-21",
+  "pol": "Shanghai",
+  "vessel": "MAERSK EUREKA",
+  "change": "T/S changed",
+  "old": "Busan → Lazaro Cardenas",
+  "new": "Busan"
+ },
+ {
+  "id": "2026-12-21-8-Shanghai|SEASPAN DEVELOPMEN",
+  "date": "2026-12-21",
+  "pol": "Shanghai",
+  "vessel": "SEASPAN DEVELOPMEN",
+  "change": "T/S changed",
+  "old": "Busan → Lazaro Cardenas",
+  "new": "Busan"
+ },
+ {
+  "id": "2026-12-21-9-Yantian|MAERSK LAVRAS",
+  "date": "2026-12-21",
+  "pol": "Yantian",
+  "vessel": "MAERSK LAVRAS",
+  "change": "ETD changed",
+  "old": "12-24 (Thu)",
+  "new": "12-25 (Fri)"
+ },
+ {
+  "id": "2026-12-21-10-Yantian|MAERSK LIMA",
+  "date": "2026-12-21",
+  "pol": "Yantian",
+  "vessel": "MAERSK LIMA",
+  "change": "ETD changed",
+  "old": "01-02 (Sat)",
+  "new": "12-31 (Thu)"
+ },
+ {
+  "id": "2026-12-21-11-Yantian|MAERSK YUKON",
+  "date": "2026-12-21",
+  "pol": "Yantian",
+  "vessel": "MAERSK YUKON",
+  "change": "ETD changed",
+  "old": "01-09 (Sat)",
+  "new": "01-07 (Thu)"
+ },
+ {
+  "id": "2026-12-21-12-Yantian|MAERSK YUKON",
+  "date": "2026-12-21",
+  "pol": "Yantian",
+  "vessel": "MAERSK YUKON",
+  "change": "ETA changed",
+  "old": "03-04 (Thu)",
+  "new": "02-25 (Thu)"
+ },
+ {
+  "id": "2026-12-21-13-Nansha|PHOENIX D",
+  "date": "2026-12-21",
+  "pol": "Nansha",
+  "vessel": "PHOENIX D",
+  "change": "ETD changed",
+  "old": "12-24 (Thu)",
+  "new": "12-25 (Fri)"
  }
 ]

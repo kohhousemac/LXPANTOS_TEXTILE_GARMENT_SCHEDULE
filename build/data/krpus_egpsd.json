@@ -1,21 +1,6 @@
 [
  {
   "carrier": "MSK",
-  "vessel": "POTOMAC EXPRESS",
-  "voyage": "644E",
-  "etd": "11-07 (Sat)",
-  "eta": "12-04 (Fri)",
-  "tt": 27,
-  "rotation": "Busan → Ningbo (T/S) → Port Said East",
-  "prevEtd": "11-07 (Sat)",
-  "prevEta": "12-04 (Fri)",
-  "prevTt": 27,
-  "changedFields": [],
-  "status": "departed",
-  "service": ""
- },
- {
-  "carrier": "MSK",
   "vessel": "MAERSK KINLOSS",
   "voyage": "645E",
   "etd": "11-12 (Thu)",
@@ -162,7 +147,7 @@
   "prevEta": "01-16 (Sat)",
   "prevTt": 28,
   "changedFields": [],
-  "status": "same"
+  "status": "departed"
  },
  {
   "carrier": "MSK",
@@ -177,20 +162,20 @@
   "prevEta": "01-16 (Sat)",
   "prevTt": 28,
   "changedFields": [],
-  "status": "same"
+  "status": "departed"
  },
  {
   "carrier": "MSK",
   "vessel": "MAERSK KINLOSS",
   "voyage": "651E",
   "service": "TP7",
-  "etd": "12-24 (Thu)",
+  "etd": "12-26 (Sat)",
   "eta": "01-23 (Sat)",
-  "tt": 30,
+  "tt": 28,
   "rotation": "Busan → Ningbo (T/S) → Port Said East",
-  "prevEtd": "12-23 (Wed)",
+  "prevEtd": "12-24 (Thu)",
   "prevEta": "01-23 (Sat)",
-  "prevTt": 31,
+  "prevTt": 30,
   "changedFields": [
    "etd",
    "tt"
@@ -316,5 +301,20 @@
   "prevTt": 28,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "MSK",
+  "vessel": "MAERSK VARNA",
+  "voyage": "706S",
+  "service": "Asia Shuttle 5",
+  "etd": "02-13 (Sat)",
+  "eta": "03-13 (Sat)",
+  "tt": 28,
+  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  }
 ]

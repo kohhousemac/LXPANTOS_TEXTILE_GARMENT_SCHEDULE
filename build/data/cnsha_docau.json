@@ -96,5 +96,19 @@
   "prevTt": 42,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "CMA CGM",
+  "vessel": "CMA CGM GREENLAND",
+  "voyage": "PEX0P0E19",
+  "service": "PEX2",
+  "etd": "01-17 (Sun)",
+  "eta": "02-28 (Sun)",
+  "tt": 42,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  }
 ]

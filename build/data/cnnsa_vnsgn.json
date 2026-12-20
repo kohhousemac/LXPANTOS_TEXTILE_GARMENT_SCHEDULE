@@ -39,7 +39,7 @@
   "prevEta": "12-23 (Wed)",
   "prevTt": 3,
   "changedFields": [],
-  "status": "same"
+  "status": "departed"
  },
  {
   "carrier": "COSCO",
@@ -123,6 +123,6 @@
   "prevEta": "02-02 (Tue)",
   "prevTt": 4,
   "changedFields": [],
-  "status": "new"
+  "status": "same"
  }
 ]

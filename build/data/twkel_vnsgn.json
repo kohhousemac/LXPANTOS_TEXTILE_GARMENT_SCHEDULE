@@ -1,33 +1,6 @@
 [
  {
   "carrier": "WHL",
-  "vessel": "WAN HAI 308",
-  "voyage": "S064",
-  "etd": "11-29 (Sun)",
-  "eta": "12-04 (Fri)",
-  "tt": 5,
-  "prevEtd": "11-29 (Sun)",
-  "prevEta": "12-04 (Fri)",
-  "prevTt": 5,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "service": "Japan Kansai-Vietnam Service",
-  "carrier": "WHL",
-  "vessel": "WAN HAI 292",
-  "voyage": "S075",
-  "etd": "12-01 (Tue)",
-  "eta": "12-06 (Sun)",
-  "tt": 5,
-  "prevEtd": "12-01 (Tue)",
-  "prevEta": "12-06 (Sun)",
-  "prevTt": 5,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "WHL",
   "vessel": "WAN HAI 287",
   "voyage": "S081",
   "service": "TW-VN-SEA SERVICE",
@@ -79,11 +52,8 @@
   "prevEtd": "12-20 (Sun)",
   "prevEta": "12-23 (Wed)",
   "prevTt": 3,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "departed"
  },
  {
   "carrier": "WHL",
@@ -93,14 +63,11 @@
   "etd": "12-24 (Thu)",
   "eta": "12-29 (Tue)",
   "tt": 5,
-  "prevEtd": "12-23 (Wed)",
-  "prevEta": "12-28 (Mon)",
+  "prevEtd": "12-24 (Thu)",
+  "prevEta": "12-29 (Tue)",
   "prevTt": 5,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "WHL",
@@ -163,27 +130,30 @@
   "vessel": "WAN HAI 286",
   "voyage": "S119",
   "service": "TW-VN-SEA SERVICE",
-  "etd": "01-11 (Mon)",
-  "eta": "01-15 (Fri)",
+  "etd": "01-12 (Tue)",
+  "eta": "01-16 (Sat)",
   "tt": 4,
   "prevEtd": "01-11 (Mon)",
   "prevEta": "01-15 (Fri)",
   "prevTt": 4,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "WHL",
-  "vessel": "WAN HAI 359",
-  "voyage": "S049",
-  "service": "Korea-Vietnam Service",
-  "etd": "01-11 (Mon)",
-  "eta": "01-16 (Sat)",
-  "tt": 5,
-  "prevEtd": "01-11 (Mon)",
-  "prevEta": "01-16 (Sat)",
-  "prevTt": 5,
+  "vessel": "WAN HAI 287",
+  "voyage": "S083",
+  "service": "TW-VN-SEA SERVICE",
+  "etd": "01-16 (Sat)",
+  "eta": "01-20 (Wed)",
+  "tt": 4,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
   "changedFields": [],
-  "status": "same"
+  "status": "new"
  }
 ]

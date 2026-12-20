@@ -9,6 +9,7 @@
   "tt": 9,
   "closedCarriers": "KMTC",
   "bookingClosed": true,
+  "altDates": null,
   "prevEtd": "11-27 (Fri)",
   "prevEta": "12-06 (Sun)",
   "prevTt": 9,
@@ -44,8 +45,8 @@
   "bookingClosed": true,
   "altDates": null,
   "prevEtd": "12-16 (Wed)",
-  "prevEta": "12-21 (Mon)",
-  "prevTt": 5,
+  "prevEta": "12-23 (Wed)",
+  "prevTt": 7,
   "changedFields": [],
   "status": "departed"
  },
@@ -77,14 +78,11 @@
   "closedCarriers": "KMTC",
   "bookingClosed": true,
   "altDates": null,
-  "prevEtd": "12-29 (Tue)",
+  "prevEtd": "12-28 (Mon)",
   "prevEta": "01-05 (Tue)",
-  "prevTt": 7,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 8,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC",
@@ -98,31 +96,27 @@
   "bookingClosed": false,
   "altDates": null,
   "prevEtd": "01-07 (Thu)",
-  "prevEta": "01-14 (Thu)",
-  "prevTt": 7,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEta": "01-13 (Wed)",
+  "prevTt": 6,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC",
   "vessel": "TIANJIN VOYAGER",
   "voyage": "2612S",
   "service": "KIS1",
-  "etd": "01-13 (Wed)",
+  "etd": "01-14 (Thu)",
   "eta": "01-19 (Tue)",
-  "tt": 6,
+  "tt": 5,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "01-12 (Tue)",
-  "prevEta": "01-17 (Sun)",
-  "prevTt": 5,
+  "prevEtd": "01-13 (Wed)",
+  "prevEta": "01-19 (Tue)",
+  "prevTt": 6,
   "changedFields": [
    "etd",
-   "eta",
    "tt"
   ],
   "status": "changed"

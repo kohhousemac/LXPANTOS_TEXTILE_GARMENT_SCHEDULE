@@ -1,20 +1,6 @@
 [
  {
   "carrier": "CMA CGM",
-  "vessel": "CMA CGM OSIRIS",
-  "voyage": "PHX060W19",
-  "etd": "11-06 (Fri)",
-  "eta": "12-04 (Fri)",
-  "tt": 28,
-  "rotation": "Busan → Ningbo → Shekou → Singapore → Alexandria",
-  "prevEtd": "11-06 (Fri)",
-  "prevEta": "12-04 (Fri)",
-  "prevTt": 28,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "CMA CGM",
   "vessel": "CMA CGM MONTE CRISTO",
   "voyage": "PHX080W19",
   "etd": "11-17 (Tue)",
@@ -84,7 +70,7 @@
   "prevEta": "01-13 (Wed)",
   "prevTt": 25,
   "changedFields": [],
-  "status": "same"
+  "status": "departed"
  },
  {
   "carrier": "CMA CGM",
@@ -110,15 +96,11 @@
   "eta": "01-26 (Tue)",
   "tt": 27,
   "rotation": "Busan → Ningbo → Shekou → Singapore → Alexandria",
-  "prevEtd": "12-31 (Thu)",
-  "prevEta": "01-28 (Thu)",
-  "prevTt": 28,
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEtd": "12-30 (Wed)",
+  "prevEta": "01-26 (Tue)",
+  "prevTt": 27,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "CMA CGM",
@@ -129,14 +111,11 @@
   "eta": "02-04 (Thu)",
   "tt": 28,
   "rotation": "Busan → Ningbo → Shekou → Singapore → Alexandria",
-  "prevEtd": "01-08 (Fri)",
+  "prevEtd": "01-07 (Thu)",
   "prevEta": "02-04 (Thu)",
-  "prevTt": 27,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 28,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "CMA CGM",
@@ -151,6 +130,6 @@
   "prevEta": "02-11 (Thu)",
   "prevTt": 27,
   "changedFields": [],
-  "status": "new"
+  "status": "same"
  }
 ]

@@ -139,15 +139,18 @@
   "vessel": "APL SENTOSA",
   "voyage": "CBX0U0E19",
   "service": "CBX",
-  "etd": "12-22 (Tue)",
+  "etd": "12-23 (Wed)",
   "eta": "02-05 (Fri)",
-  "tt": 45,
+  "tt": 44,
   "rotation": "Vung Tau → Yantian → Shanghai → Busan → Norfolk → New York",
   "prevEtd": "12-22 (Tue)",
   "prevEta": "02-05 (Fri)",
   "prevTt": 45,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "CMA CGM",
@@ -155,14 +158,17 @@
   "voyage": "CBX0W0E19",
   "service": "CBX",
   "etd": "01-01 (Fri)",
-  "eta": "02-12 (Fri)",
-  "tt": 42,
-  "rotation": "Vung Tau → Yantian → Shanghai → Busan → Norfolk → New York",
+  "eta": "02-13 (Sat)",
+  "tt": 43,
+  "rotation": "Vung Tau → Shekou → Shanghai → Busan → Norfolk → New York",
   "prevEtd": "01-01 (Fri)",
   "prevEta": "02-12 (Fri)",
   "prevTt": 42,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "CMA CGM",
@@ -202,7 +208,7 @@
   "etd": "01-12 (Tue)",
   "eta": "02-11 (Thu)",
   "tt": 30,
-  "rotation": "Vung Tau → Singapore → New York",
+  "rotation": "Vung Tau → New York",
   "prevEtd": "01-12 (Tue)",
   "prevEta": "02-11 (Thu)",
   "prevTt": 30,

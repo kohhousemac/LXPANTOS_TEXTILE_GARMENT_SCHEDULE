@@ -53,21 +53,24 @@
   "prevEta": "12-26 (Sat)",
   "prevTt": 8,
   "changedFields": [],
-  "status": "same"
+  "status": "departed"
  },
  {
   "carrier": "SITC",
   "vessel": "M. ATLAS",
   "voyage": "2636S",
   "service": "JTH",
-  "etd": "12-23 (Wed)",
+  "etd": "12-24 (Thu)",
   "eta": "01-01 (Fri)",
-  "tt": 9,
+  "tt": 8,
   "prevEtd": "12-23 (Wed)",
   "prevEta": "01-01 (Fri)",
   "prevTt": 9,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",

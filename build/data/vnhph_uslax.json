@@ -135,22 +135,52 @@
   "changedFields": []
  },
  {
+  "carrier": "MSC",
+  "vessel": "MSC SHAY",
+  "voyage": "GQ651N",
+  "service": "PEARL",
+  "etd": "12-21 (Mon)",
+  "eta": "01-10 (Sun)",
+  "tt": 20,
+  "rotation": "Haiphong → Yantian → Los Angeles",
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
   "carrier": "WHL",
   "vessel": "WAN HAI A19",
   "voyage": "E010",
   "service": "AP1",
-  "etd": "12-24 (Thu)",
+  "etd": "12-25 (Fri)",
   "eta": "01-19 (Tue)",
-  "tt": 26,
+  "tt": 25,
   "rotation": "Haiphong → Los Angeles (직항)",
   "prevEtd": "12-24 (Thu)",
-  "prevEta": "01-18 (Mon)",
-  "prevTt": 25,
+  "prevEta": "01-19 (Tue)",
+  "prevTt": 26,
   "changedFields": [
-   "eta",
+   "etd",
    "tt"
   ],
   "status": "changed"
+ },
+ {
+  "carrier": "MSC",
+  "vessel": "EXPRESS ATHENS",
+  "voyage": "GQ653N",
+  "service": "PEARL",
+  "etd": "12-31 (Thu)",
+  "eta": "01-20 (Wed)",
+  "tt": 20,
+  "rotation": "Haiphong → Yantian → Los Angeles",
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  },
  {
   "carrier": "WHL",
@@ -168,6 +198,21 @@
   "status": "same"
  },
  {
+  "carrier": "MSC",
+  "vessel": "GREENLAND",
+  "voyage": "GQ701N",
+  "service": "PEARL",
+  "etd": "01-07 (Thu)",
+  "eta": "01-27 (Wed)",
+  "tt": 20,
+  "rotation": "Haiphong → Yantian → Los Angeles",
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
   "carrier": "WHL",
   "vessel": "WAN HAI A09",
   "voyage": "E020",
@@ -177,12 +222,24 @@
   "tt": 25,
   "rotation": "Haiphong → Los Angeles (직항)",
   "prevEtd": "01-14 (Thu)",
-  "prevEta": "02-07 (Sun)",
-  "prevTt": 24,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEta": "02-08 (Mon)",
+  "prevTt": 25,
+  "changedFields": [],
+  "status": "same"
+ },
+ {
+  "carrier": "MSC",
+  "vessel": "MSC BENIN",
+  "voyage": "GQ703N",
+  "service": "PEARL",
+  "etd": "01-18 (Mon)",
+  "eta": "02-09 (Tue)",
+  "tt": 22,
+  "rotation": "Haiphong → Yantian → Los Angeles",
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  }
 ]
