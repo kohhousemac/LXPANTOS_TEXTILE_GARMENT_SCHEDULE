@@ -566,6 +566,18 @@ a.lx-holiday-grow:hover { background: color-mix(in srgb, var(--hc) 10%, transpar
 .lx-topbar-in .lx-mbl-toggle.lx-vsl-toggle:hover { background: #fbe9ee; }
 .lx-topbar-in .lx-mbl-toggle.lx-vsl-toggle[aria-expanded="true"] { background: #1d1d1f; border-color: #1d1d1f; color: #fff; }
 .lx-vsl-pop::before { display: none; }
+.lx-mbl-thread { display: flex; flex-direction: column; gap: .3rem; min-width: 0; }
+.lx-mbl-tlabel { font-size: .72rem; font-weight: 600; color: var(--color-fg-muted); }
+.lx-mbl-tlabel em { font-style: normal; font-weight: 400; opacity: .8; margin-left: .3rem; }
+.lx-mbl-drop { font: inherit; font-size: .8rem; color: var(--color-fg); text-align: center; background: var(--color-bg, #fff); border: 1px dashed var(--color-border-line); border-radius: 8px; padding: .55rem .6rem; cursor: pointer; line-height: 1.4; }
+.lx-mbl-drop small { display: block; font-size: .68rem; color: var(--color-fg-muted); margin-top: .15rem; }
+.lx-mbl-drop:hover, .lx-mbl-drop.is-over { border-color: #a50034; background: color-mix(in srgb, #a50034 6%, transparent); }
+.lx-mbl-drop:focus-visible { outline: 2px solid #a50034; outline-offset: 0; }
+.lx-mbl-tinfo { display: flex; align-items: flex-start; gap: .5rem; font-size: .76rem; line-height: 1.45; color: var(--color-fg); background: color-mix(in srgb, #a50034 7%, transparent); border: 1px solid color-mix(in srgb, #a50034 25%, transparent); border-radius: 8px; padding: .45rem .5rem .45rem .65rem; }
+.lx-mbl-tinfo[hidden], .lx-mbl-drop[hidden] { display: none; }
+.lx-mbl-tinfo div { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.lx-mbl-tinfo small { display: block; color: var(--color-fg-muted); }
+.lx-mbl-tinfo button { font: inherit; font-size: .72rem; color: var(--color-fg-muted); background: none; border: 1px solid var(--color-border-line); border-radius: 6px; padding: .1rem .4rem; cursor: pointer; white-space: nowrap; }
 .lx-mbl-msg { margin: .6rem 0 0; font-size: .78rem; line-height: 1.45; }
 .lx-mbl-msg:empty { display: none; }
 .lx-mbl-msg.is-ok { color: #1f8a5b; }
@@ -867,6 +879,10 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         <label class="lx-mbl-wide"><span>메일 E-mail</span><input name="email" type="email" required maxlength="80" autocomplete="email" placeholder="name@lxpantos.com"></label>
         <div class="lx-mbl-wide lx-mbl-ccwrap"><label for="lx-cc-input"><span>참조 CC <em>선택 · Enter로 추가 · 이 브라우저에 저장</em></span></label>
           <div class="lx-cc-box" id="lx-cc-box"><input id="lx-cc-input" autocomplete="off" spellcheck="false" inputmode="email"></div></div>
+        <div class="lx-mbl-wide lx-mbl-thread"><span class="lx-mbl-tlabel">메일 스레드 <em>선택 · Outlook 메일(.msg/.eml)을 올리면 매일 보고가 그 메일의 회신(RE:)으로 이어집니다</em></span>
+          <input type="file" id="lx-mbl-file" accept=".msg,.eml,message/rfc822,application/vnd.ms-outlook" hidden>
+          <button type="button" class="lx-mbl-drop" id="lx-mbl-drop">메일 파일을 여기로 끌어 놓거나 눌러서 선택<small>Outlook(Windows): 메일을 바탕화면으로 끌어 저장 → .msg · Mac/새 Outlook/웹: 다운로드 → .eml</small></button>
+          <div class="lx-mbl-tinfo" id="lx-mbl-tinfo" hidden></div></div>
         <label><span>PO No. <em>선택</em></span><input name="po" maxlength="200" autocomplete="off" spellcheck="false" placeholder="예) PO12345, PO12346"></label>
         <label><span>Fashion No. <em>선택</em></span><input name="fashion" maxlength="200" autocomplete="off" spellcheck="false" placeholder="예) FS-2611-001"></label>
         <label class="lx-mbl-wide"><span>비고 Remark <em>선택 · 메일에 함께 표기</em></span><input name="memo" maxlength="300" autocomplete="off" placeholder="예) 바이어명, 스타일, 수량 등"></label>
@@ -933,7 +949,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
     <p class="lx-hero-eyebrow">Asia · USA · Central America · Mediterranean</p>
     <h1>LX Pantos <span class="thin">Textile &amp; Garment Schedule</span></h1>
     <p class="lx-hero-sub">주요 노선의 직항 선박 스케줄을 선사별로 모아 평일 매일 업데이트합니다.</p>
-    <span class="lx-updated-pill" id="hero-updated" data-built="12/19 22:41">—</span>
+    <span class="lx-updated-pill" id="hero-updated" data-built="12/20 23:01">—</span>
   </div>
 </section>
 <div class="lx-dash">
@@ -1134,7 +1150,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
           </div>
           <button type="button" class="lx-btn lx-btn-sm lx-copy-table" data-route="vnsgn_cnsha">Copy</button>
         </div>
-        <p class="lx-tt-avg">평균 항해일수(T/T) <b>7.5일</b><span class="lx-tt-by">SITC 7.3일 · SINOKOR 7.0일 · KMTC 8.4일 · HEUNG-A 5.5일</span><span class="lx-tt-sub">최근 2개월 출항 34항차 · 10.24~ · 범위 4~10일</span></p>
+        <p class="lx-tt-avg">평균 항해일수(T/T) <b>7.5일</b><span class="lx-tt-by">SITC 7.4일 · SINOKOR 7.0일 · KMTC 8.4일 · HEUNG-A 5.5일</span><span class="lx-tt-sub">최근 2개월 출항 35항차 · 10.24~ · 범위 4~10일</span></p>
 
         <div class="lx-table-wrap">
           <table class="lx-table" aria-label="Ho Chi Minh to Shanghai sailing schedule">
@@ -1176,7 +1192,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
           </div>
           <button type="button" class="lx-btn lx-btn-sm lx-copy-table" data-route="vnhph_idjkt">Copy</button>
         </div>
-        <p class="lx-tt-avg">평균 항해일수(T/T) <b>9.2일</b><span class="lx-tt-sub">최근 2개월 출항 10항차 · 10.20~ · 범위 8~12일</span></p>
+        <p class="lx-tt-avg">평균 항해일수(T/T) <b>9.0일</b><span class="lx-tt-sub">최근 2개월 출항 9항차 · 10.28~ · 범위 8~12일</span></p>
 
         <div class="lx-table-wrap">
           <table class="lx-table" aria-label="Haiphong to Jakarta sailing schedule">
@@ -1208,7 +1224,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
           </div>
           <button type="button" class="lx-btn lx-btn-sm lx-copy-table" data-route="vnhph_krpus">Copy</button>
         </div>
-        <p class="lx-tt-avg">평균 항해일수(T/T) <b>9.3일</b><span class="lx-tt-by">KMTC 8.5일 · NAMSUNG 10.5일 · PANOCEAN 7.3일 · HEUNG-A 7.9일 · SINOKOR 7.9일</span><span class="lx-tt-sub">최근 2개월 출항 46항차 · 10.29~ · 범위 5~23일</span></p>
+        <p class="lx-tt-avg">평균 항해일수(T/T) <b>9.2일</b><span class="lx-tt-by">KMTC 8.4일 · NAMSUNG 10.5일 · PANOCEAN 7.2일 · HEUNG-A 7.9일 · SINOKOR 7.9일</span><span class="lx-tt-sub">최근 2개월 출항 47항차 · 10.29~ · 범위 5~23일</span></p>
 
         <div class="lx-table-wrap">
           <table class="lx-table" aria-label="Haiphong to Busan sailing schedule">
@@ -1240,7 +1256,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
           </div>
           <button type="button" class="lx-btn lx-btn-sm lx-copy-table" data-route="vnhph_krinc">Copy</button>
         </div>
-        <p class="lx-tt-avg">평균 항해일수(T/T) <b>7.7일</b><span class="lx-tt-by">NAMSUNG 8.1일 · KMTC 8.1일 · HEUNG-A 7.4일 · SINOKOR 7.4일 · PANOCEAN 7.5일</span><span class="lx-tt-sub">최근 2개월 출항 49항차 · 10.31~ · 범위 5~12일</span></p>
+        <p class="lx-tt-avg">평균 항해일수(T/T) <b>7.7일</b><span class="lx-tt-by">NAMSUNG 8.1일 · KMTC 8.1일 · PANOCEAN 7.3일 · HEUNG-A 7.4일 · SINOKOR 7.4일</span><span class="lx-tt-sub">최근 2개월 출항 50항차 · 10.31~ · 범위 5~12일</span></p>
 
         <div class="lx-table-wrap">
           <table class="lx-table" aria-label="Haiphong to Incheon sailing schedule">
@@ -1272,7 +1288,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
           </div>
           <button type="button" class="lx-btn lx-btn-sm lx-copy-table" data-route="vnhph_cnsha">Copy</button>
         </div>
-        <p class="lx-tt-avg">평균 항해일수(T/T) <b>6.0일</b><span class="lx-tt-sub">최근 2개월 출항 29항차 · 10.21~ · 범위 3~10일</span></p>
+        <p class="lx-tt-avg">평균 항해일수(T/T) <b>5.9일</b><span class="lx-tt-sub">최근 2개월 출항 30항차 · 10.21~ · 범위 3~10일</span></p>
 
         <div class="lx-table-wrap">
           <table class="lx-table" aria-label="Haiphong to Shanghai sailing schedule">
@@ -1311,7 +1327,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
           </div>
           <button type="button" class="lx-btn lx-btn-sm lx-copy-table" data-route="vndad_cnsha">Copy</button>
         </div>
-        <p class="lx-tt-avg">평균 항해일수(T/T) <b>10.9일</b><span class="lx-tt-by">SITC 11.2일 · MSK 10.0일</span><span class="lx-tt-sub">최근 2개월 출항 11항차 · 11.03~ · 범위 4~17일</span></p>
+        <p class="lx-tt-avg">평균 항해일수(T/T) <b>10.8일</b><span class="lx-tt-by">SITC 11.2일 · MSK 10.0일</span><span class="lx-tt-sub">최근 2개월 출항 12항차 · 11.03~ · 범위 4~17일</span></p>
 
         <div class="lx-table-wrap">
           <table class="lx-table" aria-label="Da Nang to Shanghai sailing schedule">
@@ -1385,7 +1401,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
           </div>
           <button type="button" class="lx-btn lx-btn-sm lx-copy-table" data-route="idjkt_cnsha">Copy</button>
         </div>
-        <p class="lx-tt-avg">평균 항해일수(T/T) <b>15.7일</b><span class="lx-tt-by">SINOKOR 13.6일 · NAMSUNG 18.3일 · HEUNG-A 13.4일</span><span class="lx-tt-sub">최근 2개월 출항 29항차 · 11.01~ · 범위 10~23일</span></p>
+        <p class="lx-tt-avg">평균 항해일수(T/T) <b>15.6일</b><span class="lx-tt-by">SINOKOR 13.5일 · NAMSUNG 18.3일 · HEUNG-A 13.3일</span><span class="lx-tt-sub">최근 2개월 출항 30항차 · 11.01~ · 범위 10~23일</span></p>
 
         <div class="lx-table-wrap">
           <table class="lx-table" aria-label="Jakarta to Shanghai sailing schedule">
@@ -1449,7 +1465,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
           </div>
           <button type="button" class="lx-btn lx-btn-sm lx-copy-table" data-route="idjkt_krpus">Copy</button>
         </div>
-        <p class="lx-tt-avg">평균 항해일수(T/T) <b>16.2일</b><span class="lx-tt-by">KMTC 15.8일 · NAMSUNG 17.1일 · HEUNG-A 16.0일 · SINOKOR 16.0일</span><span class="lx-tt-sub">최근 2개월 출항 27항차 · 10.24~ · 범위 12~24일</span></p>
+        <p class="lx-tt-avg">평균 항해일수(T/T) <b>16.1일</b><span class="lx-tt-by">KMTC 15.7일 · NAMSUNG 17.1일 · HEUNG-A 15.0일 · SINOKOR 15.0일</span><span class="lx-tt-sub">최근 2개월 출항 28항차 · 10.24~ · 범위 12~24일</span></p>
 
         <div class="lx-table-wrap">
           <table class="lx-table" aria-label="Jakarta to Busan sailing schedule">
@@ -1492,7 +1508,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
           </div>
           <button type="button" class="lx-btn lx-btn-sm lx-copy-table" data-route="cnsha_vnhph">Copy</button>
         </div>
-        <p class="lx-tt-avg">평균 항해일수(T/T) <b>4.8일</b><span class="lx-tt-sub">최근 2개월 출항 45항차 · 10.20~ · 범위 3~13일</span></p>
+        <p class="lx-tt-avg">평균 항해일수(T/T) <b>4.8일</b><span class="lx-tt-sub">최근 2개월 출항 47항차 · 10.21~ · 범위 3~13일</span></p>
 
         <div class="lx-table-wrap">
           <table class="lx-table" aria-label="Shanghai to Haiphong sailing schedule">
@@ -1524,7 +1540,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
           </div>
           <button type="button" class="lx-btn lx-btn-sm lx-copy-table" data-route="cnsha_vnsgn">Copy</button>
         </div>
-        <p class="lx-tt-avg">평균 항해일수(T/T) <b>6.3일</b><span class="lx-tt-by">SITC 6.5일 · EMC 5.8일</span><span class="lx-tt-sub">최근 2개월 출항 50항차 · 10.28~ · 범위 2~10일</span></p>
+        <p class="lx-tt-avg">평균 항해일수(T/T) <b>6.3일</b><span class="lx-tt-by">SITC 6.5일 · EMC 5.8일</span><span class="lx-tt-sub">최근 2개월 출항 51항차 · 10.28~ · 범위 2~10일</span></p>
 
         <div class="lx-table-wrap">
           <table class="lx-table" aria-label="Shanghai to Ho Chi Minh sailing schedule">
@@ -1556,7 +1572,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
           </div>
           <button type="button" class="lx-btn lx-btn-sm lx-copy-table" data-route="cnsha_krpus">Copy</button>
         </div>
-        <p class="lx-tt-avg">평균 항해일수(T/T) <b>3.3일</b><span class="lx-tt-by">KMTC 2.9일 · NAMSUNG 4.0일 · PANOCEAN 2.8일 · HEUNG-A 1.0일 · SINOKOR 1.0일</span><span class="lx-tt-sub">최근 2개월 출항 56항차 · 10.29~ · 범위 1~23일</span></p>
+        <p class="lx-tt-avg">평균 항해일수(T/T) <b>3.2일</b><span class="lx-tt-by">KMTC 2.8일 · NAMSUNG 3.9일 · PANOCEAN 2.8일 · HEUNG-A 1.0일 · SINOKOR 1.0일</span><span class="lx-tt-sub">최근 2개월 출항 58항차 · 10.29~ · 범위 1~23일</span></p>
 
         <div class="lx-table-wrap">
           <table class="lx-table" aria-label="Shanghai to Busan sailing schedule">
@@ -1588,7 +1604,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
           </div>
           <button type="button" class="lx-btn lx-btn-sm lx-copy-table" data-route="cnsha_krinc">Copy</button>
         </div>
-        <p class="lx-tt-avg">평균 항해일수(T/T) <b>5.0일</b><span class="lx-tt-by">KMTC 4.7일 · NAMSUNG 1.8일 · PANOCEAN 1.7일 · SINOKOR 2.5일 · HEUNG-A 16.0일</span><span class="lx-tt-sub">최근 2개월 출항 23항차 · 10.31~ · 범위 1~16일</span></p>
+        <p class="lx-tt-avg">평균 항해일수(T/T) <b>5.0일</b><span class="lx-tt-by">KMTC 4.7일 · NAMSUNG 2.1일 · PANOCEAN 1.7일 · SINOKOR 2.5일 · HEUNG-A 16.0일</span><span class="lx-tt-sub">최근 2개월 출항 24항차 · 10.31~ · 범위 1~16일</span></p>
 
         <div class="lx-table-wrap">
           <table class="lx-table" aria-label="Shanghai to Incheon sailing schedule">
@@ -1660,7 +1676,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
           </div>
           <button type="button" class="lx-btn lx-btn-sm lx-copy-table" data-route="cnngb_vnhph">Copy</button>
         </div>
-        <p class="lx-tt-avg">평균 항해일수(T/T) <b>6.5일</b><span class="lx-tt-sub">최근 2개월 출항 17항차 · 10.26~ · 범위 4~12일</span></p>
+        <p class="lx-tt-avg">평균 항해일수(T/T) <b>6.4일</b><span class="lx-tt-sub">최근 2개월 출항 18항차 · 10.26~ · 범위 4~12일</span></p>
         <p class="lx-lane-note">SITC 직항 · SITC 확정 일정(CTD/CTA) 기준</p>
         <div class="lx-table-wrap">
           <table class="lx-table" aria-label="Ningbo to Haiphong sailing schedule">
@@ -1765,7 +1781,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
           </div>
           <button type="button" class="lx-btn lx-btn-sm lx-copy-table" data-route="cnshk_krinc">Copy</button>
         </div>
-        <p class="lx-tt-avg">평균 항해일수(T/T) <b>5.3일</b><span class="lx-tt-by">NAMSUNG 6.1일 · KMTC 4.4일 · PANOCEAN 3.9일 · HEUNG-A 3.5일 · SINOKOR 3.5일</span><span class="lx-tt-sub">최근 2개월 출항 62항차 · 11.02~ · 범위 2~19일</span></p>
+        <p class="lx-tt-avg">평균 항해일수(T/T) <b>5.2일</b><span class="lx-tt-by">NAMSUNG 5.9일 · KMTC 4.3일 · PANOCEAN 3.9일 · HEUNG-A 3.5일 · SINOKOR 3.5일</span><span class="lx-tt-sub">최근 2개월 출항 65항차 · 11.02~ · 범위 2~19일</span></p>
 
         <div class="lx-table-wrap">
           <table class="lx-table" aria-label="Shekou to Incheon sailing schedule">
@@ -1797,7 +1813,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
           </div>
           <button type="button" class="lx-btn lx-btn-sm lx-copy-table" data-route="cnshk_krpus">Copy</button>
         </div>
-        <p class="lx-tt-avg">평균 항해일수(T/T) <b>6.2일</b><span class="lx-tt-by">NAMSUNG 6.6일 · KMTC 5.7일 · PANOCEAN 7.5일 · HEUNG-A 6.0일 · SINOKOR 6.0일</span><span class="lx-tt-sub">최근 2개월 출항 57항차 · 11.01~ · 범위 3~23일</span></p>
+        <p class="lx-tt-avg">평균 항해일수(T/T) <b>6.1일</b><span class="lx-tt-by">NAMSUNG 6.4일 · KMTC 5.6일 · PANOCEAN 7.5일 · HEUNG-A 6.0일 · SINOKOR 6.0일</span><span class="lx-tt-sub">최근 2개월 출항 60항차 · 11.01~ · 범위 2~23일</span></p>
 
         <div class="lx-table-wrap">
           <table class="lx-table" aria-label="Shekou to Busan sailing schedule">
@@ -1836,7 +1852,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
           </div>
           <button type="button" class="lx-btn lx-btn-sm lx-copy-table" data-route="cnnsa_vnsgn">Copy</button>
         </div>
-        <p class="lx-tt-avg">평균 항해일수(T/T) <b>3.0일</b><span class="lx-tt-sub">최근 2개월 출항 4항차 · 11.23~ · 범위 2~4일</span></p>
+        <p class="lx-tt-avg">평균 항해일수(T/T) <b>3.0일</b><span class="lx-tt-sub">최근 2개월 출항 5항차 · 11.23~ · 범위 2~4일</span></p>
 
         <div class="lx-table-wrap">
           <table class="lx-table" aria-label="Nansha to Ho Chi Minh sailing schedule">
@@ -1877,7 +1893,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
           </div>
           <button type="button" class="lx-btn lx-btn-sm lx-copy-table" data-route="twkel_vnsgn">Copy</button>
         </div>
-        <p class="lx-tt-avg">평균 항해일수(T/T) <b>4.8일</b><span class="lx-tt-sub">최근 2개월 출항 17항차 · 10.28~ · 범위 3~6일</span></p>
+        <p class="lx-tt-avg">평균 항해일수(T/T) <b>4.8일</b><span class="lx-tt-sub">최근 2개월 출항 18항차 · 10.28~ · 범위 3~6일</span></p>
 
         <div class="lx-table-wrap">
           <table class="lx-table" aria-label="Keelung to Ho Chi Minh sailing schedule">
@@ -1941,7 +1957,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
           </div>
           <button type="button" class="lx-btn lx-btn-sm lx-copy-table" data-route="twkel_idjkt">Copy</button>
         </div>
-        <p class="lx-tt-avg">평균 항해일수(T/T) <b>8.3일</b><span class="lx-tt-sub">최근 2개월 출항 3항차 · 11.26~ · 범위 3~12일</span></p>
+        <p class="lx-tt-avg">평균 항해일수(T/T) <b>8.8일</b><span class="lx-tt-sub">최근 2개월 출항 4항차 · 11.26~ · 범위 3~12일</span></p>
 
         <div class="lx-table-wrap">
           <table class="lx-table" aria-label="Keelung to Jakarta sailing schedule">
@@ -2014,7 +2030,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
           </div>
           <button type="button" class="lx-btn lx-btn-sm lx-copy-table" data-route="hkhkg_vnsgn">Copy</button>
         </div>
-        <p class="lx-tt-avg">평균 항해일수(T/T) <b>3.3일</b><span class="lx-tt-sub">최근 2개월 출항 25항차 · 10.29~ · 범위 2~5일</span></p>
+        <p class="lx-tt-avg">평균 항해일수(T/T) <b>3.3일</b><span class="lx-tt-sub">최근 2개월 출항 26항차 · 10.29~ · 범위 2~5일</span></p>
 
         <div class="lx-table-wrap">
           <table class="lx-table" aria-label="Hong Kong to Ho Chi Minh sailing schedule">
@@ -2087,7 +2103,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
           </div>
           <button type="button" class="lx-btn lx-btn-sm lx-copy-table" data-route="krpus_vnsgn">Copy</button>
         </div>
-        <p class="lx-tt-avg">평균 항해일수(T/T) <b>7.3일</b><span class="lx-tt-by">KMTC 7.7일 · DONGJIN 5.8일 · PANOCEAN 7.4일 · SINOKOR 5.6일 · HEUNG-A 5.7일</span><span class="lx-tt-sub">최근 2개월 출항 51항차 · 10.31~ · 범위 5~13일</span></p>
+        <p class="lx-tt-avg">평균 항해일수(T/T) <b>7.3일</b><span class="lx-tt-by">KMTC 7.7일 · DONGJIN 5.8일 · PANOCEAN 7.4일 · SINOKOR 5.6일 · HEUNG-A 5.7일</span><span class="lx-tt-sub">최근 2개월 출항 52항차 · 10.31~ · 범위 5~13일</span></p>
 
         <div class="lx-table-wrap">
           <table class="lx-table" aria-label="Busan to Ho Chi Minh sailing schedule">
@@ -2158,7 +2174,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
           </div>
           <button type="button" class="lx-btn lx-btn-sm lx-copy-table" data-route="krinc_vnhph">Copy</button>
         </div>
-        <p class="lx-tt-avg">평균 항해일수(T/T) <b>6.5일</b><span class="lx-tt-by">PANOCEAN 6.7일 · SM LINE 7.0일 · DONGJIN 6.8일 · HEUNG-A 5.7일 · SINOKOR 5.7일</span><span class="lx-tt-sub">최근 2개월 출항 38항차 · 11.07~ · 범위 5~9일</span></p>
+        <p class="lx-tt-avg">평균 항해일수(T/T) <b>6.6일</b><span class="lx-tt-by">PANOCEAN 6.7일 · SM LINE 7.1일 · DONGJIN 6.8일 · HEUNG-A 5.7일 · SINOKOR 5.7일</span><span class="lx-tt-sub">최근 2개월 출항 39항차 · 11.07~ · 범위 5~9일</span></p>
         <p class="lx-lane-note">PANOCEAN · 흥아 · 동진 · SM상선 · SITC 직항 · 출항 토~화만 · 상해·닝보 기항 항차 제외 · ⛔ = 선사 스케줄에서 부킹 불가(빨간색)</p>
         <div class="lx-table-wrap">
           <table class="lx-table" aria-label="Incheon to Haiphong sailing schedule">
@@ -2245,7 +2261,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
           </div>
           <button type="button" class="lx-btn lx-btn-sm lx-copy-table" data-route="vnhph_usnyc">Copy</button>
         </div>
-        <p class="lx-tt-avg">평균 항해일수(T/T) <b>39.7일</b><span class="lx-tt-by">CMA CGM 44.2일 · MSC 32.2일</span><span class="lx-tt-sub">최근 2개월 출항 16항차 · 11.10~ · 범위 31~51일</span></p>
+        <p class="lx-tt-avg">평균 항해일수(T/T) <b>39.2일</b><span class="lx-tt-by">CMA CGM 44.2일 · MSC 32.1일</span><span class="lx-tt-sub">최근 2개월 출항 17항차 · 11.10~ · 범위 31~51일</span></p>
         <p class="lx-lane-note">MSC AMERICA SERVICE 직항(Port Newark) + CMA CGM TWS 직항(Maher) · 환적편 제외 (WHL은 셔커우 환적만 있어 미포함)</p>
         <div class="lx-table-wrap">
           <table class="lx-table" aria-label="Haiphong to New York sailing schedule">
@@ -2537,7 +2553,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
           </div>
           <button type="button" class="lx-btn lx-btn-sm lx-copy-table" data-route="krpus_usoak">Copy</button>
         </div>
-        <p class="lx-tt-avg">평균 항해일수(T/T) <b>22.6일</b><span class="lx-tt-by">HMM 22.6일 · YML 22.6일</span><span class="lx-tt-sub">최근 2개월 출항 13항차 · 11.14~ · 범위 17~27일</span></p>
+        <p class="lx-tt-avg">평균 항해일수(T/T) <b>22.9일</b><span class="lx-tt-by">HMM 22.9일 · YML 22.9일</span><span class="lx-tt-sub">최근 2개월 출항 14항차 · 11.14~ · 범위 17~27일</span></p>
         <p class="lx-lane-note">HMM·YML: PS6·MP2 · 공동운항은 운항선사 일정 기준</p>
         <div class="lx-table-wrap">
           <table class="lx-table" aria-label="Busan to Oakland sailing schedule">
@@ -2601,7 +2617,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
           </div>
           <button type="button" class="lx-btn lx-btn-sm lx-copy-table" data-route="krpus_usnyc">Copy</button>
         </div>
-        <p class="lx-tt-avg">평균 항해일수(T/T) <b>32.5일</b><span class="lx-tt-by">HMM 35.1일 · YML 33.2일 · ZIM 25.2일</span><span class="lx-tt-sub">최근 2개월 출항 19항차 · 11.10~ · 범위 24~44일</span></p>
+        <p class="lx-tt-avg">평균 항해일수(T/T) <b>32.9일</b><span class="lx-tt-by">HMM 35.4일 · YML 33.7일 · ZIM 25.2일</span><span class="lx-tt-sub">최근 2개월 출항 20항차 · 11.10~ · 범위 24~44일</span></p>
         <p class="lx-lane-note">HMM·YML: EC1·EC2 / ZIM: ZNS(ZIM North Star) · 공동운항은 운항선사 일정 기준</p>
         <div class="lx-table-wrap">
           <table class="lx-table" aria-label="Busan to New York sailing schedule">
@@ -2633,7 +2649,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
           </div>
           <button type="button" class="lx-btn lx-btn-sm lx-copy-table" data-route="krpus_ussav">Copy</button>
         </div>
-        <p class="lx-tt-avg">평균 항해일수(T/T) <b>32.3일</b><span class="lx-tt-by">HMM 34.0일 · YML 33.4일 · ZIM 26.8일</span><span class="lx-tt-sub">최근 2개월 출항 19항차 · 11.10~ · 범위 24~41일</span></p>
+        <p class="lx-tt-avg">평균 항해일수(T/T) <b>32.2일</b><span class="lx-tt-by">HMM 33.9일 · YML 33.3일 · ZIM 26.8일</span><span class="lx-tt-sub">최근 2개월 출항 20항차 · 11.10~ · 범위 24~41일</span></p>
         <p class="lx-lane-note">HMM·YML: EC1·EC2 / ZIM: ZCP · 공동운항은 운항선사 일정 기준</p>
         <div class="lx-table-wrap">
           <table class="lx-table" aria-label="Busan to Savannah sailing schedule">
@@ -3020,7 +3036,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
           </div>
           <button type="button" class="lx-btn lx-btn-sm lx-copy-table" data-route="krpus_egsok">Copy</button>
         </div>
-        <p class="lx-tt-avg">평균 항해일수(T/T) <b>46.2일</b><span class="lx-tt-sub">최근 2개월 출항 43항차 · 11.06~ · 범위 34~58일</span></p>
+        <p class="lx-tt-avg">평균 항해일수(T/T) <b>46.0일</b><span class="lx-tt-sub">최근 2개월 출항 44항차 · 11.06~ · 범위 34~58일</span></p>
 
         <div class="lx-table-wrap">
           <table class="lx-table" aria-label="Busan to Ain Sokhna sailing schedule">
@@ -3222,7 +3238,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
           </div>
           <button type="button" class="lx-btn lx-btn-sm lx-copy-table" data-route="cnsha_egpsd">Copy</button>
         </div>
-        <p class="lx-tt-avg">평균 항해일수(T/T) <b>20.0일</b><span class="lx-tt-sub">최근 2개월 출항 4항차 · 12.04~ · 범위 15~24일</span></p>
+        <p class="lx-tt-avg">평균 항해일수(T/T) <b>20.2일</b><span class="lx-tt-sub">최근 2개월 출항 5항차 · 12.04~ · 범위 15~24일</span></p>
 
         <div class="lx-table-wrap">
           <table class="lx-table" aria-label="Shanghai to Port Said sailing schedule">
@@ -3242,7 +3258,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
 </div>
 <footer class="lx-footer">
   <div class="lx-footer-in">
-    <div><img src="data:image/png;base64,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" alt="LX Pantos"><p>Textile / Garment Schedule</p><p>사이트 생성 2026-12-19 22:41 KST</p></div>
+    <div><img src="data:image/png;base64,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" alt="LX Pantos"><p>Textile / Garment Schedule</p><p>사이트 생성 2026-12-20 23:01 KST</p></div>
   </div>
 </footer>
 </div>
@@ -6442,6 +6458,164 @@ window.lxMktMulti = function (el, rows) {
 </script>
 
 <script>
+// Reads an Outlook mail saved as .eml (Outlook for Mac / new Outlook / web "Download") or .msg
+// (Outlook for Windows: drag the mail to the desktop) in the browser, for MBL tracking (2026-12-20).
+// Only the reply headers leave the browser: Message-ID, References, subject, conversation index,
+// and To/Cc addresses (the form offers allowed-domain ones as Cc). The mail body is never sent.
+// lxReadMailFile(File|ArrayBuffer, name) -> Promise<{messageId, references[], subject, topic, threadIndex, from, to[], cc[]}>
+(function (root) {
+  var EMAIL = /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g;
+  function dec(bytes, label) {
+    try { return new TextDecoder(label || 'utf-8', { fatal: !label }).decode(bytes); }
+    catch (e) { try { return new TextDecoder(label ? 'utf-8' : 'euc-kr').decode(bytes); } catch (e2) { return ''; } }
+  }
+  function latin1(bytes) { var s = ''; for (var i = 0; i < bytes.length; i += 8192) s += String.fromCharCode.apply(null, bytes.subarray(i, i + 8192)); return s; }
+  function b64bytes(s) { var b = atob(s.replace(/\s+/g, '')); var u = new Uint8Array(b.length); for (var i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u; }
+  function bytesB64(u) { return btoa(latin1(u)); }
+  // RFC 2047 encoded words (=?charset?B|Q?...?=) inside a header that was read byte-for-byte as latin1.
+  function words(s) {
+    s = s.replace(/(=\?[^?]+\?[BbQq]\?[^?]*\?=)\s+(?==\?)/g, '$1');
+    s = s.replace(/=\?([^?*]+)(?:\*[^?]*)?\?([BbQq])\?([^?]*)\?=/g, function (m, cs, enc, txt) {
+      try {
+        var bytes;
+        if (enc === 'B' || enc === 'b') bytes = b64bytes(txt);
+        else { var t = txt.replace(/_/g, ' '); bytes = []; for (var i = 0; i < t.length; i++) { if (t[i] === '=' && /^[0-9A-Fa-f]{2}$/.test(t.substr(i + 1, 2))) { bytes.push(parseInt(t.substr(i + 1, 2), 16)); i += 2; } else bytes.push(t.charCodeAt(i) & 255); } bytes = new Uint8Array(bytes); }
+        return dec(bytes, cs.toLowerCase());
+      } catch (e) { return m; }
+    });
+    // Raw 8-bit (UTF-8 or EUC-KR) header text that was not encoded.
+    if (/[\x80-\xff]/.test(s)) { var u = new Uint8Array(s.length); for (var k = 0; k < s.length; k++) u[k] = s.charCodeAt(k) & 255; s = dec(u); }
+    return s;
+  }
+  function headers(text) {
+    var head = text.split(/\r?\n\r?\n/)[0].replace(/\r?\n[ \t]+/g, ' ');
+    var h = {};
+    head.split(/\r?\n/).forEach(function (line) {
+      var m = /^([A-Za-z0-9-]+):\s*(.*)$/.exec(line);
+      if (m) { var k = m[1].toLowerCase(); if (!(k in h)) h[k] = m[2]; }
+    });
+    return h;
+  }
+  function ids(s) { return (String(s || '').match(/<[^<>\s]+>/g) || []); }
+  function addrs(s) { return (words(String(s || '')).match(EMAIL) || []).map(function (e) { return e.toLowerCase(); }); }
+  function fromHeaders(h) {
+    return {
+      messageId: ids(h['message-id'])[0] || '',
+      references: ids(h['references']).concat(ids(h['in-reply-to'])),
+      subject: words(h['subject'] || '').trim(),
+      topic: words(h['thread-topic'] || '').trim(),
+      threadIndex: (h['thread-index'] || '').trim(),
+      from: addrs(h['from'])[0] || '', to: addrs(h['to']), cc: addrs(h['cc']),
+    };
+  }
+
+  // ---- .msg: OLE compound file (MS-CFB) with MAPI property streams (MS-OXMSG) ----
+  function readMsg(buf) {
+    var u8 = new Uint8Array(buf), dv = new DataView(buf);
+    var u32 = function (o) { return dv.getUint32(o, true); };
+    var ss = 1 << dv.getUint16(0x1e, true), mss = 1 << dv.getUint16(0x20, true);
+    var cutoff = u32(0x38);
+    var sec = function (n) { return (n + 1) * ss; };  // header takes sector -1 (512 or 4096 bytes)
+    // DIFAT -> FAT
+    var fatSecs = [];
+    for (var i = 0; i < 109; i++) { var v = u32(0x4c + i * 4); if (v < 0xfffffffa) fatSecs.push(v); }
+    var dif = u32(0x44), ndif = u32(0x48), per = ss / 4 - 1;
+    while (ndif-- > 0 && dif < 0xfffffffa) {
+      for (i = 0; i < per; i++) { v = u32(sec(dif) + i * 4); if (v < 0xfffffffa) fatSecs.push(v); }
+      dif = u32(sec(dif) + per * 4);
+    }
+    var fat = [];
+    fatSecs.forEach(function (s) { for (var j = 0; j < ss / 4; j++) fat.push(u32(sec(s) + j * 4)); });
+    function chain(start, table, size, unit, at) {
+      var out = new Uint8Array(size), got = 0, n = start, guard = 0;
+      while (n < 0xfffffffa && got < size && guard++ < 1e6) {
+        var len = Math.min(unit, size - got);
+        var part = at(n, len); if (part.length < len) break;
+        out.set(part, got); got += len; n = table[n];
+      }
+      return out.subarray(0, got);
+    }
+    var bigAt = function (n, len) { return u8.subarray(sec(n), sec(n) + len); };
+    function chainLen(start, table) { var c = 0, n = start, g = 0; while (n < 0xfffffffa && g++ < 1e6) { c++; n = table[n]; } return c; }
+    var dirStart = u32(0x30);
+    var dirBytes = chain(dirStart, fat, chainLen(dirStart, fat) * ss, ss, bigAt);
+    var dirs = [];
+    for (var o = 0; o + 128 <= dirBytes.length; o += 128) {
+      var nl = dirBytes[o + 0x40] | (dirBytes[o + 0x41] << 8);
+      var name = ''; for (var c = 0; c + 2 < nl && c < 64; c += 2) { var cc2 = dirBytes[o + c] | (dirBytes[o + c + 1] << 8); if (!cc2) break; name += String.fromCharCode(cc2); }
+      var d = new DataView(dirBytes.buffer, dirBytes.byteOffset + o, 128);
+      dirs.push({ name: name, type: dirBytes[o + 0x42], left: d.getUint32(0x44, true), right: d.getUint32(0x48, true), child: d.getUint32(0x4c, true), start: d.getUint32(0x74, true), size: d.getUint32(0x78, true) });
+    }
+    var rootE = dirs[0];
+    var mini = chain(rootE.start, fat, rootE.size, ss, bigAt);
+    var mfStart = u32(0x3c);
+    var mfBytes = u32(0x40) ? chain(mfStart, fat, chainLen(mfStart, fat) * ss, ss, bigAt) : new Uint8Array(0);
+    var mfv = new DataView(mfBytes.buffer, mfBytes.byteOffset, mfBytes.length), minifat = [];
+    for (i = 0; i + 4 <= mfBytes.length; i += 4) minifat.push(mfv.getUint32(i, true));
+    function stream(e) {
+      if (e.size < cutoff) return chain(e.start, minifat, e.size, mss, function (n, len) { return mini.subarray(n * mss, n * mss + len); });
+      return chain(e.start, fat, e.size, ss, bigAt);
+    }
+    function kids(idx) {
+      var out = [], stack = [dirs[idx].child], g = 0;
+      while (stack.length && g++ < 10000) { var k = stack.pop(); if (k === 0xffffffff || !dirs[k]) continue; out.push(dirs[k]); stack.push(dirs[k].left, dirs[k].right); }
+      return out;
+    }
+    function props(list) {
+      var p = {};
+      list.forEach(function (e) {
+        var m = /^__substg1\.0_([0-9A-F]{4})([0-9A-F]{4})$/i.exec(e.name);
+        if (m && e.type === 2) p[m[1].toUpperCase() + m[2].toUpperCase()] = e;
+      });
+      return p;
+    }
+    function str(p, id) {
+      if (p[id + '001F']) return dec(stream(p[id + '001F']), 'utf-16le').replace(/\0+$/, '');
+      if (p[id + '001E']) return dec(stream(p[id + '001E'])).replace(/\0+$/, '');
+      return '';
+    }
+    var top = kids(0), P = props(top);
+    var hdrText = str(P, '007D');
+    var h = hdrText ? fromHeaders(headers(hdrText + '\r\n\r\n')) : { references: [], to: [], cc: [] };
+    var conv = P['00710102'] ? bytesB64(stream(P['00710102'])) : '';
+    var to = [], cc = [];
+    top.filter(function (e) { return e.type === 1 && /^__recip_version1\.0_/i.test(e.name); }).forEach(function (r) {
+      var idx = dirs.indexOf(r), list = kids(idx), rp = props(list);
+      var addr = (str(rp, '39FE') || str(rp, '3003') || '').toLowerCase();
+      if (!/@/.test(addr)) return;
+      var typ = 1, pe = list.filter(function (e) { return /^__properties_version1\.0$/i.test(e.name); })[0];
+      if (pe) { var pb = stream(pe), pd = new DataView(pb.buffer, pb.byteOffset, pb.length); for (var q = 8; q + 16 <= pb.length; q += 16) if (pd.getUint32(q, true) === 0x0C150003) typ = pd.getUint32(q + 8, true); }
+      (typ === 2 ? cc : typ === 1 ? to : []).push(addr);
+    });
+    return {
+      messageId: ids(str(P, '1035'))[0] || h.messageId || '',
+      references: ids(str(P, '1039')).concat(ids(str(P, '1042'))).concat(h.references || []),
+      subject: str(P, '0037') || h.subject || '',
+      topic: str(P, '0070') || h.topic || '',
+      threadIndex: conv || h.threadIndex || '',
+      from: (str(P, '5D01') || str(P, '0C1F') || h.from || '').toLowerCase(),
+      to: to.length ? to : (h.to || []), cc: cc.length ? cc : (h.cc || []),
+    };
+  }
+
+  function parse(buf, name) {
+    var u8 = new Uint8Array(buf);
+    var isCfb = u8.length > 512 && u8[0] === 0xd0 && u8[1] === 0xcf && u8[2] === 0x11 && u8[3] === 0xe0;
+    var r = isCfb ? readMsg(buf) : fromHeaders(headers(latin1(u8.subarray(0, Math.min(u8.length, 262144)))));
+    var seen = {};
+    r.references = r.references.filter(function (x) { if (seen[x] || x === r.messageId) return false; seen[x] = 1; return true; }).slice(-10);
+    r.kind = isCfb ? 'msg' : 'eml';
+    return r;
+  }
+  root.lxParseMail = parse;
+  root.lxReadMailFile = function (file) {
+    return (file.arrayBuffer ? file.arrayBuffer() : new Promise(function (res, rej) { var fr = new FileReader(); fr.onload = function () { res(fr.result); }; fr.onerror = rej; fr.readAsArrayBuffer(file); }))
+      .then(function (buf) { return parse(buf, file.name); });
+  };
+})(typeof window !== 'undefined' ? window : globalThis);
+
+</script>
+<script>
 // MBL arrival tracking: top-bar button opens a panel with the form.
 // CC is a chip input: Enter / comma / space adds the typed address as a chip
 // (remembered in this browser), Backspace on an empty box removes the last one.
@@ -6529,6 +6703,49 @@ window.lxMktMulti = function (el, rows) {
   } catch (e) {}
   render();
 
+  // ---- mail thread (2026-12-20): an uploaded Outlook .msg/.eml makes the daily mails replies in that thread.
+  // The file is read here in the browser; only its reply headers go to the server, never the body.
+  var thread = null, tFile = document.getElementById('lx-mbl-file'), tDrop = document.getElementById('lx-mbl-drop'), tInfo = document.getElementById('lx-mbl-tinfo');
+  function showThread(t, added, skipped) {
+    if (!tInfo) return;
+    tInfo.hidden = !t; tInfo.textContent = ''; if (tDrop) tDrop.hidden = !!t;
+    if (!t) return;
+    var d = document.createElement('div');
+    d.appendChild(document.createTextNode('연결됨: RE: ' + (t.subject || '(제목 없음)')));
+    var sm = document.createElement('small');
+    sm.textContent = '매일 보고 메일이 이 메일의 회신으로 갑니다.' + (added ? ' 메일 수신자 ' + added + '명을 CC에 넣었습니다.' : '') + (skipped ? ' 허용 도메인이 아닌 주소 ' + skipped + '개는 받지 않습니다.' : '');
+    d.appendChild(sm); tInfo.appendChild(d);
+    var x = document.createElement('button'); x.type = 'button'; x.textContent = '연결 해제';
+    x.addEventListener('click', function () { thread = null; showThread(null); if (tFile) tFile.value = ''; });
+    tInfo.appendChild(x);
+  }
+  function useFile(file) {
+    if (!file || !window.lxReadMailFile) return;
+    if (!/\.(msg|eml)$/i.test(file.name || '')) return say('Outlook 메일 파일(.msg 또는 .eml)만 올릴 수 있습니다.');
+    if (file.size > 40 * 1024 * 1024) return say('메일 파일이 너무 큽니다 (40MB 이하).');
+    say('메일 읽는 중…', true);
+    window.lxReadMailFile(file).then(function (m) {
+      if (!m.messageId) { thread = null; showThread(null); return say('이 메일에서 회신에 필요한 고유번호(Message-ID)를 찾지 못했습니다. 보내지 않은 초안일 수 있습니다. 받은 메일(또는 한 번 오간 회신 메일)을 저장해 올려 주세요.'); }
+      var subj0 = String(m.subject || '').replace(/^\s*(?:(?:re|fw|fwd|aw|wg|sv|vs|r|rv|tr|回复|回覆|转发|轉寄|답장|회신|전달)\s*(?:\[\d+\])?\s*[:：]\s*)+/i, '').trim();
+      thread = { messageId: m.messageId, references: m.references || [], subject: subj0, topic: m.topic || '', threadIndex: m.threadIndex || '' };
+      var email = f.email.value.trim().toLowerCase(), added = 0, skipped = 0;
+      [m.from].concat(m.to || [], m.cc || []).forEach(function (a) {
+        a = String(a || '').toLowerCase(); if (!/@/.test(a) || a === email || cc.indexOf(a) !== -1) return;
+        if (!RE.test(a)) { skipped++; return; }
+        if (cc.length < MAX_CC) { cc.push(a); added++; }
+      });
+      render(); say('');
+      showThread(thread, added, skipped);
+    }).catch(function () { thread = null; showThread(null); say('메일 파일을 읽지 못했습니다. Outlook에서 다시 저장해 올려 주세요.'); });
+  }
+  if (tFile && tDrop) {
+    tDrop.addEventListener('click', function () { tFile.click(); });
+    tFile.addEventListener('change', function () { useFile(tFile.files && tFile.files[0]); });
+    ['dragenter', 'dragover'].forEach(function (n) { tDrop.addEventListener(n, function (e) { e.preventDefault(); tDrop.classList.add('is-over'); }); });
+    ['dragleave', 'drop'].forEach(function (n) { tDrop.addEventListener(n, function () { tDrop.classList.remove('is-over'); }); });
+    tDrop.addEventListener('drop', function (e) { e.preventDefault(); var fl = e.dataTransfer && e.dataTransfer.files; if (fl && fl.length) useFile(fl[0]); else say('메일을 먼저 바탕화면 등에 파일로 저장한 뒤 그 파일을 끌어 놓아 주세요.'); });
+  }
+
   // The tracking server answers with CORS only once it is deployed; until then say so.
   call('/carriers').then(function (r) { if (!r.ok) throw 0; }).catch(function () {
     f.querySelector('.lx-mbl-submit').disabled = true; say('추적 서버 준비 중입니다. 곧 사용할 수 있습니다.');
@@ -6543,12 +6760,14 @@ window.lxMktMulti = function (el, rows) {
     if (!RE.test(email)) return say('메일은 ' + DOMS + ' 주소만 가능합니다.');
     var list = cc.filter(function (e) { return e !== email; });
     var btn = f.querySelector('.lx-mbl-submit'); btn.disabled = true; say('등록 중…', true);
-    call('', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ mbl: mbl, hbl: hbl, po: po, fashion: fashion, memo: memo, carrier: carrier, email: email, cc: list }) })
+    call('', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ mbl: mbl, hbl: hbl, po: po, fashion: fashion, memo: memo, carrier: carrier, email: email, cc: list, thread: thread || undefined }) })
       .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
       .then(function (x) {
         if (!x.ok) return say(x.j.error || '등록하지 못했습니다.');
         try { localStorage.setItem('lxMblEmail', email); } catch (e) {}
-        say(x.j.already ? 'MBL ' + mbl + '은(는) 이미 추적 중입니다' + (list.length ? ' (CC 추가 반영).' : '.') : 'MBL ' + mbl + ' 추적을 시작했습니다. 확인 메일을 보냈고(' + (list.length ? 'CC ' + list.length + '명 포함' : 'CC 없음') + '), 내일 오전부터 매일 보고 메일이 갑니다.', true);
+        var th = thread ? ' 메일은 "RE: ' + (thread.subject || '') + '"로 이어집니다.' : '';
+        say((x.j.already ? 'MBL ' + mbl + '은(는) 이미 추적 중입니다' + (list.length || thread ? ' (CC·메일 스레드 반영).' : '.') : 'MBL ' + mbl + ' 추적을 시작했습니다. 확인 메일을 보냈고(' + (list.length ? 'CC ' + list.length + '명 포함' : 'CC 없음') + '), 내일 오전부터 매일 보고 메일이 갑니다.') + th, true);
+        thread = null; showThread(null); if (tFile) tFile.value = '';
         f.mbl.value = ''; ['hbl', 'po', 'fashion', 'memo'].forEach(function (n) { if (f[n]) f[n].value = ''; });
       })
       .catch(function () { say('서버에 연결하지 못했습니다. 잠시 후 다시 시도해 주세요.'); })

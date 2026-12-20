@@ -3,7 +3,7 @@
 // posts what it read back here. This Worker stores the requests in KV
 // ("t:<id>", never in the public repo) and sends the daily report mail.
 //
-// Public (homepage, CORS):   POST /api/mbl              {mbl, carrier, email}
+// Public (homepage, CORS):   POST /api/mbl              {mbl, carrier, email, cc?, hbl?, po?, fashion?, memo?, thread?}
 //                            GET  /api/mbl/carriers
 //                            POST /api/mbl/stop         {mbl, email}  → mails a confirm link
 // GET/POST /mbl/stop?k=…  confirm page (GET shows a button, POST stops / removes from Cc).
@@ -90,6 +90,24 @@ const normHbls = (s) => [...new Set(String(s || '').toUpperCase().split(/[,;\s]+
 const hblText = (t) => (t.hbl || []).join(', ');
 // Optional reference fields shown in mails (2026-12-09 user: PO No., Fashion No., remark).
 const normRef = (s, max = 200) => String(s || '').replace(/[\u0000-\u001f\u007f]+/g, ' ').replace(/\s+/g, ' ').trim().slice(0, max);
+// Outlook / Gmail thread to reply into (2026-12-20: homepage reads an uploaded .eml/.msg in the browser and
+// sends only these headers). Mails then go out as "RE: <original subject>" with In-Reply-To / References.
+const MSGID_RE = /^<[^<>\s]{3,250}>$/;
+const REPLY_PREFIX = /^\s*(?:(?:re|fw|fwd|aw|wg|sv|vs|r|rv|tr|回复|回覆|转发|轉寄|답장|회신|전달)\s*(?:\[\d+\])?\s*[:：]\s*)+/i;
+export function normThread(x) {
+  if (!x || typeof x !== 'object') return null;
+  const messageId = String(x.messageId || '').trim();
+  if (!MSGID_RE.test(messageId)) return null;
+  const references = (Array.isArray(x.references) ? x.references : []).map((r) => String(r).trim())
+    .filter((r) => MSGID_RE.test(r) && r !== messageId).slice(-10);
+  const subject = normRef(x.subject, 250).replace(REPLY_PREFIX, '').trim();
+  const topic = normRef(x.topic, 250) || subject;
+  let threadIndex = String(x.threadIndex || '').replace(/\s+/g, '');
+  if (!/^[A-Za-z0-9+/]{30,400}={0,2}$/.test(threadIndex)) threadIndex = '';
+  return { messageId, references, subject, topic, threadIndex };
+}
+// Subject of every mail for this tracking: the thread's reply subject when one is linked.
+const subj = (t, own) => (t.thread && t.thread.subject ? 'RE: ' + t.thread.subject : own);
 const kstDate = (d = new Date()) => new Date(d.getTime() + 9 * 3600e3).toISOString().slice(0, 10);
 
 async function listAll(env) {
@@ -170,8 +188,9 @@ export async function confirmMail(env, t) {
       ['Carrier', esc(carrierEn(t.carrier))],
       ['To', esc(t.email)],
       (t.cc || []).length ? ['Cc', esc(t.cc.join(', '))] : null,
+      t.thread ? ['Mail thread', esc('RE: ' + (t.thread.subject || '(no subject)'))] : null,
     ])));
-  await sendMail(env, [t.email], `[LX Pantos] MBL ${t.mbl}${hblText(t) ? ' / HBL ' + hblText(t) : ''} — arrival tracking started (${carrierEn(t.carrier)})`, html, t.cc || []);
+  await sendMail(env, [t.email], subj(t, `[LX Pantos] MBL ${t.mbl}${hblText(t) ? ' / HBL ' + hblText(t) : ''} — arrival tracking started (${carrierEn(t.carrier)})`), html, t.cc || [], [], t.thread);
 }
 
 
@@ -277,8 +296,11 @@ ${endNote ? `${gap(14)}<tr><td class="px" style="padding:0 28px"><table role="pr
       return `${w} ${first.eta.slice(5, 10)} → ${r.eta.slice(5, 10)}`; })()
     : (() => { const d = first.etd && r.etd && first.etd !== r.etd && !r.atd ? dayDiff(first.etd, r.etd) : null;
       return `ETA ${r.eta || '-'}${d ? ` · ETD ${d > 0 ? `delayed ${plural(d, 'day')}` : `${plural(-d, 'day')} earlier`}` : ''}`; })();
-  await sendMail(env, [t.email], `[LX Pantos] MBL ${t.mbl}${hblText(t) ? ' / HBL ' + hblText(t) : ''} — ${tag} (${kstDate().slice(5).replace('-', '/')})`,
-    frame(`MBL ${esc(t.mbl)}${hblText(t) ? `<div style="${f(14, MUTED, false, 'margin-top:4px')}">HBL ${esc(hblText(t))}</div>` : ''}`, r.summary ? esc(r.summary) : '', body), t.cc || [], inline);
+  // In a linked thread the subject must stay "RE: <original>" (a different subject splits the Outlook
+  // conversation), so the day's status tag moves to the top of the mail instead.
+  const threadTag = t.thread ? `<div style="${f(12, MUTED, true, 'letter-spacing:.5px;margin:0 0 6px')}">${esc(tag)} · ${esc(kstDate().slice(5).replace('-', '/'))}</div>` : '';
+  await sendMail(env, [t.email], subj(t, `[LX Pantos] MBL ${t.mbl}${hblText(t) ? ' / HBL ' + hblText(t) : ''} — ${tag} (${kstDate().slice(5).replace('-', '/')})`),
+    frame(threadTag + `MBL ${esc(t.mbl)}${hblText(t) ? `<div style="${f(14, MUTED, false, 'margin-top:4px')}">HBL ${esc(hblText(t))}</div>` : ''}`, r.summary ? esc(r.summary) : '', body), t.cc || [], inline, t.thread);
 }
 
 // Plain page for the stop link.
@@ -299,9 +321,9 @@ async function stoppedMail(env, t) {
       frame('Tracking stopped', `Tracking of this vessel was stopped at the request of ${esc(t.stoppedBy || t.email)}. No more mails will be sent.`,
         section('Vessel', kv([['Vessel', esc(t.vessel)], t.voyage ? ['Voyage', esc(t.voyage)] : null, ['Carrier', esc(carrierEn(t.carrier))], ['Destination', esc(t.port)]]))), t.cc || []);
   }
-  await sendMail(env, [t.email], `[LX Pantos] MBL ${t.mbl}${hblText(t) ? ' / HBL ' + hblText(t) : ''} — tracking stopped`,
+  await sendMail(env, [t.email], subj(t, `[LX Pantos] MBL ${t.mbl}${hblText(t) ? ' / HBL ' + hblText(t) : ''} — tracking stopped`),
     frame('Tracking stopped', `Tracking of this MBL was stopped at the request of ${esc(t.stoppedBy || t.email)}. No more mails will be sent.`,
-      section('Shipment', kv([['MBL', esc(t.mbl)], hblText(t) ? ['HBL', esc(hblText(t))] : null, ['Carrier', esc(carrierEn(t.carrier))]]))), t.cc || []);
+      section('Shipment', kv([['MBL', esc(t.mbl)], hblText(t) ? ['HBL', esc(hblText(t))] : null, ['Carrier', esc(carrierEn(t.carrier))]]))), t.cc || [], [], t.thread);
 }
 
 // ---------- handlers ----------
@@ -314,6 +336,8 @@ async function register(env, body, { ip = 'local' } = {}) {
   if (!CARRIERS[carrier]) return [400, { error: '선사를 선택해 주세요.' }];
   const hbl = normHbls(body.hbl);
   if (hbl.length > 10 || hbl.some((h) => !/^[A-Z0-9]{4,25}$/.test(h))) return [400, { error: 'HBL 번호를 확인해 주세요 (영문·숫자, 쉼표로 구분, 최대 10개).' }];
+  const thread = normThread(body.thread);
+  if (body.thread && !thread) return [400, { error: '첨부한 메일에서 회신에 필요한 정보(Message-ID)를 읽지 못했습니다. 받은 메일을 다시 저장해 올리거나, 메일 없이 등록해 주세요.' }];
   const po = normRef(body.po), fashion = normRef(body.fashion), memo = normRef(body.memo, 300), customer = normRef(body.customer, 40);
   if (!MAIL_RE.test(email)) return [400, { error: `메일은 ${MAIL_DOMAINS_TXT} 주소만 가능합니다.` }];
   const ccIn = (Array.isArray(body.cc) ? body.cc : String(body.cc || '').split(/[,;\s]+/))
@@ -334,20 +358,21 @@ async function register(env, body, { ip = 'local' } = {}) {
     const hbls = [...new Set([...(dup.hbl || []), ...hbl])].slice(0, 10);
     let refs = false;
     for (const [k, v] of [['customer', customer], ['po', po], ['fashion', fashion], ['memo', memo]]) if (v && v !== dup[k]) { dup[k] = v; refs = true; }
+    if (thread && (!dup.thread || dup.thread.messageId !== thread.messageId)) { dup.thread = thread; refs = true; }
     if (refs || merged.length !== (dup.cc || []).length || hbls.length !== (dup.hbl || []).length) { dup.cc = merged; dup.hbl = hbls; await put(env, dup); }
-    return [200, { ok: true, already: true, id: dup.id, cc: dup.cc || [], message: '이미 추적 중인 MBL입니다.' }, dup];
+    return [200, { ok: true, already: true, id: dup.id, cc: dup.cc || [], threaded: !!dup.thread, message: '이미 추적 중인 MBL입니다.' }, dup];
   }
   if (all.length >= ACTIVE_LIMIT) return [429, { error: '현재 추적 건수가 많아 잠시 후 다시 시도해 주세요.' }];
   if (all.filter((t) => t.email === email).length >= PER_EMAIL_LIMIT) return [429, { error: `한 사람당 ${PER_EMAIL_LIMIT}건까지 추적할 수 있습니다.` }];
 
   const t = {
-    id: crypto.randomUUID(), mbl, hbl, customer, po, fashion, memo, carrier, email, cc, state: 'active',
+    id: crypto.randomUUID(), mbl, hbl, customer, po, fashion, memo, carrier, email, cc, thread, state: 'active',
     createdAt: new Date().toISOString(), lastReport: null, notFound: 0, reports: 0,
   };
   await put(env, t);
   await env.BOOKINGS.put(ipKey, String(n + 1), { expirationTtl: 2 * 86400 });
   try { await confirmMail(env, t); } catch (e) { console.error('confirm mail', e); }
-  return [201, { ok: true, id: t.id }, t];
+  return [201, { ok: true, id: t.id, threaded: !!thread }, t];
 }
 
 export async function handleMbl(request, env, url) {
@@ -427,7 +452,7 @@ export async function handleMbl(request, env, url) {
   // POST /api/mbl/admin/cc-remove {email, registrant?} → drop that address from Cc of active trackings
   if (url.pathname === '/api/mbl/admin/list' && request.method === 'GET') {
     if (!tokenOk(request, env)) return json({ error: 'forbidden' }, 403);
-    const list = (await listAll(env)).map((t) => ({ id: t.id, mbl: t.mbl, carrier: t.carrier, email: t.email, cc: t.cc || [], state: t.state, createdAt: t.createdAt }));
+    const list = (await listAll(env)).map((t) => ({ id: t.id, mbl: t.mbl, carrier: t.carrier, email: t.email, cc: t.cc || [], state: t.state, createdAt: t.createdAt, thread: t.thread ? t.thread.subject || '(no subject)' : '' }));
     return json({ count: list.length, items: list });
   }
   if (url.pathname === '/api/mbl/admin/cc-remove' && request.method === 'POST') {

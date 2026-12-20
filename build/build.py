@@ -580,6 +580,10 @@ def main():
         <label class="lx-mbl-wide"><span>메일 E-mail</span><input name="email" type="email" required maxlength="80" autocomplete="email" placeholder="name@lxpantos.com"></label>
         <div class="lx-mbl-wide lx-mbl-ccwrap"><label for="lx-cc-input"><span>참조 CC <em>선택 · Enter로 추가 · 이 브라우저에 저장</em></span></label>
           <div class="lx-cc-box" id="lx-cc-box"><input id="lx-cc-input" autocomplete="off" spellcheck="false" inputmode="email"></div></div>
+        <div class="lx-mbl-wide lx-mbl-thread"><span class="lx-mbl-tlabel">메일 스레드 <em>선택 · Outlook 메일(.msg/.eml)을 올리면 매일 보고가 그 메일의 회신(RE:)으로 이어집니다</em></span>
+          <input type="file" id="lx-mbl-file" accept=".msg,.eml,message/rfc822,application/vnd.ms-outlook" hidden>
+          <button type="button" class="lx-mbl-drop" id="lx-mbl-drop">메일 파일을 여기로 끌어 놓거나 눌러서 선택<small>Outlook(Windows): 메일을 바탕화면으로 끌어 저장 → .msg · Mac/새 Outlook/웹: 다운로드 → .eml</small></button>
+          <div class="lx-mbl-tinfo" id="lx-mbl-tinfo" hidden></div></div>
         <label><span>PO No. <em>선택</em></span><input name="po" maxlength="200" autocomplete="off" spellcheck="false" placeholder="예) PO12345, PO12346"></label>
         <label><span>Fashion No. <em>선택</em></span><input name="fashion" maxlength="200" autocomplete="off" spellcheck="false" placeholder="예) FS-2611-001"></label>
         <label class="lx-mbl-wide"><span>비고 Remark <em>선택 · 메일에 함께 표기</em></span><input name="memo" maxlength="300" autocomplete="off" placeholder="예) 바이어명, 스타일, 수량 등"></label>
@@ -682,6 +686,9 @@ def main():
 {rd('pc.html')}
 {rd('mkt.html')}
 {rd('summary.html')}
+<script>
+{rd('mailfile.js')}
+</script>
 {rd('mbl.html')}
 {rd('vsl.html')}
 {rd('xmas.html')}

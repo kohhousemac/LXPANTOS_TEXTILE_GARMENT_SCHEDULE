@@ -169,7 +169,40 @@ function encWord(str) {
 // Every non-ASCII character as an HTML entity: renders the same even if a client or gateway ignores the charset.
 const asciiHtml = (html) => html.replace(/[^\x00-\x7f]/gu, (c) => `&#${c.codePointAt(0)};`);
 
-function buildMessage(from, fromName, to, subject, html, cc = [], inline = []) {
+// Reply headers so a mail lands in an existing Outlook / Gmail conversation (2026-12-20: MBL tracking
+// registered from an uploaded .eml/.msg). thread = {messageId, references[], threadIndex, topic}.
+// Thread-Index: Outlook's conversation index — parent's 22+ bytes plus one 5-byte child block (MS-OXOMSG 2.2.1.3).
+function childThreadIndex(parentB64) {
+  try {
+    const p = Uint8Array.from(atob(parentB64), (c) => c.charCodeAt(0));
+    if (p.length < 22 || (p.length - 22) % 5) return '';
+    let parentFt = 0n;
+    for (let i = 0; i < 6; i++) parentFt = (parentFt << 8n) | BigInt(p[i]);
+    parentFt <<= 16n;
+    const nowFt = (BigInt(Date.now()) + 11644473600000n) * 10000n;
+    let delta = nowFt > parentFt ? nowFt - parentFt : 0n;
+    let block;
+    if ((delta >> 49n) === 0n) block = Number((delta >> 18n) & 0x7fffffffn);
+    else block = (0x80000000 | Number((delta >> 23n) & 0x7fffffffn)) >>> 0;
+    const out = new Uint8Array(p.length + 5);
+    out.set(p);
+    out[p.length] = (block >>> 24) & 255; out[p.length + 1] = (block >>> 16) & 255;
+    out[p.length + 2] = (block >>> 8) & 255; out[p.length + 3] = block & 255;
+    out[p.length + 4] = ((crypto.getRandomValues(new Uint8Array(1))[0] & 15) << 4) | 1;
+    return btoa(String.fromCharCode(...out));
+  } catch { return ''; }
+}
+export function threadHeaders(thread) {
+  if (!thread || !thread.messageId) return [];
+  const refs = [...(thread.references || []).filter((r) => r !== thread.messageId), thread.messageId].slice(-10);
+  const out = [`In-Reply-To: ${thread.messageId}`, `References: ${refs.join('\r\n ')}`];
+  const ti = thread.threadIndex ? childThreadIndex(thread.threadIndex) : '';
+  if (ti) out.push(`Thread-Index: ${ti}`);
+  if (thread.topic) out.push(`Thread-Topic: ${encWord(thread.topic)}`);
+  return out;
+}
+
+function buildMessage(from, fromName, to, subject, html, cc = [], inline = [], thread = null) {
   const wrap = (x) => x.replace(/.{76}/g, '$&\r\n');
   const body = wrap(b64(asciiHtml(html)));
   // Inline images (e.g. the vessel position map) go in a multipart/related body, referenced as cid:...
@@ -188,12 +221,13 @@ function buildMessage(from, fromName, to, subject, html, cc = [], inline = []) {
     `Subject: ${encWord(subject)}`,
     `Date: ${new Date().toUTCString()}`,
     `Message-ID: <${crypto.randomUUID()}@lxpantosfashionstaff>`,
+    ...threadHeaders(thread),
     'MIME-Version: 1.0',
     ...(parts ? [`Content-Type: ${parts.type}`, '', parts.body] : ['Content-Type: text/html; charset=UTF-8', 'Content-Transfer-Encoding: base64', '', body]),
   ].join('\r\n');
 }
 
-async function smtpSend(env, to, subject, html, cc = [], inline = []) {
+async function smtpSend(env, to, subject, html, cc = [], inline = [], thread = null) {
   const host = env.SMTP_HOST || 'smtp.gmail.com';
   const port = Number(env.SMTP_PORT || 465);
   const socket = connect({ hostname: host, port }, { secureTransport: env.SMTP_TLS === 'off' ? 'off' : 'on' });
@@ -231,7 +265,7 @@ async function smtpSend(env, to, subject, html, cc = [], inline = []) {
     await send(`MAIL FROM:<${env.SMTP_USER}>`); await reply(250);
     for (const r of [...to, ...cc]) { await send(`RCPT TO:<${r}>`); await reply('250|251'); }
     await send('DATA'); await reply(354);
-    await send(buildMessage(env.SMTP_USER, env.MAIL_FROM_NAME || 'LX Pantos Vessel Alerts', to, subject, html, cc, inline) + '\r\n.');
+    await send(buildMessage(env.SMTP_USER, env.MAIL_FROM_NAME || 'LX Pantos Vessel Alerts', to, subject, html, cc, inline, thread) + '\r\n.');
     await reply(250);
     await send('QUIT');
   } finally {
@@ -239,12 +273,12 @@ async function smtpSend(env, to, subject, html, cc = [], inline = []) {
   }
 }
 
-export async function sendMail(env, to, subject, html, cc = [], inline = []) {
+export async function sendMail(env, to, subject, html, cc = [], inline = [], thread = null) {
   if (env.MAIL_MODE !== 'gmail') {
-    console.log(`[MAIL:log] to=${to.join(',')}${cc.length ? ' cc=' + cc.join(',') : ''} subject=${subject}`);
+    console.log(`[MAIL:log] to=${to.join(',')}${cc.length ? ' cc=' + cc.join(',') : ''} subject=${subject}${thread && thread.messageId ? ' in-reply-to=' + thread.messageId : ''}`);
     return { logged: true };
   }
   if (!env.SMTP_USER || !env.SMTP_PASS) throw new Error('Gmail is not set up (SMTP_USER / SMTP_PASS).');
-  await smtpSend(env, to, subject, html, cc, inline);
+  await smtpSend(env, to, subject, html, cc, inline, thread);
   return { sent: true };
 }
