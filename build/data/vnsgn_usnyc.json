@@ -201,21 +201,6 @@
   "status": "same"
  },
  {
-  "carrier": "MSC",
-  "vessel": "TBN",
-  "voyage": "GU653W",
-  "service": "AMERICA SERVICE",
-  "etd": "01-12 (Tue)",
-  "eta": "02-11 (Thu)",
-  "tt": 30,
-  "rotation": "Vung Tau → New York",
-  "prevEtd": "01-12 (Tue)",
-  "prevEta": "02-11 (Thu)",
-  "prevTt": 30,
-  "changedFields": [],
-  "status": "same"
- },
- {
   "carrier": "CMA CGM",
   "vessel": "CMA CGM MEXICO",
   "voyage": "CBX100E19",
@@ -227,6 +212,21 @@
   "prevEtd": "01-12 (Tue)",
   "prevEta": "02-26 (Fri)",
   "prevTt": 45,
+  "changedFields": [],
+  "status": "same"
+ },
+ {
+  "carrier": "MSC",
+  "vessel": "TBN",
+  "voyage": "GU653W",
+  "service": "AMERICA SERVICE",
+  "etd": "01-12 (Tue)",
+  "eta": "02-11 (Thu)",
+  "tt": 30,
+  "rotation": "Vung Tau → New York",
+  "prevEtd": "01-12 (Tue)",
+  "prevEta": "02-11 (Thu)",
+  "prevTt": 30,
   "changedFields": [],
   "status": "same"
  }

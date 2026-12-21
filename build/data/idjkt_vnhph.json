@@ -1,19 +1,5 @@
 [
  {
-  "carrier": "SITC",
-  "vessel": "SITC LIANYUNGANG",
-  "voyage": "2633N",
-  "service": "JTH",
-  "etd": "11-28 (Sat)",
-  "eta": "12-09 (Wed)",
-  "tt": 11,
-  "prevEtd": "11-28 (Sat)",
-  "prevEta": "12-09 (Wed)",
-  "prevTt": 11,
-  "changedFields": [],
-  "status": "departed"
- },
- {
   "carrier": "EMC",
   "vessel": "EVER CHASTE",
   "voyage": "0562-098N",
@@ -211,20 +197,6 @@
   "status": "same"
  },
  {
-  "carrier": "EMC",
-  "vessel": "EVER CANDID",
-  "voyage": "0568-094N",
-  "service": "VMI",
-  "etd": "01-04 (Mon)",
-  "eta": "01-11 (Mon)",
-  "tt": 7,
-  "prevEtd": "01-04 (Mon)",
-  "prevEta": "01-11 (Mon)",
-  "prevTt": 7,
-  "changedFields": [],
-  "status": "same"
- },
- {
   "carrier": "MSK",
   "vessel": "ERASMUS LEO",
   "voyage": "653N",
@@ -240,6 +212,20 @@
    "tt"
   ],
   "status": "changed"
+ },
+ {
+  "carrier": "EMC",
+  "vessel": "EVER CANDID",
+  "voyage": "0568-094N",
+  "service": "VMI",
+  "etd": "01-04 (Mon)",
+  "eta": "01-11 (Mon)",
+  "tt": 7,
+  "prevEtd": "01-04 (Mon)",
+  "prevEta": "01-11 (Mon)",
+  "prevTt": 7,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "MSK",

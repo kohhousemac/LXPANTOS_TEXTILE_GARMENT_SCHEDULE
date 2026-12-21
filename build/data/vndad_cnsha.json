@@ -1,19 +1,5 @@
 [
  {
-  "service": "CJV6",
-  "carrier": "SITC",
-  "vessel": "SITC YIHE",
-  "voyage": "2639N",
-  "etd": "11-28 (Sat)",
-  "eta": "12-15 (Tue)",
-  "tt": 17,
-  "prevEtd": "11-28 (Sat)",
-  "prevEta": "12-15 (Tue)",
-  "prevTt": 17,
-  "status": "departed",
-  "changedFields": []
- },
- {
   "carrier": "MSK",
   "vessel": "MAERSK JAKARTA",
   "voyage": "664N",

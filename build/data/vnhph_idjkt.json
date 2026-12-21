@@ -1,19 +1,5 @@
 [
  {
-  "service": "JTH",
-  "carrier": "SITC",
-  "vessel": "ERASMUS OASIS",
-  "voyage": "2654S",
-  "etd": "11-25 (Wed)",
-  "eta": "12-07 (Mon)",
-  "tt": 12,
-  "prevEtd": "11-25 (Wed)",
-  "prevEta": "12-07 (Mon)",
-  "prevTt": 12,
-  "status": "departed",
-  "changedFields": []
- },
- {
   "carrier": "SITC",
   "vessel": "M. ATLAS",
   "voyage": "2634S",

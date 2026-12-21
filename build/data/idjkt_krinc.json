@@ -16,6 +16,22 @@
   "status": "departed"
  },
  {
+  "carrier": "NAMSUNG",
+  "vessel": "INTERASIA ENGAGE",
+  "voyage": "0046N",
+  "service": "KCI",
+  "etd": "11-27 (Fri)",
+  "eta": "12-13 (Sun)",
+  "tt": 16,
+  "closedCarriers": "NAMSUNG",
+  "bookingClosed": true,
+  "prevEtd": "11-27 (Fri)",
+  "prevEta": "12-13 (Sun)",
+  "prevTt": 16,
+  "changedFields": [],
+  "status": "departed"
+ },
+ {
   "carrier": "KMTC",
   "vessel": "KMTC XIAMEN",
   "voyage": "2609N",
@@ -29,22 +45,6 @@
   "prevEtd": "11-27 (Fri)",
   "prevEta": "12-10 (Thu)",
   "prevTt": 13,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "NAMSUNG",
-  "vessel": "INTERASIA ENGAGE",
-  "voyage": "0046N",
-  "service": "KCI",
-  "etd": "11-27 (Fri)",
-  "eta": "12-13 (Sun)",
-  "tt": 16,
-  "closedCarriers": "NAMSUNG",
-  "bookingClosed": true,
-  "prevEtd": "11-27 (Fri)",
-  "prevEta": "12-13 (Sun)",
-  "prevTt": 16,
   "changedFields": [],
   "status": "departed"
  },
@@ -152,40 +152,6 @@
  },
  {
   "carrier": "NAMSUNG",
-  "vessel": "KMTC XIAMEN",
-  "voyage": "2610N",
-  "service": "ANX",
-  "etd": "01-01 (Fri)",
-  "eta": "01-10 (Sun)",
-  "tt": 9,
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": null,
-  "prevEtd": "01-01 (Fri)",
-  "prevEta": "01-10 (Sun)",
-  "prevTt": 9,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "HEUNG-A / KMTC / SINOKOR",
-  "vessel": "KMTC XIAMEN",
-  "voyage": "2610N",
-  "service": "ANX",
-  "etd": "01-03 (Sun)",
-  "eta": "01-13 (Wed)",
-  "tt": 10,
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": "HEUNG-A/SINOKOR 01-03→01-15",
-  "prevEtd": "01-03 (Sun)",
-  "prevEta": "01-13 (Wed)",
-  "prevTt": 10,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "NAMSUNG",
   "vessel": "INTERASIA ENGAGE",
   "voyage": "0047N",
   "service": "KCI",
@@ -202,6 +168,25 @@
    "etd",
    "eta",
    "tt"
+  ],
+  "status": "changed"
+ },
+ {
+  "carrier": "HEUNG-A / KMTC / NAMSUNG / SINOKOR",
+  "vessel": "KMTC XIAMEN",
+  "voyage": "2610N",
+  "service": "ANX",
+  "etd": "01-03 (Sun)",
+  "eta": "01-14 (Thu)",
+  "tt": 11,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": "HEUNG-A/SINOKOR 01-03→01-15",
+  "prevEtd": "01-03 (Sun)",
+  "prevEta": "01-13 (Wed)",
+  "prevTt": 10,
+  "changedFields": [
+   "eta"
   ],
   "status": "changed"
  },
@@ -227,8 +212,8 @@
   "vessel": "YEOSU VOYAGER",
   "voyage": "2610N",
   "service": "ANX",
-  "etd": "01-08 (Fri)",
-  "eta": "01-18 (Mon)",
+  "etd": "01-07 (Thu)",
+  "eta": "01-17 (Sun)",
   "tt": 10,
   "closedCarriers": null,
   "bookingClosed": false,
@@ -236,8 +221,11 @@
   "prevEtd": "01-08 (Fri)",
   "prevEta": "01-18 (Mon)",
   "prevTt": 10,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "HEUNG-A / NAMSUNG / SINOKOR",
@@ -264,17 +252,19 @@
   "vessel": "STARSHIP JUPITER",
   "voyage": "2610N",
   "service": "ANX",
-  "etd": "01-11 (Mon)",
+  "etd": "01-12 (Tue)",
   "eta": "01-22 (Fri)",
-  "tt": 11,
+  "tt": 10,
   "closedCarriers": null,
   "bookingClosed": false,
-  "altDates": null,
+  "altDates": "HEUNG-A/SINOKOR 01-11→01-22",
   "prevEtd": "01-11 (Mon)",
   "prevEta": "01-22 (Fri)",
   "prevTt": 11,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "KMTC",
@@ -297,30 +287,32 @@
   "status": "changed"
  },
  {
-  "carrier": "HEUNG-A / KMTC / SINOKOR",
-  "vessel": "KMTC SURABAYA",
-  "voyage": "2610N",
-  "service": "ANX",
-  "etd": "01-14 (Thu)",
-  "eta": "01-29 (Fri)",
-  "tt": 15,
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": null,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "changedFields": [],
-  "status": "new"
- },
- {
-  "carrier": "NAMSUNG",
+  "carrier": "HEUNG-A / NAMSUNG / SINOKOR",
   "vessel": "KMTC SURABAYA",
   "voyage": "2610N",
   "service": "ANX",
   "etd": "01-14 (Thu)",
   "eta": "02-07 (Sun)",
   "tt": 24,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": "HEUNG-A/SINOKOR 01-14→01-29",
+  "prevEtd": "01-14 (Thu)",
+  "prevEta": "01-29 (Fri)",
+  "prevTt": 15,
+  "changedFields": [
+   "eta"
+  ],
+  "status": "changed"
+ },
+ {
+  "carrier": "KMTC",
+  "vessel": "KMTC SURABAYA",
+  "voyage": "2610N",
+  "service": "ANX",
+  "etd": "01-16 (Sat)",
+  "eta": "01-31 (Sun)",
+  "tt": 15,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,

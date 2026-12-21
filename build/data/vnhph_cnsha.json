@@ -1,34 +1,6 @@
 [
  {
   "carrier": "SITC",
-  "vessel": "SNL DA LIAN",
-  "voyage": "2640N",
-  "service": "CJV5",
-  "etd": "11-30 (Mon)",
-  "eta": "12-07 (Mon)",
-  "tt": 7,
-  "prevEtd": "11-30 (Mon)",
-  "prevEta": "12-07 (Mon)",
-  "prevTt": 7,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "SITC",
-  "vessel": "SITC QINGDAO",
-  "voyage": "2629N",
-  "service": "CJV2",
-  "etd": "12-01 (Tue)",
-  "eta": "12-07 (Mon)",
-  "tt": 6,
-  "prevEtd": "12-01 (Tue)",
-  "prevEta": "12-07 (Mon)",
-  "prevTt": 6,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "SITC",
   "vessel": "SIRI BHUM",
   "voyage": "2648N",
   "service": "CJV5(SNL)",

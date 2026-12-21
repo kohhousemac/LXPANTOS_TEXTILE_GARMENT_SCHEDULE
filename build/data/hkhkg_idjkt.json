@@ -1,23 +1,6 @@
 [
  {
   "carrier": "KMTC",
-  "vessel": "BELAWAN",
-  "voyage": "2611S",
-  "service": "KIS1",
-  "etd": "11-27 (Fri)",
-  "eta": "12-06 (Sun)",
-  "tt": 9,
-  "closedCarriers": "KMTC",
-  "bookingClosed": true,
-  "altDates": null,
-  "prevEtd": "11-27 (Fri)",
-  "prevEta": "12-06 (Sun)",
-  "prevTt": 9,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "KMTC",
   "vessel": "KMTC SHIMIZU",
   "voyage": "2611S",
   "service": "KIS1",
@@ -72,8 +55,8 @@
   "vessel": "BELAWAN",
   "voyage": "2612S",
   "service": "KIS1",
-  "etd": "12-28 (Mon)",
-  "eta": "01-05 (Tue)",
+  "etd": "12-29 (Tue)",
+  "eta": "01-06 (Wed)",
   "tt": 8,
   "closedCarriers": "KMTC",
   "bookingClosed": true,
@@ -81,8 +64,11 @@
   "prevEtd": "12-28 (Mon)",
   "prevEta": "01-05 (Tue)",
   "prevTt": 8,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "KMTC",

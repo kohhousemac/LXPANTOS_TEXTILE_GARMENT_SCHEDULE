@@ -51,7 +51,7 @@
   "etd": "12-25 (Fri)",
   "eta": "02-04 (Thu)",
   "tt": "41d 18h",
-  "ts": "Busan",
+  "ts": "Busan → Lazaro Cardenas",
   "legs": "[{\"from\": \"Shanghai\", \"dep\": \"12-25 19:00\", \"to\": \"Busan\", \"arr\": \"01-01 10:00\", \"vessel\": \"SEASPAN GLORY / 652E\"}, {\"from\": \"Busan\", \"dep\": \"01-09 14:30\", \"to\": \"Lazaro Cardenas\", \"arr\": \"01-27 04:00\", \"vessel\": \"MAERSK EVORA / 653E\"}]"
  },
  {
@@ -62,7 +62,7 @@
   "etd": "01-01 (Fri)",
   "eta": "02-11 (Thu)",
   "tt": "41d 18h",
-  "ts": "Busan",
+  "ts": "Busan → Lazaro Cardenas",
   "legs": "[{\"from\": \"Shanghai\", \"dep\": \"01-01 19:00\", \"to\": \"Busan\", \"arr\": \"01-08 10:00\", \"vessel\": \"MAERSK ESSEX / 653E\"}, {\"from\": \"Busan\", \"dep\": \"01-16 14:30\", \"to\": \"Lazaro Cardenas\", \"arr\": \"02-03 04:00\", \"vessel\": \"MAERSK EDINBURGH / 701E\"}]"
  },
  {
@@ -73,7 +73,7 @@
   "etd": "01-08 (Fri)",
   "eta": "02-18 (Thu)",
   "tt": "41d 18h",
-  "ts": "Busan",
+  "ts": "Busan → Lazaro Cardenas",
   "legs": "[{\"from\": \"Shanghai\", \"dep\": \"01-08 19:00\", \"to\": \"Busan\", \"arr\": \"01-15 10:00\", \"vessel\": \"MAERSK EUREKA / 701E\"}, {\"from\": \"Busan\", \"dep\": \"01-23 14:30\", \"to\": \"Lazaro Cardenas\", \"arr\": \"02-10 04:00\", \"vessel\": \"SEASPAN PRIDE / 702E\"}]"
  },
  {
@@ -84,7 +84,7 @@
   "etd": "01-15 (Fri)",
   "eta": "02-25 (Thu)",
   "tt": "41d 18h",
-  "ts": "Busan",
+  "ts": "Busan → Lazaro Cardenas",
   "legs": "[{\"from\": \"Shanghai\", \"dep\": \"01-15 19:00\", \"to\": \"Busan\", \"arr\": \"01-22 10:00\", \"vessel\": \"SEASPAN DEVELOPMEN / 702E\"}, {\"from\": \"Busan\", \"dep\": \"01-30 14:30\", \"to\": \"Lazaro Cardenas\", \"arr\": \"02-17 04:00\", \"vessel\": \"MAERSK EINDHOVEN / 703E\"}]"
  },
  {
@@ -127,9 +127,9 @@
   "voyage": "651N",
   "etd": "12-25 (Fri)",
   "eta": "02-11 (Thu)",
-  "tt": "48d 10h",
+  "tt": "48d 6h",
   "ts": "Busan → Lazaro Cardenas",
-  "legs": "[{\"from\": \"Nansha\", \"dep\": \"12-25 10:00\", \"to\": \"Busan\", \"arr\": \"12-30 01:00\", \"vessel\": \"PHOENIX D / 651N\"}, {\"from\": \"Busan\", \"dep\": \"01-02 14:30\", \"to\": \"Lazaro Cardenas\", \"arr\": \"01-20 04:00\", \"vessel\": \"MAERSK EL ALTO / 652E\"}, {\"from\": \"Lazaro Cardenas\", \"dep\": \"01-26 05:00\", \"to\": \"Corinto\", \"arr\": \"02-11 06:00\", \"vessel\": \"MAERSK NEWCASTLE / 704S\"}]"
+  "legs": "[{\"from\": \"Nansha\", \"dep\": \"12-25 14:00\", \"to\": \"Busan\", \"arr\": \"12-30 01:00\", \"vessel\": \"PHOENIX D / 651N\"}, {\"from\": \"Busan\", \"dep\": \"01-02 14:30\", \"to\": \"Lazaro Cardenas\", \"arr\": \"01-20 04:00\", \"vessel\": \"MAERSK EL ALTO / 652E\"}, {\"from\": \"Lazaro Cardenas\", \"dep\": \"01-26 05:00\", \"to\": \"Corinto\", \"arr\": \"02-11 06:00\", \"vessel\": \"MAERSK NEWCASTLE / 704S\"}]"
  },
  {
   "pol": "Nansha",

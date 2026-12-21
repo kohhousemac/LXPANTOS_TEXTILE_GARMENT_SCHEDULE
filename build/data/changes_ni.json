@@ -3301,5 +3301,41 @@
   "change": "ETD changed",
   "old": "12-24 (Thu)",
   "new": "12-25 (Fri)"
+ },
+ {
+  "id": "2026-12-21-0-Shanghai|SEASPAN GLORY",
+  "date": "2026-12-21",
+  "pol": "Shanghai",
+  "vessel": "SEASPAN GLORY",
+  "change": "T/S changed",
+  "old": "Busan",
+  "new": "Busan → Lazaro Cardenas"
+ },
+ {
+  "id": "2026-12-21-1-Shanghai|MAERSK ESSEX",
+  "date": "2026-12-21",
+  "pol": "Shanghai",
+  "vessel": "MAERSK ESSEX",
+  "change": "T/S changed",
+  "old": "Busan",
+  "new": "Busan → Lazaro Cardenas"
+ },
+ {
+  "id": "2026-12-21-2-Shanghai|MAERSK EUREKA",
+  "date": "2026-12-21",
+  "pol": "Shanghai",
+  "vessel": "MAERSK EUREKA",
+  "change": "T/S changed",
+  "old": "Busan",
+  "new": "Busan → Lazaro Cardenas"
+ },
+ {
+  "id": "2026-12-21-3-Shanghai|SEASPAN DEVELOPMEN",
+  "date": "2026-12-21",
+  "pol": "Shanghai",
+  "vessel": "SEASPAN DEVELOPMEN",
+  "change": "T/S changed",
+  "old": "Busan",
+  "new": "Busan → Lazaro Cardenas"
  }
 ]
