@@ -32,14 +32,17 @@
   "vessel": "MIYUNHE",
   "voyage": "494S",
   "service": "CVX1",
-  "etd": "12-20 (Sun)",
-  "eta": "12-23 (Wed)",
+  "etd": "12-22 (Tue)",
+  "eta": "12-25 (Fri)",
   "tt": 3,
   "prevEtd": "12-20 (Sun)",
   "prevEta": "12-23 (Wed)",
   "prevTt": 3,
-  "changedFields": [],
-  "status": "departed"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "COSCO",
@@ -60,14 +63,17 @@
   "vessel": "MIYUNHE",
   "voyage": "495S",
   "service": "CVX1",
-  "etd": "01-01 (Fri)",
+  "etd": "01-02 (Sat)",
   "eta": "01-05 (Tue)",
-  "tt": 4,
+  "tt": 3,
   "prevEtd": "01-01 (Fri)",
   "prevEta": "01-05 (Tue)",
   "prevTt": 4,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "COSCO",

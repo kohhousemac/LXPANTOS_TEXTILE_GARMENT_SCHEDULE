@@ -188,14 +188,11 @@
   "eta": "02-07 (Sun)",
   "tt": 44,
   "rotation": "Haiphong → Hong Kong → Kaohsiung → Yantian → Colon → Savannah → New York",
-  "prevEtd": "12-24 (Thu)",
+  "prevEtd": "12-25 (Fri)",
   "prevEta": "02-07 (Sun)",
-  "prevTt": 45,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 44,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "CMA CGM",
@@ -266,10 +263,10 @@
   "eta": "02-18 (Thu)",
   "tt": 32,
   "rotation": "Haiphong → Vung Tau → Singapore → New York",
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
+  "prevEtd": "01-17 (Sun)",
+  "prevEta": "02-18 (Thu)",
+  "prevTt": 32,
   "changedFields": [],
-  "status": "new"
+  "status": "same"
  }
 ]

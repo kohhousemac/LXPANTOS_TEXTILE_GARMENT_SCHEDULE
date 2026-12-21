@@ -60,14 +60,17 @@
   "vessel": "CMA CGM CYRANO",
   "voyage": "PEX0J0E19",
   "service": "PEX2",
-  "etd": "12-27 (Sun)",
+  "etd": "12-28 (Mon)",
   "eta": "02-08 (Mon)",
-  "tt": 43,
+  "tt": 42,
   "prevEtd": "12-27 (Sun)",
   "prevEta": "02-08 (Mon)",
   "prevTt": 43,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "CMA CGM",
@@ -105,10 +108,10 @@
   "etd": "01-17 (Sun)",
   "eta": "02-28 (Sun)",
   "tt": 42,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
+  "prevEtd": "01-17 (Sun)",
+  "prevEta": "02-28 (Sun)",
+  "prevTt": 42,
   "changedFields": [],
-  "status": "new"
+  "status": "same"
  }
 ]

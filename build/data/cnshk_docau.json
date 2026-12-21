@@ -105,14 +105,11 @@
   "etd": "12-23 (Wed)",
   "eta": "02-08 (Mon)",
   "tt": 47,
-  "prevEtd": "12-21 (Mon)",
+  "prevEtd": "12-23 (Wed)",
   "prevEta": "02-08 (Mon)",
-  "prevTt": 49,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 47,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "CMA CGM",
@@ -164,10 +161,10 @@
   "etd": "01-18 (Mon)",
   "eta": "03-07 (Sun)",
   "tt": 48,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
+  "prevEtd": "01-18 (Mon)",
+  "prevEta": "03-07 (Sun)",
+  "prevTt": 48,
   "changedFields": [],
-  "status": "new"
+  "status": "same"
  }
 ]

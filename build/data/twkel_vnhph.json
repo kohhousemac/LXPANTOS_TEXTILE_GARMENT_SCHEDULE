@@ -67,15 +67,12 @@
   "etd": "12-23 (Wed)",
   "eta": "12-25 (Fri)",
   "tt": 2,
-  "rotation": "",
-  "prevEtd": "12-22 (Tue)",
+  "prevEtd": "12-23 (Wed)",
   "prevEta": "12-25 (Fri)",
-  "prevTt": 3,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 2,
+  "changedFields": [],
+  "status": "same",
+  "rotation": ""
  },
  {
   "carrier": "CMA CGM",
@@ -87,13 +84,10 @@
   "tt": 4,
   "rotation": "Keelung → Kaohsiung → Haiphong",
   "prevEtd": "12-26 (Sat)",
-  "prevEta": "12-29 (Tue)",
-  "prevTt": 3,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEta": "12-30 (Wed)",
+  "prevTt": 4,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "WHL",
@@ -103,15 +97,12 @@
   "etd": "12-30 (Wed)",
   "eta": "01-01 (Fri)",
   "tt": 2,
-  "rotation": "",
-  "prevEtd": "12-29 (Tue)",
-  "prevEta": "12-31 (Thu)",
+  "prevEtd": "12-30 (Wed)",
+  "prevEta": "01-01 (Fri)",
   "prevTt": 2,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same",
+  "rotation": ""
  },
  {
   "carrier": "CMA CGM",
@@ -136,25 +127,25 @@
   "etd": "01-05 (Tue)",
   "eta": "01-07 (Thu)",
   "tt": 2,
-  "rotation": "",
   "prevEtd": "01-05 (Tue)",
   "prevEta": "01-07 (Thu)",
   "prevTt": 2,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "rotation": ""
  },
  {
   "carrier": "CMA CGM",
   "vessel": "SWAN RIVER BRIDGE",
   "voyage": "JVH0G0S19",
   "service": "JVH",
-  "etd": "01-08 (Fri)",
+  "etd": "01-07 (Thu)",
   "eta": "01-11 (Mon)",
-  "tt": 3,
+  "tt": 4,
   "rotation": "Keelung → Kaohsiung → Haiphong",
-  "prevEtd": "01-07 (Thu)",
+  "prevEtd": "01-08 (Fri)",
   "prevEta": "01-11 (Mon)",
-  "prevTt": 4,
+  "prevTt": 3,
   "changedFields": [
    "etd",
    "tt"
@@ -169,12 +160,12 @@
   "etd": "01-12 (Tue)",
   "eta": "01-14 (Thu)",
   "tt": 2,
-  "rotation": "",
   "prevEtd": "01-12 (Tue)",
   "prevEta": "01-14 (Thu)",
   "prevTt": 2,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "rotation": ""
  },
  {
   "carrier": "CMA CGM",
@@ -190,5 +181,19 @@
   "prevTt": 4,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "WHL",
+  "vessel": "WAN HAI 105",
+  "voyage": "S478",
+  "service": "Taiwan-Haiphong Service",
+  "etd": "01-19 (Tue)",
+  "eta": "01-21 (Thu)",
+  "tt": 2,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  }
 ]

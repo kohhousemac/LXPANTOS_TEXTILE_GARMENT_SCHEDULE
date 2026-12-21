@@ -38,17 +38,18 @@
   "vessel": "STAR FRONTIER",
   "voyage": "2624S",
   "service": "IHS1",
-  "etd": "12-23 (Wed)",
+  "etd": "12-24 (Thu)",
   "eta": "12-25 (Fri)",
-  "tt": 2,
-  "closedCarriers": "KMTC",
-  "bookingClosed": true,
+  "tt": 1,
+  "closedCarriers": null,
+  "bookingClosed": false,
   "altDates": null,
   "prevEtd": "12-23 (Wed)",
-  "prevEta": "12-24 (Thu)",
-  "prevTt": 1,
+  "prevEta": "12-25 (Fri)",
+  "prevTt": 2,
   "changedFields": [
-   "eta"
+   "etd",
+   "tt"
   ],
   "status": "changed"
  },
@@ -63,14 +64,11 @@
   "closedCarriers": "KMTC",
   "bookingClosed": true,
   "altDates": null,
-  "prevEtd": "12-28 (Mon)",
-  "prevEta": "12-29 (Tue)",
+  "prevEtd": "12-30 (Wed)",
+  "prevEta": "12-31 (Thu)",
   "prevTt": 1,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC",
@@ -95,16 +93,17 @@
   "voyage": "2625S",
   "service": "IHS1",
   "etd": "01-05 (Tue)",
-  "eta": "01-06 (Wed)",
-  "tt": 1,
+  "eta": "01-07 (Thu)",
+  "tt": 2,
   "closedCarriers": "KMTC",
   "bookingClosed": true,
   "altDates": null,
-  "prevEtd": "01-04 (Mon)",
+  "prevEtd": "01-05 (Tue)",
   "prevEta": "01-06 (Wed)",
-  "prevTt": 2,
+  "prevTt": 1,
   "changedFields": [
-   "etd"
+   "eta",
+   "tt"
   ],
   "status": "changed"
  },
@@ -119,13 +118,11 @@
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "01-11 (Mon)",
+  "prevEtd": "01-12 (Tue)",
   "prevEta": "01-13 (Wed)",
-  "prevTt": 2,
-  "changedFields": [
-   "etd"
-  ],
-  "status": "changed"
+  "prevTt": 1,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC",
@@ -138,14 +135,11 @@
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "01-11 (Mon)",
-  "prevEta": "01-12 (Tue)",
+  "prevEtd": "01-12 (Tue)",
+  "prevEta": "01-13 (Wed)",
   "prevTt": 1,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC",
@@ -158,30 +152,29 @@
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "01-14 (Thu)",
+  "prevEtd": "01-15 (Fri)",
   "prevEta": "01-16 (Sat)",
-  "prevTt": 2,
-  "changedFields": [
-   "etd"
-  ],
-  "status": "changed"
+  "prevTt": 1,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC",
   "vessel": "STAR FRONTIER",
   "voyage": "2701S",
   "service": "IHS1",
-  "etd": "01-18 (Mon)",
+  "etd": "01-19 (Tue)",
   "eta": "01-20 (Wed)",
-  "tt": 2,
+  "tt": 1,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
   "prevEtd": "01-18 (Mon)",
-  "prevEta": "01-19 (Tue)",
-  "prevTt": 1,
+  "prevEta": "01-20 (Wed)",
+  "prevTt": 2,
   "changedFields": [
-   "eta"
+   "etd",
+   "tt"
   ],
   "status": "changed"
  }

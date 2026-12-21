@@ -77,59 +77,87 @@
   "vessel": "CMA CGM SAO PAULO",
   "voyage": "PHX0M0W19",
   "service": "BEX2",
-  "etd": "12-24 (Thu)",
+  "etd": "12-25 (Fri)",
   "eta": "01-21 (Thu)",
-  "tt": 28,
+  "tt": 27,
   "rotation": "Busan → Ningbo → Shekou → Singapore → Alexandria",
   "prevEtd": "12-24 (Thu)",
   "prevEta": "01-21 (Thu)",
   "prevTt": 28,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "CMA CGM",
   "vessel": "CMA CGM ALCESTE",
   "voyage": "PHX0O0W19",
   "service": "BEX2",
-  "etd": "12-30 (Wed)",
-  "eta": "01-26 (Tue)",
-  "tt": 27,
+  "etd": "12-31 (Thu)",
+  "eta": "01-28 (Thu)",
+  "tt": 28,
   "rotation": "Busan → Ningbo → Shekou → Singapore → Alexandria",
   "prevEtd": "12-30 (Wed)",
   "prevEta": "01-26 (Tue)",
   "prevTt": 27,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "CMA CGM",
   "vessel": "CMA CGM ANTIGONE",
   "voyage": "PHX0Q0W19",
   "service": "BEX2",
-  "etd": "01-07 (Thu)",
+  "etd": "01-08 (Fri)",
   "eta": "02-04 (Thu)",
-  "tt": 28,
+  "tt": 27,
   "rotation": "Busan → Ningbo → Shekou → Singapore → Alexandria",
   "prevEtd": "01-07 (Thu)",
   "prevEta": "02-04 (Thu)",
   "prevTt": 28,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "CMA CGM",
   "vessel": "CMA CGM CARMEN",
   "voyage": "PHX0S0W19",
   "service": "BEX2",
-  "etd": "01-15 (Fri)",
+  "etd": "01-14 (Thu)",
   "eta": "02-11 (Thu)",
-  "tt": 27,
+  "tt": 28,
   "rotation": "Busan → Ningbo → Shekou → Singapore → Alexandria",
   "prevEtd": "01-15 (Fri)",
   "prevEta": "02-11 (Thu)",
   "prevTt": 27,
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
+ },
+ {
+  "carrier": "CMA CGM",
+  "vessel": "CMA CGM EUGENIE",
+  "voyage": "PHX0U0W19",
+  "service": "BEX2",
+  "etd": "01-22 (Fri)",
+  "eta": "02-18 (Thu)",
+  "tt": 27,
+  "rotation": "Busan → Ningbo → Shekou → Singapore → Alexandria",
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
   "changedFields": [],
-  "status": "same"
+  "status": "new"
  }
 ]

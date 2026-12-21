@@ -49,14 +49,11 @@
   "etd": "12-24 (Thu)",
   "eta": "01-01 (Fri)",
   "tt": 8,
-  "prevEtd": "12-23 (Wed)",
+  "prevEtd": "12-24 (Thu)",
   "prevEta": "01-01 (Fri)",
-  "prevTt": 9,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 8,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "SITC",

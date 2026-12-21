@@ -1,24 +1,6 @@
 [
  {
   "carrier": "PANOCEAN",
-  "vessel": "POS QINGDAO",
-  "voyage": "1080S",
-  "service": "KCH",
-  "etd": "12-01 (Tue)",
-  "eta": "12-07 (Mon)",
-  "tt": 6,
-  "closedCarriers": "PANOCEAN",
-  "bookingClosed": true,
-  "altDates": null,
-  "rotation": "Incheon → Qingdao → Haiphong",
-  "prevEtd": "12-01 (Tue)",
-  "prevEta": "12-07 (Mon)",
-  "prevTt": 6,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "PANOCEAN",
   "vessel": "SM TOKYO",
   "voyage": "2622W",
   "service": "HP1",
@@ -228,10 +210,26 @@
   "prevEtd": "12-21 (Mon)",
   "prevEta": "12-30 (Wed)",
   "prevTt": 9,
-  "changedFields": [
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "departed"
+ },
+ {
+  "carrier": "PANOCEAN",
+  "vessel": "STAR SKIPPER",
+  "voyage": "2624S",
+  "service": "BIH",
+  "etd": "12-26 (Sat)",
+  "eta": "12-31 (Thu)",
+  "tt": 5,
+  "closedCarriers": "PANOCEAN",
+  "bookingClosed": true,
+  "altDates": null,
+  "rotation": "Incheon → Haiphong",
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  },
  {
   "carrier": "SM LINE",
@@ -245,14 +243,11 @@
   "bookingClosed": true,
   "altDates": null,
   "rotation": "Incheon → Busan → Ulsan → Haiphong",
-  "prevEtd": "12-26 (Sat)",
+  "prevEtd": "12-27 (Sun)",
   "prevEta": "01-02 (Sat)",
-  "prevTt": 7,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 6,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "PANOCEAN / SM LINE",
@@ -266,14 +261,11 @@
   "bookingClosed": true,
   "altDates": null,
   "rotation": "Incheon → Qingdao → Haiphong",
-  "prevEtd": "12-26 (Sat)",
-  "prevEta": "01-01 (Fri)",
+  "prevEtd": "12-28 (Mon)",
+  "prevEta": "01-03 (Sun)",
   "prevTt": 6,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "PANOCEAN",
@@ -295,6 +287,24 @@
  },
  {
   "carrier": "SM LINE",
+  "vessel": "KMTC POHANG",
+  "voyage": "2619S",
+  "service": "KHP",
+  "etd": "12-29 (Tue)",
+  "eta": "01-05 (Tue)",
+  "tt": 7,
+  "closedCarriers": "SM LINE",
+  "bookingClosed": true,
+  "altDates": null,
+  "rotation": "Incheon → Busan → Ulsan → Haiphong",
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
+  "carrier": "SM LINE",
   "vessel": "STARSHIP AQUILA",
   "voyage": "2616S",
   "service": "KHP",
@@ -304,21 +314,21 @@
   "closedCarriers": "SM LINE",
   "bookingClosed": true,
   "altDates": null,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
+  "rotation": "Incheon → Busan → Ulsan → Haiphong",
+  "prevEtd": "01-09 (Sat)",
+  "prevEta": "01-12 (Tue)",
+  "prevTt": 3,
   "changedFields": [],
-  "status": "new",
-  "rotation": "Incheon → Busan → Ulsan → Haiphong"
+  "status": "same"
  },
  {
   "carrier": "SM LINE",
   "vessel": "KMTC POHANG",
   "voyage": "2701S",
   "service": "KHP",
-  "etd": "01-10 (Sun)",
+  "etd": "01-12 (Tue)",
   "eta": "01-16 (Sat)",
-  "tt": 6,
+  "tt": 4,
   "closedCarriers": "SM LINE",
   "bookingClosed": true,
   "altDates": null,
@@ -326,7 +336,28 @@
   "prevEtd": "01-10 (Sun)",
   "prevEta": "01-16 (Sat)",
   "prevTt": 6,
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
+ },
+ {
+  "carrier": "SM LINE",
+  "vessel": "STARSHIP AQUILA",
+  "voyage": "2701S",
+  "service": "KHP",
+  "etd": "01-19 (Tue)",
+  "eta": "01-26 (Tue)",
+  "tt": 7,
+  "closedCarriers": "SM LINE",
+  "bookingClosed": true,
+  "altDates": null,
+  "rotation": "Incheon → Busan → Ulsan → Haiphong",
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
   "changedFields": [],
-  "status": "same"
+  "status": "new"
  }
 ]

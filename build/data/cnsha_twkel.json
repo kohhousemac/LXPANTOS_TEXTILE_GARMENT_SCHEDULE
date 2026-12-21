@@ -18,14 +18,18 @@
   "vessel": "CUL XIAMEN",
   "voyage": "2633E",
   "service": "HDT",
-  "etd": "12-19 (Sat)",
-  "eta": "12-21 (Mon)",
-  "tt": 2,
+  "etd": "12-23 (Wed)",
+  "eta": "12-24 (Thu)",
+  "tt": 1,
   "prevEtd": "12-19 (Sat)",
   "prevEta": "12-21 (Mon)",
   "prevTt": 2,
-  "changedFields": [],
-  "status": "departed"
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "CUL",
@@ -35,14 +39,11 @@
   "etd": "12-27 (Sun)",
   "eta": "12-28 (Mon)",
   "tt": 1,
-  "prevEtd": "12-26 (Sat)",
-  "prevEta": "12-27 (Sun)",
+  "prevEtd": "12-27 (Sun)",
+  "prevEta": "12-28 (Mon)",
   "prevTt": 1,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "CUL",

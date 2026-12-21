@@ -54,20 +54,6 @@
  },
  {
   "carrier": "YANG MING",
-  "vessel": "MSC OLIVER",
-  "voyage": "MD32649W",
-  "service": "MD3",
-  "etd": "12-26 (Sat)",
-  "eta": "01-28 (Thu)",
-  "tt": 33,
-  "prevEtd": "12-26 (Sat)",
-  "prevEta": "01-28 (Thu)",
-  "prevTt": 33,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "YANG MING",
   "vessel": "MSC ANNA",
   "voyage": "MD32651W",
   "service": "MD3",
@@ -82,31 +68,51 @@
  },
  {
   "carrier": "YANG MING",
-  "vessel": "MSC MICHELLE",
-  "voyage": "MD32701W",
+  "vessel": "MSC OLIVER",
+  "voyage": "MD32649W",
   "service": "MD3",
-  "etd": "01-16 (Sat)",
-  "eta": "02-24 (Wed)",
-  "tt": 39,
-  "prevEtd": "01-16 (Sat)",
-  "prevEta": "02-24 (Wed)",
-  "prevTt": 39,
-  "changedFields": [],
-  "status": "same"
+  "etd": "12-27 (Sun)",
+  "eta": "01-28 (Thu)",
+  "tt": 32,
+  "prevEtd": "12-26 (Sat)",
+  "prevEta": "01-28 (Thu)",
+  "prevTt": 33,
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "YANG MING",
   "vessel": "MSC MAYA",
   "voyage": "MD32653W",
   "service": "MD3",
-  "etd": "01-17 (Sun)",
-  "eta": "02-19 (Fri)",
+  "etd": "01-15 (Fri)",
+  "eta": "02-17 (Wed)",
   "tt": 33,
   "prevEtd": "01-17 (Sun)",
   "prevEta": "02-19 (Fri)",
   "prevTt": 33,
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
+ },
+ {
+  "carrier": "YANG MING",
+  "vessel": "MSC TESSA",
+  "voyage": "MD32701W",
+  "service": "MD3",
+  "etd": "01-16 (Sat)",
+  "eta": "02-24 (Wed)",
+  "tt": 39,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
   "changedFields": [],
-  "status": "same"
+  "status": "new"
  },
  {
   "carrier": "YANG MING",

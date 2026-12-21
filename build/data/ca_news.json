@@ -2,29 +2,29 @@
  {
   "country": "과테말라",
   "flag": "🇬🇹",
-  "hasIssue": false,
-  "headline": "",
-  "url": "",
-  "holiday": "",
-  "updatedAt": "2026-12-18T11:15:00Z"
+  "hasIssue": true,
+  "headline": "DGT, 성탄·연말 연휴 기간 대형 화물차 통행 제한 시간 공지 (항만행 일부 구간은 예외 허용)",
+  "url": "https://lahora.gt/nacionales/dleon/2026/12/20/transporte-de-carga-pesada-no-podra-circular-durante-navidad-y-ano-nuevo/",
+  "holiday": "크리스마스 이브 오후 반일 공휴일 (12/24)",
+  "updatedAt": "2026-12-21T11:15:00Z"
  },
  {
   "country": "니카라과",
   "flag": "🇳🇮",
-  "hasIssue": false,
-  "headline": "",
-  "url": "",
+  "hasIssue": true,
+  "headline": "국가기관 1/4까지 연말 휴무 돌입 — 세관(DGA)은 12/21~23·28~29 정상, 12/24~27·30~31·1/1~3 특별 근무",
+  "url": "https://www.laprensani.com/2026/12/21/economia/3825414-vacaciones-estado-nicaragua-horarios-navidad",
   "holiday": "",
-  "updatedAt": "2026-12-18T11:15:00Z"
+  "updatedAt": "2026-12-21T11:15:00Z"
  },
  {
   "country": "파나마",
   "flag": "🇵🇦",
   "hasIssue": true,
-  "headline": "파나마운하 가툰호 염도 상승·기록적 건조 — 12/27부터 네오파나막스 흘수 49ft로 제한",
-  "url": "https://www.latintimes.com/bull-shark-panama-canal-lake-rising-salinity-602901",
+  "headline": "",
+  "url": "",
   "holiday": "국가 애도의 날 대체휴일 (12/21)",
-  "updatedAt": "2026-12-18T11:15:00Z"
+  "updatedAt": "2026-12-21T11:15:00Z"
  },
  {
   "country": "엘살바도르",
@@ -33,6 +33,6 @@
   "headline": "",
   "url": "",
   "holiday": "",
-  "updatedAt": "2026-12-18T11:15:00Z"
+  "updatedAt": "2026-12-21T11:15:00Z"
  }
 ]

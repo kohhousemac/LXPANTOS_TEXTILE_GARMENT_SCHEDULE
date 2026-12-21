@@ -39,16 +39,19 @@
   "voyage": "2612S",
   "service": "KIS1",
   "etd": "12-23 (Wed)",
-  "eta": "12-30 (Wed)",
-  "tt": 7,
+  "eta": "12-31 (Thu)",
+  "tt": 8,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
   "prevEtd": "12-23 (Wed)",
   "prevEta": "12-30 (Wed)",
   "prevTt": 7,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "KMTC",
@@ -61,14 +64,11 @@
   "closedCarriers": "KMTC",
   "bookingClosed": true,
   "altDates": null,
-  "prevEtd": "12-28 (Mon)",
-  "prevEta": "01-05 (Tue)",
+  "prevEtd": "12-29 (Tue)",
+  "prevEta": "01-06 (Wed)",
   "prevTt": 8,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC",
@@ -98,13 +98,10 @@
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "01-13 (Wed)",
+  "prevEtd": "01-14 (Thu)",
   "prevEta": "01-19 (Tue)",
-  "prevTt": 6,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 5,
+  "changedFields": [],
+  "status": "same"
  }
 ]

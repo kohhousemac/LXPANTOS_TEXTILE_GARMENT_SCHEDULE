@@ -35,14 +35,11 @@
   "etd": "01-01 (Fri)",
   "eta": "01-10 (Sun)",
   "tt": 9,
-  "prevEtd": "12-30 (Wed)",
-  "prevEta": "01-08 (Fri)",
+  "prevEtd": "01-01 (Fri)",
+  "prevEta": "01-10 (Sun)",
   "prevTt": 9,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "WHL",
@@ -64,13 +61,14 @@
   "voyage": "S039",
   "service": "Taiwan - PRC - Indonesia Service",
   "etd": "01-11 (Mon)",
-  "eta": "01-19 (Tue)",
-  "tt": 8,
-  "prevEtd": "01-10 (Sun)",
+  "eta": "01-21 (Thu)",
+  "tt": 10,
+  "prevEtd": "01-11 (Mon)",
   "prevEta": "01-19 (Tue)",
-  "prevTt": 9,
+  "prevTt": 8,
   "changedFields": [
-   "etd"
+   "eta",
+   "tt"
   ],
   "status": "changed"
  }

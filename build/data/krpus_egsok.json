@@ -258,36 +258,6 @@
  },
  {
   "carrier": "CMA CGM",
-  "vessel": "KMTC MUMBAI",
-  "voyage": "IEX0J0W19",
-  "service": "IEX",
-  "etd": "12-19 (Sat)",
-  "eta": "02-05 (Fri)",
-  "tt": 48,
-  "rotation": "Busan → Shanghai → Ain Sukhna",
-  "prevEtd": "12-18 (Fri)",
-  "prevEta": "02-05 (Fri)",
-  "prevTt": 49,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "CMA CGM",
-  "vessel": "KMTC MUMBAI",
-  "voyage": "IEX0J0W19",
-  "service": "IEX",
-  "etd": "12-19 (Sat)",
-  "eta": "02-05 (Fri)",
-  "tt": 48,
-  "rotation": "Busan → Shekou → Ain Sukhna",
-  "prevEtd": "12-18 (Fri)",
-  "prevEta": "02-05 (Fri)",
-  "prevTt": 49,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "CMA CGM",
   "vessel": "FEI HONG DA 86",
   "voyage": "IEX0L0W19",
   "service": "IEX",
@@ -298,36 +268,6 @@
   "prevEtd": "12-20 (Sun)",
   "prevEta": "01-29 (Fri)",
   "prevTt": 40,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "CMA CGM",
-  "vessel": "FEI HONG DA 86",
-  "voyage": "IEX0L0W19",
-  "service": "IEX",
-  "etd": "12-20 (Sun)",
-  "eta": "01-29 (Fri)",
-  "tt": 40,
-  "rotation": "Busan → Shanghai → Ain Sukhna",
-  "prevEtd": "12-20 (Sun)",
-  "prevEta": "01-29 (Fri)",
-  "prevTt": 40,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "CMA CGM",
-  "vessel": "FEI HONG DA 86",
-  "voyage": "IEX0L0W19",
-  "service": "IEX",
-  "etd": "12-20 (Sun)",
-  "eta": "02-05 (Fri)",
-  "tt": 47,
-  "rotation": "Busan → Qingdao → Ain Sukhna",
-  "prevEtd": "12-20 (Sun)",
-  "prevEta": "02-05 (Fri)",
-  "prevTt": 47,
   "changedFields": [],
   "status": "departed"
  },
@@ -341,25 +281,8 @@
   "tt": 45,
   "rotation": "Busan → Qingdao → Ain Sukhna",
   "prevEtd": "12-22 (Tue)",
-  "prevEta": "02-12 (Fri)",
-  "prevTt": 52,
-  "changedFields": [
-   "eta"
-  ],
-  "status": "changed"
- },
- {
-  "carrier": "CMA CGM",
-  "vessel": "CMA CGM COPPER",
-  "voyage": "AC10F0E19",
-  "service": "ACSA1",
-  "etd": "12-24 (Thu)",
-  "eta": "02-12 (Fri)",
-  "tt": 50,
-  "rotation": "Busan → Qingdao → Ain Sukhna",
-  "prevEtd": "12-24 (Thu)",
-  "prevEta": "02-12 (Fri)",
-  "prevTt": 50,
+  "prevEta": "02-05 (Fri)",
+  "prevTt": 45,
   "changedFields": [],
   "status": "same"
  },
@@ -368,15 +291,36 @@
   "vessel": "CMA CGM SAO PAULO",
   "voyage": "PHX0M0W19",
   "service": "BEX2",
-  "etd": "12-24 (Thu)",
+  "etd": "12-25 (Fri)",
   "eta": "02-05 (Fri)",
-  "tt": 43,
+  "tt": 42,
   "rotation": "Busan → Ningbo → Ain Sukhna",
   "prevEtd": "12-24 (Thu)",
   "prevEta": "02-05 (Fri)",
   "prevTt": 43,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
+ },
+ {
+  "carrier": "CMA CGM",
+  "vessel": "CMA CGM COPPER",
+  "voyage": "AC10F0E19",
+  "service": "ACSA1",
+  "etd": "12-27 (Sun)",
+  "eta": "02-12 (Fri)",
+  "tt": 47,
+  "rotation": "Busan → Qingdao → Ain Sukhna",
+  "prevEtd": "12-24 (Thu)",
+  "prevEta": "02-12 (Fri)",
+  "prevTt": 50,
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "CMA CGM",
@@ -387,14 +331,11 @@
   "eta": "02-05 (Fri)",
   "tt": 39,
   "rotation": "Busan → Shekou → Ain Sukhna",
-  "prevEtd": "12-27 (Sun)",
+  "prevEtd": "12-28 (Mon)",
   "prevEta": "02-05 (Fri)",
-  "prevTt": 40,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 39,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "CMA CGM",
@@ -402,14 +343,14 @@
   "voyage": "IEX0N0W19",
   "service": "IEX",
   "etd": "12-28 (Mon)",
-  "eta": "02-12 (Fri)",
-  "tt": 46,
+  "eta": "02-19 (Fri)",
+  "tt": 53,
   "rotation": "Busan → Qingdao → Ain Sukhna",
-  "prevEtd": "12-27 (Sun)",
+  "prevEtd": "12-28 (Mon)",
   "prevEta": "02-12 (Fri)",
-  "prevTt": 47,
+  "prevTt": 46,
   "changedFields": [
-   "etd",
+   "eta",
    "tt"
   ],
   "status": "changed"
@@ -419,15 +360,18 @@
   "vessel": "CMA CGM ALCESTE",
   "voyage": "PHX0O0W19",
   "service": "BEX2",
-  "etd": "12-30 (Wed)",
+  "etd": "12-31 (Thu)",
   "eta": "02-12 (Fri)",
-  "tt": 44,
+  "tt": 43,
   "rotation": "Busan → Ningbo → Ain Sukhna",
   "prevEtd": "12-30 (Wed)",
   "prevEta": "02-12 (Fri)",
   "prevTt": 44,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "CMA CGM",
@@ -441,21 +385,6 @@
   "prevEtd": "01-02 (Sat)",
   "prevEta": "02-19 (Fri)",
   "prevTt": 48,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "CMA CGM",
-  "vessel": "CMA CGM ANTIGONE",
-  "voyage": "PHX0Q0W19",
-  "service": "BEX2",
-  "etd": "01-07 (Thu)",
-  "eta": "02-19 (Fri)",
-  "tt": 43,
-  "rotation": "Busan → Ningbo → Ain Sukhna",
-  "prevEtd": "01-07 (Thu)",
-  "prevEta": "02-19 (Fri)",
-  "prevTt": 43,
   "changedFields": [],
   "status": "same"
  },
@@ -506,18 +435,40 @@
  },
  {
   "carrier": "CMA CGM",
+  "vessel": "CMA CGM ANTIGONE",
+  "voyage": "PHX0Q0W19",
+  "service": "BEX2",
+  "etd": "01-08 (Fri)",
+  "eta": "02-26 (Fri)",
+  "tt": 49,
+  "rotation": "Busan → Ningbo → Ain Sukhna",
+  "prevEtd": "01-07 (Thu)",
+  "prevEta": "02-19 (Fri)",
+  "prevTt": 43,
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
+ },
+ {
+  "carrier": "CMA CGM",
   "vessel": "COSCO PRINCE RUPERT",
   "voyage": "M2X0L0W19",
   "service": "M2X",
-  "etd": "01-08 (Fri)",
+  "etd": "01-09 (Sat)",
   "eta": "02-19 (Fri)",
-  "tt": 42,
+  "tt": 41,
   "rotation": "Busan → Shanghai → Ain Sukhna",
   "prevEtd": "01-08 (Fri)",
   "prevEta": "02-19 (Fri)",
   "prevTt": 42,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "CMA CGM",
@@ -539,15 +490,18 @@
   "vessel": "CMA CGM AUSTRAL",
   "voyage": "M2X0N0W19",
   "service": "M2X",
-  "etd": "01-12 (Tue)",
+  "etd": "01-11 (Mon)",
   "eta": "02-26 (Fri)",
-  "tt": 45,
+  "tt": 46,
   "rotation": "Busan → Shanghai → Ain Sukhna",
   "prevEtd": "01-12 (Tue)",
   "prevEta": "02-26 (Fri)",
   "prevTt": 45,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "CMA CGM",
@@ -563,6 +517,24 @@
   "prevTt": 51,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "CMA CGM",
+  "vessel": "CMA CGM CARMEN",
+  "voyage": "PHX0S0W19",
+  "service": "BEX2",
+  "etd": "01-14 (Thu)",
+  "eta": "03-05 (Fri)",
+  "tt": 50,
+  "rotation": "Busan → Ningbo → Ain Sukhna",
+  "prevEtd": "01-15 (Fri)",
+  "prevEta": "03-05 (Fri)",
+  "prevTt": 49,
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "CMA CGM",
@@ -611,21 +583,6 @@
  },
  {
   "carrier": "CMA CGM",
-  "vessel": "CMA CGM CARMEN",
-  "voyage": "PHX0S0W19",
-  "service": "BEX2",
-  "etd": "01-15 (Fri)",
-  "eta": "03-05 (Fri)",
-  "tt": 49,
-  "rotation": "Busan → Ningbo → Ain Sukhna",
-  "prevEtd": "01-15 (Fri)",
-  "prevEta": "03-05 (Fri)",
-  "prevTt": 49,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "CMA CGM",
   "vessel": "XIN TIAN JIN",
   "voyage": "IEX0R0W19",
   "service": "IEX",
@@ -668,5 +625,80 @@
   "prevTt": 48,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "CMA CGM",
+  "vessel": "PRESIDENT REAGAN",
+  "voyage": "EX10L0W19",
+  "service": "EX1APL",
+  "etd": "01-19 (Tue)",
+  "eta": "03-12 (Fri)",
+  "tt": 52,
+  "rotation": "Busan → Qingdao → Ain Sukhna",
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
+  "carrier": "CMA CGM",
+  "vessel": "CMA CGM HELIUM",
+  "voyage": "0MH3EW1MA",
+  "service": "ACSA1",
+  "etd": "01-20 (Wed)",
+  "eta": "03-12 (Fri)",
+  "tt": 51,
+  "rotation": "Busan → Qingdao → Ain Sukhna",
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
+  "carrier": "CMA CGM",
+  "vessel": "CMA CGM CHILE",
+  "voyage": "AC10N0E19",
+  "service": "ACSA1",
+  "etd": "01-21 (Thu)",
+  "eta": "03-12 (Fri)",
+  "tt": 50,
+  "rotation": "Busan → Qingdao → Ain Sukhna",
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
+  "carrier": "CMA CGM",
+  "vessel": "CMA CGM EUGENIE",
+  "voyage": "PHX0U0W19",
+  "service": "BEX2",
+  "etd": "01-22 (Fri)",
+  "eta": "03-12 (Fri)",
+  "tt": 49,
+  "rotation": "Busan → Ningbo → Ain Sukhna",
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
+  "carrier": "CMA CGM",
+  "vessel": "CMA CGM SYRACUSE",
+  "voyage": "M2X0R0W19",
+  "service": "M2X",
+  "etd": "01-23 (Sat)",
+  "eta": "02-26 (Fri)",
+  "tt": 34,
+  "rotation": "Busan → Shanghai → Ain Sukhna",
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  }
 ]

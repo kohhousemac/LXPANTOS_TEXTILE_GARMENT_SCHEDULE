@@ -1,36 +1,6 @@
 [
  {
   "carrier": "MSK",
-  "vessel": "MAERSK KINLOSS",
-  "voyage": "645E",
-  "etd": "11-12 (Thu)",
-  "eta": "12-07 (Mon)",
-  "tt": 25,
-  "rotation": "",
-  "prevEtd": "11-12 (Thu)",
-  "prevEta": "12-07 (Mon)",
-  "prevTt": 25,
-  "changedFields": [],
-  "status": "departed",
-  "service": ""
- },
- {
-  "carrier": "MSK",
-  "vessel": "MAERSK VIGO",
-  "voyage": "646S",
-  "etd": "11-14 (Sat)",
-  "eta": "12-07 (Mon)",
-  "tt": 23,
-  "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
-  "prevEtd": "11-14 (Sat)",
-  "prevEta": "12-07 (Mon)",
-  "prevTt": 23,
-  "changedFields": [],
-  "status": "departed",
-  "service": ""
- },
- {
-  "carrier": "MSK",
   "vessel": "MAERSK EL BANCO",
   "voyage": "644W",
   "etd": "11-15 (Sun)",
@@ -166,24 +136,6 @@
  },
  {
   "carrier": "MSK",
-  "vessel": "MAERSK KINLOSS",
-  "voyage": "651E",
-  "service": "TP7",
-  "etd": "12-26 (Sat)",
-  "eta": "01-23 (Sat)",
-  "tt": 28,
-  "rotation": "Busan → Ningbo (T/S) → Port Said East",
-  "prevEtd": "12-24 (Thu)",
-  "prevEta": "01-23 (Sat)",
-  "prevTt": 30,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
- },
- {
-  "carrier": "MSK",
   "vessel": "MAERSK VIGO",
   "voyage": "652S",
   "service": "Asia Shuttle 5",
@@ -199,18 +151,39 @@
  },
  {
   "carrier": "MSK",
+  "vessel": "MAERSK KINLOSS",
+  "voyage": "651E",
+  "service": "TP7",
+  "etd": "12-27 (Sun)",
+  "eta": "01-23 (Sat)",
+  "tt": 27,
+  "rotation": "Busan → Ningbo (T/S) → Port Said East",
+  "prevEtd": "12-26 (Sat)",
+  "prevEta": "01-23 (Sat)",
+  "prevTt": 28,
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
+ },
+ {
+  "carrier": "MSK",
   "vessel": "COLORADO EXPRESS",
   "voyage": "652E",
   "service": "TP7",
-  "etd": "12-29 (Tue)",
+  "etd": "12-31 (Thu)",
   "eta": "01-30 (Sat)",
-  "tt": 32,
+  "tt": 30,
   "rotation": "Busan → Ningbo (T/S) → Port Said East",
   "prevEtd": "12-29 (Tue)",
   "prevEta": "01-30 (Sat)",
   "prevTt": 32,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "MSK",
@@ -311,10 +284,10 @@
   "eta": "03-13 (Sat)",
   "tt": 28,
   "rotation": "Busan → Tanjung Pelepas (T/S) → Port Said East",
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
+  "prevEtd": "02-13 (Sat)",
+  "prevEta": "03-13 (Sat)",
+  "prevTt": 28,
   "changedFields": [],
-  "status": "new"
+  "status": "same"
  }
 ]

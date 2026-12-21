@@ -102,23 +102,6 @@
   "status": "departed"
  },
  {
-  "carrier": "HEUNG-A / NAMSUNG / PANOCEAN / SINOKOR",
-  "vessel": "PEGASUS TERA",
-  "voyage": "2626E",
-  "service": "ISS",
-  "etd": "12-20 (Sun)",
-  "eta": "12-23 (Wed)",
-  "tt": 3,
-  "closedCarriers": "HEUNG-A / NAMSUNG / PANOCEAN / SINOKOR",
-  "bookingClosed": true,
-  "altDates": null,
-  "prevEtd": "12-20 (Sun)",
-  "prevEta": "12-23 (Wed)",
-  "prevTt": 3,
-  "changedFields": [],
-  "status": "departed"
- },
- {
   "carrier": "NAMSUNG",
   "vessel": "SKY JADE",
   "voyage": "2620E",
@@ -136,24 +119,21 @@
   "status": "departed"
  },
  {
-  "carrier": "KMTC / NAMSUNG",
+  "carrier": "HEUNG-A / KMTC / NAMSUNG / PANOCEAN / SINOKOR",
   "vessel": "PEGASUS TERA",
   "voyage": "2626E",
   "service": "ISS2",
   "etd": "12-22 (Tue)",
   "eta": "12-25 (Fri)",
   "tt": 3,
-  "closedCarriers": "KMTC",
+  "closedCarriers": "KMTC / NAMSUNG / PANOCEAN",
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "12-21 (Mon)",
-  "prevEta": "12-24 (Thu)",
+  "prevEtd": "12-22 (Tue)",
+  "prevEta": "12-25 (Fri)",
   "prevTt": 3,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "PANOCEAN",
@@ -161,49 +141,36 @@
   "voyage": "2637E",
   "service": "INS",
   "etd": "12-23 (Wed)",
-  "eta": "12-24 (Thu)",
-  "tt": 1,
+  "eta": "12-25 (Fri)",
+  "tt": 2,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
   "prevEtd": "12-23 (Wed)",
   "prevEta": "12-24 (Thu)",
   "prevTt": 1,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
-  "carrier": "KMTC",
+  "carrier": "KMTC / NAMSUNG",
   "vessel": "SUNNY LAUREL",
   "voyage": "2629N",
   "service": "ISS1",
-  "etd": "12-23 (Wed)",
-  "eta": "12-24 (Thu)",
-  "tt": 1,
-  "closedCarriers": "KMTC",
-  "bookingClosed": true,
-  "altDates": null,
-  "prevEtd": "12-23 (Wed)",
-  "prevEta": "12-24 (Thu)",
-  "prevTt": 1,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "NAMSUNG",
-  "vessel": "SUNNY LAUREL",
-  "voyage": "2629N",
   "etd": "12-24 (Thu)",
   "eta": "12-25 (Fri)",
   "tt": 1,
-  "closedCarriers": null,
+  "closedCarriers": "KMTC",
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
+  "prevEtd": "12-24 (Thu)",
+  "prevEta": "12-25 (Fri)",
+  "prevTt": 1,
   "changedFields": [],
-  "status": "new"
+  "status": "same"
  },
  {
   "carrier": "KMTC",
@@ -216,56 +183,17 @@
   "closedCarriers": "KMTC",
   "bookingClosed": true,
   "altDates": null,
-  "prevEtd": "12-24 (Thu)",
+  "prevEtd": "12-25 (Fri)",
   "prevEta": "12-26 (Sat)",
-  "prevTt": 2,
-  "changedFields": [
-   "etd"
-  ],
-  "status": "changed"
- },
- {
-  "carrier": "HEUNG-A / PANOCEAN / SINOKOR",
-  "vessel": "PEGASUS TERA",
-  "voyage": "2627E",
-  "service": "IS1",
-  "etd": "12-27 (Sun)",
-  "eta": "12-29 (Tue)",
-  "tt": 2,
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": null,
-  "prevEtd": "12-27 (Sun)",
-  "prevEta": "12-29 (Tue)",
-  "prevTt": 2,
+  "prevTt": 1,
   "changedFields": [],
   "status": "same"
  },
  {
-  "carrier": "KMTC / NAMSUNG",
+  "carrier": "HEUNG-A / KMTC / NAMSUNG / PANOCEAN / SINOKOR",
   "vessel": "PEGASUS TERA",
   "voyage": "2627E",
   "service": "ISS2",
-  "etd": "12-29 (Tue)",
-  "eta": "12-30 (Wed)",
-  "tt": 1,
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": null,
-  "prevEtd": "12-28 (Mon)",
-  "prevEta": "12-30 (Wed)",
-  "prevTt": 2,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
- },
- {
-  "carrier": "KMTC",
-  "vessel": "SUNNY LAUREL",
-  "voyage": "2630N",
-  "service": "ISS1",
   "etd": "12-29 (Tue)",
   "eta": "12-30 (Wed)",
   "tt": 1,
@@ -296,20 +224,21 @@
   "status": "same"
  },
  {
-  "carrier": "NAMSUNG",
+  "carrier": "KMTC / NAMSUNG",
   "vessel": "SUNNY LAUREL",
   "voyage": "2630N",
+  "service": "ISS1",
   "etd": "12-30 (Wed)",
   "eta": "12-31 (Thu)",
   "tt": 1,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
+  "prevEtd": "12-30 (Wed)",
+  "prevEta": "12-31 (Thu)",
+  "prevTt": 1,
   "changedFields": [],
-  "status": "new"
+  "status": "same"
  },
  {
   "carrier": "KMTC",
@@ -322,6 +251,23 @@
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
+  "prevEtd": "12-31 (Thu)",
+  "prevEta": "01-01 (Fri)",
+  "prevTt": 1,
+  "changedFields": [],
+  "status": "same"
+ },
+ {
+  "carrier": "KMTC",
+  "vessel": "SKY RAINBOW",
+  "voyage": "2616S",
+  "service": "KTX",
+  "etd": "12-31 (Thu)",
+  "eta": "01-10 (Sun)",
+  "tt": 10,
+  "closedCarriers": "KMTC",
+  "bookingClosed": true,
+  "altDates": null,
   "prevEtd": null,
   "prevEta": null,
   "prevTt": null,
@@ -329,41 +275,7 @@
   "status": "new"
  },
  {
-  "carrier": "KMTC",
-  "vessel": "SKY RAINBOW",
-  "voyage": "2616N",
-  "service": "KTX",
-  "etd": "01-01 (Fri)",
-  "eta": "01-11 (Mon)",
-  "tt": 10,
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": null,
-  "prevEtd": "01-01 (Fri)",
-  "prevEta": "01-11 (Mon)",
-  "prevTt": 10,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "HEUNG-A / PANOCEAN / SINOKOR",
-  "vessel": "PEGASUS TERA",
-  "voyage": "2628E",
-  "service": "IS1",
-  "etd": "01-02 (Sat)",
-  "eta": "01-04 (Mon)",
-  "tt": 2,
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": "HEUNG-A/SINOKOR 01-02→01-03",
-  "prevEtd": "01-02 (Sat)",
-  "prevEta": "01-04 (Mon)",
-  "prevTt": 2,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "KMTC / NAMSUNG",
+  "carrier": "HEUNG-A / KMTC / NAMSUNG / PANOCEAN / SINOKOR",
   "vessel": "PEGASUS TERA",
   "voyage": "2628E",
   "service": "ISS2",
@@ -372,27 +284,7 @@
   "tt": 2,
   "closedCarriers": null,
   "bookingClosed": false,
-  "altDates": null,
-  "prevEtd": "01-03 (Sun)",
-  "prevEta": "01-05 (Tue)",
-  "prevTt": 2,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
- },
- {
-  "carrier": "KMTC",
-  "vessel": "SUNNY LAUREL",
-  "voyage": "2701N",
-  "service": "ISS1",
-  "etd": "01-04 (Mon)",
-  "eta": "01-06 (Wed)",
-  "tt": 2,
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": null,
+  "altDates": "HEUNG-A/SINOKOR 01-04→01-05",
   "prevEtd": "01-04 (Mon)",
   "prevEta": "01-06 (Wed)",
   "prevTt": 2,
@@ -410,12 +302,29 @@
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
+  "prevEtd": "01-05 (Tue)",
+  "prevEta": "01-07 (Thu)",
+  "prevTt": 2,
+  "changedFields": [],
+  "status": "same"
+ },
+ {
+  "carrier": "KMTC / NAMSUNG",
+  "vessel": "SUNNY LAUREL",
+  "voyage": "2701N",
+  "service": "ISS1",
+  "etd": "01-05 (Tue)",
+  "eta": "01-06 (Wed)",
+  "tt": 1,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": "01-04 (Mon)",
   "prevEta": "01-06 (Wed)",
   "prevTt": 2,
   "changedFields": [
    "etd",
-   "eta"
+   "tt"
   ],
   "status": "changed"
  },
@@ -437,26 +346,6 @@
   "status": "same"
  },
  {
-  "carrier": "NAMSUNG",
-  "vessel": "SUNNY LAUREL",
-  "voyage": "2631N",
-  "service": "IS2",
-  "etd": "01-06 (Wed)",
-  "eta": "01-07 (Thu)",
-  "tt": 1,
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": null,
-  "prevEtd": "01-05 (Tue)",
-  "prevEta": "01-06 (Wed)",
-  "prevTt": 1,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
- },
- {
   "carrier": "KMTC",
   "vessel": "PEGASUS TERA",
   "voyage": "2629E",
@@ -468,49 +357,27 @@
   "bookingClosed": false,
   "altDates": null,
   "prevEtd": "01-09 (Sat)",
-  "prevEta": "01-10 (Sun)",
-  "prevTt": 1,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
- },
- {
-  "carrier": "HEUNG-A / PANOCEAN / SINOKOR",
-  "vessel": "PEGASUS TERA",
-  "voyage": "2701E",
-  "service": "IS1",
-  "etd": "01-09 (Sat)",
-  "eta": "01-11 (Mon)",
-  "tt": 2,
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": "HEUNG-A/SINOKOR 01-08→01-10",
-  "prevEtd": "01-08 (Fri)",
-  "prevEta": "01-10 (Sun)",
+  "prevEta": "01-11 (Mon)",
   "prevTt": 2,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
-  "carrier": "NAMSUNG",
+  "carrier": "HEUNG-A / NAMSUNG / SINOKOR",
   "vessel": "PEGASUS TERA",
   "voyage": "2701E",
+  "service": "ISS",
   "etd": "01-10 (Sun)",
   "eta": "01-12 (Tue)",
   "tt": 2,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
+  "prevEtd": "01-10 (Sun)",
+  "prevEta": "01-12 (Tue)",
+  "prevTt": 2,
   "changedFields": [],
-  "status": "new"
+  "status": "same"
  },
  {
   "carrier": "KMTC",
@@ -524,15 +391,33 @@
   "bookingClosed": false,
   "altDates": null,
   "prevEtd": "01-11 (Mon)",
-  "prevEta": "01-12 (Tue)",
-  "prevTt": 1,
+  "prevEta": "01-13 (Wed)",
+  "prevTt": 2,
+  "changedFields": [],
+  "status": "same"
+ },
+ {
+  "carrier": "PANOCEAN",
+  "vessel": "PEGASUS TERA",
+  "voyage": "2701E",
+  "service": "IS1",
+  "etd": "01-11 (Mon)",
+  "eta": "01-13 (Wed)",
+  "tt": 2,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "prevEtd": "01-09 (Sat)",
+  "prevEta": "01-11 (Mon)",
+  "prevTt": 2,
   "changedFields": [
+   "etd",
    "eta"
   ],
   "status": "changed"
  },
  {
-  "carrier": "KMTC",
+  "carrier": "KMTC / NAMSUNG",
   "vessel": "SUNNY LAUREL",
   "voyage": "2702N",
   "service": "ISS1",
@@ -549,43 +434,6 @@
   "status": "same"
  },
  {
-  "carrier": "PANOCEAN",
-  "vessel": "PANCON GLORY",
-  "voyage": "2640E",
-  "service": "INS",
-  "etd": "01-13 (Wed)",
-  "eta": "01-12 (Tue)",
-  "tt": -1,
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": null,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "changedFields": [],
-  "status": "new"
- },
- {
-  "carrier": "NAMSUNG",
-  "vessel": "SUNNY LAUREL",
-  "voyage": "2632N",
-  "service": "IS2",
-  "etd": "01-13 (Wed)",
-  "eta": "01-14 (Thu)",
-  "tt": 1,
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": null,
-  "prevEtd": "01-12 (Tue)",
-  "prevEta": "01-13 (Wed)",
-  "prevTt": 1,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
- },
- {
   "carrier": "KMTC",
   "vessel": "PEGASUS TERA",
   "voyage": "2630E",
@@ -596,33 +444,11 @@
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "01-14 (Thu)",
-  "prevEta": "01-16 (Sat)",
-  "prevTt": 2,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
- },
- {
-  "carrier": "HEUNG-A / PANOCEAN / SINOKOR",
-  "vessel": "PEGASUS TERA",
-  "voyage": "2702E",
-  "service": "IS1",
-  "etd": "01-16 (Sat)",
-  "eta": "01-18 (Mon)",
-  "tt": 2,
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": "HEUNG-A/SINOKOR 01-15→01-17",
   "prevEtd": "01-15 (Fri)",
-  "prevEta": "01-18 (Mon)",
-  "prevTt": 3,
-  "changedFields": [
-   "etd"
-  ],
-  "status": "changed"
+  "prevEta": "01-16 (Sat)",
+  "prevTt": 1,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC",
@@ -635,27 +461,28 @@
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
+  "prevEtd": "01-17 (Sun)",
+  "prevEta": "01-18 (Mon)",
+  "prevTt": 1,
   "changedFields": [],
-  "status": "new"
+  "status": "same"
  },
  {
-  "carrier": "NAMSUNG",
+  "carrier": "HEUNG-A / NAMSUNG / SINOKOR",
   "vessel": "PEGASUS TERA",
   "voyage": "2702E",
+  "service": "ISS",
   "etd": "01-17 (Sun)",
   "eta": "01-19 (Tue)",
   "tt": 2,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
+  "prevEtd": "01-17 (Sun)",
+  "prevEta": "01-19 (Tue)",
+  "prevTt": 2,
   "changedFields": [],
-  "status": "new"
+  "status": "same"
  },
  {
   "carrier": "PANOCEAN",
@@ -668,11 +495,31 @@
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
+  "prevEtd": "01-18 (Mon)",
+  "prevEta": "01-19 (Tue)",
+  "prevTt": 1,
   "changedFields": [],
-  "status": "new"
+  "status": "same"
+ },
+ {
+  "carrier": "PANOCEAN",
+  "vessel": "PEGASUS TERA",
+  "voyage": "2702E",
+  "service": "IS1",
+  "etd": "01-18 (Mon)",
+  "eta": "01-20 (Wed)",
+  "tt": 2,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "prevEtd": "01-16 (Sat)",
+  "prevEta": "01-18 (Mon)",
+  "prevTt": 2,
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "KMTC",
@@ -682,6 +529,23 @@
   "etd": "01-18 (Mon)",
   "eta": "01-20 (Wed)",
   "tt": 2,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "prevEtd": "01-18 (Mon)",
+  "prevEta": "01-20 (Wed)",
+  "prevTt": 2,
+  "changedFields": [],
+  "status": "same"
+ },
+ {
+  "carrier": "NAMSUNG",
+  "vessel": "SUNNY LAUREL",
+  "voyage": "2703N",
+  "service": "IS2",
+  "etd": "01-18 (Mon)",
+  "eta": "01-19 (Tue)",
+  "tt": 1,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
