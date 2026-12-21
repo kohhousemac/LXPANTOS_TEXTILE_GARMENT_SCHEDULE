@@ -288,23 +288,23 @@ export async function sendMail(env, to, subject, html, cc = [], inline = [], thr
 // r = {added, merged, errors:[{row, bookingNo, reason}], quiet:{centralAmerica, lcl, departed, noFaster}, registered:[{bl, vessel, voyage, route, etd, eta, carrier}]}
 const UP_TEXT = {
   ko: {
-    cap: '부킹 리스트 등록', added: '등록', merged: '업데이트', errors: '등록 안 됨', quiet: '제외',
+    cap: '부킹 리스트 등록', asOf: (d) => `${d} 스케줄 기준`, added: '등록', merged: '업데이트', errors: '등록 안 됨', quiet: '제외',
     lead: (pics) => `매일 오전 9시(KST)에 홈페이지 스케줄과 비교해, 같은 구간에 더 빨리 도착하는 배가 생기면 ${pics ? '<b>나와 아래 담당자</b>에게' : '<b>나에게</b>'} 메일을 보냅니다. 배가 출항하면 자동으로 빠집니다.`,
     regTitle: '등록된 부킹', errTitle: '등록 안 된 줄', errHint: '엑셀을 고쳐 다시 올리면 이 줄만 새로 등록됩니다.', quietTitle: '확인 대상이 아니라 뺀 줄',
     q: { centralAmerica: '중남미(과테말라·니카라과)', lcl: 'LCL', departed: '이미 출항', noFaster: '더 빠른 배 없는 구간' },
     picTitle: '알림 받는 사람', row: (n) => `${n}행`, more: (n) => `외 ${n}건`,
     reasons: [[/No MBL/i, 'MBL(B/L) 번호가 없음'], [/Route not found/i, '홈페이지 스케줄에 없는 구간'], [/not on the (.+) schedule/i, (m) => `${m[1]} 스케줄에 없는 모선·항차`], [/Schedule data unavailable/i, '스케줄 데이터를 읽지 못함(다음 업로드 때 다시)']],
-    subject: (r, name) => `[LX Pantos] 부킹 리스트 등록 결과 — 등록 ${r.added}건${r.errors.length ? ` · 등록 안 됨 ${r.errors.length}건` : ''} (${name})`,
+    subject: (r, name) => `[LX Pantos] 부킹 리스트 등록 결과 ${md(r.today)} — 등록 ${r.added}건${r.errors.length ? ` · 등록 안 됨 ${r.errors.length}건` : ''} (${name})`,
     foot: '파일은 처리 후 서버에서 삭제됩니다.',
   },
   en: {
-    cap: 'Booking list upload', added: 'Registered', merged: 'Updated', errors: 'Not registered', quiet: 'Left out',
+    cap: 'Booking list upload', asOf: (d) => `schedule as of ${d}`, added: 'Registered', merged: 'Updated', errors: 'Not registered', quiet: 'Left out',
     lead: (pics) => `Every day at 9:00 KST each booking is compared with the homepage schedules. If another sailing on the same route arrives earlier, ${pics ? '<b>you and the PICs below</b> get' : '<b>you</b> get'} a mail. Bookings drop off once the vessel sails.`,
     regTitle: 'Registered bookings', errTitle: 'Rows not registered', errHint: 'Fix these rows and upload again; only they will be added.', quietTitle: 'Left out (not checked)',
     q: { centralAmerica: 'Central America (Guatemala, Nicaragua)', lcl: 'LCL', departed: 'Already sailed', noFaster: 'No faster sailing on route' },
     picTitle: 'Alerts go to', row: (n) => `Row ${n}`, more: (n) => `+${n} more`,
     reasons: [[/No MBL/i, 'No MBL (B/L) number'], [/Route not found/i, 'Route is not on the schedule pages'], [/not on the (.+) schedule/i, (m) => `Vessel/voyage not on the ${m[1]} schedule`]],
-    subject: (r, name) => `[LX Pantos] Booking list upload — ${r.added} registered${r.errors.length ? `, ${r.errors.length} not registered` : ''} (${name})`,
+    subject: (r, name) => `[LX Pantos] Booking list upload ${md(r.today)} — ${r.added} registered${r.errors.length ? `, ${r.errors.length} not registered` : ''} (${name})`,
     foot: 'The file is deleted from the server after processing.',
   },
 };
@@ -353,7 +353,7 @@ export function uploadResultMail(up, r, lang = 'en') {
   <tr><td style="background:#ffffff;border-radius:14px 14px 0 0;border-top:5px solid ${RED};padding:20px 24px 14px">
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
       <td><img src="${LOGO}" alt="LX Pantos" width="120" height="25" style="display:block;border:0"></td>
-      <td style="text-align:right;${cap}">${t.cap}</td>
+      <td style="text-align:right;${cap}">${t.cap}${r.today ? `<br>${t.asOf(md(r.today))}` : ''}</td>
     </tr></table>
   </td></tr>
   <tr><td style="background:#ffffff;padding:4px 24px 16px">

@@ -337,7 +337,7 @@ async function uploadApi(request, env, url) {
   up.state = 'done';
   await env.BOOKINGS.put('up:' + up.id, JSON.stringify(up), { expirationTtl: 86400 });
   await env.BOOKINGS.delete('upf:' + up.id);
-  try { await sendUploadResult(env, up, { added, merged, errors, quiet, registered }); } catch (e) { console.error('upload mail', e); }
+  try { await sendUploadResult(env, up, { added, merged, errors, quiet, registered, today }); } catch (e) { console.error('upload mail', e); }
   await env.BOOKINGS.delete('up:' + up.id);
   return json({ ok: true, added, merged, errors, quiet });
 }
