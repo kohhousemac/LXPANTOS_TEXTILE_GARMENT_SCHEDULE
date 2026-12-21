@@ -130,7 +130,7 @@ td.err{color:var(--bad);font-size:12px}
     <h1><span>LX Pantos</span> Booking Vessel Alerts</h1>
     <div class="muted small whereami"><a href="#" id="signOut2">Sign out</a></div>
   </header>
-  <p class="muted" style="margin:0 0 20px">Pick the customer, tick the HQ PICs who should get the alerts, then upload the booking list (Excel). Files are registered every <b>Mon / Wed / Fri morning (KST)</b>. Every day at 9:00 (KST) each booking is compared with the schedules on lxpantosfashion.co.kr; if another sailing on the same route arrives earlier than the booked vessel (for example after a delay), you and the ticked HQ PICs get a mail with the booking and B/L number. Bookings are removed once their vessel departs.</p>
+  <p class="muted" style="margin:0 0 20px">Pick the customer, tick the HQ PICs who should get the alerts, then upload the booking list (Excel). Files are registered every <b>Mon / Wed / Fri morning (KST)</b>. Every day at 9:00 (KST) each booking is compared with the schedules on lxpantosfashion.co.kr; if another sailing on the same route arrives earlier than the booked vessel (for example after a delay), you and the ticked HQ PICs get a mail with the MBL number. Bookings are removed once their vessel departs.</p>
 
   <section class="card">
     <p class="label"><b>1</b>Customer</p>
@@ -148,7 +148,7 @@ td.err{color:var(--bad);font-size:12px}
 
   <section class="card">
     <h2><b class="step-no">3</b> Booking list upload (Excel)</h2>
-    <p class="muted small" style="margin:0 0 14px">.xlsx, .xls or .csv, any column layout: booking no., B/L no., POL, POD, vessel, voyage (memo optional). The vessel must be on the schedule pages for that route. You get a result mail listing rows that could not be registered. Processed files are deleted from the server; only files still waiting are listed below.</p>
+    <p class="muted small" style="margin:0 0 14px">.xlsx, .xls or .csv, any column layout: <b>MBL no.</b>, POL, POD, vessel, voyage (SO no. and memo optional). Each booking is checked by its MBL number. Left out without listing: Central America (Guatemala, Nicaragua), LCL, vessels already sailed, and routes where no other sailing could arrive earlier. You get a result mail listing the other rows that could not be registered. Processed files are deleted from the server; only files still waiting are listed below.</p>
     <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
       <input type="file" id="upFile" accept=".xlsx,.xls,.csv" style="width:auto">
       <button class="primary" id="upSend">Upload</button>

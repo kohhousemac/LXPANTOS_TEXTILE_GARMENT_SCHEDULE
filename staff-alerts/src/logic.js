@@ -86,3 +86,37 @@ export function evaluate(booking, rows, today) {
 
   return { state, etd, eta, delayDays, candidates, alertKey, carrier: row.carrier || '' };
 }
+
+// ---------- Excel upload filters (user 2026-12-21) ----------
+// Rows that are left out of the booking list quietly (no line in the result mail):
+// Central America (Guatemala, Nicaragua), LCL, vessels already sailed, and
+// bookings on a route where no other sailing could ever beat the booked one.
+
+const CENTRAL_AMERICA = /guatemala|nicaragua|quetzal|corinto|santo\s*tom[aá]s|puerto\s*barrios|managua|\bGT(PRQ|STC|PBR|GUA)\b|\bNI(CIO|MGA|PSN)\b/i;
+export function isCentralAmerica(...texts) {
+  return texts.some((t) => CENTRAL_AMERICA.test(String(t || '')));
+}
+export const routeIsCentralAmerica = (routeId) => /_(gt|ni)[a-z]{3}$/.test(String(routeId || ''));
+
+export function isLcl(row) {
+  if (row.lcl === true || row.lcl === 'Y' || row.lcl === 'y') return true;
+  return [row.type, row.loadType, row.service, row.memo].some((v) => /\bLCL\b|\bCFS\b/i.test(String(v || '')));
+}
+
+// Could any other sailing on the route arrive earlier than the booked one?
+// Looks at sailings leaving from the booked ETD up to two weeks later that are
+// open and have a shorter transit time. None → the vessel will not change.
+export function hasFasterOption(booking, rows, today, windowDays = 14) {
+  const row = findBookedRow(rows, booking);
+  if (!row) return false;
+  const etd = parseDate(row.etd, today), eta = parseDate(row.eta, today);
+  if (!etd || !eta) return false;
+  const tt = daysBetween(etd, eta);
+  const booked = rowKey(row);
+  return rows.some((r) => {
+    if (rowKey(r) === booked || r.bookingClosed || r.status === 'departed') return false;
+    const e = parseDate(r.etd, today), a = parseDate(r.eta, today);
+    if (!e || !a || e < etd || daysBetween(etd, e) > windowDays) return false;
+    return daysBetween(e, a) < tt || a < eta;
+  });
+}

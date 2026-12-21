@@ -93,3 +93,27 @@ test('runs on every real lane file without throwing', () => {
     }
   }
 });
+
+import { isCentralAmerica, routeIsCentralAmerica, isLcl, hasFasterOption } from '../src/logic.js';
+
+test('upload filters: Central America, LCL', () => {
+  assert.ok(isCentralAmerica('HO CHI MINH', 'PUERTO QUETZAL, GUATEMALA'));
+  assert.ok(isCentralAmerica('Corinto, Nicaragua'));
+  assert.ok(isCentralAmerica('', 'NICIO'));
+  assert.ok(!isCentralAmerica('Haiphong', 'Jakarta'));
+  assert.ok(routeIsCentralAmerica('vnsgn_gtprq'));
+  assert.ok(!routeIsCentralAmerica('vnsgn_idjkt'));
+  assert.ok(isLcl({ type: 'LCL' }));
+  assert.ok(isLcl({ lcl: true }));
+  assert.ok(isLcl({ memo: 'CFS cargo' }));
+  assert.ok(!isLcl({ type: 'FCL', memo: '40HC' }));
+});
+
+test('hasFasterOption: only when another open sailing could arrive earlier', () => {
+  const slow = [row('BOOKED SHIP', '001S', '11-12 (Thu)', '11-20 (Fri)'), row('NEXT WEEK', '002S', '11-19 (Thu)', '11-27 (Fri)')];
+  assert.equal(hasFasterOption({ vessel: 'BOOKED SHIP', voyage: '001S' }, slow, today), false);
+  const fast = [...slow, row('DIRECT', '777S', '11-14 (Sat)', '11-18 (Wed)')];
+  assert.equal(hasFasterOption({ vessel: 'BOOKED SHIP', voyage: '001S' }, fast, today), true);
+  const closed = [...slow, row('DIRECT', '777S', '11-14 (Sat)', '11-18 (Wed)', { bookingClosed: true })];
+  assert.equal(hasFasterOption({ vessel: 'BOOKED SHIP', voyage: '001S' }, closed, today), false);
+});

@@ -6,8 +6,8 @@
 // - Also serves MBL / vessel arrival tracking (mbl.js, vessel.js) for the homepage forms (separate feature).
 
 import page from './page.html';
-import { evaluate, todayKST } from './logic.js';
-import { alertMail, sendMail, esc } from './mail.js';
+import { evaluate, todayKST, isCentralAmerica, routeIsCentralAmerica, isLcl, hasFasterOption } from './logic.js';
+import { alertMail, sendMail, esc, uploadResultMail } from './mail.js';
 import { handleMbl, tokenOk } from './mbl.js';
 import { handleVessel } from './vessel.js';
 import { handleMarket } from './market.js';
@@ -262,7 +262,7 @@ async function saveUpload(env, by, name, bytes, { customer, pics }) {
 // Tracker token only:
 // GET  /api/uploads/pending          → {items, routes:[{routeId, label}]}
 // GET  /api/uploads/<id>/file        → original bytes
-// POST /api/uploads/<id>/process     {rows:[{row, bookingNo, bl?, routeId, vessel, voyage?, memo?}], skipped:[{row, bookingNo, reason}]}
+// POST /api/uploads/<id>/process     {rows:[{row, bookingNo(SO), bl(MBL), routeId, vessel, voyage?, memo?, pol?, pod?, lcl?, type?}], skipped:[{row, bookingNo, bl?, pol?, pod?, lcl?, reason}]}
 async function uploadApi(request, env, url) {
   if (url.pathname === '/api/uploads/pending' && request.method === 'GET') {
     const meta = await getData(env, 'route_meta');
@@ -279,60 +279,73 @@ async function uploadApi(request, env, url) {
   if (up.state !== 'pending') return json({ error: 'already ' + up.state }, 409);
   const body = await request.json().catch(() => ({}));
   const clip = (v, n) => String(v ?? '').replace(/[\u0000-\u001f\u007f]+/g, ' ').trim().slice(0, n);
-  const errors = (Array.isArray(body.skipped) ? body.skipped : []).slice(0, 300).map((x) => ({ row: Number(x.row) || 0, bookingNo: clip(x.bookingNo, 40), reason: clip(x.reason, 120) }));
+  // Left out quietly (user 2026-12-21): Central America, LCL, already sailed, no faster sailing possible.
+  // They are only counted in the result mail, not listed.
+  const quiet = { centralAmerica: 0, lcl: 0, departed: 0, noFaster: 0 };
+  const quietReason = (x) => {
+    if (isCentralAmerica(x.pol, x.pod, x.route, x.reason) || routeIsCentralAmerica(x.routeId)) return 'centralAmerica';
+    if (isLcl(x) || /\bLCL\b/i.test(String(x.reason || ''))) return 'lcl';
+    if (/depart|sailed/i.test(String(x.reason || ''))) return 'departed';
+    return null;
+  };
+  // Bookings are checked by MBL (B/L) number; the "booking no." column often holds our own SO numbers.
+  const errors = [];
+  for (const x of (Array.isArray(body.skipped) ? body.skipped : []).slice(0, 300)) {
+    const q = quietReason(x || {});
+    if (q) { quiet[q]++; continue; }
+    errors.push({ row: Number(x.row) || 0, bookingNo: clip(x.bl || x.bookingNo, 60), reason: clip(x.reason, 120) });
+  }
   const labels = await routeLabels(env);
   const country = await countryOf(env, up.by);
   const existing = (await listBookings(env)).filter((b) => b.state !== 'cancelled' && b.state !== 'departed');
   const today = todayKST();
   const lanes = {};
   let added = 0, merged = 0;
+  const registered = [];
   for (const row of (Array.isArray(body.rows) ? body.rows : []).slice(0, 300)) {
-    const err = (reason) => errors.push({ row: Number(row.row) || 0, bookingNo: clip(row.bookingNo, 40), reason });
-    const bookingNo = clip(row.bookingNo, 40), bl = clip(row.bl, 60), memo = clip(row.memo, 80);
-    if (!bookingNo) { err('No booking number'); continue; }
+    const soNo = clip(row.bookingNo, 40), bl = clip(row.bl, 60), memo = clip(row.memo, 80);
+    const err = (reason) => errors.push({ row: Number(row.row) || 0, bookingNo: bl || soNo, reason });
+    const q = quietReason(row);
+    if (q) { quiet[q]++; continue; }
+    if (!bl) { err('No MBL (B/L) number'); continue; }
     if (!ROUTE_RE.test(row.routeId || '') || !labels[row.routeId]) { err('Route not found on the schedule pages'); continue; }
-    const dup = existing.find((b) => b.bookingNo === bookingNo && b.customer === up.customer);
-    if (dup) {   // same booking again: keep it, refresh the reference fields
-      if (bl) dup.bl = bl; if (memo) dup.memo = memo;
+    if (isCentralAmerica(labels[row.routeId])) { quiet.centralAmerica++; continue; }
+    const key = bl.toUpperCase().replace(/\s+/g, '');
+    const dup = existing.find((b) => b.customer === up.customer && String(b.bl || '').toUpperCase().replace(/\s+/g, '') === key);
+    if (dup) {   // same MBL again: keep it, refresh the reference fields
+      if (soNo) dup.soNo = soNo; if (memo) dup.memo = memo;
       dup.pics = [...new Set([...(dup.pics || []), ...(up.pics || [])])];
       await putBooking(env, dup); merged++; continue;
     }
     try { lanes[row.routeId] ??= await getData(env, row.routeId); } catch { err('Schedule data unavailable'); continue; }
+    const booked = { vessel: clip(row.vessel, 60), voyage: clip(row.voyage, 30) };
     // Booked sailing taken from the live schedule, so origEta is what the schedule says now.
-    const ev = evaluate({ vessel: clip(row.vessel, 60), voyage: clip(row.voyage, 30) }, lanes[row.routeId], today);
-    if (ev.state === 'missing') { err(`Vessel ${clip(row.vessel, 60)} ${clip(row.voyage, 30)} is not on the ${labels[row.routeId]} schedule`); continue; }
-    if (ev.state === 'departed') { err('Vessel has already departed'); continue; }
+    const ev = evaluate(booked, lanes[row.routeId], today);
+    if (ev.state === 'missing') { err(`Vessel ${booked.vessel} ${booked.voyage} is not on the ${labels[row.routeId]} schedule`); continue; }
+    if (ev.state === 'departed') { quiet.departed++; continue; }
+    if (!hasFasterOption(booked, lanes[row.routeId], today)) { quiet.noFaster++; continue; }
     const b = {
-      id: crypto.randomUUID(), customer: up.customer, country, bookingNo, bl, memo, routeId: row.routeId, carrier: ev.carrier,
-      vessel: clip(row.vessel, 60), voyage: clip(row.voyage, 30), origEtd: ev.etd, origEta: ev.eta,
+      id: crypto.randomUUID(), customer: up.customer, country, bookingNo: bl, bl, soNo, memo, routeId: row.routeId, carrier: ev.carrier,
+      vessel: booked.vessel, voyage: booked.voyage, origEtd: ev.etd, origEta: ev.eta,
       notify: [up.by], pics: up.pics || [], booker: up.by, createdBy: up.by, source: 'excel:' + up.name,
       createdAt: new Date().toISOString(), state: 'ok', currentEta: ev.eta, currentEtd: ev.etd, delayDays: 0, candidates: [],
     };
     await putBooking(env, b); existing.push(b); added++;
+    registered.push({ bl, vessel: b.vessel, voyage: b.voyage, carrier: b.carrier, route: labels[row.routeId], etd: b.origEtd, eta: b.origEta });
   }
   // Mark done before deleting so a retry can't register twice.
   up.state = 'done';
   await env.BOOKINGS.put('up:' + up.id, JSON.stringify(up), { expirationTtl: 86400 });
   await env.BOOKINGS.delete('upf:' + up.id);
-  try { await uploadResultMail(env, up, { added, merged, errors }); } catch (e) { console.error('upload mail', e); }
+  try { await sendUploadResult(env, up, { added, merged, errors, quiet, registered }); } catch (e) { console.error('upload mail', e); }
   await env.BOOKINGS.delete('up:' + up.id);
-  return json({ ok: true, added, merged, errors });
+  return json({ ok: true, added, merged, errors, quiet });
 }
 
-async function uploadResultMail(env, up, r) {
-  const td = 'padding:7px 10px;border-top:1px solid #e6e1d8;font-size:13px;color:#1c1a17';
-  const rows = r.errors.slice(0, 100).map((e) => `<tr><td style="${td}">${e.row || ''}</td><td style="${td}">${esc(e.bookingNo)}</td><td style="${td}">${esc(e.reason)}</td></tr>`).join('');
-  const html = `<!doctype html><html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"></head>
-<body style="margin:0;padding:20px 12px;background:#f4f1ec;font-family:'Malgun Gothic','Apple SD Gothic Neo','Segoe UI',Arial,sans-serif">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:640px;margin:0 auto;background:#ffffff;border-top:5px solid #a50034">
-<tr><td style="padding:20px 22px">
-<div style="font-size:12px;color:#8a847a;letter-spacing:1px">BOOKING VESSEL ALERTS · EXCEL UPLOAD</div>
-<div style="font-size:20px;font-weight:bold;color:#1c1a17;margin-top:6px">${esc(up.name)} (${esc(up.customer)})</div>
-<div style="font-size:14px;color:#3a362f;margin-top:10px"><b>${r.added}</b> bookings registered · <b>${r.merged}</b> already registered (updated) · <b style="color:#c0392b">${r.errors.length}</b> not registered</div>
-<div style="font-size:13px;color:#3a362f;margin-top:6px">Alerts go to you${(up.pics || []).length ? ' and ' + esc(up.pics.join(', ')) : ''} when a sailing on the same route arrives earlier than the booked vessel (checked every day 9:00 KST).</div>
-${rows ? `<div style="font-size:14px;font-weight:bold;margin:18px 0 6px">Not registered</div><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border:1px solid #e6e1d8"><tr><td style="padding:7px 10px;font-size:11px;color:#8a847a">ROW</td><td style="padding:7px 10px;font-size:11px;color:#8a847a">BOOKING</td><td style="padding:7px 10px;font-size:11px;color:#8a847a">REASON</td></tr>${rows}</table>` : ''}
-</td></tr></table></body></html>`;
-  await sendMail(env, [up.by], `[LX Pantos] Booking upload processed — ${r.added} registered, ${r.errors.length} not registered (${up.name})`, html);
+async function sendUploadResult(env, up, r) {
+  const lang = (await countryOf(env, up.by)) === 'kr' ? 'ko' : 'en';
+  const { subject, html } = uploadResultMail(up, r, lang);
+  await sendMail(env, [up.by], subject, html);
 }
 
 // ---------- HTTP ----------

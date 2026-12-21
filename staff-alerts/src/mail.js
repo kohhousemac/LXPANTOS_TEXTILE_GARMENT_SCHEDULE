@@ -14,7 +14,7 @@ const TEXT = {
   en: {
     subject: 'Vessel change', earlier: (d) => `${d}d earlier`, closed: 'closed', switch: 'Switch', open: 'Open booking',
     lead: (delayed) => `${delayed ? 'The vessel on your booking has been delayed, and ' : ''}<b>${delayed ? 'another' : 'Another'} sailing on the same route arrives earlier</b> than your booked vessel. Please review switching to a different vessel.`,
-    customer: 'Customer', bookingNo: 'Booking No.', bl: 'B/L No.', route: 'Route', booked: 'Booked vessel', eta: 'ETA',
+    customer: 'Customer', bookingNo: 'SO No.', bl: 'MBL No.', route: 'Route', booked: 'Booked vessel', eta: 'ETA',
     slipped: (o, n, d) => `At booking ${o} → now <b style="color:#c0392b">${n} (+${d} days)</b>`,
     table: 'Sailings arriving earlier', cols: ['Carrier', 'Vessel / Voyage', 'ETD', 'ETA', 'Gain'],
     foot: 'Carrier contracts, rates and space are not checked. Please confirm with the carrier before switching.',
@@ -22,7 +22,7 @@ const TEXT = {
   ko: {
     subject: '모선 변경', earlier: (d) => `${d}일 빠름`, closed: '부킹 불가', switch: '이 배로 변경', open: '부킹 열기',
     lead: (delayed) => `${delayed ? '부킹하신 모선의 도착이 늦어졌고, ' : ''}<b>같은 구간에 더 빨리 도착하는 스케쥴</b>이 있습니다. 타 모선으로 변경을 검토해 주세요.`,
-    customer: '고객사', bookingNo: '부킹번호', bl: 'B/L 번호', route: '구간', booked: '부킹 모선', eta: '도착 예정(ETA)',
+    customer: '고객사', bookingNo: 'SO 번호', bl: 'MBL 번호', route: '구간', booked: '부킹 모선', eta: '도착 예정(ETA)',
     slipped: (o, n, d) => `부킹 시 ${o} → 현재 <b style="color:#c0392b">${n} (${d}일 지연)</b>`,
     table: '더 빨리 도착하는 스케쥴', cols: ['선사', '모선 / 항차', 'ETD', 'ETA', '차이'],
     foot: '선사 계약·운임·잔여 선복은 확인되지 않은 정보이니 변경 전 선사에 확인해 주세요.',
@@ -74,7 +74,8 @@ function textFor(lang) {
 export function alertMail(booking, ev, routeLabel, lang = 'en') {
   const t = textFor(lang);
   const delayed = ev.delayDays > 0;
-  const subject = `[${t.subject}] ${booking.customer ? booking.customer + ' · ' : ''}${booking.bookingNo}`;
+  const subject = `[${t.subject}] ${booking.customer ? booking.customer + ' · ' : ''}${booking.bl || booking.bookingNo}`;
+  const so = booking.soNo || (booking.bl && booking.bookingNo !== booking.bl ? booking.bookingNo : '');
   const best = Math.max(0, ...ev.candidates.map((c) => c.daysEarlier || 0));
   const font = "font-family:'Segoe UI','Malgun Gothic','Apple SD Gothic Neo',Pretendard,Arial,sans-serif";
   const muted = 'color:#8a847a';
@@ -120,8 +121,8 @@ export function alertMail(booking, ev, routeLabel, lang = 'en') {
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#faf8f4;border-radius:10px;border-left:4px solid ${RED}">
       <tr><td style="padding:12px 16px">
         <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
-          ${info(t.bookingNo, `<b>${esc(booking.bookingNo)}</b>${booking.memo ? ` <span style="${muted}">· ${esc(booking.memo)}</span>` : ''}`)}
-          ${booking.bl ? info(t.bl, `<b>${esc(booking.bl)}</b>`) : ''}
+          ${info(t.bl, `<b>${esc(booking.bl || booking.bookingNo)}</b>${booking.memo ? ` <span style="${muted}">· ${esc(booking.memo)}</span>` : ''}`)}
+          ${so ? info(t.bookingNo, esc(so)) : ''}
           ${info(t.route, esc(routeLabel))}
           ${info(t.booked, `${esc(booking.carrier)} · <b>${esc(booking.vessel)}</b> ${esc(booking.voyage)}`)}
           ${info(t.eta, delayed ? t.slipped(md(booking.origEta), md(ev.eta), ev.delayDays) : `<b>${md(ev.eta)}</b>`)}
@@ -281,4 +282,97 @@ export async function sendMail(env, to, subject, html, cc = [], inline = [], thr
   if (!env.SMTP_USER || !env.SMTP_PASS) throw new Error('Gmail is not set up (SMTP_USER / SMTP_PASS).');
   await smtpSend(env, to, subject, html, cc, inline, thread);
   return { sent: true };
+}
+
+// ---------- Excel upload result mail (redesigned 2026-12-21) ----------
+// r = {added, merged, errors:[{row, bookingNo, reason}], quiet:{centralAmerica, lcl, departed, noFaster}, registered:[{bl, vessel, voyage, route, etd, eta, carrier}]}
+const UP_TEXT = {
+  ko: {
+    cap: '부킹 리스트 등록', added: '등록', merged: '업데이트', errors: '등록 안 됨', quiet: '제외',
+    lead: (pics) => `매일 오전 9시(KST)에 홈페이지 스케줄과 비교해, 같은 구간에 더 빨리 도착하는 배가 생기면 ${pics ? '<b>나와 아래 담당자</b>에게' : '<b>나에게</b>'} 메일을 보냅니다. 배가 출항하면 자동으로 빠집니다.`,
+    regTitle: '등록된 부킹', errTitle: '등록 안 된 줄', errHint: '엑셀을 고쳐 다시 올리면 이 줄만 새로 등록됩니다.', quietTitle: '확인 대상이 아니라 뺀 줄',
+    q: { centralAmerica: '중남미(과테말라·니카라과)', lcl: 'LCL', departed: '이미 출항', noFaster: '더 빠른 배 없는 구간' },
+    picTitle: '알림 받는 사람', row: (n) => `${n}행`, more: (n) => `외 ${n}건`,
+    reasons: [[/No MBL/i, 'MBL(B/L) 번호가 없음'], [/Route not found/i, '홈페이지 스케줄에 없는 구간'], [/not on the (.+) schedule/i, (m) => `${m[1]} 스케줄에 없는 모선·항차`], [/Schedule data unavailable/i, '스케줄 데이터를 읽지 못함(다음 업로드 때 다시)']],
+    subject: (r, name) => `[LX Pantos] 부킹 리스트 등록 결과 — 등록 ${r.added}건${r.errors.length ? ` · 등록 안 됨 ${r.errors.length}건` : ''} (${name})`,
+    foot: '파일은 처리 후 서버에서 삭제됩니다.',
+  },
+  en: {
+    cap: 'Booking list upload', added: 'Registered', merged: 'Updated', errors: 'Not registered', quiet: 'Left out',
+    lead: (pics) => `Every day at 9:00 KST each booking is compared with the homepage schedules. If another sailing on the same route arrives earlier, ${pics ? '<b>you and the PICs below</b> get' : '<b>you</b> get'} a mail. Bookings drop off once the vessel sails.`,
+    regTitle: 'Registered bookings', errTitle: 'Rows not registered', errHint: 'Fix these rows and upload again; only they will be added.', quietTitle: 'Left out (not checked)',
+    q: { centralAmerica: 'Central America (Guatemala, Nicaragua)', lcl: 'LCL', departed: 'Already sailed', noFaster: 'No faster sailing on route' },
+    picTitle: 'Alerts go to', row: (n) => `Row ${n}`, more: (n) => `+${n} more`,
+    reasons: [[/No MBL/i, 'No MBL (B/L) number'], [/Route not found/i, 'Route is not on the schedule pages'], [/not on the (.+) schedule/i, (m) => `Vessel/voyage not on the ${m[1]} schedule`]],
+    subject: (r, name) => `[LX Pantos] Booking list upload — ${r.added} registered${r.errors.length ? `, ${r.errors.length} not registered` : ''} (${name})`,
+    foot: 'The file is deleted from the server after processing.',
+  },
+};
+
+export function uploadResultMail(up, r, lang = 'en') {
+  const t = UP_TEXT[lang] || UP_TEXT.en;
+  const font = "font-family:'Malgun Gothic','Apple SD Gothic Neo','Segoe UI',Pretendard,Arial,sans-serif";
+  const muted = 'color:#8a847a';
+  const cap = `${muted};font-size:11px;letter-spacing:.06em;text-transform:uppercase`;
+  const pill = (txt, bg, fg) => `<span style="display:inline-block;background:${bg};color:${fg};font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;white-space:nowrap;margin:0 4px 6px 0">${txt}</span>`;
+  const reason = (s) => {
+    for (const [re, out] of t.reasons) { const m = re.exec(s || ''); if (m) return typeof out === 'function' ? out(m) : out; }
+    return s || '';
+  };
+  const q = r.quiet || {};
+  const quietN = ['centralAmerica', 'lcl', 'departed', 'noFaster'].reduce((n, k) => n + (q[k] || 0), 0);
+  const pics = up.pics || [];
+
+  const tile = (n, label, fg, bg) => `<td width="25%" style="padding:0 4px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:${bg};border-radius:10px"><tr><td style="padding:12px 6px;text-align:center">
+    <div style="font-size:24px;font-weight:800;color:${fg};line-height:1.1">${n}</div><div style="font-size:11px;color:${fg};margin-top:4px;opacity:.85">${label}</div></td></tr></table></td>`;
+
+  const section = (title, body, hint = '') => `<tr><td style="background:#ffffff;padding:6px 24px 16px">
+    <div style="font-size:15px;font-weight:700;color:#1c1a17;margin:0 0 ${hint ? 2 : 10}px">${title}</div>
+    ${hint ? `<div style="font-size:12px;${muted};margin:0 0 10px">${hint}</div>` : ''}${body}</td></tr>`;
+
+  const reg = (r.registered || []).slice(0, 40);
+  const regRows = reg.map((b, i) => `<tr><td style="padding:10px 0;${i ? 'border-top:1px solid #efebe4;' : ''}vertical-align:top">
+      <div style="font-size:14px;font-weight:700;color:#1c1a17">${esc(b.bl)}</div>
+      <div style="font-size:12px;${muted};margin-top:2px">${esc(b.route || '')}</div></td>
+    <td style="padding:10px 0;${i ? 'border-top:1px solid #efebe4;' : ''}vertical-align:top;text-align:right">
+      <div style="font-size:13px;color:#1c1a17">${esc(b.carrier ? b.carrier + ' · ' : '')}<b>${esc(b.vessel)}</b> ${esc(b.voyage || '')}</div>
+      <div style="font-size:12px;color:#4a463f;margin-top:2px">ETD ${md(b.etd)} → ETA <b>${md(b.eta)}</b></div></td></tr>`).join('');
+  const more = (r.registered || []).length - reg.length;
+
+  const errs = r.errors.slice(0, 60);
+  const errRows = errs.map((e) => `<tr><td style="padding:0 0 8px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#fdf3f2;border-radius:8px;border-left:3px solid #c0392b"><tr>
+      <td style="padding:9px 12px;font-size:12px;${muted};white-space:nowrap;width:1%;vertical-align:top">${e.row ? t.row(e.row) : ''}</td>
+      <td style="padding:9px 12px 9px 0;vertical-align:top"><div style="font-size:13px;font-weight:700;color:#1c1a17">${esc(e.bookingNo || '-')}</div>
+      <div style="font-size:12px;color:#8e2a20;margin-top:2px">${esc(reason(e.reason))}</div></td></tr></table></td></tr>`).join('');
+
+  const quietPills = ['centralAmerica', 'lcl', 'departed', 'noFaster'].filter((k) => q[k] > 0)
+    .map((k) => pill(`${t.q[k]} ${q[k]}`, '#f1eee8', '#6b655b')).join('');
+
+  const html = `<div style="background:#f4f1ec;padding:24px 12px;${font}">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:640px;margin:0 auto;border-collapse:collapse">
+  <tr><td style="background:#ffffff;border-radius:14px 14px 0 0;border-top:5px solid ${RED};padding:20px 24px 14px">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+      <td><img src="${LOGO}" alt="LX Pantos" width="120" height="25" style="display:block;border:0"></td>
+      <td style="text-align:right;${cap}">${t.cap}</td>
+    </tr></table>
+  </td></tr>
+  <tr><td style="background:#ffffff;padding:4px 24px 16px">
+    <div style="${cap}">${esc(up.customer)}</div>
+    <div style="font-size:20px;font-weight:800;color:#1c1a17;line-height:1.35;margin-top:4px;word-break:break-all">${esc(up.name)}</div>
+    <p style="font-size:13px;line-height:1.65;color:#3a362f;margin:10px 0 0">${t.lead(pics.length > 0)}</p>
+  </td></tr>
+  <tr><td style="background:#ffffff;padding:0 20px 18px">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+      ${tile(r.added, t.added, '#1f7a3a', '#e6f4ea')}${tile(r.merged, t.merged, '#1f4e79', '#e7f0f8')}${tile(r.errors.length, t.errors, r.errors.length ? '#b3261e' : '#8a847a', r.errors.length ? '#fdecee' : '#f4f1ec')}${tile(quietN, t.quiet, '#6b655b', '#f1eee8')}
+    </tr></table>
+  </td></tr>
+  ${reg.length ? section(t.regTitle, `<table role="presentation" width="100%" cellpadding="0" cellspacing="0">${regRows}</table>${more > 0 ? `<div style="font-size:12px;${muted};margin-top:6px">${t.more(more)}</div>` : ''}`) : ''}
+  ${errs.length ? section(t.errTitle, `<table role="presentation" width="100%" cellpadding="0" cellspacing="0">${errRows}</table>${r.errors.length > errs.length ? `<div style="font-size:12px;${muted}">${t.more(r.errors.length - errs.length)}</div>` : ''}`, t.errHint) : ''}
+  ${quietN ? section(t.quietTitle, `<div>${quietPills}</div>`) : ''}
+  ${section(t.picTitle, `<div>${[up.by, ...pics.filter((p) => p !== up.by)].map((e) => pill(esc(e), '#faf8f4', '#3a362f')).join('')}</div>`)}
+  <tr><td style="background:#ffffff;padding:0 24px 10px;border-radius:0 0 14px 14px">&nbsp;</td></tr>
+  <tr><td style="padding:16px 24px 0;font-size:11px;line-height:1.6;${muted};text-align:center">${t.foot}<br>LX Pantos Textile / Garment Schedule · Booking Vessel Alerts</td></tr>
+</table>
+</div>`;
+  return { subject: t.subject(r, up.name), html };
 }
