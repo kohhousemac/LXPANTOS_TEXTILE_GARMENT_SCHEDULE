@@ -349,20 +349,6 @@
  },
  {
   "carrier": "SITC",
-  "vessel": "KOTA NAZAR",
-  "voyage": "2653S",
-  "service": "CVS2",
-  "etd": "01-09 (Sat)",
-  "eta": "01-14 (Thu)",
-  "tt": 5,
-  "prevEtd": "01-09 (Sat)",
-  "prevEta": "01-14 (Thu)",
-  "prevTt": 5,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "SITC",
   "vessel": "SITC SHANDONG",
   "voyage": "2628S",
   "service": "VTX3",
@@ -374,6 +360,23 @@
   "prevTt": 9,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "KOTA NAZAR",
+  "voyage": "2653S",
+  "service": "CVS2",
+  "etd": "01-10 (Sun)",
+  "eta": "01-15 (Fri)",
+  "tt": 5,
+  "prevEtd": "01-09 (Sat)",
+  "prevEta": "01-14 (Thu)",
+  "prevTt": 5,
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",
@@ -457,13 +460,13 @@
   "voyage": "2702S",
   "service": "VTX1",
   "etd": "01-21 (Thu)",
-  "eta": "01-24 (Sun)",
-  "tt": 3,
-  "prevEtd": "01-20 (Wed)",
+  "eta": "01-26 (Tue)",
+  "tt": 5,
+  "prevEtd": "01-21 (Thu)",
   "prevEta": "01-24 (Sun)",
-  "prevTt": 4,
+  "prevTt": 3,
   "changedFields": [
-   "etd",
+   "eta",
    "tt"
   ],
   "status": "changed"
@@ -510,20 +513,6 @@
   "prevEtd": "01-24 (Sun)",
   "prevEta": "01-29 (Fri)",
   "prevTt": 5,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "SITC",
-  "vessel": "TBN",
-  "voyage": "2702SS",
-  "service": "VTX2",
-  "etd": "01-28 (Thu)",
-  "eta": "02-05 (Fri)",
-  "tt": 8,
-  "prevEtd": "01-28 (Thu)",
-  "prevEta": "02-05 (Fri)",
-  "prevTt": 8,
   "changedFields": [],
   "status": "same"
  },

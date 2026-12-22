@@ -116,14 +116,17 @@
   "vessel": "MAERSK CHATTOGRAM",
   "voyage": "638N",
   "service": "SH2-SH2",
-  "etd": "12-30 (Wed)",
+  "etd": "12-31 (Thu)",
   "eta": "01-06 (Wed)",
-  "tt": 7,
+  "tt": 6,
   "prevEtd": "12-30 (Wed)",
   "prevEta": "01-06 (Wed)",
   "prevTt": 7,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",
@@ -131,13 +134,16 @@
   "voyage": "2633N",
   "service": "CJV6",
   "etd": "12-31 (Thu)",
-  "eta": "01-14 (Thu)",
-  "tt": 14,
+  "eta": "01-15 (Fri)",
+  "tt": 15,
   "prevEtd": "12-31 (Thu)",
   "prevEta": "01-14 (Thu)",
   "prevTt": 14,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",
@@ -145,13 +151,16 @@
   "voyage": "2701N",
   "service": "CJV7",
   "etd": "01-09 (Sat)",
-  "eta": "01-12 (Tue)",
-  "tt": 3,
+  "eta": "01-13 (Wed)",
+  "tt": 4,
   "prevEtd": "01-09 (Sat)",
   "prevEta": "01-12 (Tue)",
   "prevTt": 3,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "MSK",
@@ -168,20 +177,6 @@
   "status": "same"
  },
  {
-  "carrier": "SITC",
-  "vessel": "SITC QINGDAO",
-  "voyage": "2701N",
-  "service": "CJV6",
-  "etd": "01-14 (Thu)",
-  "eta": "01-28 (Thu)",
-  "tt": 14,
-  "prevEtd": "01-14 (Thu)",
-  "prevEta": "01-28 (Thu)",
-  "prevTt": 14,
-  "changedFields": [],
-  "status": "same"
- },
- {
   "carrier": "MSK",
   "vessel": "MCC CEBU",
   "voyage": "647N",
@@ -194,6 +189,23 @@
   "prevTt": 10,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "SITC QINGDAO",
+  "voyage": "2701N",
+  "service": "CJV6",
+  "etd": "01-17 (Sun)",
+  "eta": "01-28 (Thu)",
+  "tt": 11,
+  "prevEtd": "01-14 (Thu)",
+  "prevEta": "01-28 (Thu)",
+  "prevTt": 14,
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",
@@ -214,14 +226,17 @@
   "vessel": "SITC MINHE",
   "voyage": "2703N",
   "service": "CJV6",
-  "etd": "01-21 (Thu)",
+  "etd": "01-22 (Fri)",
   "eta": "02-03 (Wed)",
-  "tt": 13,
+  "tt": 12,
   "prevEtd": "01-21 (Thu)",
   "prevEta": "02-03 (Wed)",
   "prevTt": 13,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",

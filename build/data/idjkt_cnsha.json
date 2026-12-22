@@ -283,6 +283,23 @@
   "status": "same"
  },
  {
+  "carrier": "NAMSUNG",
+  "vessel": "AS CASPRIA",
+  "voyage": "0383N",
+  "service": "KCI",
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "etd": "12-29 (Tue)",
+  "eta": "01-19 (Tue)",
+  "tt": 21,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
   "carrier": "HEUNG-A / SINOKOR",
   "vessel": "CHENNAI VOYAGER",
   "voyage": "2611N",
@@ -403,23 +420,6 @@
  },
  {
   "carrier": "HEUNG-A / SINOKOR",
-  "vessel": "HEUNG-A BANGKOK",
-  "voyage": "2701N",
-  "service": "PCI2",
-  "etd": "01-08 (Fri)",
-  "eta": "01-21 (Thu)",
-  "tt": 13,
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": null,
-  "prevEtd": "01-08 (Fri)",
-  "prevEta": "01-21 (Thu)",
-  "prevTt": 13,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "HEUNG-A / SINOKOR",
   "vessel": "QINGDAO VOYAGER",
   "voyage": "2610N",
   "service": "PCI",
@@ -434,6 +434,26 @@
   "prevTt": 12,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "HEUNG-A / SINOKOR",
+  "vessel": "HEUNG-A BANGKOK",
+  "voyage": "2701N",
+  "service": "PCI2",
+  "etd": "01-10 (Sun)",
+  "eta": "01-23 (Sat)",
+  "tt": 13,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "prevEtd": "01-08 (Fri)",
+  "prevEta": "01-21 (Thu)",
+  "prevTt": 13,
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "HEUNG-A / NAMSUNG / SINOKOR",

@@ -243,13 +243,16 @@
   "voyage": "2632S",
   "service": "CJV6",
   "etd": "12-26 (Sat)",
-  "eta": "12-31 (Thu)",
-  "tt": 5,
+  "eta": "01-01 (Fri)",
+  "tt": 6,
   "prevEtd": "12-26 (Sat)",
   "prevEta": "12-31 (Thu)",
   "prevTt": 5,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",
@@ -419,28 +422,17 @@
   "vessel": "SITC QINGDAO",
   "voyage": "2632S",
   "service": "CJV2",
-  "etd": "01-10 (Sun)",
-  "eta": "01-15 (Fri)",
+  "etd": "01-13 (Wed)",
+  "eta": "01-18 (Mon)",
   "tt": 5,
   "prevEtd": "01-10 (Sun)",
   "prevEta": "01-15 (Fri)",
   "prevTt": 5,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "SITC",
-  "vessel": "TBN",
-  "voyage": "2703S",
-  "service": "CJV5(SNL)",
-  "etd": "01-15 (Fri)",
-  "eta": "01-19 (Tue)",
-  "tt": 4,
-  "prevEtd": "01-15 (Fri)",
-  "prevEta": "01-19 (Tue)",
-  "prevTt": 4,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",
@@ -462,20 +454,6 @@
  },
  {
   "carrier": "SITC",
-  "vessel": "SITC MINHE",
-  "voyage": "2702S",
-  "service": "CJV6",
-  "etd": "01-16 (Sat)",
-  "eta": "01-22 (Fri)",
-  "tt": 6,
-  "prevEtd": "01-16 (Sat)",
-  "prevEta": "01-22 (Fri)",
-  "prevTt": 6,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "SITC",
   "vessel": "SITC SHENZHEN",
   "voyage": "2702S",
   "service": "CJV3",
@@ -487,6 +465,23 @@
   "prevTt": 4,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "SITC MINHE",
+  "voyage": "2702S",
+  "service": "CJV6",
+  "etd": "01-17 (Sun)",
+  "eta": "01-22 (Fri)",
+  "tt": 5,
+  "prevEtd": "01-16 (Sat)",
+  "prevEta": "01-22 (Fri)",
+  "prevTt": 6,
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",
@@ -529,20 +524,6 @@
   "tt": 4,
   "prevEtd": "01-21 (Thu)",
   "prevEta": "01-25 (Mon)",
-  "prevTt": 4,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "SITC",
-  "vessel": "SIRI BHUM",
-  "voyage": "2703S",
-  "service": "CJV5(SNL)",
-  "etd": "01-22 (Fri)",
-  "eta": "01-26 (Tue)",
-  "tt": 4,
-  "prevEtd": "01-22 (Fri)",
-  "prevEta": "01-26 (Tue)",
   "prevTt": 4,
   "changedFields": [],
   "status": "same"

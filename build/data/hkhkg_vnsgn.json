@@ -174,16 +174,19 @@
   "voyage": "2615S",
   "service": "KVT",
   "etd": "12-28 (Mon)",
-  "eta": "12-30 (Wed)",
-  "tt": 2,
+  "eta": "12-31 (Thu)",
+  "tt": 3,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
   "prevEtd": "12-28 (Mon)",
   "prevEta": "12-30 (Wed)",
   "prevTt": 2,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "KMTC",
@@ -292,23 +295,6 @@
  },
  {
   "carrier": "KMTC",
-  "vessel": "SYMEON P",
-  "voyage": "040S",
-  "service": "CT2",
-  "etd": "01-10 (Sun)",
-  "eta": "01-14 (Thu)",
-  "tt": 4,
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": null,
-  "prevEtd": "01-10 (Sun)",
-  "prevEta": "01-14 (Thu)",
-  "prevTt": 4,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "KMTC",
   "vessel": "PANCON BRIDGE",
   "voyage": "2701S",
   "service": "KVT",
@@ -323,6 +309,26 @@
   "prevTt": 2,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "KMTC",
+  "vessel": "SYMEON P",
+  "voyage": "040S",
+  "service": "CT2",
+  "etd": "01-11 (Mon)",
+  "eta": "01-14 (Thu)",
+  "tt": 3,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "prevEtd": "01-10 (Sun)",
+  "prevEta": "01-14 (Thu)",
+  "prevTt": 4,
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "KMTC",
@@ -366,8 +372,8 @@
   "vessel": "KMTC PUSAN",
   "voyage": "2701S",
   "service": "KVT",
-  "etd": "01-18 (Mon)",
-  "eta": "01-20 (Wed)",
+  "etd": "01-19 (Tue)",
+  "eta": "01-21 (Thu)",
   "tt": 2,
   "closedCarriers": null,
   "bookingClosed": false,
@@ -375,8 +381,11 @@
   "prevEtd": "01-18 (Mon)",
   "prevEta": "01-20 (Wed)",
   "prevTt": 2,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "KMTC",

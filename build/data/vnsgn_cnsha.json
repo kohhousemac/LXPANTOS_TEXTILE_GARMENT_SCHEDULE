@@ -125,7 +125,10 @@
    "etd",
    "eta"
   ],
-  "status": "changed"
+  "status": "changed",
+  "closedCarriers": null,
+  "bookingClosed": null,
+  "altDates": null
  },
  {
   "carrier": "KMTC",
@@ -133,16 +136,19 @@
   "voyage": "2610N",
   "service": "CKI",
   "etd": "12-24 (Thu)",
-  "eta": "12-28 (Mon)",
-  "tt": 4,
+  "eta": "12-29 (Tue)",
+  "tt": 5,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
   "prevEtd": "12-24 (Thu)",
   "prevEta": "12-28 (Mon)",
   "prevTt": 4,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "HEUNG-A / SINOKOR",
@@ -173,7 +179,10 @@
   "prevEta": "12-30 (Wed)",
   "prevTt": 5,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "closedCarriers": null,
+  "bookingClosed": null,
+  "altDates": null
  },
  {
   "carrier": "SITC",
@@ -187,7 +196,10 @@
   "prevEta": "01-03 (Sun)",
   "prevTt": 7,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "closedCarriers": null,
+  "bookingClosed": null,
+  "altDates": null
  },
  {
   "carrier": "HEUNG-A / SINOKOR",
@@ -239,7 +251,10 @@
    "eta",
    "tt"
   ],
-  "status": "changed"
+  "status": "changed",
+  "closedCarriers": null,
+  "bookingClosed": null,
+  "altDates": null
  },
  {
   "carrier": "SITC",
@@ -257,7 +272,10 @@
    "eta",
    "tt"
   ],
-  "status": "changed"
+  "status": "changed",
+  "closedCarriers": null,
+  "bookingClosed": null,
+  "altDates": null
  },
  {
   "carrier": "KMTC",
@@ -342,7 +360,10 @@
   "prevEta": "01-24 (Sun)",
   "prevTt": 8,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "closedCarriers": null,
+  "bookingClosed": null,
+  "altDates": null
  },
  {
   "carrier": "HEUNG-A / SINOKOR",
@@ -372,6 +393,23 @@
   "closedCarriers": "HEUNG-A / SINOKOR",
   "bookingClosed": true,
   "altDates": null,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
+  "carrier": "KMTC",
+  "vessel": "KMTC SHANGHAI",
+  "voyage": "2611N",
+  "service": "CKI",
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "etd": "01-20 (Wed)",
+  "eta": "01-26 (Tue)",
+  "tt": 6,
   "prevEtd": null,
   "prevEta": null,
   "prevTt": null,

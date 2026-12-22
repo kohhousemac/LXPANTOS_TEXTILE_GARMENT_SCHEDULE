@@ -88,19 +88,5 @@
    "eta"
   ],
   "status": "changed"
- },
- {
-  "carrier": "SITC",
-  "vessel": "TBN",
-  "voyage": "2702SS",
-  "service": "VTX2",
-  "etd": "01-30 (Sat)",
-  "eta": "02-05 (Fri)",
-  "tt": 6,
-  "prevEtd": "01-30 (Sat)",
-  "prevEta": "02-05 (Fri)",
-  "prevTt": 6,
-  "changedFields": [],
-  "status": "same"
  }
 ]

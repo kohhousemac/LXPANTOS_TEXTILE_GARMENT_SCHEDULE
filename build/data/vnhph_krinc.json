@@ -408,23 +408,6 @@
   "status": "same"
  },
  {
-  "carrier": "PANOCEAN",
-  "vessel": "POS QINGDAO",
-  "voyage": "1081N",
-  "service": "KCH",
-  "etd": "12-27 (Sun)",
-  "eta": "01-02 (Sat)",
-  "tt": 6,
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": null,
-  "prevEtd": "12-27 (Sun)",
-  "prevEta": "01-02 (Sat)",
-  "prevTt": 6,
-  "changedFields": [],
-  "status": "same"
- },
- {
   "carrier": "NAMSUNG",
   "vessel": "SM TOKYO",
   "voyage": "2623E",
@@ -457,6 +440,26 @@
   "prevTt": null,
   "changedFields": [],
   "status": "new"
+ },
+ {
+  "carrier": "PANOCEAN",
+  "vessel": "POS QINGDAO",
+  "voyage": "1081N",
+  "service": "KCH",
+  "etd": "12-28 (Mon)",
+  "eta": "01-02 (Sat)",
+  "tt": 5,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "prevEtd": "12-27 (Sun)",
+  "prevEta": "01-02 (Sat)",
+  "prevTt": 6,
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "KMTC",
@@ -527,7 +530,7 @@
   "status": "same"
  },
  {
-  "carrier": "PANOCEAN",
+  "carrier": "NAMSUNG / PANOCEAN",
   "vessel": "PEGASUS DREAM",
   "voyage": "2625E",
   "service": "HP1",
@@ -581,23 +584,6 @@
   "status": "same"
  },
  {
-  "carrier": "NAMSUNG",
-  "vessel": "PEGASUS DREAM",
-  "voyage": "2625E",
-  "service": "KHX",
-  "etd": "01-02 (Sat)",
-  "eta": "01-07 (Thu)",
-  "tt": 5,
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": null,
-  "prevEtd": "01-02 (Sat)",
-  "prevEta": "01-07 (Thu)",
-  "prevTt": 5,
-  "changedFields": [],
-  "status": "same"
- },
- {
   "carrier": "KMTC / NAMSUNG",
   "vessel": "STAR EXPLORER",
   "voyage": "2625N",
@@ -647,6 +633,23 @@
   "prevTt": 5,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "NAMSUNG",
+  "vessel": "SUNNY ROSE",
+  "voyage": "2618N",
+  "service": "IPH",
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "etd": "01-03 (Sun)",
+  "eta": "01-15 (Fri)",
+  "tt": 12,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  },
  {
   "carrier": "HEUNG-A / SINOKOR",
@@ -832,17 +835,20 @@
   "vessel": "POS QINGDAO",
   "voyage": "1082N",
   "service": "KCH",
-  "etd": "01-09 (Sat)",
+  "etd": "01-10 (Sun)",
   "eta": "01-11 (Mon)",
-  "tt": 2,
+  "tt": 1,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
   "prevEtd": "01-09 (Sat)",
   "prevEta": "01-11 (Mon)",
   "prevTt": 2,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "NAMSUNG",
@@ -921,16 +927,19 @@
   "voyage": "2621E",
   "service": "IHP",
   "etd": "01-12 (Tue)",
-  "eta": "01-18 (Mon)",
-  "tt": 6,
+  "eta": "01-17 (Sun)",
+  "tt": 5,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
   "prevEtd": "01-12 (Tue)",
   "prevEta": "01-18 (Mon)",
   "prevTt": 6,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "HEUNG-A / SINOKOR",
@@ -1228,23 +1237,6 @@
   "status": "new"
  },
  {
-  "carrier": "KMTC",
-  "vessel": "SUNNY ROSE",
-  "voyage": "2620N",
-  "service": "IPH",
-  "etd": "01-18 (Mon)",
-  "eta": "01-24 (Sun)",
-  "tt": 6,
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": null,
-  "prevEtd": "01-18 (Mon)",
-  "prevEta": "01-24 (Sun)",
-  "prevTt": 6,
-  "changedFields": [],
-  "status": "same"
- },
- {
   "carrier": "KMTC / NAMSUNG",
   "vessel": "KMTC POHANG",
   "voyage": "2701N",
@@ -1265,6 +1257,26 @@
   "carrier": "KMTC",
   "vessel": "SUNNY LAVENDER",
   "voyage": "2619N",
+  "service": "IPH",
+  "etd": "01-19 (Tue)",
+  "eta": "01-25 (Mon)",
+  "tt": 6,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "prevEtd": "01-18 (Mon)",
+  "prevEta": "01-24 (Sun)",
+  "prevTt": 6,
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
+ },
+ {
+  "carrier": "KMTC",
+  "vessel": "SUNNY ROSE",
+  "voyage": "2620N",
   "service": "IPH",
   "etd": "01-19 (Tue)",
   "eta": "01-25 (Mon)",

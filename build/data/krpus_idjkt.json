@@ -111,18 +111,21 @@
   "vessel": "KMTC SHIMIZU",
   "voyage": "2612S",
   "service": "KIS1",
-  "etd": "01-03 (Sun)",
+  "etd": "01-02 (Sat)",
   "eta": "01-13 (Wed)",
-  "tt": 10,
-  "closedCarriers": null,
+  "tt": 11,
+  "closedCarriers": "KMTC",
   "bookingClosed": false,
-  "altDates": "HEUNG-A/SINOKOR 01-03→01-14",
+  "altDates": "HEUNG-A/SINOKOR 01-02→01-14",
   "rotation": "Busan → Busan New Port → Hong Kong → Singapore → Jakarta",
   "prevEtd": "01-03 (Sun)",
   "prevEta": "01-13 (Wed)",
   "prevTt": 10,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "HEUNG-A / KMTC / SINOKOR",
@@ -134,7 +137,7 @@
   "tt": 9,
   "closedCarriers": "HEUNG-A / SINOKOR",
   "bookingClosed": false,
-  "altDates": "HEUNG-A/SINOKOR 01-09→01-20",
+  "altDates": "HEUNG-A/SINOKOR 01-08→01-20",
   "rotation": "Busan → Hong Kong → Singapore → Jakarta",
   "prevEtd": "01-10 (Sun)",
   "prevEta": "01-19 (Tue)",
@@ -147,19 +150,19 @@
   "vessel": "KMTC HOCHIMINH",
   "voyage": "2701S",
   "service": "KIS1",
-  "etd": "01-18 (Mon)",
+  "etd": "01-17 (Sun)",
   "eta": "01-28 (Thu)",
-  "tt": 10,
+  "tt": 11,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": "HEUNG-A/SINOKOR 01-17→01-26",
   "rotation": "Busan → Busan New Port → Hong Kong → Singapore → Jakarta",
-  "prevEtd": "01-17 (Sun)",
-  "prevEta": "01-27 (Wed)",
+  "prevEtd": "01-18 (Mon)",
+  "prevEta": "01-28 (Thu)",
   "prevTt": 10,
   "changedFields": [
    "etd",
-   "eta"
+   "tt"
   ],
   "status": "changed"
  }

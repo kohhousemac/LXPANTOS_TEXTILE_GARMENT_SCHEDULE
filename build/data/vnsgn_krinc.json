@@ -313,8 +313,8 @@
   "etd": "12-22 (Tue)",
   "eta": "12-30 (Wed)",
   "tt": 8,
-  "closedCarriers": "KMTC",
-  "bookingClosed": false,
+  "closedCarriers": "HEUNG-A / KMTC / SINOKOR",
+  "bookingClosed": true,
   "altDates": "HEUNG-A/SINOKOR 12-22→12-28",
   "prevEtd": "12-22 (Tue)",
   "prevEta": "12-30 (Wed)",
@@ -722,14 +722,14 @@
   "voyage": "2613N",
   "service": "KPX",
   "etd": "01-09 (Sat)",
-  "eta": "01-20 (Wed)",
-  "tt": 11,
+  "eta": "01-21 (Thu)",
+  "tt": 12,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
   "prevEtd": "01-09 (Sat)",
-  "prevEta": "01-18 (Mon)",
-  "prevTt": 9,
+  "prevEta": "01-20 (Wed)",
+  "prevTt": 11,
   "changedFields": [
    "eta",
    "tt"
@@ -972,6 +972,26 @@
  },
  {
   "carrier": "KMTC",
+  "vessel": "STARSHIP JUPITER",
+  "voyage": "2610N",
+  "service": "ANX",
+  "etd": "01-16 (Sat)",
+  "eta": "01-23 (Sat)",
+  "tt": 7,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "prevEtd": "01-17 (Sun)",
+  "prevEta": "01-23 (Sat)",
+  "prevTt": 6,
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
+ },
+ {
+  "carrier": "KMTC",
   "vessel": "STARSHIP MERCURY",
   "voyage": "2611N",
   "service": "KCM4",
@@ -1044,26 +1064,6 @@
   "prevTt": 5,
   "changedFields": [],
   "status": "same"
- },
- {
-  "carrier": "KMTC",
-  "vessel": "STARSHIP JUPITER",
-  "voyage": "2610N",
-  "service": "ANX",
-  "etd": "01-17 (Sun)",
-  "eta": "01-23 (Sat)",
-  "tt": 6,
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": null,
-  "prevEtd": "01-16 (Sat)",
-  "prevEta": "01-23 (Sat)",
-  "prevTt": 7,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
  },
  {
   "carrier": "HEUNG-A / NAMSUNG / SINOKOR",

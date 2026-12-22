@@ -121,6 +121,20 @@
  },
  {
   "carrier": "WHL",
+  "vessel": "WAN HAI 372",
+  "voyage": "S032",
+  "service": "Korea-Vietnam Service",
+  "etd": "01-08 (Fri)",
+  "eta": "01-12 (Tue)",
+  "tt": 4,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
+  "carrier": "WHL",
   "vessel": "WAN HAI 286",
   "voyage": "S119",
   "service": "TW-VN-SEA SERVICE",

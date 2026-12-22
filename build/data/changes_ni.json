@@ -3337,5 +3337,23 @@
   "change": "T/S changed",
   "old": "Busan",
   "new": "Busan → Lazaro Cardenas"
+ },
+ {
+  "id": "2026-12-22-0-Shanghai|SEASPAN GLORY",
+  "date": "2026-12-22",
+  "pol": "Shanghai",
+  "vessel": "SEASPAN GLORY",
+  "change": "ETD changed",
+  "old": "12-25 (Fri)",
+  "new": "12-27 (Sun)"
+ },
+ {
+  "id": "2026-12-22-1-Shanghai|SEASPAN DEVELOPMEN",
+  "date": "2026-12-22",
+  "pol": "Shanghai",
+  "vessel": "SEASPAN DEVELOPMEN",
+  "change": "Removed",
+  "old": "01-15 (Fri)",
+  "new": ""
  }
 ]

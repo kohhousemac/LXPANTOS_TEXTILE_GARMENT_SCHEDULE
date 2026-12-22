@@ -372,6 +372,26 @@
   "status": "same"
  },
  {
+  "carrier": "HEUNG-A / KMTC / SINOKOR",
+  "vessel": "BELAWAN",
+  "voyage": "2612N",
+  "service": "KIS1",
+  "etd": "01-08 (Fri)",
+  "eta": "01-22 (Fri)",
+  "tt": 14,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": "HEUNG-A/SINOKOR 01-09→01-22",
+  "prevEtd": "01-09 (Sat)",
+  "prevEta": "01-22 (Fri)",
+  "prevTt": 13,
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
+ },
+ {
   "carrier": "KMTC",
   "vessel": "YEOSU VOYAGER",
   "voyage": "2610N",
@@ -391,23 +411,6 @@
    "tt"
   ],
   "status": "changed"
- },
- {
-  "carrier": "HEUNG-A / KMTC / SINOKOR",
-  "vessel": "BELAWAN",
-  "voyage": "2612N",
-  "service": "KIS1",
-  "etd": "01-09 (Sat)",
-  "eta": "01-22 (Fri)",
-  "tt": 13,
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": null,
-  "prevEtd": "01-09 (Sat)",
-  "prevEta": "01-22 (Fri)",
-  "prevTt": 13,
-  "changedFields": [],
-  "status": "same"
  },
  {
   "carrier": "HEUNG-A / NAMSUNG / SINOKOR",
@@ -466,15 +469,36 @@
   "voyage": "2610N",
   "service": "ANX",
   "etd": "01-13 (Wed)",
-  "eta": "01-26 (Tue)",
-  "tt": 13,
+  "eta": "01-25 (Mon)",
+  "tt": 12,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
   "prevEtd": "01-13 (Wed)",
-  "prevEta": "01-25 (Mon)",
-  "prevTt": 12,
+  "prevEta": "01-26 (Tue)",
+  "prevTt": 13,
   "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
+ },
+ {
+  "carrier": "HEUNG-A / SINOKOR",
+  "vessel": "KMTC SURABAYA",
+  "voyage": "2610N",
+  "service": "ANX",
+  "etd": "01-14 (Thu)",
+  "eta": "01-31 (Sun)",
+  "tt": 17,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "prevEtd": "01-16 (Sat)",
+  "prevEta": "02-03 (Wed)",
+  "prevTt": 18,
+  "changedFields": [
+   "etd",
    "eta",
    "tt"
   ],
@@ -496,26 +520,5 @@
   "prevTt": 13,
   "changedFields": [],
   "status": "same"
- },
- {
-  "carrier": "HEUNG-A / KMTC / SINOKOR",
-  "vessel": "KMTC SURABAYA",
-  "voyage": "2610N",
-  "service": "ANX",
-  "etd": "01-16 (Sat)",
-  "eta": "02-03 (Wed)",
-  "tt": 18,
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": "HEUNG-A/SINOKOR 01-14→01-31",
-  "prevEtd": "01-14 (Thu)",
-  "prevEta": "02-09 (Tue)",
-  "prevTt": 26,
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
  }
 ]

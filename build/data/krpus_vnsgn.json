@@ -275,7 +275,7 @@
   "etd": "12-27 (Sun)",
   "eta": "01-02 (Sat)",
   "tt": 6,
-  "closedCarriers": null,
+  "closedCarriers": "HEUNG-A / SINOKOR",
   "bookingClosed": false,
   "altDates": "HEUNG-A/SINOKOR 12-27→01-03",
   "rotation": "Busan → Ulsan → Kwangyang → Ho Chi Minh",
@@ -309,8 +309,8 @@
   "voyage": "2613S",
   "service": "KPX",
   "etd": "12-28 (Mon)",
-  "eta": "01-07 (Thu)",
-  "tt": 10,
+  "eta": "01-08 (Fri)",
+  "tt": 11,
   "closedCarriers": "KMTC",
   "bookingClosed": true,
   "altDates": null,
@@ -318,8 +318,11 @@
   "prevEtd": "12-28 (Mon)",
   "prevEta": "01-07 (Thu)",
   "prevTt": 10,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "HEUNG-A / KMTC / SINOKOR",
@@ -431,6 +434,24 @@
   "prevTt": 7,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "HEUNG-A / KMTC / SINOKOR",
+  "vessel": "SAWASDEE INCHEON",
+  "voyage": "2701S",
+  "service": "KHS1",
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": "HEUNG-A/SINOKOR 01-06→01-13",
+  "etd": "01-05 (Tue)",
+  "eta": "01-12 (Tue)",
+  "tt": 7,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new",
+  "rotation": "Busan → Ulsan → Kwangyang → Ho Chi Minh"
  },
  {
   "carrier": "KMTC",

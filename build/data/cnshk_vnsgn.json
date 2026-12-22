@@ -141,14 +141,17 @@
   "vessel": "WAN HAI 315",
   "voyage": "S273",
   "service": "China-Vietnam Service",
-  "etd": "12-30 (Wed)",
-  "eta": "01-03 (Sun)",
+  "etd": "12-31 (Thu)",
+  "eta": "01-04 (Mon)",
   "tt": 4,
   "prevEtd": "12-30 (Wed)",
   "prevEta": "01-03 (Sun)",
   "prevTt": 4,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "WHL",
@@ -173,11 +176,11 @@
   "vessel": "TERATAKI",
   "voyage": "NCX0G0S89",
   "service": "NCX",
-  "etd": "01-03 (Sun)",
-  "eta": "01-06 (Wed)",
+  "etd": "01-04 (Mon)",
+  "eta": "01-07 (Thu)",
   "tt": 3,
-  "prevEtd": "01-04 (Mon)",
-  "prevEta": "01-07 (Thu)",
+  "prevEtd": "01-03 (Sun)",
+  "prevEta": "01-06 (Wed)",
   "prevTt": 3,
   "changedFields": [
    "etd",
@@ -259,15 +262,14 @@
   "vessel": "CNC PUMA",
   "voyage": "NCX0K0S89",
   "service": "NCX",
-  "etd": "01-17 (Sun)",
+  "etd": "01-18 (Mon)",
   "eta": "01-20 (Wed)",
-  "tt": 3,
-  "prevEtd": "01-14 (Thu)",
-  "prevEta": "01-16 (Sat)",
-  "prevTt": 2,
+  "tt": 2,
+  "prevEtd": "01-17 (Sun)",
+  "prevEta": "01-20 (Wed)",
+  "prevTt": 3,
   "changedFields": [
    "etd",
-   "eta",
    "tt"
   ],
   "status": "changed"
@@ -278,13 +280,16 @@
   "voyage": "S274",
   "service": "China-Vietnam Service",
   "etd": "01-19 (Tue)",
-  "eta": "01-23 (Sat)",
-  "tt": 4,
+  "eta": "01-22 (Fri)",
+  "tt": 3,
   "prevEtd": "01-19 (Tue)",
   "prevEta": "01-23 (Sat)",
   "prevTt": 4,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "WHL",
@@ -385,13 +390,13 @@
   "voyage": "NCX0O0S89",
   "service": "NCX",
   "etd": "01-29 (Fri)",
-  "eta": "01-31 (Sun)",
-  "tt": 2,
-  "prevEtd": "01-28 (Thu)",
+  "eta": "02-01 (Mon)",
+  "tt": 3,
+  "prevEtd": "01-29 (Fri)",
   "prevEta": "01-31 (Sun)",
-  "prevTt": 3,
+  "prevTt": 2,
   "changedFields": [
-   "etd",
+   "eta",
    "tt"
   ],
   "status": "changed"
@@ -428,24 +433,6 @@
   "status": "changed"
  },
  {
-  "carrier": "CNC",
-  "vessel": "CNC PUMA",
-  "voyage": "NCX0R0S89",
-  "service": "NCX",
-  "etd": "02-05 (Fri)",
-  "eta": "02-08 (Mon)",
-  "tt": 3,
-  "prevEtd": "02-02 (Tue)",
-  "prevEta": "02-04 (Thu)",
-  "prevTt": 2,
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
- },
- {
   "carrier": "WHL",
   "vessel": "WAN HAI 296",
   "voyage": "S069",
@@ -458,6 +445,23 @@
   "prevTt": 2,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "CNC",
+  "vessel": "CNC PUMA",
+  "voyage": "NCX0R0S89",
+  "service": "NCX",
+  "etd": "02-06 (Sat)",
+  "eta": "02-08 (Mon)",
+  "tt": 2,
+  "prevEtd": "02-05 (Fri)",
+  "prevEta": "02-08 (Mon)",
+  "prevTt": 3,
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "WHL",
@@ -580,12 +584,15 @@
   "voyage": "NCX0Z0S89",
   "service": "NCX",
   "etd": "02-24 (Wed)",
-  "eta": "02-26 (Fri)",
-  "tt": 2,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "changedFields": [],
-  "status": "new"
+  "eta": "02-27 (Sat)",
+  "tt": 3,
+  "prevEtd": "02-24 (Wed)",
+  "prevEta": "02-26 (Fri)",
+  "prevTt": 2,
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  }
 ]

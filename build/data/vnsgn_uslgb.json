@@ -155,14 +155,17 @@
   "voyage": "FV650N",
   "service": "SENTOSA",
   "etd": "12-27 (Sun)",
-  "eta": "01-25 (Mon)",
-  "tt": 29,
+  "eta": "01-16 (Sat)",
+  "tt": 20,
   "rotation": "Vung Tau → Yantian → Xiamen → Long Beach",
   "prevEtd": "12-27 (Sun)",
   "prevEta": "01-25 (Mon)",
   "prevTt": 29,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "WHL",
@@ -236,30 +239,18 @@
   "vessel": "MSC ROSA M",
   "voyage": "FV653N",
   "service": "SENTOSA",
-  "etd": "01-15 (Fri)",
-  "eta": "02-04 (Thu)",
+  "etd": "01-17 (Sun)",
+  "eta": "02-06 (Sat)",
   "tt": 20,
   "rotation": "Vung Tau → Yantian → Xiamen → Long Beach",
   "prevEtd": "01-15 (Fri)",
   "prevEta": "02-04 (Thu)",
   "prevTt": 20,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "WHL",
-  "vessel": "WAN HAI A09",
-  "voyage": "E020",
-  "service": "AP1",
-  "etd": "01-17 (Sun)",
-  "eta": "02-08 (Mon)",
-  "tt": 22,
-  "rotation": "Cai Mep → Los Angeles (직항)",
-  "prevEtd": "01-17 (Sun)",
-  "prevEta": "02-08 (Mon)",
-  "prevTt": 22,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "MSC",
@@ -275,5 +266,23 @@
   "prevTt": 22,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "WHL",
+  "vessel": "WAN HAI A09",
+  "voyage": "E020",
+  "service": "AP1",
+  "etd": "01-18 (Mon)",
+  "eta": "02-08 (Mon)",
+  "tt": 21,
+  "rotation": "Cai Mep → Los Angeles (직항)",
+  "prevEtd": "01-17 (Sun)",
+  "prevEta": "02-08 (Mon)",
+  "prevTt": 22,
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  }
 ]

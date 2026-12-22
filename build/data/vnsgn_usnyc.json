@@ -185,14 +185,17 @@
   "voyage": "GU652W",
   "service": "AMERICA SERVICE",
   "etd": "01-07 (Thu)",
-  "eta": "02-05 (Fri)",
-  "tt": 29,
+  "eta": "02-04 (Thu)",
+  "tt": 28,
   "rotation": "Vung Tau → Singapore → New York",
   "prevEtd": "01-07 (Thu)",
   "prevEta": "02-05 (Fri)",
   "prevTt": 29,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "CMA CGM",
@@ -244,14 +247,17 @@
   "vessel": "MSC LAURENCE",
   "voyage": "GU701W",
   "service": "AMERICA SERVICE",
-  "etd": "01-19 (Tue)",
+  "etd": "01-21 (Thu)",
   "eta": "02-18 (Thu)",
-  "tt": 30,
+  "tt": 28,
   "rotation": "Vung Tau → New York",
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "changedFields": [],
-  "status": "new"
+  "prevEtd": "01-19 (Tue)",
+  "prevEta": "02-18 (Thu)",
+  "prevTt": 30,
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  }
 ]

@@ -250,14 +250,14 @@
   "status": "same"
  },
  {
-  "carrier": "PANOCEAN / SM LINE",
+  "carrier": "PANOCEAN",
   "vessel": "SKY HOPE",
   "voyage": "2623S",
   "service": "KCH",
   "etd": "12-28 (Mon)",
   "eta": "01-03 (Sun)",
   "tt": 6,
-  "closedCarriers": "PANOCEAN / SM LINE",
+  "closedCarriers": "PANOCEAN",
   "bookingClosed": true,
   "altDates": null,
   "rotation": "Incheon → Qingdao → Haiphong",
@@ -302,6 +302,24 @@
   "prevTt": null,
   "changedFields": [],
   "status": "new"
+ },
+ {
+  "carrier": "SM LINE",
+  "vessel": "SKY HOPE",
+  "voyage": "2623S",
+  "service": "KCH",
+  "closedCarriers": "SM LINE",
+  "bookingClosed": true,
+  "altDates": null,
+  "etd": "12-29 (Tue)",
+  "eta": "01-04 (Mon)",
+  "tt": 6,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new",
+  "rotation": "Incheon → Qingdao → Haiphong"
  },
  {
   "carrier": "SM LINE",

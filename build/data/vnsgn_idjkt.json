@@ -169,7 +169,10 @@
    "eta",
    "tt"
   ],
-  "status": "changed"
+  "status": "changed",
+  "closedCarriers": null,
+  "bookingClosed": null,
+  "altDates": null
  },
  {
   "carrier": "GSL",
@@ -183,7 +186,10 @@
   "prevEta": "12-28 (Mon)",
   "prevTt": 5,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "closedCarriers": null,
+  "bookingClosed": null,
+  "altDates": null
  },
  {
   "carrier": "SITC",
@@ -197,7 +203,10 @@
   "prevEta": "12-27 (Sun)",
   "prevTt": 3,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "closedCarriers": null,
+  "bookingClosed": null,
+  "altDates": null
  },
  {
   "carrier": "COSCO",
@@ -211,7 +220,10 @@
   "prevEta": "12-26 (Sat)",
   "prevTt": 2,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "closedCarriers": null,
+  "bookingClosed": null,
+  "altDates": null
  },
  {
   "carrier": "SINOKOR",
@@ -225,7 +237,10 @@
   "prevEta": "01-01 (Fri)",
   "prevTt": 6,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "closedCarriers": "SINOKOR",
+  "bookingClosed": true,
+  "altDates": null
  },
  {
   "carrier": "SITC",
@@ -239,7 +254,10 @@
   "prevEta": "12-29 (Tue)",
   "prevTt": 3,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "closedCarriers": null,
+  "bookingClosed": null,
+  "altDates": null
  },
  {
   "carrier": "GSL",
@@ -253,7 +271,10 @@
   "prevEta": "01-06 (Wed)",
   "prevTt": 6,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "closedCarriers": null,
+  "bookingClosed": null,
+  "altDates": null
  },
  {
   "carrier": "SINOKOR",
@@ -267,7 +288,10 @@
   "prevEta": "01-08 (Fri)",
   "prevTt": 7,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "closedCarriers": "SINOKOR",
+  "bookingClosed": true,
+  "altDates": null
  },
  {
   "carrier": "SITC",
@@ -281,7 +305,10 @@
   "prevEta": "01-04 (Mon)",
   "prevTt": 2,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "closedCarriers": null,
+  "bookingClosed": null,
+  "altDates": null
  },
  {
   "carrier": "GSL",
@@ -298,7 +325,10 @@
    "eta",
    "tt"
   ],
-  "status": "changed"
+  "status": "changed",
+  "closedCarriers": null,
+  "bookingClosed": null,
+  "altDates": null
  },
  {
   "carrier": "SINOKOR",
@@ -315,7 +345,10 @@
    "etd",
    "tt"
   ],
-  "status": "changed"
+  "status": "changed",
+  "closedCarriers": "SINOKOR",
+  "bookingClosed": true,
+  "altDates": null
  },
  {
   "carrier": "SINOKOR",
@@ -329,7 +362,10 @@
   "prevEta": "01-12 (Tue)",
   "prevTt": 6,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null
  },
  {
   "carrier": "SITC",
@@ -343,7 +379,10 @@
   "prevEta": "01-15 (Fri)",
   "prevTt": 3,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "closedCarriers": null,
+  "bookingClosed": null,
+  "altDates": null
  },
  {
   "carrier": "GSL",
@@ -357,7 +396,10 @@
   "prevEta": "01-19 (Tue)",
   "prevTt": 5,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "closedCarriers": null,
+  "bookingClosed": null,
+  "altDates": null
  },
  {
   "carrier": "GSL",
@@ -374,7 +416,10 @@
    "eta",
    "tt"
   ],
-  "status": "changed"
+  "status": "changed",
+  "closedCarriers": null,
+  "bookingClosed": null,
+  "altDates": null
  },
  {
   "carrier": "SINOKOR",
@@ -391,7 +436,10 @@
    "etd",
    "eta"
   ],
-  "status": "changed"
+  "status": "changed",
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null
  },
  {
   "carrier": "GSL",
@@ -405,7 +453,10 @@
   "prevEta": "02-03 (Wed)",
   "prevTt": 7,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "closedCarriers": null,
+  "bookingClosed": null,
+  "altDates": null
  },
  {
   "carrier": "SINOKOR",
@@ -419,7 +470,10 @@
   "prevEta": "02-05 (Fri)",
   "prevTt": 6,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null
  },
  {
   "carrier": "SINOKOR",
@@ -433,7 +487,10 @@
   "prevEta": "02-07 (Sun)",
   "prevTt": 6,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null
  },
  {
   "carrier": "GSL",
@@ -447,6 +504,9 @@
   "prevEta": null,
   "prevTt": null,
   "changedFields": [],
-  "status": "new"
+  "status": "new",
+  "closedCarriers": null,
+  "bookingClosed": null,
+  "altDates": null
  }
 ]

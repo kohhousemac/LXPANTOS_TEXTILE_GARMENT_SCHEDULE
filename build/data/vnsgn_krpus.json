@@ -550,8 +550,8 @@
   "etd": "12-22 (Tue)",
   "eta": "01-01 (Fri)",
   "tt": 10,
-  "closedCarriers": "KMTC",
-  "bookingClosed": false,
+  "closedCarriers": "HEUNG-A / KMTC / SINOKOR",
+  "bookingClosed": true,
   "altDates": "HEUNG-A/SINOKOR 12-22→12-30",
   "prevEtd": "12-22 (Tue)",
   "prevEta": "01-01 (Fri)",
@@ -599,16 +599,19 @@
   "voyage": "2610N",
   "service": "CKI",
   "etd": "12-24 (Thu)",
-  "eta": "01-01 (Fri)",
-  "tt": 8,
+  "eta": "01-02 (Sat)",
+  "tt": 9,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
   "prevEtd": "12-24 (Thu)",
   "prevEta": "01-01 (Fri)",
   "prevTt": 8,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "KMTC / NAMSUNG",
@@ -767,6 +770,26 @@
   "status": "same"
  },
  {
+  "carrier": "HEUNG-A / KMTC / SINOKOR",
+  "vessel": "SAWASDEE INCHEON",
+  "voyage": "2614N",
+  "service": "KHS1",
+  "etd": "12-30 (Wed)",
+  "eta": "01-04 (Mon)",
+  "tt": 5,
+  "closedCarriers": "KMTC",
+  "bookingClosed": false,
+  "altDates": "HEUNG-A/SINOKOR 12-31→01-05",
+  "prevEtd": "01-01 (Fri)",
+  "prevEta": "01-06 (Wed)",
+  "prevTt": 5,
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
+ },
+ {
   "carrier": "KMTC",
   "vessel": "KMTC INCHEON",
   "voyage": "2611N",
@@ -875,26 +898,6 @@
   "status": "changed"
  },
  {
-  "carrier": "HEUNG-A / KMTC / SINOKOR",
-  "vessel": "SAWASDEE INCHEON",
-  "voyage": "2614N",
-  "service": "KHS1",
-  "etd": "01-01 (Fri)",
-  "eta": "01-06 (Wed)",
-  "tt": 5,
-  "closedCarriers": "KMTC",
-  "bookingClosed": false,
-  "altDates": "HEUNG-A/SINOKOR 12-31→01-05",
-  "prevEtd": "12-31 (Thu)",
-  "prevEta": "01-05 (Tue)",
-  "prevTt": 5,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
- },
- {
   "carrier": "NAMSUNG",
   "vessel": "POS LAEMCHABANG",
   "voyage": "1048E",
@@ -986,6 +989,26 @@
   "status": "same"
  },
  {
+  "carrier": "HEUNG-A / KMTC / SINOKOR",
+  "vessel": "KMTC BANGKOK",
+  "voyage": "2615N",
+  "service": "KHS1",
+  "etd": "01-05 (Tue)",
+  "eta": "01-11 (Mon)",
+  "tt": 6,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": "HEUNG-A/SINOKOR 01-05→01-10",
+  "prevEtd": "01-06 (Wed)",
+  "prevEta": "01-11 (Mon)",
+  "prevTt": 5,
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
+ },
+ {
   "carrier": "KMTC",
   "vessel": "SKY RAINBOW",
   "voyage": "2616N",
@@ -1004,57 +1027,6 @@
    "tt"
   ],
   "status": "changed"
- },
- {
-  "carrier": "HEUNG-A / KMTC / SINOKOR",
-  "vessel": "KMTC BANGKOK",
-  "voyage": "2615N",
-  "service": "KHS1",
-  "etd": "01-06 (Wed)",
-  "eta": "01-11 (Mon)",
-  "tt": 5,
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": "HEUNG-A/SINOKOR 01-06→01-10",
-  "prevEtd": "01-06 (Wed)",
-  "prevEta": "01-11 (Mon)",
-  "prevTt": 5,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "KMTC",
-  "vessel": "KMTC PUSAN",
-  "voyage": "2615N",
-  "service": "KVT",
-  "etd": "01-06 (Wed)",
-  "eta": "01-13 (Wed)",
-  "tt": 7,
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": null,
-  "prevEtd": "01-06 (Wed)",
-  "prevEta": "01-13 (Wed)",
-  "prevTt": 7,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "NAMSUNG",
-  "vessel": "KMTC PUSAN",
-  "voyage": "2615N",
-  "service": "KVT",
-  "etd": "01-06 (Wed)",
-  "eta": "01-12 (Tue)",
-  "tt": 6,
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": null,
-  "prevEtd": "01-06 (Wed)",
-  "prevEta": "01-12 (Tue)",
-  "prevTt": 6,
-  "changedFields": [],
-  "status": "same"
  },
  {
   "carrier": "PANOCEAN",
@@ -1123,6 +1095,26 @@
   "prevTt": 12,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "KMTC / NAMSUNG",
+  "vessel": "KMTC PUSAN",
+  "voyage": "2615N",
+  "service": "KVT",
+  "etd": "01-07 (Thu)",
+  "eta": "01-13 (Wed)",
+  "tt": 6,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "prevEtd": "01-06 (Wed)",
+  "prevEta": "01-13 (Wed)",
+  "prevTt": 7,
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "HEUNG-A / KMTC / NAMSUNG / SINOKOR",
@@ -1215,14 +1207,14 @@
   "voyage": "2613N",
   "service": "KPX",
   "etd": "01-09 (Sat)",
-  "eta": "01-19 (Tue)",
-  "tt": 10,
+  "eta": "01-17 (Sun)",
+  "tt": 8,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
   "prevEtd": "01-09 (Sat)",
-  "prevEta": "01-18 (Mon)",
-  "prevTt": 9,
+  "prevEta": "01-19 (Tue)",
+  "prevTt": 10,
   "changedFields": [
    "eta",
    "tt"
@@ -1462,6 +1454,26 @@
  },
  {
   "carrier": "KMTC",
+  "vessel": "STARSHIP JUPITER",
+  "voyage": "2610N",
+  "service": "ANX",
+  "etd": "01-16 (Sat)",
+  "eta": "01-25 (Mon)",
+  "tt": 9,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "prevEtd": "01-17 (Sun)",
+  "prevEta": "01-26 (Tue)",
+  "prevTt": 9,
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
+ },
+ {
+  "carrier": "KMTC",
   "vessel": "STARSHIP MERCURY",
   "voyage": "2611N",
   "service": "KCM4",
@@ -1549,26 +1561,6 @@
   "status": "same"
  },
  {
-  "carrier": "KMTC",
-  "vessel": "STARSHIP JUPITER",
-  "voyage": "2610N",
-  "service": "ANX",
-  "etd": "01-17 (Sun)",
-  "eta": "01-26 (Tue)",
-  "tt": 9,
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": null,
-  "prevEtd": "01-16 (Sat)",
-  "prevEta": "01-25 (Mon)",
-  "prevTt": 9,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
- },
- {
   "carrier": "HEUNG-A / NAMSUNG / SINOKOR",
   "vessel": "PEGASUS PROTO",
   "voyage": "2616N",
@@ -1584,6 +1576,23 @@
   "prevTt": 8,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "NAMSUNG",
+  "vessel": "STARSHIP PEGASUS",
+  "voyage": "2617E",
+  "service": "VTX",
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "etd": "01-18 (Mon)",
+  "eta": "01-24 (Sun)",
+  "tt": 6,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  },
  {
   "carrier": "NAMSUNG",
