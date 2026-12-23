@@ -1,24 +1,6 @@
 [
  {
   "carrier": "KMTC",
-  "vessel": "KMTC SURABAYA",
-  "voyage": "2609S",
-  "service": "ANX",
-  "etd": "11-27 (Fri)",
-  "eta": "12-08 (Tue)",
-  "tt": 11,
-  "closedCarriers": "KMTC",
-  "bookingClosed": true,
-  "altDates": null,
-  "rotation": "",
-  "prevEtd": "11-27 (Fri)",
-  "prevEta": "12-08 (Tue)",
-  "prevTt": 11,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "KMTC",
   "vessel": "STARSHIP DRACO",
   "voyage": "2612S",
   "service": "KPX",
@@ -316,13 +298,10 @@
   "altDates": null,
   "rotation": "Busan → North Manila → Ho Chi Minh",
   "prevEtd": "12-28 (Mon)",
-  "prevEta": "01-07 (Thu)",
-  "prevTt": 10,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEta": "01-08 (Fri)",
+  "prevTt": 11,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "HEUNG-A / KMTC / SINOKOR",
@@ -408,14 +387,11 @@
   "bookingClosed": true,
   "altDates": null,
   "rotation": "Busan → North Manila → Ho Chi Minh",
-  "prevEtd": "01-03 (Sun)",
-  "prevEta": "01-14 (Thu)",
+  "prevEtd": "01-04 (Mon)",
+  "prevEta": "01-15 (Fri)",
   "prevTt": 11,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "DONGJIN / HEUNG-A / KMTC / SINOKOR",
@@ -436,24 +412,6 @@
   "status": "same"
  },
  {
-  "carrier": "HEUNG-A / KMTC / SINOKOR",
-  "vessel": "SAWASDEE INCHEON",
-  "voyage": "2701S",
-  "service": "KHS1",
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": "HEUNG-A/SINOKOR 01-06→01-13",
-  "etd": "01-05 (Tue)",
-  "eta": "01-12 (Tue)",
-  "tt": 7,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "changedFields": [],
-  "status": "new",
-  "rotation": "Busan → Ulsan → Kwangyang → Ho Chi Minh"
- },
- {
   "carrier": "KMTC",
   "vessel": "KMTC OSAKA",
   "voyage": "2614S",
@@ -465,11 +423,11 @@
   "bookingClosed": true,
   "altDates": null,
   "rotation": "Busan → North Manila → Ho Chi Minh",
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
+  "prevEtd": "01-09 (Sat)",
+  "prevEta": "01-19 (Tue)",
+  "prevTt": 10,
   "changedFields": [],
-  "status": "new"
+  "status": "same"
  },
  {
   "carrier": "DONGJIN / HEUNG-A / KMTC / SINOKOR",
@@ -501,11 +459,11 @@
   "bookingClosed": true,
   "altDates": null,
   "rotation": "Busan → Ho Chi Minh",
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
+  "prevEtd": "01-09 (Sat)",
+  "prevEta": "01-15 (Fri)",
+  "prevTt": 6,
   "changedFields": [],
-  "status": "new"
+  "status": "same"
  },
  {
   "carrier": "DONGJIN / HEUNG-A / KMTC / SINOKOR",
@@ -537,14 +495,11 @@
   "bookingClosed": false,
   "altDates": null,
   "rotation": "Busan → Ho Chi Minh",
-  "prevEtd": "01-09 (Sat)",
-  "prevEta": "01-14 (Thu)",
+  "prevEtd": "01-10 (Sun)",
+  "prevEta": "01-15 (Fri)",
   "prevTt": 5,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "HEUNG-A / KMTC / SINOKOR",
@@ -648,13 +603,10 @@
   "bookingClosed": false,
   "altDates": "HEUNG-A/SINOKOR 01-17→01-24",
   "rotation": "Busan → Ulsan → Hong Kong → Ho Chi Minh",
-  "prevEtd": "01-17 (Sun)",
-  "prevEta": "01-24 (Sun)",
+  "prevEtd": "01-19 (Tue)",
+  "prevEta": "01-26 (Tue)",
   "prevTt": 7,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  }
 ]

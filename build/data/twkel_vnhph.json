@@ -1,20 +1,5 @@
 [
  {
-  "carrier": "CMA CGM",
-  "vessel": "ONE PEARL RIVER",
-  "voyage": "JVH060S19",
-  "service": "JVH",
-  "etd": "12-05 (Sat)",
-  "eta": "12-08 (Tue)",
-  "tt": 3,
-  "rotation": "Keelung → Kaohsiung → Haiphong",
-  "prevEtd": "12-05 (Sat)",
-  "prevEta": "12-08 (Tue)",
-  "prevTt": 3,
-  "changedFields": [],
-  "status": "departed"
- },
- {
   "carrier": "WHL",
   "vessel": "WAN HAI 105",
   "voyage": "S472",
@@ -79,15 +64,18 @@
   "vessel": "ONE PEARL RIVER",
   "voyage": "JVH0C0S19",
   "service": "JVH",
-  "etd": "12-26 (Sat)",
+  "etd": "12-27 (Sun)",
   "eta": "12-30 (Wed)",
-  "tt": 4,
+  "tt": 3,
   "rotation": "Keelung → Kaohsiung → Haiphong",
   "prevEtd": "12-26 (Sat)",
   "prevEta": "12-30 (Wed)",
   "prevTt": 4,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "WHL",
@@ -139,15 +127,16 @@
   "vessel": "SWAN RIVER BRIDGE",
   "voyage": "JVH0G0S19",
   "service": "JVH",
-  "etd": "01-07 (Thu)",
-  "eta": "01-11 (Mon)",
-  "tt": 4,
+  "etd": "01-10 (Sun)",
+  "eta": "01-13 (Wed)",
+  "tt": 3,
   "rotation": "Keelung → Kaohsiung → Haiphong",
-  "prevEtd": "01-08 (Fri)",
+  "prevEtd": "01-07 (Thu)",
   "prevEta": "01-11 (Mon)",
-  "prevTt": 3,
+  "prevTt": 4,
   "changedFields": [
    "etd",
+   "eta",
    "tt"
   ],
   "status": "changed"
@@ -190,10 +179,10 @@
   "etd": "01-19 (Tue)",
   "eta": "01-21 (Thu)",
   "tt": 2,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
+  "prevEtd": "01-19 (Tue)",
+  "prevEta": "01-21 (Thu)",
+  "prevTt": 2,
   "changedFields": [],
-  "status": "new"
+  "status": "same"
  }
 ]

@@ -119,14 +119,11 @@
   "etd": "12-31 (Thu)",
   "eta": "01-06 (Wed)",
   "tt": 6,
-  "prevEtd": "12-30 (Wed)",
+  "prevEtd": "12-31 (Thu)",
   "prevEta": "01-06 (Wed)",
-  "prevTt": 7,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 6,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "SITC",
@@ -137,13 +134,10 @@
   "eta": "01-15 (Fri)",
   "tt": 15,
   "prevEtd": "12-31 (Thu)",
-  "prevEta": "01-14 (Thu)",
-  "prevTt": 14,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEta": "01-15 (Fri)",
+  "prevTt": 15,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "SITC",
@@ -154,13 +148,10 @@
   "eta": "01-13 (Wed)",
   "tt": 4,
   "prevEtd": "01-09 (Sat)",
-  "prevEta": "01-12 (Tue)",
-  "prevTt": 3,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEta": "01-13 (Wed)",
+  "prevTt": 4,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "MSK",
@@ -178,17 +169,17 @@
  },
  {
   "carrier": "MSK",
-  "vessel": "MCC CEBU",
-  "voyage": "647N",
+  "vessel": "MAERSK SIHANOUKVIL",
+  "voyage": "701N",
   "service": "SH2-SH2",
   "etd": "01-17 (Sun)",
   "eta": "01-27 (Wed)",
   "tt": 10,
-  "prevEtd": "01-17 (Sun)",
-  "prevEta": "01-27 (Wed)",
-  "prevTt": 10,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
   "changedFields": [],
-  "status": "same"
+  "status": "new"
  },
  {
   "carrier": "SITC",
@@ -198,14 +189,11 @@
   "etd": "01-17 (Sun)",
   "eta": "01-28 (Thu)",
   "tt": 11,
-  "prevEtd": "01-14 (Thu)",
+  "prevEtd": "01-17 (Sun)",
   "prevEta": "01-28 (Thu)",
-  "prevTt": 14,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 11,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "SITC",
@@ -229,14 +217,11 @@
   "etd": "01-22 (Fri)",
   "eta": "02-03 (Wed)",
   "tt": 12,
-  "prevEtd": "01-21 (Thu)",
+  "prevEtd": "01-22 (Fri)",
   "prevEta": "02-03 (Wed)",
-  "prevTt": 13,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 12,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "SITC",

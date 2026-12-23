@@ -158,14 +158,11 @@
   "eta": "01-20 (Wed)",
   "tt": 25,
   "rotation": "Haiphong → Los Angeles (직항)",
-  "prevEtd": "12-25 (Fri)",
-  "prevEta": "01-19 (Tue)",
+  "prevEtd": "12-26 (Sat)",
+  "prevEta": "01-20 (Wed)",
   "prevTt": 25,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "MSC",
@@ -191,14 +188,11 @@
   "eta": "01-28 (Thu)",
   "tt": 20,
   "rotation": "Haiphong → Yantian → Los Angeles",
-  "prevEtd": "01-07 (Thu)",
-  "prevEta": "01-27 (Wed)",
+  "prevEtd": "01-08 (Fri)",
+  "prevEta": "01-28 (Thu)",
   "prevTt": 20,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "WHL",
@@ -209,15 +203,11 @@
   "eta": "02-05 (Fri)",
   "tt": 28,
   "rotation": "Haiphong → Los Angeles (직항)",
-  "prevEtd": "01-04 (Mon)",
-  "prevEta": "01-29 (Fri)",
-  "prevTt": 25,
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEtd": "01-08 (Fri)",
+  "prevEta": "02-05 (Fri)",
+  "prevTt": 28,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "WHL",
@@ -228,13 +218,10 @@
   "eta": "02-08 (Mon)",
   "tt": 24,
   "rotation": "Haiphong → Los Angeles (직항)",
-  "prevEtd": "01-14 (Thu)",
+  "prevEtd": "01-15 (Fri)",
   "prevEta": "02-08 (Mon)",
-  "prevTt": 25,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 24,
+  "changedFields": [],
+  "status": "same"
  }
 ]

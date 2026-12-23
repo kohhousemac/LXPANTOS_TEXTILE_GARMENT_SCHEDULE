@@ -87,6 +87,7 @@
   "carrier": "MSK",
   "vessel": "BIG BREEZY",
   "voyage": "651N",
+  "service": "IA15",
   "etd": "12-24 (Thu)",
   "eta": "12-31 (Thu)",
   "tt": 7,
@@ -94,8 +95,7 @@
   "prevEta": "12-31 (Thu)",
   "prevTt": 7,
   "changedFields": [],
-  "status": "same",
-  "service": "IA15"
+  "status": "same"
  },
  {
   "carrier": "EMC",
@@ -133,31 +133,28 @@
   "etd": "12-30 (Wed)",
   "eta": "01-06 (Wed)",
   "tt": 7,
-  "prevEtd": "12-29 (Tue)",
+  "prevEtd": "12-30 (Wed)",
   "prevEta": "01-06 (Wed)",
-  "prevTt": 8,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 7,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "MSK",
   "vessel": "OKEE CORNELIA",
   "voyage": "652N",
-  "etd": "12-31 (Thu)",
-  "eta": "01-08 (Fri)",
+  "service": "IA15",
+  "etd": "01-01 (Fri)",
+  "eta": "01-09 (Sat)",
   "tt": 8,
-  "prevEtd": "12-30 (Wed)",
-  "prevEta": "01-07 (Thu)",
+  "prevEtd": "12-31 (Thu)",
+  "prevEta": "01-08 (Fri)",
   "prevTt": 8,
   "changedFields": [
    "etd",
    "eta"
   ],
-  "status": "changed",
-  "service": "IA15"
+  "status": "changed"
  },
  {
   "carrier": "SITC",
@@ -172,20 +169,6 @@
   "prevTt": 10,
   "changedFields": [],
   "status": "same"
- },
- {
-  "carrier": "MSK",
-  "vessel": "ERASMUS LEO",
-  "voyage": "653N",
-  "etd": "01-04 (Mon)",
-  "eta": "01-14 (Thu)",
-  "tt": 10,
-  "prevEtd": "01-04 (Mon)",
-  "prevEta": "01-14 (Thu)",
-  "prevTt": 10,
-  "changedFields": [],
-  "status": "same",
-  "service": "IA15"
  },
  {
   "carrier": "EMC",
@@ -203,8 +186,27 @@
  },
  {
   "carrier": "MSK",
+  "vessel": "ERASMUS LEO",
+  "voyage": "653N",
+  "service": "IA15",
+  "etd": "01-07 (Thu)",
+  "eta": "01-15 (Fri)",
+  "tt": 8,
+  "prevEtd": "01-04 (Mon)",
+  "prevEta": "01-14 (Thu)",
+  "prevTt": 10,
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
+ },
+ {
+  "carrier": "MSK",
   "vessel": "BIG BREEZY",
   "voyage": "701N",
+  "service": "IA15",
   "etd": "01-09 (Sat)",
   "eta": "01-18 (Mon)",
   "tt": 9,
@@ -212,8 +214,7 @@
   "prevEta": "01-18 (Mon)",
   "prevTt": 9,
   "changedFields": [],
-  "status": "same",
-  "service": "IA15"
+  "status": "same"
  },
  {
   "carrier": "SITC",
@@ -261,18 +262,32 @@
   "carrier": "MSK",
   "vessel": "OKEE CORNELIA",
   "voyage": "702N",
-  "etd": "01-18 (Mon)",
-  "eta": "01-28 (Thu)",
+  "service": "IA15",
+  "etd": "01-19 (Tue)",
+  "eta": "01-29 (Fri)",
   "tt": 10,
   "prevEtd": "01-18 (Mon)",
-  "prevEta": "01-27 (Wed)",
-  "prevTt": 9,
+  "prevEta": "01-28 (Thu)",
+  "prevTt": 10,
   "changedFields": [
-   "eta",
-   "tt"
+   "etd",
+   "eta"
   ],
-  "status": "changed",
-  "service": "IA15"
+  "status": "changed"
+ },
+ {
+  "carrier": "EMC",
+  "vessel": "EVER CONSIST",
+  "voyage": "0571-074N",
+  "service": "VMI",
+  "etd": "01-20 (Wed)",
+  "eta": "01-25 (Mon)",
+  "tt": 5,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  },
  {
   "carrier": "SITC",

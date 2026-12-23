@@ -34,20 +34,6 @@
   "status": "departed"
  },
  {
-  "carrier": "SITC",
-  "vessel": "SITC YUHE",
-  "voyage": "2632S",
-  "service": "CMI2",
-  "etd": "12-04 (Fri)",
-  "eta": "12-08 (Tue)",
-  "tt": 4,
-  "prevEtd": "12-04 (Fri)",
-  "prevEta": "12-08 (Tue)",
-  "prevTt": 4,
-  "changedFields": [],
-  "status": "departed"
- },
- {
   "carrier": "GSL",
   "vessel": "SAN PEDRO",
   "voyage": "UFM/119",
@@ -160,19 +146,19 @@
   "voyage": "UFM/120",
   "service": "VMS",
   "etd": "12-23 (Wed)",
-  "eta": "12-28 (Mon)",
-  "tt": 5,
+  "eta": "12-29 (Tue)",
+  "tt": 6,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": "12-23 (Wed)",
-  "prevEta": "12-29 (Tue)",
-  "prevTt": 6,
+  "prevEta": "12-28 (Mon)",
+  "prevTt": 5,
   "changedFields": [
    "eta",
    "tt"
   ],
-  "status": "changed",
-  "closedCarriers": null,
-  "bookingClosed": null,
-  "altDates": null
+  "status": "changed"
  },
  {
   "carrier": "GSL",
@@ -182,14 +168,14 @@
   "etd": "12-23 (Wed)",
   "eta": "12-28 (Mon)",
   "tt": 5,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": "12-23 (Wed)",
   "prevEta": "12-28 (Mon)",
   "prevTt": 5,
   "changedFields": [],
-  "status": "same",
-  "closedCarriers": null,
-  "bookingClosed": null,
-  "altDates": null
+  "status": "same"
  },
  {
   "carrier": "SITC",
@@ -199,14 +185,14 @@
   "etd": "12-24 (Thu)",
   "eta": "12-27 (Sun)",
   "tt": 3,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": "12-24 (Thu)",
   "prevEta": "12-27 (Sun)",
   "prevTt": 3,
   "changedFields": [],
-  "status": "same",
-  "closedCarriers": null,
-  "bookingClosed": null,
-  "altDates": null
+  "status": "same"
  },
  {
   "carrier": "COSCO",
@@ -216,14 +202,14 @@
   "etd": "12-24 (Thu)",
   "eta": "12-26 (Sat)",
   "tt": 2,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": "12-24 (Thu)",
   "prevEta": "12-26 (Sat)",
   "prevTt": 2,
   "changedFields": [],
-  "status": "same",
-  "closedCarriers": null,
-  "bookingClosed": null,
-  "altDates": null
+  "status": "same"
  },
  {
   "carrier": "SINOKOR",
@@ -233,14 +219,14 @@
   "etd": "12-26 (Sat)",
   "eta": "01-01 (Fri)",
   "tt": 6,
+  "closedCarriers": "SINOKOR",
+  "bookingClosed": true,
+  "altDates": null,
   "prevEtd": "12-26 (Sat)",
   "prevEta": "01-01 (Fri)",
   "prevTt": 6,
   "changedFields": [],
-  "status": "same",
-  "closedCarriers": "SINOKOR",
-  "bookingClosed": true,
-  "altDates": null
+  "status": "same"
  },
  {
   "carrier": "SITC",
@@ -250,14 +236,14 @@
   "etd": "12-26 (Sat)",
   "eta": "12-29 (Tue)",
   "tt": 3,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": "12-26 (Sat)",
   "prevEta": "12-29 (Tue)",
   "prevTt": 3,
   "changedFields": [],
-  "status": "same",
-  "closedCarriers": null,
-  "bookingClosed": null,
-  "altDates": null
+  "status": "same"
  },
  {
   "carrier": "GSL",
@@ -267,14 +253,14 @@
   "etd": "12-31 (Thu)",
   "eta": "01-06 (Wed)",
   "tt": 6,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": "12-31 (Thu)",
   "prevEta": "01-06 (Wed)",
   "prevTt": 6,
   "changedFields": [],
-  "status": "same",
-  "closedCarriers": null,
-  "bookingClosed": null,
-  "altDates": null
+  "status": "same"
  },
  {
   "carrier": "SINOKOR",
@@ -284,14 +270,14 @@
   "etd": "01-01 (Fri)",
   "eta": "01-08 (Fri)",
   "tt": 7,
+  "closedCarriers": "SINOKOR",
+  "bookingClosed": true,
+  "altDates": null,
   "prevEtd": "01-01 (Fri)",
   "prevEta": "01-08 (Fri)",
   "prevTt": 7,
   "changedFields": [],
-  "status": "same",
-  "closedCarriers": "SINOKOR",
-  "bookingClosed": true,
-  "altDates": null
+  "status": "same"
  },
  {
   "carrier": "SITC",
@@ -301,34 +287,14 @@
   "etd": "01-02 (Sat)",
   "eta": "01-04 (Mon)",
   "tt": 2,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": "01-02 (Sat)",
   "prevEta": "01-04 (Mon)",
   "prevTt": 2,
   "changedFields": [],
-  "status": "same",
-  "closedCarriers": null,
-  "bookingClosed": null,
-  "altDates": null
- },
- {
-  "carrier": "GSL",
-  "vessel": "SAN PEDRO",
-  "voyage": "UFM/121",
-  "service": "VMS",
-  "etd": "01-05 (Tue)",
-  "eta": "01-11 (Mon)",
-  "tt": 6,
-  "prevEtd": "01-05 (Tue)",
-  "prevEta": "01-12 (Tue)",
-  "prevTt": 7,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed",
-  "closedCarriers": null,
-  "bookingClosed": null,
-  "altDates": null
+  "status": "same"
  },
  {
   "carrier": "SINOKOR",
@@ -338,17 +304,14 @@
   "etd": "01-05 (Tue)",
   "eta": "01-10 (Sun)",
   "tt": 5,
-  "prevEtd": "01-04 (Mon)",
-  "prevEta": "01-10 (Sun)",
-  "prevTt": 6,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed",
   "closedCarriers": "SINOKOR",
   "bookingClosed": true,
-  "altDates": null
+  "altDates": null,
+  "prevEtd": "01-05 (Tue)",
+  "prevEta": "01-10 (Sun)",
+  "prevTt": 5,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "SINOKOR",
@@ -358,31 +321,54 @@
   "etd": "01-06 (Wed)",
   "eta": "01-12 (Tue)",
   "tt": 6,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": "01-06 (Wed)",
   "prevEta": "01-12 (Tue)",
   "prevTt": 6,
   "changedFields": [],
-  "status": "same",
+  "status": "same"
+ },
+ {
+  "carrier": "GSL",
+  "vessel": "SAN PEDRO",
+  "voyage": "UFM/121",
+  "service": "VMS",
+  "etd": "01-06 (Wed)",
+  "eta": "01-12 (Tue)",
+  "tt": 6,
   "closedCarriers": null,
   "bookingClosed": false,
-  "altDates": null
+  "altDates": null,
+  "prevEtd": "01-05 (Tue)",
+  "prevEta": "01-11 (Mon)",
+  "prevTt": 6,
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",
   "vessel": "GREEN PACIFIC",
   "voyage": "2701S",
   "service": "CMI2",
-  "etd": "01-12 (Tue)",
-  "eta": "01-15 (Fri)",
+  "etd": "01-11 (Mon)",
+  "eta": "01-14 (Thu)",
   "tt": 3,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": "01-12 (Tue)",
   "prevEta": "01-15 (Fri)",
   "prevTt": 3,
-  "changedFields": [],
-  "status": "same",
-  "closedCarriers": null,
-  "bookingClosed": null,
-  "altDates": null
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "GSL",
@@ -392,34 +378,68 @@
   "etd": "01-14 (Thu)",
   "eta": "01-19 (Tue)",
   "tt": 5,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": "01-14 (Thu)",
   "prevEta": "01-19 (Tue)",
   "prevTt": 5,
   "changedFields": [],
-  "status": "same",
+  "status": "same"
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "SITC YUHE",
+  "voyage": "2701S",
+  "service": "CMI2",
+  "etd": "01-16 (Sat)",
+  "eta": "01-18 (Mon)",
+  "tt": 2,
   "closedCarriers": null,
-  "bookingClosed": null,
-  "altDates": null
+  "bookingClosed": false,
+  "altDates": null,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  },
  {
   "carrier": "GSL",
   "vessel": "SAN PEDRO",
   "voyage": "UFM/122",
   "service": "VMS",
-  "etd": "01-19 (Tue)",
-  "eta": "01-25 (Mon)",
+  "etd": "01-20 (Wed)",
+  "eta": "01-26 (Tue)",
   "tt": 6,
-  "prevEtd": "01-19 (Tue)",
-  "prevEta": "01-26 (Tue)",
-  "prevTt": 7,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed",
   "closedCarriers": null,
-  "bookingClosed": null,
-  "altDates": null
+  "bookingClosed": false,
+  "altDates": null,
+  "prevEtd": "01-19 (Tue)",
+  "prevEta": "01-25 (Mon)",
+  "prevTt": 6,
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "SINAR BANGKA",
+  "voyage": "2701S",
+  "service": "CMI2",
+  "etd": "01-23 (Sat)",
+  "eta": "01-25 (Mon)",
+  "tt": 2,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  },
  {
   "carrier": "SINOKOR",
@@ -429,17 +449,14 @@
   "etd": "01-24 (Sun)",
   "eta": "01-30 (Sat)",
   "tt": 6,
-  "prevEtd": "01-25 (Mon)",
-  "prevEta": "01-31 (Sun)",
-  "prevTt": 6,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed",
   "closedCarriers": null,
   "bookingClosed": false,
-  "altDates": null
+  "altDates": null,
+  "prevEtd": "01-24 (Sun)",
+  "prevEta": "01-30 (Sat)",
+  "prevTt": 6,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "GSL",
@@ -449,14 +466,31 @@
   "etd": "01-27 (Wed)",
   "eta": "02-03 (Wed)",
   "tt": 7,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": "01-27 (Wed)",
   "prevEta": "02-03 (Wed)",
   "prevTt": 7,
   "changedFields": [],
-  "status": "same",
+  "status": "same"
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "GREEN PACIFIC",
+  "voyage": "2703S",
+  "service": "CMI2",
+  "etd": "01-29 (Fri)",
+  "eta": "02-01 (Mon)",
+  "tt": 3,
   "closedCarriers": null,
-  "bookingClosed": null,
-  "altDates": null
+  "bookingClosed": false,
+  "altDates": null,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  },
  {
   "carrier": "SINOKOR",
@@ -466,14 +500,14 @@
   "etd": "01-30 (Sat)",
   "eta": "02-05 (Fri)",
   "tt": 6,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": "01-30 (Sat)",
   "prevEta": "02-05 (Fri)",
   "prevTt": 6,
   "changedFields": [],
-  "status": "same",
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": null
+  "status": "same"
  },
  {
   "carrier": "SINOKOR",
@@ -483,30 +517,33 @@
   "etd": "02-01 (Mon)",
   "eta": "02-07 (Sun)",
   "tt": 6,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": "02-01 (Mon)",
   "prevEta": "02-07 (Sun)",
   "prevTt": 6,
   "changedFields": [],
-  "status": "same",
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": null
+  "status": "same"
  },
  {
   "carrier": "GSL",
   "vessel": "SAN PEDRO",
   "voyage": "UFM/123",
   "service": "VMS",
-  "etd": "02-02 (Tue)",
-  "eta": "02-08 (Mon)",
+  "etd": "02-03 (Wed)",
+  "eta": "02-09 (Tue)",
   "tt": 6,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "changedFields": [],
-  "status": "new",
   "closedCarriers": null,
-  "bookingClosed": null,
-  "altDates": null
+  "bookingClosed": false,
+  "altDates": null,
+  "prevEtd": "02-02 (Tue)",
+  "prevEta": "02-08 (Mon)",
+  "prevTt": 6,
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  }
 ]

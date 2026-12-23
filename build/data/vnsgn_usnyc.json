@@ -189,13 +189,10 @@
   "tt": 28,
   "rotation": "Vung Tau → Singapore → New York",
   "prevEtd": "01-07 (Thu)",
-  "prevEta": "02-05 (Fri)",
-  "prevTt": 29,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEta": "02-04 (Thu)",
+  "prevTt": 28,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "CMA CGM",
@@ -213,21 +210,6 @@
   "status": "same"
  },
  {
-  "carrier": "MSC",
-  "vessel": "TBN",
-  "voyage": "GU653W",
-  "service": "AMERICA SERVICE",
-  "etd": "01-12 (Tue)",
-  "eta": "02-11 (Thu)",
-  "tt": 30,
-  "rotation": "Vung Tau → New York",
-  "prevEtd": "01-12 (Tue)",
-  "prevEta": "02-11 (Thu)",
-  "prevTt": 30,
-  "changedFields": [],
-  "status": "same"
- },
- {
   "carrier": "CMA CGM",
   "vessel": "CMA CGM ARGENTINA",
   "voyage": "CBX120E19",
@@ -236,28 +218,25 @@
   "eta": "03-05 (Fri)",
   "tt": 45,
   "rotation": "Vung Tau → Yantian → Shanghai → Busan → Norfolk → New York",
+  "prevEtd": "01-19 (Tue)",
+  "prevEta": "03-05 (Fri)",
+  "prevTt": 45,
+  "changedFields": [],
+  "status": "same"
+ },
+ {
+  "carrier": "MSC",
+  "vessel": "MSC DANIT",
+  "voyage": "GU701W",
+  "service": "AMERICA SERVICE",
+  "etd": "01-19 (Tue)",
+  "eta": "02-18 (Thu)",
+  "tt": 30,
+  "rotation": "Vung Tau → Singapore → New York",
   "prevEtd": null,
   "prevEta": null,
   "prevTt": null,
   "changedFields": [],
   "status": "new"
- },
- {
-  "carrier": "MSC",
-  "vessel": "MSC LAURENCE",
-  "voyage": "GU701W",
-  "service": "AMERICA SERVICE",
-  "etd": "01-21 (Thu)",
-  "eta": "02-18 (Thu)",
-  "tt": 28,
-  "rotation": "Vung Tau → New York",
-  "prevEtd": "01-19 (Tue)",
-  "prevEta": "02-18 (Thu)",
-  "prevTt": 30,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
  }
 ]

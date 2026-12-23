@@ -179,7 +179,7 @@
   "prevEta": "12-31 (Thu)",
   "prevTt": 9,
   "changedFields": [],
-  "status": "same"
+  "status": "departed"
  },
  {
   "carrier": "EMC",
@@ -217,14 +217,11 @@
   "etd": "12-26 (Sat)",
   "eta": "12-31 (Thu)",
   "tt": 5,
-  "prevEtd": "12-25 (Fri)",
-  "prevEta": "12-30 (Wed)",
+  "prevEtd": "12-26 (Sat)",
+  "prevEta": "12-31 (Thu)",
   "prevTt": 5,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "SITC",
@@ -248,14 +245,11 @@
   "etd": "12-28 (Mon)",
   "eta": "01-04 (Mon)",
   "tt": 7,
-  "prevEtd": "12-26 (Sat)",
-  "prevEta": "01-02 (Sat)",
+  "prevEtd": "12-28 (Mon)",
+  "prevEta": "01-04 (Mon)",
   "prevTt": 7,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "SITC",
@@ -279,14 +273,11 @@
   "etd": "01-01 (Fri)",
   "eta": "01-06 (Wed)",
   "tt": 5,
-  "prevEtd": "12-31 (Thu)",
-  "prevEta": "01-05 (Tue)",
+  "prevEtd": "01-01 (Fri)",
+  "prevEta": "01-06 (Wed)",
   "prevTt": 5,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "SITC",
@@ -310,14 +301,11 @@
   "etd": "01-04 (Mon)",
   "eta": "01-10 (Sun)",
   "tt": 6,
-  "prevEtd": "01-03 (Sun)",
-  "prevEta": "01-09 (Sat)",
+  "prevEtd": "01-04 (Mon)",
+  "prevEta": "01-10 (Sun)",
   "prevTt": 6,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "SITC",
@@ -325,13 +313,16 @@
   "voyage": "2702S",
   "service": "VTX1",
   "etd": "01-05 (Tue)",
-  "eta": "01-09 (Sat)",
-  "tt": 4,
+  "eta": "01-10 (Sun)",
+  "tt": 5,
   "prevEtd": "01-05 (Tue)",
   "prevEta": "01-09 (Sat)",
   "prevTt": 4,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",
@@ -369,14 +360,11 @@
   "etd": "01-10 (Sun)",
   "eta": "01-15 (Fri)",
   "tt": 5,
-  "prevEtd": "01-09 (Sat)",
-  "prevEta": "01-14 (Thu)",
+  "prevEtd": "01-10 (Sun)",
+  "prevEta": "01-15 (Fri)",
   "prevTt": 5,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "SITC",
@@ -387,13 +375,10 @@
   "eta": "01-17 (Sun)",
   "tt": 4,
   "prevEtd": "01-13 (Wed)",
-  "prevEta": "01-18 (Mon)",
-  "prevTt": 5,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEta": "01-17 (Sun)",
+  "prevTt": 4,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "EMC",
@@ -432,13 +417,10 @@
   "eta": "01-25 (Mon)",
   "tt": 9,
   "prevEtd": "01-16 (Sat)",
-  "prevEta": "01-26 (Tue)",
-  "prevTt": 10,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEta": "01-25 (Mon)",
+  "prevTt": 9,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "SITC",
@@ -463,7 +445,21 @@
   "eta": "01-26 (Tue)",
   "tt": 5,
   "prevEtd": "01-21 (Thu)",
-  "prevEta": "01-24 (Sun)",
+  "prevEta": "01-26 (Tue)",
+  "prevTt": 5,
+  "changedFields": [],
+  "status": "same"
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "SITC MACAO",
+  "voyage": "2702S",
+  "service": "CVS2",
+  "etd": "01-22 (Fri)",
+  "eta": "01-27 (Wed)",
+  "tt": 5,
+  "prevEtd": "01-22 (Fri)",
+  "prevEta": "01-25 (Mon)",
   "prevTt": 3,
   "changedFields": [
    "eta",
@@ -473,34 +469,17 @@
  },
  {
   "carrier": "SITC",
-  "vessel": "SITC MACAO",
-  "voyage": "2702S",
-  "service": "CVS2",
-  "etd": "01-22 (Fri)",
-  "eta": "01-25 (Mon)",
-  "tt": 3,
-  "prevEtd": "01-22 (Fri)",
-  "prevEta": "01-25 (Mon)",
-  "prevTt": 3,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "SITC",
   "vessel": "SITC WENDE",
   "voyage": "2702S",
   "service": "VTX2",
   "etd": "01-23 (Sat)",
   "eta": "01-30 (Sat)",
   "tt": 7,
-  "prevEtd": "01-22 (Fri)",
-  "prevEta": "01-29 (Fri)",
+  "prevEtd": "01-23 (Sat)",
+  "prevEta": "01-30 (Sat)",
   "prevTt": 7,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "SITC",
@@ -524,15 +503,11 @@
   "etd": "01-31 (Sun)",
   "eta": "02-05 (Fri)",
   "tt": 5,
-  "prevEtd": "01-23 (Sat)",
-  "prevEta": "01-29 (Fri)",
-  "prevTt": 6,
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEtd": "01-31 (Sun)",
+  "prevEta": "02-05 (Fri)",
+  "prevTt": 5,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "SITC",
@@ -543,12 +518,9 @@
   "eta": "02-07 (Sun)",
   "tt": 6,
   "prevEtd": "02-01 (Mon)",
-  "prevEta": "02-05 (Fri)",
-  "prevTt": 4,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEta": "02-07 (Sun)",
+  "prevTt": 6,
+  "changedFields": [],
+  "status": "same"
  }
 ]

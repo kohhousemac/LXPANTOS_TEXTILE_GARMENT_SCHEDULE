@@ -125,8 +125,8 @@
   "etd": "12-23 (Wed)",
   "eta": "12-25 (Fri)",
   "tt": 2,
-  "closedCarriers": null,
-  "bookingClosed": false,
+  "closedCarriers": "KMTC",
+  "bookingClosed": true,
   "altDates": null,
   "prevEtd": "12-23 (Wed)",
   "prevEta": "12-25 (Fri)",
@@ -180,13 +180,10 @@
   "bookingClosed": false,
   "altDates": null,
   "prevEtd": "12-28 (Mon)",
-  "prevEta": "12-30 (Wed)",
-  "prevTt": 2,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEta": "12-31 (Thu)",
+  "prevTt": 3,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC",
@@ -199,14 +196,11 @@
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "12-28 (Mon)",
-  "prevEta": "12-31 (Thu)",
+  "prevEtd": "12-29 (Tue)",
+  "prevEta": "01-01 (Fri)",
   "prevTt": 3,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC",
@@ -321,14 +315,11 @@
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "01-10 (Sun)",
+  "prevEtd": "01-11 (Mon)",
   "prevEta": "01-14 (Thu)",
-  "prevTt": 4,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 3,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC",
@@ -359,13 +350,10 @@
   "bookingClosed": true,
   "altDates": null,
   "prevEtd": "01-16 (Sat)",
-  "prevEta": "01-19 (Tue)",
-  "prevTt": 3,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEta": "01-20 (Wed)",
+  "prevTt": 4,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC",
@@ -378,30 +366,30 @@
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "01-18 (Mon)",
-  "prevEta": "01-20 (Wed)",
+  "prevEtd": "01-19 (Tue)",
+  "prevEta": "01-21 (Thu)",
   "prevTt": 2,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC",
   "vessel": "SAWASDEE ATLANTIC",
   "voyage": "2701S",
   "service": "KTS",
-  "etd": "01-19 (Tue)",
+  "etd": "01-20 (Wed)",
   "eta": "01-22 (Fri)",
-  "tt": 3,
+  "tt": 2,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "changedFields": [],
-  "status": "new"
+  "prevEtd": "01-19 (Tue)",
+  "prevEta": "01-22 (Fri)",
+  "prevTt": 3,
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  }
 ]

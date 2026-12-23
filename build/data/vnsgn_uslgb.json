@@ -159,13 +159,10 @@
   "tt": 20,
   "rotation": "Vung Tau → Yantian → Xiamen → Long Beach",
   "prevEtd": "12-27 (Sun)",
-  "prevEta": "01-25 (Mon)",
-  "prevTt": 29,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEta": "01-16 (Sat)",
+  "prevTt": 20,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "WHL",
@@ -177,13 +174,10 @@
   "tt": 22,
   "rotation": "Cai Mep → Los Angeles (직항)",
   "prevEtd": "12-29 (Tue)",
-  "prevEta": "01-19 (Tue)",
-  "prevTt": 21,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEta": "01-20 (Wed)",
+  "prevTt": 22,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "MSC",
@@ -224,15 +218,11 @@
   "eta": "02-05 (Fri)",
   "tt": 24,
   "rotation": "Cai Mep → Los Angeles (직항)",
-  "prevEtd": "01-08 (Fri)",
-  "prevEta": "01-29 (Fri)",
-  "prevTt": 21,
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEtd": "01-12 (Tue)",
+  "prevEta": "02-05 (Fri)",
+  "prevTt": 24,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "MSC",
@@ -243,14 +233,11 @@
   "eta": "02-06 (Sat)",
   "tt": 20,
   "rotation": "Vung Tau → Yantian → Xiamen → Long Beach",
-  "prevEtd": "01-15 (Fri)",
-  "prevEta": "02-04 (Thu)",
+  "prevEtd": "01-17 (Sun)",
+  "prevEta": "02-06 (Sat)",
   "prevTt": 20,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "MSC",
@@ -276,13 +263,10 @@
   "eta": "02-08 (Mon)",
   "tt": 21,
   "rotation": "Cai Mep → Los Angeles (직항)",
-  "prevEtd": "01-17 (Sun)",
+  "prevEtd": "01-18 (Mon)",
   "prevEta": "02-08 (Mon)",
-  "prevTt": 22,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 21,
+  "changedFields": [],
+  "status": "same"
  }
 ]

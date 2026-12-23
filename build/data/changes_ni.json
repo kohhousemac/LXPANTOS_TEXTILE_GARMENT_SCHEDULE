@@ -3355,5 +3355,23 @@
   "change": "Removed",
   "old": "01-15 (Fri)",
   "new": ""
+ },
+ {
+  "id": "2026-12-23-0-Shanghai|SEASPAN DEVELOPMEN",
+  "date": "2026-12-23",
+  "pol": "Shanghai",
+  "vessel": "SEASPAN DEVELOPMEN",
+  "change": "New sailing",
+  "old": "",
+  "new": "01-15 (Fri)"
+ },
+ {
+  "id": "2026-12-23-1-Yantian|MAERSK LAVRAS",
+  "date": "2026-12-23",
+  "pol": "Yantian",
+  "vessel": "MAERSK LAVRAS",
+  "change": "ETD changed",
+  "old": "12-25 (Fri)",
+  "new": "12-26 (Sat)"
  }
 ]
