@@ -200,14 +200,17 @@
   "vessel": "SITC RENDE",
   "voyage": "2626S",
   "service": "VTX3",
-  "etd": "12-24 (Thu)",
+  "etd": "12-25 (Fri)",
   "eta": "01-02 (Sat)",
-  "tt": 9,
+  "tt": 8,
   "prevEtd": "12-24 (Thu)",
   "prevEta": "01-02 (Sat)",
   "prevTt": 9,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",
@@ -437,6 +440,20 @@
   "status": "same"
  },
  {
+  "carrier": "EMC",
+  "vessel": "EVER CENTER",
+  "voyage": "0407-094S",
+  "service": "JCH",
+  "etd": "01-21 (Thu)",
+  "eta": "01-27 (Wed)",
+  "tt": 6,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
   "carrier": "SITC",
   "vessel": "SITC SHUNDE",
   "voyage": "2702S",
@@ -496,6 +513,20 @@
   "status": "same"
  },
  {
+  "carrier": "EMC",
+  "vessel": "UNI-PREMIER",
+  "voyage": "0408-460S",
+  "service": "JCH",
+  "etd": "01-27 (Wed)",
+  "eta": "02-02 (Tue)",
+  "tt": 6,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
   "carrier": "SITC",
   "vessel": "KOTA NAZAR",
   "voyage": "2703S",
@@ -514,13 +545,31 @@
   "vessel": "SITC ZHENGDE",
   "voyage": "2704S",
   "service": "VTX1",
-  "etd": "02-01 (Mon)",
-  "eta": "02-07 (Sun)",
-  "tt": 6,
+  "etd": "01-31 (Sun)",
+  "eta": "02-05 (Fri)",
+  "tt": 5,
   "prevEtd": "02-01 (Mon)",
   "prevEta": "02-07 (Sun)",
   "prevTt": 6,
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
+ },
+ {
+  "carrier": "EMC",
+  "vessel": "UNI-POPULAR",
+  "voyage": "0409-523S",
+  "service": "JCH",
+  "etd": "02-03 (Wed)",
+  "eta": "02-09 (Tue)",
+  "tt": 6,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
   "changedFields": [],
-  "status": "same"
+  "status": "new"
  }
 ]

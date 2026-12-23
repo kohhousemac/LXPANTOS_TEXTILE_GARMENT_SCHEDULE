@@ -215,13 +215,16 @@
   "voyage": "E020",
   "service": "AP1",
   "etd": "01-15 (Fri)",
-  "eta": "02-08 (Mon)",
-  "tt": 24,
+  "eta": "02-09 (Tue)",
+  "tt": 25,
   "rotation": "Haiphong → Los Angeles (직항)",
   "prevEtd": "01-15 (Fri)",
   "prevEta": "02-08 (Mon)",
   "prevTt": 24,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  }
 ]

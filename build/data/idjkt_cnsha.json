@@ -283,6 +283,22 @@
   "status": "same"
  },
  {
+  "carrier": "NAMSUNG",
+  "vessel": "AS CASPRIA",
+  "voyage": "0383N",
+  "service": "KCI",
+  "etd": "12-29 (Tue)",
+  "eta": "01-19 (Tue)",
+  "tt": 21,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new",
+  "closedCarriers": null,
+  "bookingClosed": false
+ },
+ {
   "carrier": "HEUNG-A / SINOKOR",
   "vessel": "CHENNAI VOYAGER",
   "voyage": "2611N",
@@ -486,21 +502,24 @@
   "status": "same"
  },
  {
-  "carrier": "HEUNG-A / SINOKOR",
+  "carrier": "HEUNG-A / NAMSUNG / SINOKOR",
   "vessel": "KMTC SURABAYA",
   "voyage": "2610N",
   "service": "ANX",
   "etd": "01-14 (Thu)",
-  "eta": "02-03 (Wed)",
-  "tt": 20,
+  "eta": "02-12 (Fri)",
+  "tt": 29,
   "closedCarriers": null,
   "bookingClosed": false,
-  "altDates": null,
+  "altDates": "HEUNG-A/SINOKOR 01-14→02-03",
   "prevEtd": "01-14 (Thu)",
   "prevEta": "02-03 (Wed)",
   "prevTt": 20,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "HEUNG-A / SINOKOR",

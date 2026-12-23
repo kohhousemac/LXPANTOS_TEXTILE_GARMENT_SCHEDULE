@@ -47,8 +47,8 @@
   "vessel": "EVER CANDID",
   "voyage": "0564-093N",
   "etd": "12-12 (Sat)",
-  "eta": "12-19 (Sat)",
-  "tt": 7,
+  "eta": "12-21 (Mon)",
+  "tt": 9,
   "prevEtd": "12-12 (Sat)",
   "prevEta": "12-19 (Sat)",
   "prevTt": 7,
@@ -61,8 +61,8 @@
   "voyage": "2635N",
   "service": "JTH",
   "etd": "12-13 (Sun)",
-  "eta": "12-23 (Wed)",
-  "tt": 10,
+  "eta": "12-24 (Thu)",
+  "tt": 11,
   "prevEtd": "12-13 (Sun)",
   "prevEta": "12-23 (Wed)",
   "prevTt": 10,
@@ -95,7 +95,8 @@
   "prevEta": "12-31 (Thu)",
   "prevTt": 7,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "rotation": "Jakarta → Haiphong"
  },
  {
   "carrier": "EMC",
@@ -154,21 +155,25 @@
    "etd",
    "eta"
   ],
-  "status": "changed"
+  "status": "changed",
+  "rotation": "Jakarta → Haiphong"
  },
  {
   "carrier": "SITC",
   "vessel": "M. ATLAS",
   "voyage": "2701N",
   "service": "JTH",
-  "etd": "01-02 (Sat)",
+  "etd": "01-03 (Sun)",
   "eta": "01-12 (Tue)",
-  "tt": 10,
+  "tt": 9,
   "prevEtd": "01-02 (Sat)",
   "prevEta": "01-12 (Tue)",
   "prevTt": 10,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "EMC",
@@ -189,18 +194,19 @@
   "vessel": "ERASMUS LEO",
   "voyage": "653N",
   "service": "IA15",
-  "etd": "01-07 (Thu)",
-  "eta": "01-15 (Fri)",
-  "tt": 8,
-  "prevEtd": "01-04 (Mon)",
-  "prevEta": "01-14 (Thu)",
-  "prevTt": 10,
+  "etd": "01-08 (Fri)",
+  "eta": "01-17 (Sun)",
+  "tt": 9,
+  "prevEtd": "01-07 (Thu)",
+  "prevEta": "01-15 (Fri)",
+  "prevTt": 8,
   "changedFields": [
    "etd",
    "eta",
    "tt"
   ],
-  "status": "changed"
+  "status": "changed",
+  "rotation": "Jakarta → Haiphong"
  },
  {
   "carrier": "MSK",
@@ -214,7 +220,8 @@
   "prevEta": "01-18 (Mon)",
   "prevTt": 9,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "rotation": "Jakarta → Haiphong"
  },
  {
   "carrier": "SITC",
@@ -273,7 +280,8 @@
    "etd",
    "eta"
   ],
-  "status": "changed"
+  "status": "changed",
+  "rotation": "Jakarta → Haiphong"
  },
  {
   "carrier": "EMC",
@@ -304,6 +312,50 @@
   "status": "same"
  },
  {
+  "carrier": "EMC",
+  "vessel": "EVER CANDID",
+  "voyage": "0572-095N",
+  "service": "VMI",
+  "etd": "01-25 (Mon)",
+  "eta": "02-01 (Mon)",
+  "tt": 7,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
+  "carrier": "MSK",
+  "vessel": "ERASMUS LEO",
+  "voyage": "703N",
+  "service": "IA15",
+  "etd": "01-29 (Fri)",
+  "eta": "02-07 (Sun)",
+  "tt": 9,
+  "rotation": "Jakarta → Haiphong",
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
+  "carrier": "MSK",
+  "vessel": "BIG BREEZY",
+  "voyage": "704N",
+  "service": "IA15",
+  "etd": "01-30 (Sat)",
+  "eta": "02-08 (Mon)",
+  "tt": 9,
+  "rotation": "Jakarta → Haiphong",
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
   "carrier": "SITC",
   "vessel": "SITC LIANYUNGANG",
   "voyage": "2703N",
@@ -316,5 +368,19 @@
   "prevTt": 10,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "EMC",
+  "vessel": "EVER CHASTE",
+  "voyage": "0573-101N",
+  "service": "VMI",
+  "etd": "02-03 (Wed)",
+  "eta": "02-10 (Wed)",
+  "tt": 7,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  }
 ]

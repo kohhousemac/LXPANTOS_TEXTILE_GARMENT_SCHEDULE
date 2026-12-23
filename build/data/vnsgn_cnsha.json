@@ -465,5 +465,38 @@
   "prevTt": 8,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "KMTC",
+  "vessel": "KMTC INCHEON",
+  "voyage": "2701N",
+  "service": "CKI",
+  "etd": "01-28 (Thu)",
+  "eta": "02-03 (Wed)",
+  "tt": 6,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new",
+  "closedCarriers": null,
+  "bookingClosed": false
+ },
+ {
+  "carrier": "HEUNG-A / SINOKOR",
+  "vessel": "SURABAYA VOYAGER",
+  "voyage": "2703N",
+  "service": "PCI",
+  "etd": "01-30 (Sat)",
+  "eta": "02-04 (Thu)",
+  "tt": 5,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new",
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null
  }
 ]

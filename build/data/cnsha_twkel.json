@@ -25,7 +25,9 @@
   "prevEta": "12-24 (Thu)",
   "prevTt": 1,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "closedCarriers": null,
+  "bookingClosed": false
  },
  {
   "carrier": "CUL",
@@ -42,7 +44,9 @@
    "etd",
    "eta"
   ],
-  "status": "changed"
+  "status": "changed",
+  "closedCarriers": null,
+  "bookingClosed": false
  },
  {
   "carrier": "CUL",
@@ -56,7 +60,9 @@
   "prevEta": "01-02 (Sat)",
   "prevTt": 1,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "closedCarriers": null,
+  "bookingClosed": false
  },
  {
   "carrier": "CUL",
@@ -70,7 +76,9 @@
   "prevEta": "01-14 (Thu)",
   "prevTt": 1,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "closedCarriers": null,
+  "bookingClosed": false
  },
  {
   "carrier": "CUL",
@@ -84,6 +92,8 @@
   "prevEta": null,
   "prevTt": null,
   "changedFields": [],
-  "status": "new"
+  "status": "new",
+  "closedCarriers": null,
+  "bookingClosed": false
  }
 ]

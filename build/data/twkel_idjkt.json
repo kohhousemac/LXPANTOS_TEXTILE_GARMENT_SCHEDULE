@@ -60,14 +60,14 @@
   "vessel": "WAN HAI 376",
   "voyage": "S039",
   "service": "Taiwan - PRC - Indonesia Service",
-  "etd": "01-11 (Mon)",
+  "etd": "01-13 (Wed)",
   "eta": "01-21 (Thu)",
-  "tt": 10,
+  "tt": 8,
   "prevEtd": "01-11 (Mon)",
-  "prevEta": "01-19 (Tue)",
-  "prevTt": 8,
+  "prevEta": "01-21 (Thu)",
+  "prevTt": 10,
   "changedFields": [
-   "eta",
+   "etd",
    "tt"
   ],
   "status": "changed"

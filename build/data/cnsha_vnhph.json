@@ -159,8 +159,8 @@
   "voyage": "2640S",
   "service": "VTX7",
   "etd": "12-21 (Mon)",
-  "eta": "12-24 (Thu)",
-  "tt": 3,
+  "eta": "12-25 (Fri)",
+  "tt": 4,
   "prevEtd": "12-21 (Mon)",
   "prevEta": "12-24 (Thu)",
   "prevTt": 3,
@@ -318,28 +318,17 @@
   "vessel": "SITC YOKKAICHI",
   "voyage": "2634S",
   "service": "CJV3",
-  "etd": "01-04 (Mon)",
-  "eta": "01-07 (Thu)",
+  "etd": "01-05 (Tue)",
+  "eta": "01-08 (Fri)",
   "tt": 3,
   "prevEtd": "01-04 (Mon)",
   "prevEta": "01-07 (Thu)",
   "prevTt": 3,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "SITC",
-  "vessel": "SITC DALIAN",
-  "voyage": "2642S",
-  "service": "CJV3",
-  "etd": "01-05 (Tue)",
-  "eta": "01-09 (Sat)",
-  "tt": 4,
-  "prevEtd": "01-05 (Tue)",
-  "prevEta": "01-09 (Sat)",
-  "prevTt": 4,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",
@@ -354,6 +343,23 @@
   "prevTt": 5,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "SITC DALIAN",
+  "voyage": "2642S",
+  "service": "CJV3",
+  "etd": "01-06 (Wed)",
+  "eta": "01-10 (Sun)",
+  "tt": 4,
+  "prevEtd": "01-05 (Tue)",
+  "prevEta": "01-09 (Sat)",
+  "prevTt": 4,
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",
@@ -512,14 +518,17 @@
   "vessel": "SITC YIHE",
   "voyage": "2702S",
   "service": "CJV6",
-  "etd": "01-22 (Fri)",
+  "etd": "01-21 (Thu)",
   "eta": "01-27 (Wed)",
-  "tt": 5,
+  "tt": 6,
   "prevEtd": "01-22 (Fri)",
   "prevEta": "01-27 (Wed)",
   "prevTt": 5,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",
@@ -569,13 +578,12 @@
   "voyage": "2704S",
   "service": "VTX7",
   "etd": "01-29 (Fri)",
-  "eta": "02-01 (Mon)",
-  "tt": 3,
-  "prevEtd": "01-30 (Sat)",
-  "prevEta": "02-03 (Wed)",
-  "prevTt": 4,
+  "eta": "02-02 (Tue)",
+  "tt": 4,
+  "prevEtd": "01-29 (Fri)",
+  "prevEta": "02-01 (Mon)",
+  "prevTt": 3,
   "changedFields": [
-   "etd",
    "eta",
    "tt"
   ],

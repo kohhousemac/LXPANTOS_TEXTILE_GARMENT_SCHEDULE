@@ -223,14 +223,17 @@
   "vessel": "SITC YOKKAICHI",
   "voyage": "2701N",
   "service": "CJV2",
-  "etd": "01-08 (Fri)",
-  "eta": "01-13 (Wed)",
+  "etd": "01-09 (Sat)",
+  "eta": "01-14 (Thu)",
   "tt": 5,
   "prevEtd": "01-08 (Fri)",
   "prevEta": "01-13 (Wed)",
   "prevTt": 5,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",
@@ -238,13 +241,16 @@
   "voyage": "2701N",
   "service": "CJV3",
   "etd": "01-11 (Mon)",
-  "eta": "01-14 (Thu)",
-  "tt": 3,
+  "eta": "01-15 (Fri)",
+  "tt": 4,
   "prevEtd": "01-11 (Mon)",
   "prevEta": "01-14 (Thu)",
   "prevTt": 3,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",
@@ -302,20 +308,6 @@
   "prevEtd": "01-24 (Sun)",
   "prevEta": "01-28 (Thu)",
   "prevTt": 4,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "SITC",
-  "vessel": "SITC MINHE",
-  "voyage": "2703N",
-  "service": "CJV6",
-  "etd": "01-24 (Sun)",
-  "eta": "02-03 (Wed)",
-  "tt": 10,
-  "prevEtd": "01-24 (Sun)",
-  "prevEta": "02-03 (Wed)",
-  "prevTt": 10,
   "changedFields": [],
   "status": "same"
  },

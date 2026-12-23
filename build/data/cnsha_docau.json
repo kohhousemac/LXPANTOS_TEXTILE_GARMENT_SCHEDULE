@@ -70,7 +70,8 @@
    "etd",
    "tt"
   ],
-  "status": "changed"
+  "status": "changed",
+  "rotation": "Shanghai → Qingdao → Busan → Manzanillo (MX) → Balboa → Manzanillo (PA) → Cartagena → Turbo → Caucedo"
  },
  {
   "carrier": "CMA CGM",
@@ -84,7 +85,8 @@
   "prevEta": "02-15 (Mon)",
   "prevTt": 43,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "rotation": "Shanghai → Qingdao → Busan → Manzanillo (MX) → Manzanillo (PA) → Cartagena → Caucedo"
  },
  {
   "carrier": "CMA CGM",
@@ -98,7 +100,8 @@
   "prevEta": "02-21 (Sun)",
   "prevTt": 42,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "rotation": "Shanghai → Qingdao → Busan → Lazaro Cardenas → Manzanillo (PA) → Cartagena → Caucedo"
  },
  {
   "carrier": "CMA CGM",
@@ -112,6 +115,7 @@
   "prevEta": "02-28 (Sun)",
   "prevTt": 42,
   "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "rotation": "Shanghai → Qingdao → Busan → Lazaro Cardenas → Balboa → Manzanillo (PA) → Cartagena → Turbo → Caucedo"
  }
 ]

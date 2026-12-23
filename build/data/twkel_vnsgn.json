@@ -57,6 +57,20 @@
  },
  {
   "carrier": "WHL",
+  "vessel": "WAN HAI 291",
+  "voyage": "S073",
+  "service": "Japan Kansai-Vietnam Service",
+  "etd": "12-28 (Mon)",
+  "eta": "01-01 (Fri)",
+  "tt": 4,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
+  "carrier": "WHL",
   "vessel": "WAN HAI 287",
   "voyage": "S082",
   "service": "TW-VN-SEA SERVICE",
@@ -92,14 +106,17 @@
   "vessel": "INTERASIA VISION",
   "voyage": "S110",
   "service": "TW-VN-SEA SERVICE",
-  "etd": "01-02 (Sat)",
-  "eta": "01-06 (Wed)",
+  "etd": "01-03 (Sun)",
+  "eta": "01-07 (Thu)",
   "tt": 4,
   "prevEtd": "01-02 (Sat)",
   "prevEta": "01-06 (Wed)",
   "prevTt": 4,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "WHL",

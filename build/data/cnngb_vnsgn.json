@@ -15,6 +15,20 @@
  },
  {
   "carrier": "SITC",
+  "vessel": "SITC CHANGDE",
+  "voyage": "2626S",
+  "service": "VTX6",
+  "etd": "12-21 (Mon)",
+  "eta": "12-31 (Thu)",
+  "tt": 10,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "departed"
+ },
+ {
+  "carrier": "SITC",
   "vessel": "SITC RUIDE",
   "voyage": "2626S",
   "service": "VTX2",

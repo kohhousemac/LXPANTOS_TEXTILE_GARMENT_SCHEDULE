@@ -250,8 +250,8 @@
   "vessel": "NATTHA BHUM",
   "voyage": "NB3/45/071S",
   "service": "VMS",
-  "etd": "12-31 (Thu)",
-  "eta": "01-06 (Wed)",
+  "etd": "01-01 (Fri)",
+  "eta": "01-07 (Thu)",
   "tt": 6,
   "closedCarriers": null,
   "bookingClosed": false,
@@ -259,8 +259,11 @@
   "prevEtd": "12-31 (Thu)",
   "prevEta": "01-06 (Wed)",
   "prevTt": 6,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SINOKOR",
@@ -375,8 +378,8 @@
   "vessel": "NATTHA BHUM",
   "voyage": "NB3/46/072S",
   "service": "VMS",
-  "etd": "01-14 (Thu)",
-  "eta": "01-19 (Tue)",
+  "etd": "01-15 (Fri)",
+  "eta": "01-20 (Wed)",
   "tt": 5,
   "closedCarriers": null,
   "bookingClosed": false,
@@ -384,8 +387,11 @@
   "prevEtd": "01-14 (Thu)",
   "prevEta": "01-19 (Tue)",
   "prevTt": 5,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",
@@ -480,17 +486,20 @@
   "vessel": "GREEN PACIFIC",
   "voyage": "2703S",
   "service": "CMI2",
-  "etd": "01-29 (Fri)",
-  "eta": "02-01 (Mon)",
+  "etd": "01-30 (Sat)",
+  "eta": "02-02 (Tue)",
   "tt": 3,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "changedFields": [],
-  "status": "new"
+  "prevEtd": "01-29 (Fri)",
+  "prevEta": "02-01 (Mon)",
+  "prevTt": 3,
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SINOKOR",
