@@ -35,14 +35,11 @@
   "etd": "12-30 (Wed)",
   "eta": "01-04 (Mon)",
   "tt": 5,
-  "prevEtd": "12-28 (Mon)",
-  "prevEta": "01-02 (Sat)",
+  "prevEtd": "12-30 (Wed)",
+  "prevEta": "01-04 (Mon)",
   "prevTt": 5,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "SITC",
@@ -80,13 +77,10 @@
   "etd": "01-25 (Mon)",
   "eta": "01-30 (Sat)",
   "tt": 5,
-  "prevEtd": "01-24 (Sun)",
-  "prevEta": "01-29 (Fri)",
+  "prevEtd": "01-25 (Mon)",
+  "prevEta": "01-30 (Sat)",
   "prevTt": 5,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  }
 ]

@@ -74,35 +74,29 @@
   "etd": "12-27 (Sun)",
   "eta": "01-28 (Thu)",
   "tt": 32,
-  "prevEtd": "12-26 (Sat)",
+  "prevEtd": "12-27 (Sun)",
   "prevEta": "01-28 (Thu)",
-  "prevTt": 33,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
- },
- {
-  "carrier": "YANG MING",
-  "vessel": "MSC MAYA",
-  "voyage": "MD32653W",
-  "service": "MD3",
-  "etd": "01-15 (Fri)",
-  "eta": "02-17 (Wed)",
-  "tt": 33,
-  "prevEtd": "01-17 (Sun)",
-  "prevEta": "02-19 (Fri)",
-  "prevTt": 33,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "prevTt": 32,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "YANG MING",
   "vessel": "MSC TESSA",
+  "voyage": "MD32653W",
+  "service": "MD3",
+  "etd": "01-09 (Sat)",
+  "eta": "02-17 (Wed)",
+  "tt": 39,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
+  "carrier": "YANG MING",
+  "vessel": "MSC MAYA",
   "voyage": "MD32701W",
   "service": "MD3",
   "etd": "01-16 (Sat)",
@@ -116,17 +110,17 @@
  },
  {
   "carrier": "YANG MING",
-  "vessel": "MSC REEF",
+  "vessel": "MSC CARMELITA",
   "voyage": "MD32702W",
   "service": "MD3",
   "etd": "01-23 (Sat)",
   "eta": "03-03 (Wed)",
   "tt": 39,
-  "prevEtd": "01-23 (Sat)",
-  "prevEta": "03-03 (Wed)",
-  "prevTt": 39,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
   "changedFields": [],
-  "status": "same"
+  "status": "new"
  },
  {
   "carrier": "YANG MING",
@@ -169,5 +163,19 @@
   "prevTt": 39,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "YANG MING",
+  "vessel": "MSC SIXIN",
+  "voyage": "MD32706W",
+  "service": "MD3",
+  "etd": "02-21 (Sun)",
+  "eta": "03-31 (Wed)",
+  "tt": 38,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  }
 ]

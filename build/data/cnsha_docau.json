@@ -60,12 +60,12 @@
   "vessel": "CMA CGM CYRANO",
   "voyage": "PEX0J0E19",
   "service": "PEX2",
-  "etd": "12-28 (Mon)",
+  "etd": "12-29 (Tue)",
   "eta": "02-08 (Mon)",
-  "tt": 42,
-  "prevEtd": "12-27 (Sun)",
+  "tt": 41,
+  "prevEtd": "12-28 (Mon)",
   "prevEta": "02-08 (Mon)",
-  "prevTt": 43,
+  "prevTt": 42,
   "changedFields": [
    "etd",
    "tt"

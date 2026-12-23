@@ -21,29 +21,28 @@
   "etd": "12-23 (Wed)",
   "eta": "12-24 (Thu)",
   "tt": 1,
-  "prevEtd": "12-19 (Sat)",
-  "prevEta": "12-21 (Mon)",
-  "prevTt": 2,
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEtd": "12-23 (Wed)",
+  "prevEta": "12-24 (Thu)",
+  "prevTt": 1,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "CUL",
   "vessel": "CUL XIAMEN",
   "voyage": "2634E",
   "service": "HDT",
-  "etd": "12-27 (Sun)",
-  "eta": "12-28 (Mon)",
+  "etd": "12-30 (Wed)",
+  "eta": "12-31 (Thu)",
   "tt": 1,
   "prevEtd": "12-27 (Sun)",
   "prevEta": "12-28 (Mon)",
   "prevTt": 1,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "CUL",
@@ -72,5 +71,19 @@
   "prevTt": 1,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "CUL",
+  "vessel": "CUL XIAMEN",
+  "voyage": "2702E",
+  "service": "HDT",
+  "etd": "01-20 (Wed)",
+  "eta": "01-21 (Thu)",
+  "tt": 1,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  }
 ]
