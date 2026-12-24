@@ -184,15 +184,18 @@
   "vessel": "THESEUS",
   "voyage": "TWS0U0E19",
   "service": "TWS",
-  "etd": "12-25 (Fri)",
+  "etd": "12-26 (Sat)",
   "eta": "02-07 (Sun)",
-  "tt": 44,
+  "tt": 43,
   "rotation": "Haiphong → Hong Kong → Kaohsiung → Yantian → Colon → Savannah → New York",
   "prevEtd": "12-25 (Fri)",
   "prevEta": "02-07 (Sun)",
   "prevTt": 44,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "CMA CGM",
@@ -233,14 +236,11 @@
   "eta": "02-26 (Fri)",
   "tt": 41,
   "rotation": "Haiphong → Hong Kong → Kaohsiung → Yantian → Colon → Savannah → New York",
-  "prevEtd": "01-15 (Fri)",
+  "prevEtd": "01-16 (Sat)",
   "prevEta": "02-26 (Fri)",
-  "prevTt": 42,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 41,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "MSC",
@@ -251,10 +251,10 @@
   "eta": "02-18 (Thu)",
   "tt": 32,
   "rotation": "Haiphong → Vung Tau → Singapore → New York",
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
+  "prevEtd": "01-17 (Sun)",
+  "prevEta": "02-18 (Thu)",
+  "prevTt": 32,
   "changedFields": [],
-  "status": "new"
+  "status": "same"
  }
 ]

@@ -3553,5 +3553,77 @@
   "change": "ETA changed",
   "old": "03-04 (Thu)",
   "new": "04-01 (Thu)"
+ },
+ {
+  "id": "2026-12-24-0-Shanghai|SEASPAN GLORY",
+  "date": "2026-12-24",
+  "pol": "Shanghai",
+  "vessel": "SEASPAN GLORY",
+  "change": "ETD changed",
+  "old": "12-27 (Sun)",
+  "new": "12-29 (Tue)"
+ },
+ {
+  "id": "2026-12-24-1-Yantian|MAERSK LAVRAS",
+  "date": "2026-12-24",
+  "pol": "Yantian",
+  "vessel": "MAERSK LAVRAS",
+  "change": "ETA changed",
+  "old": "02-11 (Thu)",
+  "new": "02-18 (Thu)"
+ },
+ {
+  "id": "2026-12-24-2-Yantian|MAERSK SANA",
+  "date": "2026-12-24",
+  "pol": "Yantian",
+  "vessel": "MAERSK SANA",
+  "change": "New sailing",
+  "old": "",
+  "new": "02-18 (Thu)"
+ },
+ {
+  "id": "2026-12-24-3-Nansha|PHOENIX D",
+  "date": "2026-12-24",
+  "pol": "Nansha",
+  "vessel": "PHOENIX D",
+  "change": "ETD changed",
+  "old": "01-21 (Thu)",
+  "new": "02-18 (Thu)"
+ },
+ {
+  "id": "2026-12-24-4-Nansha|PHOENIX D",
+  "date": "2026-12-24",
+  "pol": "Nansha",
+  "vessel": "PHOENIX D",
+  "change": "ETA changed",
+  "old": "03-11 (Thu)",
+  "new": "04-08 (Thu)"
+ },
+ {
+  "id": "2026-12-24-5-Ho Chi Minh|SHIMANAMI BAY",
+  "date": "2026-12-24",
+  "pol": "Ho Chi Minh",
+  "vessel": "SHIMANAMI BAY",
+  "change": "New sailing",
+  "old": "",
+  "new": "12-26 (Sat)"
+ },
+ {
+  "id": "2026-12-24-6-Ho Chi Minh|AMALFI BAY",
+  "date": "2026-12-24",
+  "pol": "Ho Chi Minh",
+  "vessel": "AMALFI BAY",
+  "change": "New sailing",
+  "old": "",
+  "new": "01-01 (Fri)"
+ },
+ {
+  "id": "2026-12-24-7-Shanghai|MAERSK ESSEX",
+  "date": "2026-12-24",
+  "pol": "Shanghai",
+  "vessel": "MAERSK ESSEX",
+  "change": "Removed",
+  "old": "01-01 (Fri)",
+  "new": ""
  }
 ]

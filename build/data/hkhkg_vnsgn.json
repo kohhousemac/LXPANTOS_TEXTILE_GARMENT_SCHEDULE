@@ -1,22 +1,5 @@
 [
  {
-  "carrier": "KMTC",
-  "vessel": "KMTC PUSAN",
-  "voyage": "2614S",
-  "service": "KVT",
-  "etd": "12-06 (Sun)",
-  "eta": "12-09 (Wed)",
-  "tt": 3,
-  "closedCarriers": "KMTC",
-  "bookingClosed": true,
-  "altDates": null,
-  "prevEtd": "12-06 (Sun)",
-  "prevEta": "12-09 (Wed)",
-  "prevTt": 3,
-  "changedFields": [],
-  "status": "departed"
- },
- {
   "service": "CT2",
   "carrier": "KMTC",
   "vessel": "YM CONTINENT",
@@ -125,14 +108,14 @@
   "etd": "12-23 (Wed)",
   "eta": "12-25 (Fri)",
   "tt": 2,
-  "closedCarriers": null,
-  "bookingClosed": false,
+  "closedCarriers": "KMTC",
+  "bookingClosed": true,
   "altDates": null,
   "prevEtd": "12-23 (Wed)",
   "prevEta": "12-25 (Fri)",
   "prevTt": 2,
   "changedFields": [],
-  "status": "same"
+  "status": "departed"
  },
  {
   "carrier": "KMTC",
@@ -146,13 +129,10 @@
   "bookingClosed": true,
   "altDates": null,
   "prevEtd": "12-25 (Fri)",
-  "prevEta": "12-28 (Mon)",
-  "prevTt": 3,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEta": "12-29 (Tue)",
+  "prevTt": 4,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC",
@@ -199,14 +179,11 @@
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "12-30 (Wed)",
-  "prevEta": "01-01 (Fri)",
+  "prevEtd": "12-31 (Thu)",
+  "prevEta": "01-02 (Sat)",
   "prevTt": 2,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC",
@@ -299,17 +276,17 @@
   "voyage": "040S",
   "service": "CT2",
   "etd": "01-12 (Tue)",
-  "eta": "01-15 (Fri)",
-  "tt": 3,
+  "eta": "01-16 (Sat)",
+  "tt": 4,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "01-11 (Mon)",
-  "prevEta": "01-14 (Thu)",
+  "prevEtd": "01-12 (Tue)",
+  "prevEta": "01-15 (Fri)",
   "prevTt": 3,
   "changedFields": [
-   "etd",
-   "eta"
+   "eta",
+   "tt"
   ],
   "status": "changed"
  },
@@ -358,14 +335,11 @@
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "01-19 (Tue)",
+  "prevEtd": "01-20 (Wed)",
   "prevEta": "01-22 (Fri)",
-  "prevTt": 3,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
+  "prevTt": 2,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "KMTC",
@@ -378,14 +352,10 @@
   "closedCarriers": "KMTC",
   "bookingClosed": true,
   "altDates": null,
-  "prevEtd": "01-16 (Sat)",
-  "prevEta": "01-20 (Wed)",
-  "prevTt": 4,
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEtd": "01-20 (Wed)",
+  "prevEta": "01-23 (Sat)",
+  "prevTt": 3,
+  "changedFields": [],
+  "status": "same"
  }
 ]

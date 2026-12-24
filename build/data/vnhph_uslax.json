@@ -124,15 +124,15 @@
   "vessel": "HYUNDAI NEPTUNE",
   "voyage": "E047",
   "service": "AP1",
-  "rotation": "Haiphong → Los Angeles (직항)",
   "etd": "12-14 (Mon)",
-  "eta": "01-10 (Sun)",
-  "tt": 27,
+  "eta": "01-11 (Mon)",
+  "tt": 28,
+  "rotation": "Haiphong → Los Angeles (직항)",
   "prevEtd": "12-14 (Mon)",
-  "prevEta": "01-10 (Sun)",
-  "prevTt": 27,
-  "status": "departed",
-  "changedFields": []
+  "prevEta": "01-11 (Mon)",
+  "prevTt": 28,
+  "changedFields": [],
+  "status": "departed"
  },
  {
   "carrier": "MSC",
@@ -170,14 +170,17 @@
   "voyage": "GQ653N",
   "service": "PEARL",
   "etd": "12-31 (Thu)",
-  "eta": "01-20 (Wed)",
-  "tt": 20,
+  "eta": "01-21 (Thu)",
+  "tt": 21,
   "rotation": "Haiphong → Yantian → Los Angeles",
   "prevEtd": "12-31 (Thu)",
   "prevEta": "01-20 (Wed)",
   "prevTt": 20,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "MSC",
@@ -187,7 +190,7 @@
   "etd": "01-08 (Fri)",
   "eta": "01-28 (Thu)",
   "tt": 20,
-  "rotation": "Haiphong → Yantian → Los Angeles",
+  "rotation": "Haiphong → Busan → Haiphong → Yantian → Los Angeles",
   "prevEtd": "01-08 (Fri)",
   "prevEta": "01-28 (Thu)",
   "prevTt": 20,
@@ -219,12 +222,54 @@
   "tt": 25,
   "rotation": "Haiphong → Los Angeles (직항)",
   "prevEtd": "01-15 (Fri)",
-  "prevEta": "02-08 (Mon)",
-  "prevTt": 24,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEta": "02-09 (Tue)",
+  "prevTt": 25,
+  "changedFields": [],
+  "status": "same"
+ },
+ {
+  "carrier": "MSC",
+  "vessel": "MSC BENIN",
+  "voyage": "GQ702N",
+  "service": "PEARL",
+  "etd": "01-21 (Thu)",
+  "eta": "02-07 (Sun)",
+  "tt": 17,
+  "rotation": "Haiphong → Yantian → Los Angeles",
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
+  "carrier": "MSC",
+  "vessel": "MSC JOANNA",
+  "voyage": "GQ703N",
+  "service": "PEARL",
+  "etd": "01-21 (Thu)",
+  "eta": "02-10 (Wed)",
+  "tt": 20,
+  "rotation": "Haiphong → Los Angeles",
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
+  "carrier": "WHL",
+  "vessel": "WAN HAI A01",
+  "voyage": "E022",
+  "service": "AP1",
+  "etd": "01-21 (Thu)",
+  "eta": "02-15 (Mon)",
+  "tt": 25,
+  "rotation": "Haiphong → Los Angeles (직항)",
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  }
 ]

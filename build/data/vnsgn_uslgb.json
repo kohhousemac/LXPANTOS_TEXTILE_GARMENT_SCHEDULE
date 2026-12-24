@@ -105,19 +105,19 @@
   "changedFields": []
  },
  {
-  "rotation": "Cai Mep → Los Angeles (직항)",
-  "service": "AP1",
   "carrier": "WHL",
   "vessel": "WAN HAI A03",
   "voyage": "E019",
+  "service": "AP1",
   "etd": "12-10 (Thu)",
-  "eta": "01-02 (Sat)",
-  "tt": 23,
+  "eta": "01-04 (Mon)",
+  "tt": 25,
+  "rotation": "Cai Mep → Los Angeles (직항)",
   "prevEtd": "12-10 (Thu)",
-  "prevEta": "01-02 (Sat)",
-  "prevTt": 23,
-  "status": "departed",
-  "changedFields": []
+  "prevEta": "01-04 (Mon)",
+  "prevTt": 25,
+  "changedFields": [],
+  "status": "departed"
  },
  {
   "carrier": "MSC",
@@ -140,12 +140,12 @@
   "voyage": "E047",
   "service": "AP1",
   "etd": "12-18 (Fri)",
-  "eta": "01-10 (Sun)",
-  "tt": 23,
+  "eta": "01-11 (Mon)",
+  "tt": 24,
   "rotation": "Cai Mep → Los Angeles (직항)",
-  "prevEtd": "12-19 (Sat)",
-  "prevEta": "01-10 (Sun)",
-  "prevTt": 22,
+  "prevEtd": "12-18 (Fri)",
+  "prevEta": "01-11 (Mon)",
+  "prevTt": 24,
   "changedFields": [],
   "status": "departed"
  },
@@ -169,13 +169,13 @@
   "vessel": "WAN HAI A19",
   "voyage": "E010",
   "service": "AP1",
-  "etd": "12-28 (Mon)",
+  "etd": "12-29 (Tue)",
   "eta": "01-20 (Wed)",
-  "tt": 23,
+  "tt": 22,
   "rotation": "Cai Mep → Los Angeles (직항)",
-  "prevEtd": "12-29 (Tue)",
+  "prevEtd": "12-28 (Mon)",
   "prevEta": "01-20 (Wed)",
-  "prevTt": 22,
+  "prevTt": 23,
   "changedFields": [
    "etd",
    "tt"
@@ -217,13 +217,13 @@
   "vessel": "ONE SINGAPORE",
   "voyage": "E522",
   "service": "AP1",
-  "etd": "01-11 (Mon)",
+  "etd": "01-12 (Tue)",
   "eta": "02-05 (Fri)",
-  "tt": 25,
+  "tt": 24,
   "rotation": "Cai Mep → Los Angeles (직항)",
-  "prevEtd": "01-12 (Tue)",
+  "prevEtd": "01-11 (Mon)",
   "prevEta": "02-05 (Fri)",
-  "prevTt": 24,
+  "prevTt": 25,
   "changedFields": [
    "etd",
    "tt"
@@ -246,25 +246,6 @@
   "status": "same"
  },
  {
-  "carrier": "WHL",
-  "vessel": "WAN HAI A09",
-  "voyage": "E020",
-  "service": "AP1",
-  "etd": "01-17 (Sun)",
-  "eta": "02-09 (Tue)",
-  "tt": 23,
-  "rotation": "Cai Mep → Los Angeles (직항)",
-  "prevEtd": "01-18 (Mon)",
-  "prevEta": "02-08 (Mon)",
-  "prevTt": 21,
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
- },
- {
   "carrier": "MSC",
   "vessel": "MSC ARINA",
   "voyage": "FV701N",
@@ -278,5 +259,23 @@
   "prevTt": 22,
   "changedFields": [],
   "status": "same"
+ },
+ {
+  "carrier": "WHL",
+  "vessel": "WAN HAI A09",
+  "voyage": "E020",
+  "service": "AP1",
+  "etd": "01-18 (Mon)",
+  "eta": "02-09 (Tue)",
+  "tt": 22,
+  "rotation": "Cai Mep → Los Angeles (직항)",
+  "prevEtd": "01-17 (Sun)",
+  "prevEta": "02-09 (Tue)",
+  "prevTt": 23,
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  }
 ]

@@ -61,11 +61,11 @@
   "voyage": "2627N",
   "service": "CJV2",
   "etd": "12-16 (Wed)",
-  "eta": "12-22 (Tue)",
-  "tt": 6,
+  "eta": "12-23 (Wed)",
+  "tt": 7,
   "prevEtd": "12-16 (Wed)",
-  "prevEta": "12-22 (Tue)",
-  "prevTt": 6,
+  "prevEta": "12-23 (Wed)",
+  "prevTt": 7,
   "changedFields": [],
   "status": "departed"
  },
@@ -119,31 +119,25 @@
   "etd": "12-26 (Sat)",
   "eta": "12-31 (Thu)",
   "tt": 5,
-  "prevEtd": "12-29 (Tue)",
-  "prevEta": "01-03 (Sun)",
+  "prevEtd": "12-26 (Sat)",
+  "prevEta": "12-31 (Thu)",
   "prevTt": 5,
-  "changedFields": [
-   "etd",
-   "eta"
-  ],
-  "status": "changed"
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "SITC",
   "vessel": "HF LUCKY",
   "voyage": "2631N",
-  "service": "CJV7",
+  "service": "CJV3",
   "etd": "12-27 (Sun)",
   "eta": "01-02 (Sat)",
   "tt": 6,
   "prevEtd": "12-27 (Sun)",
-  "prevEta": "01-01 (Fri)",
-  "prevTt": 5,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEta": "01-02 (Sat)",
+  "prevTt": 6,
+  "changedFields": [],
+  "status": "same"
  },
  {
   "carrier": "SITC",
@@ -176,16 +170,16 @@
  {
   "carrier": "SITC",
   "vessel": "SITC SHENZHEN",
-  "voyage": "2631N",
-  "service": "CJV3",
+  "voyage": "2701N",
+  "service": "CJV2",
   "etd": "01-01 (Fri)",
   "eta": "01-04 (Mon)",
   "tt": 3,
-  "prevEtd": "01-01 (Fri)",
-  "prevEta": "01-04 (Mon)",
-  "prevTt": 3,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
   "changedFields": [],
-  "status": "same"
+  "status": "new"
  },
  {
   "carrier": "SITC",
@@ -195,43 +189,27 @@
   "etd": "01-04 (Mon)",
   "eta": "01-07 (Thu)",
   "tt": 3,
-  "prevEtd": "01-03 (Sun)",
+  "prevEtd": "01-04 (Mon)",
   "prevEta": "01-07 (Thu)",
-  "prevTt": 4,
-  "changedFields": [
-   "etd",
-   "tt"
-  ],
-  "status": "changed"
- },
- {
-  "carrier": "SITC",
-  "vessel": "SITC FANGCHENG",
-  "voyage": "2701N",
-  "service": "CJV2",
-  "etd": "01-07 (Thu)",
-  "eta": "01-10 (Sun)",
-  "tt": 3,
-  "prevEtd": "01-07 (Thu)",
-  "prevEta": "01-10 (Sun)",
   "prevTt": 3,
   "changedFields": [],
   "status": "same"
  },
  {
   "carrier": "SITC",
-  "vessel": "SITC YOKKAICHI",
+  "vessel": "SITC FANGCHENG",
   "voyage": "2701N",
   "service": "CJV2",
-  "etd": "01-09 (Sat)",
-  "eta": "01-14 (Thu)",
-  "tt": 5,
-  "prevEtd": "01-08 (Fri)",
-  "prevEta": "01-13 (Wed)",
-  "prevTt": 5,
+  "etd": "01-08 (Fri)",
+  "eta": "01-12 (Tue)",
+  "tt": 4,
+  "prevEtd": "01-07 (Thu)",
+  "prevEta": "01-10 (Sun)",
+  "prevTt": 3,
   "changedFields": [
    "etd",
-   "eta"
+   "eta",
+   "tt"
   ],
   "status": "changed"
  },
@@ -240,15 +218,15 @@
   "vessel": "SITC DALIAN",
   "voyage": "2701N",
   "service": "CJV3",
-  "etd": "01-11 (Mon)",
-  "eta": "01-15 (Fri)",
+  "etd": "01-10 (Sun)",
+  "eta": "01-14 (Thu)",
   "tt": 4,
   "prevEtd": "01-11 (Mon)",
-  "prevEta": "01-14 (Thu)",
-  "prevTt": 3,
+  "prevEta": "01-15 (Fri)",
+  "prevTt": 4,
   "changedFields": [
-   "eta",
-   "tt"
+   "etd",
+   "eta"
   ],
   "status": "changed"
  },
@@ -268,6 +246,20 @@
  },
  {
   "carrier": "SITC",
+  "vessel": "SITC QINGDAO",
+  "voyage": "2701N",
+  "service": "CJV7",
+  "etd": "01-14 (Thu)",
+  "eta": "01-20 (Wed)",
+  "tt": 6,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
+ },
+ {
+  "carrier": "SITC",
   "vessel": "SITC ANHE",
   "voyage": "2703N",
   "service": "CJV2",
@@ -282,34 +274,34 @@
  },
  {
   "carrier": "SITC",
-  "vessel": "SITC SHENZHEN",
+  "vessel": "HF LUCKY",
   "voyage": "2703N",
   "service": "CJV3",
-  "etd": "01-21 (Thu)",
-  "eta": "01-25 (Mon)",
+  "etd": "01-19 (Tue)",
+  "eta": "01-23 (Sat)",
   "tt": 4,
-  "prevEtd": "01-21 (Thu)",
-  "prevEta": "01-24 (Sun)",
-  "prevTt": 3,
-  "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "new"
  },
  {
   "carrier": "SITC",
-  "vessel": "SITC FANGCHENG",
+  "vessel": "SITC SHENZHEN",
   "voyage": "2703N",
   "service": "CJV2",
-  "etd": "01-24 (Sun)",
-  "eta": "01-28 (Thu)",
+  "etd": "01-22 (Fri)",
+  "eta": "01-26 (Tue)",
   "tt": 4,
-  "prevEtd": "01-24 (Sun)",
-  "prevEta": "01-28 (Thu)",
+  "prevEtd": "01-21 (Thu)",
+  "prevEta": "01-25 (Mon)",
   "prevTt": 4,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",
@@ -333,25 +325,28 @@
   "etd": "01-28 (Thu)",
   "eta": "02-04 (Thu)",
   "tt": 7,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
+  "prevEtd": "01-28 (Thu)",
+  "prevEta": "02-04 (Thu)",
+  "prevTt": 7,
   "changedFields": [],
-  "status": "new"
+  "status": "same"
  },
  {
   "carrier": "SITC",
-  "vessel": "SITC YOKKAICHI",
+  "vessel": "SITC FANGCHENG",
   "voyage": "2703N",
   "service": "CJV2",
   "etd": "01-29 (Fri)",
   "eta": "02-02 (Tue)",
   "tt": 4,
-  "prevEtd": "01-29 (Fri)",
-  "prevEta": "02-02 (Tue)",
+  "prevEtd": "01-24 (Sun)",
+  "prevEta": "01-28 (Thu)",
   "prevTt": 4,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "eta"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "SITC",

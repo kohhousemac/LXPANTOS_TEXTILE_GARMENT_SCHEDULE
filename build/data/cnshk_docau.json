@@ -105,12 +105,12 @@
   "etd": "12-23 (Wed)",
   "eta": "02-08 (Mon)",
   "tt": 47,
+  "rotation": "Shekou → Nansha → Hong Kong → Shanghai → Qingdao → Busan → Manzanillo (MX) → Balboa → Manzanillo (PA) → Cartagena → Turbo → Caucedo",
   "prevEtd": "12-23 (Wed)",
   "prevEta": "02-08 (Mon)",
   "prevTt": 47,
   "changedFields": [],
-  "status": "same",
-  "rotation": "Shekou → Nansha → Hong Kong → Ningbo → Shanghai → Qingdao → Busan → Manzanillo (MX) → Balboa → Manzanillo (PA) → Cartagena → Turbo → Caucedo"
+  "status": "departed"
  },
  {
   "carrier": "CMA CGM",
@@ -120,56 +120,65 @@
   "etd": "12-28 (Mon)",
   "eta": "02-15 (Mon)",
   "tt": 49,
+  "rotation": "Shekou → Hong Kong → Ningbo → Shanghai → Qingdao → Busan → Manzanillo (PA) → Cartagena → Caucedo",
   "prevEtd": "12-28 (Mon)",
   "prevEta": "02-15 (Mon)",
   "prevTt": 49,
   "changedFields": [],
-  "status": "same",
-  "rotation": "Shekou → Hong Kong → Ningbo → Shanghai → Qingdao → Busan → Manzanillo (MX) → Manzanillo (PA) → Cartagena → Caucedo"
+  "status": "same"
  },
  {
   "carrier": "CMA CGM",
   "vessel": "SEASPAN GUATEMALA",
   "voyage": "PEX0N0E19",
   "service": "PEX2",
-  "etd": "01-04 (Mon)",
+  "etd": "01-03 (Sun)",
   "eta": "02-21 (Sun)",
-  "tt": 48,
+  "tt": 49,
+  "rotation": "Shekou → Hong Kong → Ningbo → Shanghai → Qingdao → Busan → Manzanillo (PA) → Cartagena → Caucedo",
   "prevEtd": "01-04 (Mon)",
   "prevEta": "02-21 (Sun)",
   "prevTt": 48,
-  "changedFields": [],
-  "status": "same",
-  "rotation": "Shekou → Hong Kong → Ningbo → Shanghai → Qingdao → Busan → Lazaro Cardenas → Manzanillo (PA) → Cartagena → Caucedo"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "CMA CGM",
   "vessel": "CMA CGM GREENLAND",
   "voyage": "PEX0P0E19",
   "service": "PEX2",
-  "etd": "01-11 (Mon)",
+  "etd": "01-12 (Tue)",
   "eta": "02-28 (Sun)",
-  "tt": 48,
+  "tt": 47,
+  "rotation": "Shekou → Hong Kong → Ningbo → Shanghai → Qingdao → Busan → Lazaro Cardenas → Balboa → Manzanillo (PA) → Cartagena → Turbo → Caucedo",
   "prevEtd": "01-11 (Mon)",
   "prevEta": "02-28 (Sun)",
   "prevTt": 48,
-  "changedFields": [],
-  "status": "same",
-  "rotation": "Shekou → Hong Kong → Ningbo → Shanghai → Qingdao → Busan → Lazaro Cardenas → Balboa → Manzanillo (PA) → Cartagena → Turbo → Caucedo"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "CMA CGM",
   "vessel": "CMA CGM ROI ARTHUR",
   "voyage": "PEX0R0E19",
   "service": "PEX2",
-  "etd": "01-18 (Mon)",
+  "etd": "01-19 (Tue)",
   "eta": "03-07 (Sun)",
-  "tt": 48,
+  "tt": 47,
+  "rotation": "Shekou → Hong Kong → Ningbo → Shanghai → Qingdao → Busan → Lazaro Cardenas → Balboa → Manzanillo (PA) → Cartagena → Turbo → Caucedo",
   "prevEtd": "01-18 (Mon)",
   "prevEta": "03-07 (Sun)",
   "prevTt": 48,
-  "changedFields": [],
-  "status": "same",
-  "rotation": "Shekou → Hong Kong → Ningbo → Shanghai → Qingdao → Busan → Lazaro Cardenas → Balboa → Manzanillo (PA) → Cartagena → Turbo → Caucedo"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  }
 ]

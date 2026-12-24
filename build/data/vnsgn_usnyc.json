@@ -139,15 +139,18 @@
   "vessel": "APL SENTOSA",
   "voyage": "CBX0U0E19",
   "service": "CBX",
-  "etd": "12-23 (Wed)",
+  "etd": "12-24 (Thu)",
   "eta": "02-05 (Fri)",
-  "tt": 44,
+  "tt": 43,
   "rotation": "Vung Tau → Yantian → Shanghai → Busan → Norfolk → New York",
   "prevEtd": "12-23 (Wed)",
   "prevEta": "02-05 (Fri)",
   "prevTt": 44,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "CMA CGM",
@@ -155,14 +158,17 @@
   "voyage": "CBX0W0E19",
   "service": "CBX",
   "etd": "01-01 (Fri)",
-  "eta": "02-13 (Sat)",
-  "tt": 43,
+  "eta": "02-12 (Fri)",
+  "tt": 42,
   "rotation": "Vung Tau → Shekou → Shanghai → Busan → Norfolk → New York",
   "prevEtd": "01-01 (Fri)",
   "prevEta": "02-13 (Sat)",
   "prevTt": 43,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "eta",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "CMA CGM",
@@ -199,30 +205,18 @@
   "vessel": "CMA CGM MEXICO",
   "voyage": "CBX100E19",
   "service": "CBX",
-  "etd": "01-12 (Tue)",
+  "etd": "01-13 (Wed)",
   "eta": "02-26 (Fri)",
-  "tt": 45,
+  "tt": 44,
   "rotation": "Vung Tau → Shekou → Shanghai → Busan → Norfolk → New York",
   "prevEtd": "01-12 (Tue)",
   "prevEta": "02-26 (Fri)",
   "prevTt": 45,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "CMA CGM",
-  "vessel": "CMA CGM ARGENTINA",
-  "voyage": "CBX120E19",
-  "service": "CBX",
-  "etd": "01-19 (Tue)",
-  "eta": "03-05 (Fri)",
-  "tt": 45,
-  "rotation": "Vung Tau → Yantian → Shanghai → Busan → Norfolk → New York",
-  "prevEtd": "01-19 (Tue)",
-  "prevEta": "03-05 (Fri)",
-  "prevTt": 45,
-  "changedFields": [],
-  "status": "same"
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  },
  {
   "carrier": "MSC",
@@ -233,10 +227,28 @@
   "eta": "02-18 (Thu)",
   "tt": 30,
   "rotation": "Vung Tau → Singapore → New York",
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
+  "prevEtd": "01-19 (Tue)",
+  "prevEta": "02-18 (Thu)",
+  "prevTt": 30,
   "changedFields": [],
-  "status": "new"
+  "status": "same"
+ },
+ {
+  "carrier": "CMA CGM",
+  "vessel": "CMA CGM ARGENTINA",
+  "voyage": "CBX120E19",
+  "service": "CBX",
+  "etd": "01-21 (Thu)",
+  "eta": "03-05 (Fri)",
+  "tt": 43,
+  "rotation": "Vung Tau → Yantian → Shanghai → Busan → Norfolk → New York",
+  "prevEtd": "01-19 (Tue)",
+  "prevEta": "03-05 (Fri)",
+  "prevTt": 45,
+  "changedFields": [
+   "etd",
+   "tt"
+  ],
+  "status": "changed"
  }
 ]

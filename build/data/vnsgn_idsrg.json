@@ -1,17 +1,17 @@
 [
  {
-  "service": "VMI",
   "carrier": "EMC",
   "vessel": "EVER CHASTE",
   "voyage": "0566-099S",
+  "service": "VMI",
   "etd": "12-11 (Fri)",
   "eta": "12-24 (Thu)",
   "tt": 13,
   "prevEtd": "12-11 (Fri)",
-  "prevEta": "12-19 (Sat)",
-  "prevTt": 8,
-  "status": "departed",
-  "changedFields": []
+  "prevEta": "12-24 (Thu)",
+  "prevTt": 13,
+  "changedFields": [],
+  "status": "departed"
  },
  {
   "carrier": "EMC",
@@ -22,8 +22,8 @@
   "eta": "12-27 (Sun)",
   "tt": 9,
   "prevEtd": "12-18 (Fri)",
-  "prevEta": "12-26 (Sat)",
-  "prevTt": 8,
+  "prevEta": "12-27 (Sun)",
+  "prevTt": 9,
   "changedFields": [],
   "status": "departed"
  },
