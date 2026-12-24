@@ -84,11 +84,11 @@
   "prevEtd": "12-25 (Fri)",
   "prevEta": "01-21 (Thu)",
   "prevTt": 27,
+  "status": "changed",
   "changedFields": [
    "eta",
    "tt"
-  ],
-  "status": "changed"
+  ]
  },
  {
   "carrier": "CMA CGM",
@@ -102,12 +102,12 @@
   "prevEtd": "12-31 (Thu)",
   "prevEta": "01-28 (Thu)",
   "prevTt": 28,
+  "status": "changed",
   "changedFields": [
    "etd",
    "eta",
    "tt"
-  ],
-  "status": "changed"
+  ]
  },
  {
   "carrier": "CMA CGM",
@@ -121,12 +121,12 @@
   "prevEtd": "01-08 (Fri)",
   "prevEta": "02-04 (Thu)",
   "prevTt": 27,
+  "status": "changed",
   "changedFields": [
    "etd",
    "eta",
    "tt"
-  ],
-  "status": "changed"
+  ]
  },
  {
   "carrier": "CMA CGM",
@@ -140,11 +140,11 @@
   "prevEtd": "01-14 (Thu)",
   "prevEta": "02-11 (Thu)",
   "prevTt": 28,
+  "status": "changed",
   "changedFields": [
    "etd",
    "eta"
-  ],
-  "status": "changed"
+  ]
  },
  {
   "carrier": "CMA CGM",
@@ -158,7 +158,21 @@
   "prevEtd": null,
   "prevEta": null,
   "prevTt": null,
-  "changedFields": [],
-  "status": "new"
+  "status": "new",
+  "changedFields": []
+ },
+ {
+  "carrier": "CMA CGM",
+  "vessel": "CMA CGM PATAGONIA",
+  "voyage": "PHX0W0W19",
+  "service": "BEX2",
+  "etd": "01-28 (Thu)",
+  "eta": "02-25 (Thu)",
+  "tt": 28,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "status": "new",
+  "changedFields": []
  }
 ]

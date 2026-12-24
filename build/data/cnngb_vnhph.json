@@ -24,8 +24,8 @@
   "prevEtd": "12-08 (Tue)",
   "prevEta": "12-12 (Sat)",
   "prevTt": 4,
-  "changedFields": [],
-  "status": "departed"
+  "status": "departed",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -38,8 +38,8 @@
   "prevEtd": "12-09 (Wed)",
   "prevEta": "12-17 (Thu)",
   "prevTt": 8,
-  "changedFields": [],
-  "status": "departed"
+  "status": "departed",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -52,8 +52,8 @@
   "prevEtd": "12-20 (Sun)",
   "prevEta": "12-25 (Fri)",
   "prevTt": 5,
-  "changedFields": [],
-  "status": "departed"
+  "status": "departed",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -66,8 +66,8 @@
   "prevEtd": "12-21 (Mon)",
   "prevEta": "12-27 (Sun)",
   "prevTt": 6,
-  "changedFields": [],
-  "status": "departed"
+  "status": "departed",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -80,8 +80,8 @@
   "prevEtd": "12-23 (Wed)",
   "prevEta": "12-30 (Wed)",
   "prevTt": 7,
-  "changedFields": [],
-  "status": "departed"
+  "status": "departed",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -94,22 +94,8 @@
   "prevEtd": "12-23 (Wed)",
   "prevEta": "12-28 (Mon)",
   "prevTt": 5,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "SITC",
-  "vessel": "SITC QINGDAO",
-  "voyage": "2631N",
-  "service": "CJV2",
-  "etd": "12-30 (Wed)",
-  "eta": "01-13 (Wed)",
-  "tt": 14,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "changedFields": [],
-  "status": "new"
+  "status": "departed",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -122,22 +108,8 @@
   "prevEtd": "12-31 (Thu)",
   "prevEta": "01-05 (Tue)",
   "prevTt": 5,
-  "changedFields": [],
-  "status": "same"
- },
- {
-  "carrier": "SITC",
-  "vessel": "SITC ANHE",
-  "voyage": "2635N",
-  "service": "CJV4",
-  "etd": "01-01 (Fri)",
-  "eta": "01-13 (Wed)",
-  "tt": 12,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "changedFields": [],
-  "status": "new"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -150,8 +122,8 @@
   "prevEtd": "01-03 (Sun)",
   "prevEta": "01-10 (Sun)",
   "prevTt": 7,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -164,8 +136,8 @@
   "prevEtd": "01-04 (Mon)",
   "prevEta": "01-08 (Fri)",
   "prevTt": 4,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -178,8 +150,8 @@
   "prevEtd": "01-06 (Wed)",
   "prevEta": "01-13 (Wed)",
   "prevTt": 7,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -192,8 +164,22 @@
   "prevEtd": "01-11 (Mon)",
   "prevEta": "01-16 (Sat)",
   "prevTt": 5,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "TBN",
+  "voyage": "2703S",
+  "service": "CJV5(SNL)",
+  "etd": "01-13 (Wed)",
+  "eta": "01-19 (Tue)",
+  "tt": 6,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "status": "new",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -206,8 +192,8 @@
   "prevEtd": "01-19 (Tue)",
   "prevEta": "01-24 (Sun)",
   "prevTt": 5,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -220,22 +206,25 @@
   "prevEtd": "01-20 (Wed)",
   "prevEta": "01-26 (Tue)",
   "prevTt": 6,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
   "vessel": "NOVA STAR",
   "voyage": "2702S",
   "service": "CJV4",
-  "etd": "01-27 (Wed)",
-  "eta": "02-01 (Mon)",
+  "etd": "01-26 (Tue)",
+  "eta": "01-31 (Sun)",
   "tt": 5,
   "prevEtd": "01-27 (Wed)",
   "prevEta": "02-01 (Mon)",
   "prevTt": 5,
-  "changedFields": [],
-  "status": "same"
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "SITC",
@@ -248,7 +237,7 @@
   "prevEtd": "02-01 (Mon)",
   "prevEta": "02-06 (Sat)",
   "prevTt": 5,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  }
 ]

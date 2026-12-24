@@ -24,8 +24,8 @@
   "prevEtd": "12-09 (Wed)",
   "prevEta": "12-18 (Fri)",
   "prevTt": 9,
-  "changedFields": [],
-  "status": "departed"
+  "status": "departed",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -38,8 +38,8 @@
   "prevEtd": "12-18 (Fri)",
   "prevEta": "12-26 (Sat)",
   "prevTt": 8,
-  "changedFields": [],
-  "status": "departed"
+  "status": "departed",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -52,8 +52,8 @@
   "prevEtd": "12-24 (Thu)",
   "prevEta": "01-02 (Sat)",
   "prevTt": 9,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -66,8 +66,8 @@
   "prevEtd": "12-30 (Wed)",
   "prevEta": "01-08 (Fri)",
   "prevTt": 9,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -80,8 +80,8 @@
   "prevEtd": "01-07 (Thu)",
   "prevEta": "01-15 (Fri)",
   "prevTt": 8,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -94,8 +94,8 @@
   "prevEtd": "01-13 (Wed)",
   "prevEta": "01-22 (Fri)",
   "prevTt": 9,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -108,8 +108,8 @@
   "prevEtd": "01-20 (Wed)",
   "prevEta": "01-29 (Fri)",
   "prevTt": 9,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -122,7 +122,7 @@
   "prevEtd": "01-27 (Wed)",
   "prevEta": "02-05 (Fri)",
   "prevTt": 9,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  }
 ]

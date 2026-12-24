@@ -38,8 +38,8 @@
   "prevEtd": "12-24 (Thu)",
   "prevEta": "01-01 (Fri)",
   "prevTt": 8,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "EMC",
@@ -52,8 +52,8 @@
   "prevEtd": "01-07 (Thu)",
   "prevEta": "01-15 (Fri)",
   "prevTt": 8,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "EMC",
@@ -66,8 +66,8 @@
   "prevEtd": "01-09 (Sat)",
   "prevEta": "01-18 (Mon)",
   "prevTt": 9,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "EMC",
@@ -80,7 +80,7 @@
   "prevEtd": "01-15 (Fri)",
   "prevEta": "01-24 (Sun)",
   "prevTt": 9,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  }
 ]

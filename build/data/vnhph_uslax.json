@@ -161,8 +161,8 @@
   "prevEtd": "12-26 (Sat)",
   "prevEta": "01-20 (Wed)",
   "prevTt": 25,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "MSC",
@@ -176,26 +176,11 @@
   "prevEtd": "12-31 (Thu)",
   "prevEta": "01-20 (Wed)",
   "prevTt": 20,
+  "status": "changed",
   "changedFields": [
    "eta",
    "tt"
-  ],
-  "status": "changed"
- },
- {
-  "carrier": "MSC",
-  "vessel": "GREENLAND",
-  "voyage": "GQ701N",
-  "service": "PEARL",
-  "etd": "01-08 (Fri)",
-  "eta": "01-28 (Thu)",
-  "tt": 20,
-  "rotation": "Haiphong → Busan → Haiphong → Yantian → Los Angeles",
-  "prevEtd": "01-08 (Fri)",
-  "prevEta": "01-28 (Thu)",
-  "prevTt": 20,
-  "changedFields": [],
-  "status": "same"
+  ]
  },
  {
   "carrier": "WHL",
@@ -209,8 +194,26 @@
   "prevEtd": "01-08 (Fri)",
   "prevEta": "02-05 (Fri)",
   "prevTt": 28,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
+ },
+ {
+  "carrier": "MSC",
+  "vessel": "GREENLAND",
+  "voyage": "GQ701N",
+  "service": "PEARL",
+  "etd": "01-13 (Wed)",
+  "eta": "02-02 (Tue)",
+  "tt": 20,
+  "rotation": "Haiphong → Yantian → Los Angeles",
+  "prevEtd": "01-08 (Fri)",
+  "prevEta": "01-28 (Thu)",
+  "prevTt": 20,
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "WHL",
@@ -224,8 +227,8 @@
   "prevEtd": "01-15 (Fri)",
   "prevEta": "02-09 (Tue)",
   "prevTt": 25,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "MSC",
@@ -239,8 +242,8 @@
   "prevEtd": null,
   "prevEta": null,
   "prevTt": null,
-  "changedFields": [],
-  "status": "new"
+  "status": "new",
+  "changedFields": []
  },
  {
   "carrier": "MSC",
@@ -254,22 +257,7 @@
   "prevEtd": null,
   "prevEta": null,
   "prevTt": null,
-  "changedFields": [],
-  "status": "new"
- },
- {
-  "carrier": "WHL",
-  "vessel": "WAN HAI A01",
-  "voyage": "E022",
-  "service": "AP1",
-  "etd": "01-21 (Thu)",
-  "eta": "02-15 (Mon)",
-  "tt": 25,
-  "rotation": "Haiphong → Los Angeles (직항)",
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "changedFields": [],
-  "status": "new"
+  "status": "new",
+  "changedFields": []
  }
 ]

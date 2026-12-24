@@ -24,8 +24,8 @@
   "prevEtd": "12-12 (Sat)",
   "prevEta": "12-15 (Tue)",
   "prevTt": 3,
-  "changedFields": [],
-  "status": "departed"
+  "status": "departed",
+  "changedFields": []
  },
  {
   "carrier": "COSCO",
@@ -38,8 +38,8 @@
   "prevEtd": "12-22 (Tue)",
   "prevEta": "12-25 (Fri)",
   "prevTt": 3,
-  "changedFields": [],
-  "status": "departed"
+  "status": "departed",
+  "changedFields": []
  },
  {
   "carrier": "COSCO",
@@ -52,8 +52,8 @@
   "prevEtd": "12-25 (Fri)",
   "prevEta": "12-29 (Tue)",
   "prevTt": 4,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "COSCO",
@@ -66,8 +66,8 @@
   "prevEtd": "01-02 (Sat)",
   "prevEta": "01-05 (Tue)",
   "prevTt": 3,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "COSCO",
@@ -80,8 +80,8 @@
   "prevEtd": "01-08 (Fri)",
   "prevEta": "01-12 (Tue)",
   "prevTt": 4,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "COSCO",
@@ -94,8 +94,8 @@
   "prevEtd": "01-15 (Fri)",
   "prevEta": "01-19 (Tue)",
   "prevTt": 4,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "COSCO",
@@ -108,8 +108,8 @@
   "prevEtd": "01-22 (Fri)",
   "prevEta": "01-26 (Tue)",
   "prevTt": 4,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "COSCO",
@@ -122,7 +122,7 @@
   "prevEtd": "01-29 (Fri)",
   "prevEta": "02-02 (Tue)",
   "prevTt": 4,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  }
 ]

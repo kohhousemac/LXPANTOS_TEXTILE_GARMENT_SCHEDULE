@@ -146,11 +146,11 @@
   "prevEtd": "12-23 (Wed)",
   "prevEta": "02-05 (Fri)",
   "prevTt": 44,
+  "status": "changed",
   "changedFields": [
    "etd",
    "tt"
-  ],
-  "status": "changed"
+  ]
  },
  {
   "carrier": "CMA CGM",
@@ -164,11 +164,11 @@
   "prevEtd": "01-01 (Fri)",
   "prevEta": "02-13 (Sat)",
   "prevTt": 43,
+  "status": "changed",
   "changedFields": [
    "eta",
    "tt"
-  ],
-  "status": "changed"
+  ]
  },
  {
   "carrier": "CMA CGM",
@@ -182,23 +182,26 @@
   "prevEtd": "01-05 (Tue)",
   "prevEta": "02-19 (Fri)",
   "prevTt": 45,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "MSC",
   "vessel": "MSC CRISTINA",
   "voyage": "GU652W",
   "service": "AMERICA SERVICE",
-  "etd": "01-07 (Thu)",
-  "eta": "02-04 (Thu)",
+  "etd": "01-08 (Fri)",
+  "eta": "02-05 (Fri)",
   "tt": 28,
   "rotation": "Vung Tau → Singapore → New York",
   "prevEtd": "01-07 (Thu)",
   "prevEta": "02-04 (Thu)",
   "prevTt": 28,
-  "changedFields": [],
-  "status": "same"
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "CMA CGM",
@@ -212,26 +215,11 @@
   "prevEtd": "01-12 (Tue)",
   "prevEta": "02-26 (Fri)",
   "prevTt": 45,
+  "status": "changed",
   "changedFields": [
    "etd",
    "tt"
-  ],
-  "status": "changed"
- },
- {
-  "carrier": "MSC",
-  "vessel": "MSC DANIT",
-  "voyage": "GU701W",
-  "service": "AMERICA SERVICE",
-  "etd": "01-19 (Tue)",
-  "eta": "02-18 (Thu)",
-  "tt": 30,
-  "rotation": "Vung Tau → Singapore → New York",
-  "prevEtd": "01-19 (Tue)",
-  "prevEta": "02-18 (Thu)",
-  "prevTt": 30,
-  "changedFields": [],
-  "status": "same"
+  ]
  },
  {
   "carrier": "CMA CGM",
@@ -245,10 +233,28 @@
   "prevEtd": "01-19 (Tue)",
   "prevEta": "03-05 (Fri)",
   "prevTt": 45,
+  "status": "changed",
   "changedFields": [
    "etd",
    "tt"
-  ],
-  "status": "changed"
+  ]
+ },
+ {
+  "carrier": "MSC",
+  "vessel": "MSC DANIT",
+  "voyage": "GU701W",
+  "service": "AMERICA SERVICE",
+  "etd": "01-21 (Thu)",
+  "eta": "02-18 (Thu)",
+  "tt": 28,
+  "rotation": "Vung Tau → Singapore → New York",
+  "prevEtd": "01-19 (Tue)",
+  "prevEta": "02-18 (Thu)",
+  "prevTt": 30,
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  }
 ]

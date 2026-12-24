@@ -13,8 +13,8 @@
   "prevEtd": "12-10 (Thu)",
   "prevEta": "12-18 (Fri)",
   "prevTt": 8,
-  "changedFields": [],
-  "status": "departed"
+  "status": "departed",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",
@@ -30,8 +30,8 @@
   "prevEtd": "12-16 (Wed)",
   "prevEta": "12-24 (Thu)",
   "prevTt": 8,
-  "changedFields": [],
-  "status": "departed"
+  "status": "departed",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",
@@ -47,8 +47,8 @@
   "prevEtd": "12-23 (Wed)",
   "prevEta": "12-31 (Thu)",
   "prevTt": 8,
-  "changedFields": [],
-  "status": "departed"
+  "status": "departed",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",
@@ -64,28 +64,28 @@
   "prevEtd": "12-29 (Tue)",
   "prevEta": "01-06 (Wed)",
   "prevTt": 8,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",
   "vessel": "KMTC SHIMIZU",
   "voyage": "2612S",
   "service": "KIS1",
-  "etd": "01-07 (Thu)",
+  "etd": "01-08 (Fri)",
   "eta": "01-14 (Thu)",
-  "tt": 7,
+  "tt": 6,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
   "prevEtd": "01-07 (Thu)",
-  "prevEta": "01-13 (Wed)",
-  "prevTt": 6,
+  "prevEta": "01-14 (Thu)",
+  "prevTt": 7,
+  "status": "changed",
   "changedFields": [
-   "eta",
+   "etd",
    "tt"
-  ],
-  "status": "changed"
+  ]
  },
  {
   "carrier": "KMTC",
@@ -101,8 +101,8 @@
   "prevEtd": "01-14 (Thu)",
   "prevEta": "01-19 (Tue)",
   "prevTt": 5,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",
@@ -118,7 +118,7 @@
   "prevEtd": null,
   "prevEta": null,
   "prevTt": null,
-  "changedFields": [],
-  "status": "new"
+  "status": "new",
+  "changedFields": []
  }
 ]

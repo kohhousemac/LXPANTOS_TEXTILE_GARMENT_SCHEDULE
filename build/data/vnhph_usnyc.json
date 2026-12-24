@@ -191,11 +191,11 @@
   "prevEtd": "12-25 (Fri)",
   "prevEta": "02-07 (Sun)",
   "prevTt": 44,
+  "status": "changed",
   "changedFields": [
    "etd",
    "tt"
-  ],
-  "status": "changed"
+  ]
  },
  {
   "carrier": "CMA CGM",
@@ -209,8 +209,8 @@
   "prevEtd": "01-01 (Fri)",
   "prevEta": "02-12 (Fri)",
   "prevTt": 42,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "MSC",
@@ -218,14 +218,17 @@
   "voyage": "GU652W",
   "service": "AMERICA SERVICE",
   "etd": "01-04 (Mon)",
-  "eta": "02-04 (Thu)",
-  "tt": 31,
+  "eta": "02-05 (Fri)",
+  "tt": 32,
   "rotation": "Haiphong → Vung Tau → Singapore → New York",
   "prevEtd": "01-04 (Mon)",
   "prevEta": "02-04 (Thu)",
   "prevTt": 31,
-  "changedFields": [],
-  "status": "same"
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "CMA CGM",
@@ -239,22 +242,25 @@
   "prevEtd": "01-16 (Sat)",
   "prevEta": "02-26 (Fri)",
   "prevTt": 41,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "MSC",
   "vessel": "MSC DANIT",
   "voyage": "GU701W",
   "service": "AMERICA SERVICE",
-  "etd": "01-17 (Sun)",
+  "etd": "01-18 (Mon)",
   "eta": "02-18 (Thu)",
-  "tt": 32,
+  "tt": 31,
   "rotation": "Haiphong → Vung Tau → Singapore → New York",
   "prevEtd": "01-17 (Sun)",
   "prevEta": "02-18 (Thu)",
   "prevTt": 32,
-  "changedFields": [],
-  "status": "same"
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  }
 ]

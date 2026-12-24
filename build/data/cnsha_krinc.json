@@ -13,8 +13,8 @@
   "prevEtd": "11-29 (Sun)",
   "prevEta": "12-10 (Thu)",
   "prevTt": 11,
-  "changedFields": [],
-  "status": "departed"
+  "status": "departed",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",
@@ -47,8 +47,8 @@
   "prevEtd": "12-09 (Wed)",
   "prevEta": "12-11 (Fri)",
   "prevTt": 2,
-  "changedFields": [],
-  "status": "departed"
+  "status": "departed",
+  "changedFields": []
  },
  {
   "carrier": "HEUNG-A / KMTC / NAMSUNG / PANOCEAN / SINOKOR",
@@ -64,8 +64,8 @@
   "prevEtd": "12-15 (Tue)",
   "prevEta": "12-17 (Thu)",
   "prevTt": 2,
-  "changedFields": [],
-  "status": "departed"
+  "status": "departed",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",
@@ -81,8 +81,8 @@
   "prevEtd": "12-16 (Wed)",
   "prevEta": "12-18 (Fri)",
   "prevTt": 2,
-  "changedFields": [],
-  "status": "departed"
+  "status": "departed",
+  "changedFields": []
  },
  {
   "carrier": "KMTC / NAMSUNG",
@@ -98,8 +98,25 @@
   "prevEtd": "12-16 (Wed)",
   "prevEta": "12-18 (Fri)",
   "prevTt": 2,
-  "changedFields": [],
-  "status": "departed"
+  "status": "departed",
+  "changedFields": []
+ },
+ {
+  "carrier": "PANOCEAN",
+  "vessel": "PANCON GLORY",
+  "voyage": "2636E",
+  "service": "INS",
+  "etd": "12-17 (Thu)",
+  "eta": "12-18 (Fri)",
+  "tt": 1,
+  "closedCarriers": "PANOCEAN",
+  "bookingClosed": true,
+  "altDates": null,
+  "prevEtd": "12-16 (Wed)",
+  "prevEta": "12-18 (Fri)",
+  "prevTt": 2,
+  "status": "departed",
+  "changedFields": []
  },
  {
   "carrier": "NAMSUNG",
@@ -132,8 +149,8 @@
   "prevEtd": "12-22 (Tue)",
   "prevEta": "12-25 (Fri)",
   "prevTt": 3,
-  "changedFields": [],
-  "status": "departed"
+  "status": "departed",
+  "changedFields": []
  },
  {
   "carrier": "PANOCEAN",
@@ -143,14 +160,14 @@
   "etd": "12-24 (Thu)",
   "eta": "12-26 (Sat)",
   "tt": 2,
-  "closedCarriers": null,
-  "bookingClosed": false,
+  "closedCarriers": "PANOCEAN",
+  "bookingClosed": true,
   "altDates": null,
   "prevEtd": "12-24 (Thu)",
   "prevEta": "12-26 (Sat)",
   "prevTt": 2,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "KMTC / NAMSUNG",
@@ -166,8 +183,8 @@
   "prevEtd": "12-24 (Thu)",
   "prevEta": "12-25 (Fri)",
   "prevTt": 1,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",
@@ -183,8 +200,8 @@
   "prevEtd": "12-26 (Sat)",
   "prevEta": "12-27 (Sun)",
   "prevTt": 1,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "HEUNG-A / PANOCEAN / SINOKOR",
@@ -200,8 +217,8 @@
   "prevEtd": "12-29 (Tue)",
   "prevEta": "12-30 (Wed)",
   "prevTt": 1,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "KMTC / NAMSUNG",
@@ -217,8 +234,8 @@
   "prevEtd": "12-30 (Wed)",
   "prevEta": "12-31 (Thu)",
   "prevTt": 1,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "KMTC / NAMSUNG",
@@ -234,8 +251,8 @@
   "prevEtd": "12-30 (Wed)",
   "prevEta": "12-31 (Thu)",
   "prevTt": 1,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "KMTC / PANOCEAN",
@@ -251,8 +268,8 @@
   "prevEtd": "12-31 (Thu)",
   "prevEta": "01-02 (Sat)",
   "prevTt": 2,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",
@@ -268,8 +285,8 @@
   "prevEtd": "01-01 (Fri)",
   "prevEta": "01-13 (Wed)",
   "prevTt": 12,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",
@@ -285,12 +302,12 @@
   "prevEtd": "12-31 (Thu)",
   "prevEta": "01-10 (Sun)",
   "prevTt": 10,
+  "status": "changed",
   "changedFields": [
    "etd",
    "eta",
    "tt"
-  ],
-  "status": "changed"
+  ]
  },
  {
   "carrier": "HEUNG-A / PANOCEAN / SINOKOR",
@@ -306,8 +323,8 @@
   "prevEtd": "01-04 (Mon)",
   "prevEta": "01-06 (Wed)",
   "prevTt": 2,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "KMTC / NAMSUNG",
@@ -323,8 +340,8 @@
   "prevEtd": "01-05 (Tue)",
   "prevEta": "01-06 (Wed)",
   "prevTt": 1,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "KMTC / NAMSUNG",
@@ -340,8 +357,8 @@
   "prevEtd": "01-05 (Tue)",
   "prevEta": "01-06 (Wed)",
   "prevTt": 1,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",
@@ -357,8 +374,8 @@
   "prevEtd": "01-06 (Wed)",
   "prevEta": "01-08 (Fri)",
   "prevTt": 2,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "PANOCEAN",
@@ -374,8 +391,8 @@
   "prevEtd": "01-07 (Thu)",
   "prevEta": "01-09 (Sat)",
   "prevTt": 2,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",
@@ -391,8 +408,8 @@
   "prevEtd": "01-10 (Sun)",
   "prevEta": "01-12 (Tue)",
   "prevTt": 2,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "HEUNG-A / NAMSUNG / PANOCEAN / SINOKOR",
@@ -408,8 +425,8 @@
   "prevEtd": "01-11 (Mon)",
   "prevEta": "01-13 (Wed)",
   "prevTt": 2,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "KMTC / NAMSUNG",
@@ -425,8 +442,8 @@
   "prevEtd": "01-11 (Mon)",
   "prevEta": "01-13 (Wed)",
   "prevTt": 2,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",
@@ -442,8 +459,8 @@
   "prevEtd": "01-12 (Tue)",
   "prevEta": "01-13 (Wed)",
   "prevTt": 1,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "PANOCEAN",
@@ -459,8 +476,8 @@
   "prevEtd": "01-14 (Thu)",
   "prevEta": "01-16 (Sat)",
   "prevTt": 2,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",
@@ -476,8 +493,8 @@
   "prevEtd": "01-16 (Sat)",
   "prevEta": "01-17 (Sun)",
   "prevTt": 1,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",
@@ -493,8 +510,8 @@
   "prevEtd": "01-18 (Mon)",
   "prevEta": "01-19 (Tue)",
   "prevTt": 1,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "HEUNG-A / NAMSUNG / PANOCEAN / SINOKOR",
@@ -510,8 +527,8 @@
   "prevEtd": "01-18 (Mon)",
   "prevEta": "01-20 (Wed)",
   "prevTt": 2,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",
@@ -527,8 +544,8 @@
   "prevEtd": "01-18 (Mon)",
   "prevEta": "01-20 (Wed)",
   "prevTt": 2,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "NAMSUNG",
@@ -544,8 +561,8 @@
   "prevEtd": "01-18 (Mon)",
   "prevEta": "01-19 (Tue)",
   "prevTt": 1,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "PANOCEAN",
@@ -561,8 +578,8 @@
   "prevEtd": null,
   "prevEta": null,
   "prevTt": null,
-  "changedFields": [],
-  "status": "new"
+  "status": "new",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",
@@ -578,7 +595,7 @@
   "prevEtd": null,
   "prevEta": null,
   "prevTt": null,
-  "changedFields": [],
-  "status": "new"
+  "status": "new",
+  "changedFields": []
  }
 ]

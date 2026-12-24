@@ -13,8 +13,8 @@
   "prevEtd": "12-11 (Fri)",
   "prevEta": "12-13 (Sun)",
   "prevTt": 2,
-  "changedFields": [],
-  "status": "departed"
+  "status": "departed",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",
@@ -30,8 +30,8 @@
   "prevEtd": "12-18 (Fri)",
   "prevEta": "12-20 (Sun)",
   "prevTt": 2,
-  "changedFields": [],
-  "status": "departed"
+  "status": "departed",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",
@@ -47,11 +47,11 @@
   "prevEtd": "12-24 (Thu)",
   "prevEta": "12-25 (Fri)",
   "prevTt": 1,
+  "status": "changed",
   "changedFields": [
    "eta",
    "tt"
-  ],
-  "status": "changed"
+  ]
  },
  {
   "carrier": "KMTC",
@@ -67,8 +67,8 @@
   "prevEtd": "12-30 (Wed)",
   "prevEta": "12-31 (Thu)",
   "prevTt": 1,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",
@@ -84,8 +84,8 @@
   "prevEtd": "01-01 (Fri)",
   "prevEta": "01-02 (Sat)",
   "prevTt": 1,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",
@@ -101,11 +101,11 @@
   "prevEtd": "01-05 (Tue)",
   "prevEta": "01-07 (Thu)",
   "prevTt": 2,
+  "status": "changed",
   "changedFields": [
    "etd",
    "tt"
-  ],
-  "status": "changed"
+  ]
  },
  {
   "carrier": "KMTC",
@@ -121,8 +121,8 @@
   "prevEtd": "01-12 (Tue)",
   "prevEta": "01-13 (Wed)",
   "prevTt": 1,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",
@@ -138,11 +138,11 @@
   "prevEtd": "01-12 (Tue)",
   "prevEta": "01-13 (Wed)",
   "prevTt": 1,
+  "status": "changed",
   "changedFields": [
    "eta",
    "tt"
-  ],
-  "status": "changed"
+  ]
  },
  {
   "carrier": "KMTC",
@@ -158,8 +158,8 @@
   "prevEtd": "01-15 (Fri)",
   "prevEta": "01-16 (Sat)",
   "prevTt": 1,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",
@@ -175,10 +175,10 @@
   "prevEtd": "01-19 (Tue)",
   "prevEta": "01-20 (Wed)",
   "prevTt": 1,
+  "status": "changed",
   "changedFields": [
    "eta",
    "tt"
-  ],
-  "status": "changed"
+  ]
  }
 ]

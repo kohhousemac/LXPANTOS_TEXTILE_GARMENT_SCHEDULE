@@ -146,8 +146,8 @@
   "prevEtd": "12-26 (Sat)",
   "prevEta": "01-23 (Sat)",
   "prevTt": 28,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "MSK",
@@ -155,14 +155,17 @@
   "voyage": "651E",
   "service": "TP7",
   "etd": "12-27 (Sun)",
-  "eta": "01-23 (Sat)",
-  "tt": 27,
+  "eta": "01-30 (Sat)",
+  "tt": 34,
   "rotation": "Busan → Ningbo (T/S) → Port Said East",
   "prevEtd": "12-27 (Sun)",
   "prevEta": "01-23 (Sat)",
   "prevTt": 27,
-  "changedFields": [],
-  "status": "same"
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "MSK",
@@ -176,8 +179,8 @@
   "prevEtd": "01-02 (Sat)",
   "prevEta": "01-30 (Sat)",
   "prevTt": 28,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "MSK",
@@ -191,8 +194,8 @@
   "prevEtd": "01-09 (Sat)",
   "prevEta": "02-06 (Sat)",
   "prevTt": 28,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "MSK",
@@ -206,8 +209,8 @@
   "prevEtd": "01-16 (Sat)",
   "prevEta": "02-13 (Sat)",
   "prevTt": 28,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "MSK",
@@ -221,8 +224,8 @@
   "prevEtd": "01-23 (Sat)",
   "prevEta": "02-20 (Sat)",
   "prevTt": 28,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "MSK",
@@ -236,8 +239,8 @@
   "prevEtd": "01-30 (Sat)",
   "prevEta": "02-27 (Sat)",
   "prevTt": 28,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "MSK",
@@ -251,8 +254,8 @@
   "prevEtd": "02-06 (Sat)",
   "prevEta": "03-06 (Sat)",
   "prevTt": 28,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "MSK",
@@ -266,7 +269,7 @@
   "prevEtd": "02-13 (Sat)",
   "prevEta": "03-13 (Sat)",
   "prevTt": 28,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  }
 ]
