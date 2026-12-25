@@ -200,48 +200,81 @@ window.lxMktMulti = function (el, rows) {
     vnhph_cnsha: ['VNHPH', 'CNSHA'], vnhph_idjkt: ['VNHPH', 'IDJKT'], idjkt_vnhph: ['IDJKT', 'VNHPH'],
     vnsgn_idjkt: ['VNSGN', 'IDJKT'],
     twkel_vnsgn: ['TWKHH', 'VNSGN'], twkel_vnhph: ['TWKHH', 'VNHPH'], cnshk_vnsgn: ['CNSHK', 'VNSGN'],
-    vndad_cnsha: ['VNDAD', 'CNSHA']
+    vndad_cnsha: ['VNDAD', 'CNSHA'],
+    cnngb_vnhph: ['CNNGB', 'VNHPH'], cnngb_vnsgn: ['CNNGB', 'VNSGN']
   };
-  // 2026-12-04: POD-only charts. KR lanes = PORT-MIS log (lane vessels' arrivals at the Korean POD);
-  // idjkt_cnsha = no SITC/WHL vessel on the lane, so every SITC vessel's Shanghai call.
-  var BW_POD = {
-    vnsgn_krpus: ['kr_berth_log', 'KRPUS'], vnhph_krpus: ['kr_berth_log', 'KRPUS'], idjkt_krpus: ['kr_berth_log', 'KRPUS'],
-    cnsha_krpus: ['kr_berth_log', 'KRPUS'], cnshk_krpus: ['kr_berth_log', 'KRPUS'],
-    vnsgn_krinc: ['kr_berth_log', 'KRINC'], vnhph_krinc: ['kr_berth_log', 'KRINC'], idjkt_krinc: ['kr_berth_log', 'KRINC'],
-    cnsha_krinc: ['kr_berth_log', 'KRINC'], cnshk_krinc: ['kr_berth_log', 'KRINC'],
-    idjkt_cnsha: ['sitc_berth_log', 'CNSHA', 'all'],
-    krpus_vnsgn: ['sitc_berth_log', 'VNSGN', 'all'], hkhkg_vnsgn: ['sitc_berth_log', 'VNSGN', 'all'],
-    hkhkg_vnhph: ['sitc_berth_log', 'VNHPH', 'all'],
-    krpus_idjkt: ['sitc_berth_log', 'IDJKT', 'all'], hkhkg_idjkt: ['sitc_berth_log', 'IDJKT', 'all']
+  // 2026-12-25 user: "중간에 콜링포트들의 접안 대기도 같이 표현" — lanes that are not SITC/WHL lane-mode
+  // show every port of the lane's actual rotation (POL → calls → POD, from port_calls_asia), each with the
+  // measured wait of all vessels in the logs (PORT-MIS for Busan/Incheon, SITC + Wan Hai elsewhere), last 60 days.
+  var PORT_CODE = {
+    'BUSAN': 'KRPUS', 'INCHEON': 'KRINC', 'SHANGHAI': 'CNSHA', 'NINGBO': 'CNNGB', 'SHEKOU': 'CNSHK', 'XIAMEN': 'CNXMN',
+    'NANSHA': 'CNNSA', 'QINZHOU': 'CNQZH', 'HONG KONG': 'HKHKG', 'JAKARTA': 'IDJKT', 'LAEM CHABANG': 'THLCH',
+    'DA NANG': 'VNDAD', 'HAIPHONG': 'VNHPH', 'HO CHI MINH': 'VNSGN', 'KAOHSIUNG': 'TWKHH', 'TAIPEI': 'TWTPE',
+    'KEELUNG (TAIPEI)': 'TWTPE', 'TAICHUNG': 'TWTXG'
   };
+  var LANE_CODE = { twkel: 'TWKHH' };
   var BW_CARRIERS = ['SITC', 'WHL'];
   function parseT(s) { if (!s) return NaN; return new Date(String(s).replace(/\//g, '-').replace(' ', 'T')).getTime(); }
 
-  function bwPodDraw(el, id) {
-    var cfg = BW_POD[id], lane = dash.data(id), log = dash.data(cfg[0]);
-    if (lane.status === 'loading' || log.status === 'loading') { el.classList.add('dash-skeleton'); return; }
+  function bwRouteDraw(el, id) {
+    var pcs = dash.data('port_calls_asia'), logs = ['sitc_berth_log', 'whl_berth_log', 'kr_berth_log'].map(function (k) { return dash.data(k); });
+    if (pcs.status === 'loading' || logs.some(function (g) { return g.status === 'loading'; })) { el.classList.add('dash-skeleton'); return; }
     el.classList.remove('dash-skeleton');
     el.replaceChildren();
     function msg(t) { var p = document.createElement('p'); p.className = 'lx-mkt-empty'; p.textContent = t; el.appendChild(p); }
-    if (lane.status !== 'ok' || log.status !== 'ok') { msg('Failed to load'); return; }
-    var vs = {};
-    (lane.data || []).forEach(function (r) { vs[String(r.vessel || '').trim().toUpperCase()] = 1; });
-    var cut = Date.now() - WINDOW_DAYS * 864e5, by = {};
-    (log.data || []).forEach(function (r) {
-      if (r.portCode !== cfg[1]) return;
-      if (cfg[2] !== 'all' && !vs[String(r.vessel || '').trim().toUpperCase()]) return;
-      var t = parseT(r.atb), w = Number(r.wait_days);
-      if (!(t >= cut) || !(w >= 0)) return;
-      (by[r.port] = by[r.port] || []).push(w);
+    // Rotation order: average position of each port across this lane's voyages.
+    var pos = {}, label = {};
+    function addPort(name, rank) {
+      var n = String(name || '').trim().toUpperCase(); if (!n) return;
+      var c = PORT_CODE[n]; if (!c) c = 'X:' + n;
+      (pos[c] = pos[c] || []).push(rank); if (!label[c]) label[c] = n;
+    }
+    var byVoy = {};
+    (pcs.status === 'ok' ? pcs.data || [] : []).forEach(function (r) {
+      if (r.routeId !== id) return;
+      var k = r.vessel + '|' + r.voyage; (byVoy[k] = byVoy[k] || []).push(r);
     });
-    bwBars(el, by, msg, '최근 60일 이 노선 모선의 도착항 접안 실측이 아직 없습니다.');
+    Object.keys(byVoy).forEach(function (k) {
+      var rows = byVoy[k].slice().sort(function (a, b) { return a.seq - b.seq; });
+      rows.forEach(function (r, i) { addPort(r.port, rows.length > 1 ? i / (rows.length - 1) : 0); });
+    });
+    var ends = id.split('_');
+    function endCode(x) { return LANE_CODE[x] || String(x || '').toUpperCase(); }
+    // Keep ports that at least a quarter of the lane's voyages call (POL/POD always kept).
+    var nVoy = Object.keys(byVoy).length;
+    var cnt = {};
+    Object.keys(byVoy).forEach(function (k) {
+      var seenP = {};
+      byVoy[k].forEach(function (r) { var n = String(r.port || '').trim().toUpperCase(); var c = PORT_CODE[n] || 'X:' + n; if (!seenP[c]) { seenP[c] = 1; cnt[c] = (cnt[c] || 0) + 1; } });
+    });
+    var keepEnds = [endCode(ends[0]), endCode(ends[1])];
+    Object.keys(pos).forEach(function (c) { if (keepEnds.indexOf(c) === -1 && nVoy && (cnt[c] || 0) < nVoy * 0.25) delete pos[c]; });
+    keepEnds.forEach(function (c, i) { if (!pos[c]) { pos[c] = [i]; } });
+    var cut = Date.now() - WINDOW_DAYS * 864e5, by = {}, logName = {};
+    logs.forEach(function (g) {
+      (g.status === 'ok' ? g.data || [] : []).forEach(function (r) {
+        if (!pos[r.portCode]) return;
+        var t = parseT(r.atb), w = Number(r.wait_days);
+        if (!(t >= cut) || !(w >= 0)) return;
+        (by[r.portCode] = by[r.portCode] || []).push(w);
+        if (!label[r.portCode]) label[r.portCode] = String(r.port || r.portCode).toUpperCase();
+      });
+    });
+    var order = Object.keys(pos).sort(function (a, b) {
+      var av = pos[a].reduce(function (s, x) { return s + x; }, 0) / pos[a].length;
+      var bv = pos[b].reduce(function (s, x) { return s + x; }, 0) / pos[b].length;
+      return av - bv;
+    });
+    var out = {}, seq = [];
+    order.forEach(function (c) { if (by[c]) { out[label[c]] = by[c]; seq.push(label[c]); } });
+    bwBars(el, out, msg, '이 구간 기항 항구들의 접안 실측 자료가 없습니다(선사 실적 비공개).', seq);
   }
-  function bwBars(el, by, msg, emptyText) {
+  function bwBars(el, by, msg, emptyText, order) {
     var rows = Object.keys(by).map(function (p) {
       var v = by[p], s = 0, m = 0;
       v.forEach(function (x) { s += x; if (x > m) m = x; });
       return { port: p, avg: Math.round(s / v.length * 10) / 10, max: Math.round(m * 10) / 10, calls: v.length };
-    }).sort(function (a, b) { return b.avg - a.avg; });
+    }).sort(order ? function (a, b) { return order.indexOf(a.port) - order.indexOf(b.port); } : function (a, b) { return b.avg - a.avg; });
     if (!rows.length) { msg(emptyText); return; }
     var W = el.clientWidth || 600, rowH = 24, top = 4;
     var H = top + rows.length * rowH + 4;
@@ -269,7 +302,7 @@ window.lxMktMulti = function (el, rows) {
   }
 
   function bwDraw(el, id) {
-    if (BW_POD[id]) { bwPodDraw(el, id); return; }
+    if (!BW_ENDS[id]) { bwRouteDraw(el, id); return; }
     var lane = dash.data(id), log = dash.data('sitc_berth_log'), wlog = dash.data('whl_berth_log');
     if (lane.status === 'loading' || log.status === 'loading' || wlog.status === 'loading') { el.classList.add('dash-skeleton'); return; }
     el.classList.remove('dash-skeleton');
@@ -314,7 +347,7 @@ window.lxMktMulti = function (el, rows) {
       return { port: p, avg: Math.round(s / v.length * 10) / 10, max: Math.round(m * 10) / 10, calls: v.length };
     }).sort(function (a, b) { return b.avg - a.avg; });
     if (!rows.length) {
-      msg(Object.keys(vs).length ? '수집 중 — 이 노선 모선의 최근 60일 출발항~도착항 구간 접안 실측이 아직 없습니다.' : '현재 이 노선 스케줄에 SITC·완하이 모선이 없습니다.');
+      bwRouteDraw(el, id);
       return;
     }
     var W = el.clientWidth || 600, rowH = 24, top = 4;

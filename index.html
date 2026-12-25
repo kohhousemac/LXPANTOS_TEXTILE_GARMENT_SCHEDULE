@@ -949,7 +949,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
     <p class="lx-hero-eyebrow">Asia · USA · Central America · Mediterranean</p>
     <h1>LX Pantos <span class="thin">Textile &amp; Garment Schedule</span></h1>
     <p class="lx-hero-sub">주요 노선의 직항 선박 스케줄을 선사별로 모아 평일 매일 업데이트합니다.</p>
-    <span class="lx-updated-pill" id="hero-updated" data-built="12/25 09:35">—</span>
+    <span class="lx-updated-pill" id="hero-updated" data-built="12/25 09:39">—</span>
   </div>
 </section>
 <div class="lx-dash">
@@ -1032,7 +1032,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-vnsgn_idjkt" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-vnsgn_idjkt" data-source="market_rate_40"></div></div>
-        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">SITC 모선 실측 입항(ATA)→접안(ATB) · 이 구간 출발항~도착항 사이 기항만 · 최근 60일 · 막대 옆: 최대 대기·기항 수</span></p><div class="lx-bw dash-skeleton" data-draw="bw-vnsgn_idjkt" data-source="sitc_berth_log vnsgn_idjkt"></div></div>
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">SITC 모선 실측 입항(ATA)→접안(ATB) · 이 구간 출발항~도착항 사이 기항만 · 최근 60일 · 막대 옆: 최대 대기·기항 수</span></p><div class="lx-bw dash-skeleton" data-draw="bw-vnsgn_idjkt" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia vnsgn_idjkt"></div></div>
 
       </section>
     </section>
@@ -1064,7 +1064,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-vnsgn_idsrg" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-vnsgn_idsrg" data-source="market_rate_40"></div></div>
-
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-vnsgn_idsrg" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia vnsgn_idsrg"></div></div>
 
       </section>
     </section>
@@ -1096,7 +1096,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-vnsgn_krpus" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-vnsgn_krpus" data-source="market_rate_40"></div></div>
-        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">PORT-MIS 실측(해수부) · 이 구간 모선의 부산항 입항→접안 · 정박지 대기 없이 바로 접안하면 0일 · 최근 60일</span></p><div class="lx-bw dash-skeleton" data-draw="bw-vnsgn_krpus" data-source="kr_berth_log vnsgn_krpus"></div></div>
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-vnsgn_krpus" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia vnsgn_krpus"></div></div>
 
       </section>
     </section>
@@ -1128,7 +1128,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-vnsgn_krinc" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-vnsgn_krinc" data-source="market_rate_40"></div></div>
-        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">PORT-MIS 실측(해수부) · 이 구간 모선의 인천항 입항→접안 · 정박지 대기 없이 바로 접안하면 0일 · 최근 60일</span></p><div class="lx-bw dash-skeleton" data-draw="bw-vnsgn_krinc" data-source="kr_berth_log vnsgn_krinc"></div></div>
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-vnsgn_krinc" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia vnsgn_krinc"></div></div>
 
       </section>
     </section>
@@ -1160,7 +1160,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-vnsgn_cnsha" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-vnsgn_cnsha" data-source="market_rate_40"></div></div>
-        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">SITC 모선 실측 입항(ATA)→접안(ATB) · 이 구간 출발항~도착항 사이 기항만 · 최근 60일 · 막대 옆: 최대 대기·기항 수</span></p><div class="lx-bw dash-skeleton" data-draw="bw-vnsgn_cnsha" data-source="sitc_berth_log vnsgn_cnsha"></div></div>
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">SITC 모선 실측 입항(ATA)→접안(ATB) · 이 구간 출발항~도착항 사이 기항만 · 최근 60일 · 막대 옆: 최대 대기·기항 수</span></p><div class="lx-bw dash-skeleton" data-draw="bw-vnsgn_cnsha" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia vnsgn_cnsha"></div></div>
 
       </section>
     </section>
@@ -1202,7 +1202,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-vnhph_idjkt" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-vnhph_idjkt" data-source="market_rate_40"></div></div>
-        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">SITC 모선 실측 입항(ATA)→접안(ATB) · 이 구간 출발항~도착항 사이 기항만 · 최근 60일 · 막대 옆: 최대 대기·기항 수</span></p><div class="lx-bw dash-skeleton" data-draw="bw-vnhph_idjkt" data-source="sitc_berth_log vnhph_idjkt"></div></div>
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">SITC 모선 실측 입항(ATA)→접안(ATB) · 이 구간 출발항~도착항 사이 기항만 · 최근 60일 · 막대 옆: 최대 대기·기항 수</span></p><div class="lx-bw dash-skeleton" data-draw="bw-vnhph_idjkt" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia vnhph_idjkt"></div></div>
 
       </section>
     </section>
@@ -1234,7 +1234,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-vnhph_krpus" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-vnhph_krpus" data-source="market_rate_40"></div></div>
-        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">PORT-MIS 실측(해수부) · 이 구간 모선의 부산항 입항→접안 · 정박지 대기 없이 바로 접안하면 0일 · 최근 60일</span></p><div class="lx-bw dash-skeleton" data-draw="bw-vnhph_krpus" data-source="kr_berth_log vnhph_krpus"></div></div>
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-vnhph_krpus" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia vnhph_krpus"></div></div>
 
       </section>
     </section>
@@ -1266,7 +1266,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-vnhph_krinc" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-vnhph_krinc" data-source="market_rate_40"></div></div>
-        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">PORT-MIS 실측(해수부) · 이 구간 모선의 인천항 입항→접안 · 정박지 대기 없이 바로 접안하면 0일 · 최근 60일</span></p><div class="lx-bw dash-skeleton" data-draw="bw-vnhph_krinc" data-source="kr_berth_log vnhph_krinc"></div></div>
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-vnhph_krinc" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia vnhph_krinc"></div></div>
 
       </section>
     </section>
@@ -1298,7 +1298,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-vnhph_cnsha" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-vnhph_cnsha" data-source="market_rate_40"></div></div>
-        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">SITC 모선 실측 입항(ATA)→접안(ATB) · 이 구간 출발항~도착항 사이 기항만 · 최근 60일 · 막대 옆: 최대 대기·기항 수</span></p><div class="lx-bw dash-skeleton" data-draw="bw-vnhph_cnsha" data-source="sitc_berth_log vnhph_cnsha"></div></div>
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">SITC 모선 실측 입항(ATA)→접안(ATB) · 이 구간 출발항~도착항 사이 기항만 · 최근 60일 · 막대 옆: 최대 대기·기항 수</span></p><div class="lx-bw dash-skeleton" data-draw="bw-vnhph_cnsha" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia vnhph_cnsha"></div></div>
 
       </section>
     </section>
@@ -1337,7 +1337,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-vndad_cnsha" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-vndad_cnsha" data-source="market_rate_40"></div></div>
-        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">SITC 모선 실측 입항(ATA)→접안(ATB) · 이 구간 출발항~도착항 사이 기항만 · 최근 60일 · 막대 옆: 최대 대기·기항 수</span></p><div class="lx-bw dash-skeleton" data-draw="bw-vndad_cnsha" data-source="sitc_berth_log vndad_cnsha"></div></div>
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">SITC 모선 실측 입항(ATA)→접안(ATB) · 이 구간 출발항~도착항 사이 기항만 · 최근 60일 · 막대 옆: 최대 대기·기항 수</span></p><div class="lx-bw dash-skeleton" data-draw="bw-vndad_cnsha" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia vndad_cnsha"></div></div>
 
       </section>
     </section>
@@ -1379,7 +1379,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-idjkt_vnhph" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-idjkt_vnhph" data-source="market_rate_40"></div></div>
-        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">SITC 모선 실측 입항(ATA)→접안(ATB) · 이 구간 출발항~도착항 사이 기항만 · 최근 60일 · 막대 옆: 최대 대기·기항 수</span></p><div class="lx-bw dash-skeleton" data-draw="bw-idjkt_vnhph" data-source="sitc_berth_log idjkt_vnhph"></div></div>
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">SITC 모선 실측 입항(ATA)→접안(ATB) · 이 구간 출발항~도착항 사이 기항만 · 최근 60일 · 막대 옆: 최대 대기·기항 수</span></p><div class="lx-bw dash-skeleton" data-draw="bw-idjkt_vnhph" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia idjkt_vnhph"></div></div>
 
       </section>
     </section>
@@ -1411,7 +1411,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-idjkt_cnsha" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-idjkt_cnsha" data-source="market_rate_40"></div></div>
-        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">SITC 모선 실측 · 상해항 입항(ATA)→접안(ATB) · 이 구간 선사(남성·시노코·흥아)는 실측 비공개라 같은 기간 상해 입항 SITC 전 모선 기준 · 최근 60일</span></p><div class="lx-bw dash-skeleton" data-draw="bw-idjkt_cnsha" data-source="sitc_berth_log idjkt_cnsha"></div></div>
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-idjkt_cnsha" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia idjkt_cnsha"></div></div>
 
       </section>
     </section>
@@ -1443,7 +1443,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-idjkt_krinc" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-idjkt_krinc" data-source="market_rate_40"></div></div>
-        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">PORT-MIS 실측(해수부) · 이 구간 모선의 인천항 입항→접안 · 정박지 대기 없이 바로 접안하면 0일 · 최근 60일</span></p><div class="lx-bw dash-skeleton" data-draw="bw-idjkt_krinc" data-source="kr_berth_log idjkt_krinc"></div></div>
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-idjkt_krinc" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia idjkt_krinc"></div></div>
 
       </section>
     </section>
@@ -1475,7 +1475,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-idjkt_krpus" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-idjkt_krpus" data-source="market_rate_40"></div></div>
-        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">PORT-MIS 실측(해수부) · 이 구간 모선의 부산항 입항→접안 · 정박지 대기 없이 바로 접안하면 0일 · 최근 60일</span></p><div class="lx-bw dash-skeleton" data-draw="bw-idjkt_krpus" data-source="kr_berth_log idjkt_krpus"></div></div>
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-idjkt_krpus" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia idjkt_krpus"></div></div>
 
       </section>
     </section>
@@ -1518,7 +1518,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-cnsha_vnhph" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-cnsha_vnhph" data-source="market_rate_40"></div></div>
-        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">SITC 모선 실측 입항(ATA)→접안(ATB) · 이 구간 출발항~도착항 사이 기항만 · 최근 60일 · 막대 옆: 최대 대기·기항 수</span></p><div class="lx-bw dash-skeleton" data-draw="bw-cnsha_vnhph" data-source="sitc_berth_log cnsha_vnhph"></div></div>
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">SITC 모선 실측 입항(ATA)→접안(ATB) · 이 구간 출발항~도착항 사이 기항만 · 최근 60일 · 막대 옆: 최대 대기·기항 수</span></p><div class="lx-bw dash-skeleton" data-draw="bw-cnsha_vnhph" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia cnsha_vnhph"></div></div>
 
       </section>
     </section>
@@ -1550,7 +1550,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-cnsha_vnsgn" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-cnsha_vnsgn" data-source="market_rate_40"></div></div>
-        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">SITC 모선 실측 입항(ATA)→접안(ATB) · 이 구간 출발항~도착항 사이 기항만 · 최근 60일 · 막대 옆: 최대 대기·기항 수</span></p><div class="lx-bw dash-skeleton" data-draw="bw-cnsha_vnsgn" data-source="sitc_berth_log cnsha_vnsgn"></div></div>
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">SITC 모선 실측 입항(ATA)→접안(ATB) · 이 구간 출발항~도착항 사이 기항만 · 최근 60일 · 막대 옆: 최대 대기·기항 수</span></p><div class="lx-bw dash-skeleton" data-draw="bw-cnsha_vnsgn" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia cnsha_vnsgn"></div></div>
 
       </section>
     </section>
@@ -1582,7 +1582,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-cnsha_krpus" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-cnsha_krpus" data-source="market_rate_40"></div></div>
-        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">PORT-MIS 실측(해수부) · 이 구간 모선의 부산항 입항→접안 · 정박지 대기 없이 바로 접안하면 0일 · 최근 60일</span></p><div class="lx-bw dash-skeleton" data-draw="bw-cnsha_krpus" data-source="kr_berth_log cnsha_krpus"></div></div>
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-cnsha_krpus" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia cnsha_krpus"></div></div>
 
       </section>
     </section>
@@ -1614,7 +1614,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-cnsha_krinc" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-cnsha_krinc" data-source="market_rate_40"></div></div>
-        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">PORT-MIS 실측(해수부) · 이 구간 모선의 인천항 입항→접안 · 정박지 대기 없이 바로 접안하면 0일 · 최근 60일</span></p><div class="lx-bw dash-skeleton" data-draw="bw-cnsha_krinc" data-source="kr_berth_log cnsha_krinc"></div></div>
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-cnsha_krinc" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia cnsha_krinc"></div></div>
 
       </section>
     </section>
@@ -1646,7 +1646,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-cnsha_twkel" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-cnsha_twkel" data-source="market_rate_40"></div></div>
-
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-cnsha_twkel" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia cnsha_twkel"></div></div>
 
       </section>
     </section>
@@ -1686,7 +1686,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-cnngb_vnhph" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-cnngb_vnhph" data-source="market_rate_40"></div></div>
-
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">SITC 모선 실측 입항(ATA)→접안(ATB) · 이 구간 출발항~도착항 사이 기항만 · 최근 60일 · 막대 옆: 최대 대기·기항 수</span></p><div class="lx-bw dash-skeleton" data-draw="bw-cnngb_vnhph" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia cnngb_vnhph"></div></div>
 
       </section>
     </section>
@@ -1718,7 +1718,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-cnngb_vnsgn" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-cnngb_vnsgn" data-source="market_rate_40"></div></div>
-
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">SITC 모선 실측 입항(ATA)→접안(ATB) · 이 구간 출발항~도착항 사이 기항만 · 최근 60일 · 막대 옆: 최대 대기·기항 수</span></p><div class="lx-bw dash-skeleton" data-draw="bw-cnngb_vnsgn" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia cnngb_vnsgn"></div></div>
 
       </section>
     </section>
@@ -1759,7 +1759,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-cnshk_vnsgn" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-cnshk_vnsgn" data-source="market_rate_40"></div></div>
-        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">완하이 모선 실측 입항(ETA)→접안(ETB) · 서커우~호치민 사이 기항만 · 최근 60일 · 막대 옆: 최대 대기·기항 수</span></p><div class="lx-bw dash-skeleton" data-draw="bw-cnshk_vnsgn" data-source="whl_berth_log cnshk_vnsgn"></div></div>
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">완하이 모선 실측 입항(ETA)→접안(ETB) · 서커우~호치민 사이 기항만 · 최근 60일 · 막대 옆: 최대 대기·기항 수</span></p><div class="lx-bw dash-skeleton" data-draw="bw-cnshk_vnsgn" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia cnshk_vnsgn"></div></div>
 
       </section>
     </section>
@@ -1791,7 +1791,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-cnshk_krinc" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-cnshk_krinc" data-source="market_rate_40"></div></div>
-        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">PORT-MIS 실측(해수부) · 이 구간 모선의 인천항 입항→접안 · 정박지 대기 없이 바로 접안하면 0일 · 최근 60일</span></p><div class="lx-bw dash-skeleton" data-draw="bw-cnshk_krinc" data-source="kr_berth_log cnshk_krinc"></div></div>
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-cnshk_krinc" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia cnshk_krinc"></div></div>
 
       </section>
     </section>
@@ -1823,7 +1823,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-cnshk_krpus" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-cnshk_krpus" data-source="market_rate_40"></div></div>
-        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">PORT-MIS 실측(해수부) · 이 구간 모선의 부산항 입항→접안 · 정박지 대기 없이 바로 접안하면 0일 · 최근 60일</span></p><div class="lx-bw dash-skeleton" data-draw="bw-cnshk_krpus" data-source="kr_berth_log cnshk_krpus"></div></div>
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-cnshk_krpus" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia cnshk_krpus"></div></div>
 
       </section>
     </section>
@@ -1862,7 +1862,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-cnnsa_vnsgn" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-cnnsa_vnsgn" data-source="market_rate_40"></div></div>
-
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-cnnsa_vnsgn" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia cnnsa_vnsgn"></div></div>
 
       </section>
     </section>
@@ -1903,7 +1903,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-twkel_vnsgn" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-twkel_vnsgn" data-source="market_rate_40"></div></div>
-        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">완하이 모선 실측 입항(ETA)→접안(ETB) · 가오슝~호치민 사이 기항만 · 최근 60일 · 막대 옆: 최대 대기·기항 수</span></p><div class="lx-bw dash-skeleton" data-draw="bw-twkel_vnsgn" data-source="whl_berth_log twkel_vnsgn"></div></div>
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">완하이 모선 실측 입항(ETA)→접안(ETB) · 가오슝~호치민 사이 기항만 · 최근 60일 · 막대 옆: 최대 대기·기항 수</span></p><div class="lx-bw dash-skeleton" data-draw="bw-twkel_vnsgn" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia twkel_vnsgn"></div></div>
 
       </section>
     </section>
@@ -1935,7 +1935,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-twkel_vnhph" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-twkel_vnhph" data-source="market_rate_40"></div></div>
-        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">완하이 모선 실측 입항(ETA)→접안(ETB) · 가오슝~하이퐁 사이 기항만 · 최근 60일 · 막대 옆: 최대 대기·기항 수</span></p><div class="lx-bw dash-skeleton" data-draw="bw-twkel_vnhph" data-source="whl_berth_log twkel_vnhph"></div></div>
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">완하이 모선 실측 입항(ETA)→접안(ETB) · 가오슝~하이퐁 사이 기항만 · 최근 60일 · 막대 옆: 최대 대기·기항 수</span></p><div class="lx-bw dash-skeleton" data-draw="bw-twkel_vnhph" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia twkel_vnhph"></div></div>
 
       </section>
     </section>
@@ -1967,7 +1967,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-twkel_idjkt" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-twkel_idjkt" data-source="market_rate_40"></div></div>
-
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-twkel_idjkt" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia twkel_idjkt"></div></div>
 
       </section>
     </section>
@@ -2008,7 +2008,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-hkhkg_vnhph" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-hkhkg_vnhph" data-source="market_rate_40"></div></div>
-        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">SITC 모선 실측 · 하이퐁항 입항(ATA)→접안(ATB) · 이 구간 선사는 실측 비공개라 같은 기간 하이퐁 입항 SITC 전 모선 기준 · 최근 60일</span></p><div class="lx-bw dash-skeleton" data-draw="bw-hkhkg_vnhph" data-source="sitc_berth_log hkhkg_vnhph"></div></div>
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-hkhkg_vnhph" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia hkhkg_vnhph"></div></div>
 
       </section>
     </section>
@@ -2040,7 +2040,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-hkhkg_vnsgn" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-hkhkg_vnsgn" data-source="market_rate_40"></div></div>
-        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">SITC 모선 실측 · 호치민항 입항(ATA)→접안(ATB) · 이 구간 선사는 실측 비공개라 같은 기간 호치민 입항 SITC 전 모선 기준 · 최근 60일</span></p><div class="lx-bw dash-skeleton" data-draw="bw-hkhkg_vnsgn" data-source="sitc_berth_log hkhkg_vnsgn"></div></div>
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-hkhkg_vnsgn" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia hkhkg_vnsgn"></div></div>
 
       </section>
     </section>
@@ -2072,7 +2072,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-hkhkg_idjkt" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-hkhkg_idjkt" data-source="market_rate_40"></div></div>
-        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">SITC 모선 실측 · 자카르타항 입항(ATA)→접안(ATB) · 이 구간 선사는 실측 비공개라 같은 기간 자카르타 입항 SITC 전 모선 기준 · 최근 60일</span></p><div class="lx-bw dash-skeleton" data-draw="bw-hkhkg_idjkt" data-source="sitc_berth_log hkhkg_idjkt"></div></div>
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-hkhkg_idjkt" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia hkhkg_idjkt"></div></div>
 
       </section>
     </section>
@@ -2113,7 +2113,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-krpus_vnsgn" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-krpus_vnsgn" data-source="market_rate_40"></div></div>
-        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">SITC 모선 실측 · 호치민항 입항(ATA)→접안(ATB) · 이 구간 선사는 실측 비공개라 같은 기간 호치민 입항 SITC 전 모선 기준 · 최근 60일</span></p><div class="lx-bw dash-skeleton" data-draw="bw-krpus_vnsgn" data-source="sitc_berth_log krpus_vnsgn"></div></div>
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-krpus_vnsgn" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia krpus_vnsgn"></div></div>
 
       </section>
     </section>
@@ -2145,7 +2145,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-krpus_idjkt" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-krpus_idjkt" data-source="market_rate_40"></div></div>
-        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">SITC 모선 실측 · 자카르타항 입항(ATA)→접안(ATB) · 이 구간 선사는 실측 비공개라 같은 기간 자카르타 입항 SITC 전 모선 기준 · 최근 60일</span></p><div class="lx-bw dash-skeleton" data-draw="bw-krpus_idjkt" data-source="sitc_berth_log krpus_idjkt"></div></div>
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-krpus_idjkt" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia krpus_idjkt"></div></div>
 
       </section>
     </section>
@@ -2184,7 +2184,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-krinc_vnhph" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-krinc_vnhph" data-source="market_rate_40"></div></div>
-
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-krinc_vnhph" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia krinc_vnhph"></div></div>
 
       </section>
     </section>
@@ -2239,7 +2239,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-vnhph_uslax" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · 선사별 US FAK(SPOT) · 월별 · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-vnhph_uslax" data-source="market_rate_40"></div></div>
-
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-vnhph_uslax" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia vnhph_uslax"></div></div>
 
       </section>
     </section>
@@ -2271,7 +2271,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-vnhph_usnyc" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · 선사별 US FAK(SPOT) · 월별 · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-vnhph_usnyc" data-source="market_rate_40"></div></div>
-
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-vnhph_usnyc" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia vnhph_usnyc"></div></div>
 
       </section>
     </section>
@@ -2311,7 +2311,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-vnsgn_uslgb" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · 선사별 US FAK(SPOT) · 월별 · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-vnsgn_uslgb" data-source="market_rate_40"></div></div>
-
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-vnsgn_uslgb" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia vnsgn_uslgb"></div></div>
 
       </section>
     </section>
@@ -2343,7 +2343,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-vnsgn_usnyc" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · 선사별 US FAK(SPOT) · 월별 · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-vnsgn_usnyc" data-source="market_rate_40"></div></div>
-
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-vnsgn_usnyc" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia vnsgn_usnyc"></div></div>
 
       </section>
     </section>
@@ -2383,7 +2383,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-idjkt_uslgb" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · 선사별 US FAK(SPOT) · 월별 · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-idjkt_uslgb" data-source="market_rate_40"></div></div>
-
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-idjkt_uslgb" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia idjkt_uslgb"></div></div>
 
       </section>
     </section>
@@ -2415,7 +2415,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-idjkt_usnyc" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · 선사별 US FAK(SPOT) · 월별 · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-idjkt_usnyc" data-source="market_rate_40"></div></div>
-
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-idjkt_usnyc" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia idjkt_usnyc"></div></div>
 
       </section>
     </section>
@@ -2455,7 +2455,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-khpnh_uslgb" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-khpnh_uslgb" data-source="market_rate_40"></div></div>
-
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-khpnh_uslgb" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia khpnh_uslgb"></div></div>
 
       </section>
     </section>
@@ -2487,7 +2487,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-khpnh_usnyc" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-khpnh_usnyc" data-source="market_rate_40"></div></div>
-
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-khpnh_usnyc" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia khpnh_usnyc"></div></div>
 
       </section>
     </section>
@@ -2531,7 +2531,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-krpus_uslgb" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-krpus_uslgb" data-source="market_rate_40"></div></div>
-
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-krpus_uslgb" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia krpus_uslgb"></div></div>
 
       </section>
     </section>
@@ -2563,7 +2563,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-krpus_usoak" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-krpus_usoak" data-source="market_rate_40"></div></div>
-
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-krpus_usoak" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia krpus_usoak"></div></div>
 
       </section>
     </section>
@@ -2595,7 +2595,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-krpus_ussea" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-krpus_ussea" data-source="market_rate_40"></div></div>
-
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-krpus_ussea" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia krpus_ussea"></div></div>
 
       </section>
     </section>
@@ -2627,7 +2627,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-krpus_usnyc" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-krpus_usnyc" data-source="market_rate_40"></div></div>
-
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-krpus_usnyc" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia krpus_usnyc"></div></div>
 
       </section>
     </section>
@@ -2659,7 +2659,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-krpus_ussav" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-krpus_ussav" data-source="market_rate_40"></div></div>
-
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-krpus_ussav" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia krpus_ussav"></div></div>
 
       </section>
     </section>
@@ -2691,7 +2691,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-krpus_usbal" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-krpus_usbal" data-source="market_rate_40"></div></div>
-
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-krpus_usbal" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia krpus_usbal"></div></div>
 
       </section>
     </section>
@@ -3014,7 +3014,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
 
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-krpus_trist" data-source="market_rate_40"></div></div>
-
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-krpus_trist" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia krpus_trist"></div></div>
 
       </section>
     </section>
@@ -3046,7 +3046,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
 
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-krpus_egsok" data-source="market_rate_40"></div></div>
-
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-krpus_egsok" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia krpus_egsok"></div></div>
 
       </section>
     </section>
@@ -3078,7 +3078,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
 
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-krpus_egaly" data-source="market_rate_40"></div></div>
-
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-krpus_egaly" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia krpus_egaly"></div></div>
 
       </section>
     </section>
@@ -3110,7 +3110,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
 
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-krpus_egpsd" data-source="market_rate_40"></div></div>
-
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-krpus_egpsd" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia krpus_egpsd"></div></div>
 
       </section>
     </section>
@@ -3152,7 +3152,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-cnsha_egdam" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-cnsha_egdam" data-source="market_rate_40"></div></div>
-
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-cnsha_egdam" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia cnsha_egdam"></div></div>
 
       </section>
     </section>
@@ -3184,7 +3184,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-cnsha_egsok" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-cnsha_egsok" data-source="market_rate_40"></div></div>
-
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-cnsha_egsok" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia cnsha_egsok"></div></div>
 
       </section>
     </section>
@@ -3216,7 +3216,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-cnsha_egaly" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-cnsha_egaly" data-source="market_rate_40"></div></div>
-
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-cnsha_egaly" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia cnsha_egaly"></div></div>
 
       </section>
     </section>
@@ -3248,7 +3248,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
         </div>
         <div class="lx-pc-wrap"><p class="lx-mkt-title">Port call schedule<span class="lx-mkt-sub">모선별 기항 일정 · 표의 행을 누르면 바뀝니다</span></p><div class="lx-pc dash-skeleton" data-draw="pc-cnsha_egpsd" data-source="port_calls_asia"></div></div>
         <div class="lx-mkt-wrap" data-mkt-optional style="display:none"><p class="lx-mkt-title">Market rate<span class="lx-mkt-sub">40ft · USD · CY-CY · LX Pantos rate</span></p><div class="lx-mkt dash-skeleton" data-draw="mkt-cnsha_egpsd" data-source="market_rate_40"></div></div>
-
+        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">기항 순서(출발항→경유→도착항)별 항구 접안 대기 · 같은 기간 그 항구 입항 전 모선 실측(부산·인천 PORT-MIS, 그 외 SITC·완하이) · 최근 60일 · 실측 없는 항구는 생략</span></p><div class="lx-bw dash-skeleton" data-draw="bw-cnsha_egpsd" data-source="sitc_berth_log whl_berth_log kr_berth_log port_calls_asia cnsha_egpsd"></div></div>
 
       </section>
     </section>
@@ -3258,7 +3258,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
 </div>
 <footer class="lx-footer">
   <div class="lx-footer-in">
-    <div><img src="data:image/png;base64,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" alt="LX Pantos"><p>Textile / Garment Schedule</p><p>사이트 생성 2026-12-25 09:35 KST</p></div>
+    <div><img src="data:image/png;base64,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" alt="LX Pantos"><p>Textile / Garment Schedule</p><p>사이트 생성 2026-12-25 09:39 KST</p></div>
   </div>
 </footer>
 </div>
@@ -6243,48 +6243,81 @@ window.lxMktMulti = function (el, rows) {
     vnhph_cnsha: ['VNHPH', 'CNSHA'], vnhph_idjkt: ['VNHPH', 'IDJKT'], idjkt_vnhph: ['IDJKT', 'VNHPH'],
     vnsgn_idjkt: ['VNSGN', 'IDJKT'],
     twkel_vnsgn: ['TWKHH', 'VNSGN'], twkel_vnhph: ['TWKHH', 'VNHPH'], cnshk_vnsgn: ['CNSHK', 'VNSGN'],
-    vndad_cnsha: ['VNDAD', 'CNSHA']
+    vndad_cnsha: ['VNDAD', 'CNSHA'],
+    cnngb_vnhph: ['CNNGB', 'VNHPH'], cnngb_vnsgn: ['CNNGB', 'VNSGN']
   };
-  // 2026-12-04: POD-only charts. KR lanes = PORT-MIS log (lane vessels' arrivals at the Korean POD);
-  // idjkt_cnsha = no SITC/WHL vessel on the lane, so every SITC vessel's Shanghai call.
-  var BW_POD = {
-    vnsgn_krpus: ['kr_berth_log', 'KRPUS'], vnhph_krpus: ['kr_berth_log', 'KRPUS'], idjkt_krpus: ['kr_berth_log', 'KRPUS'],
-    cnsha_krpus: ['kr_berth_log', 'KRPUS'], cnshk_krpus: ['kr_berth_log', 'KRPUS'],
-    vnsgn_krinc: ['kr_berth_log', 'KRINC'], vnhph_krinc: ['kr_berth_log', 'KRINC'], idjkt_krinc: ['kr_berth_log', 'KRINC'],
-    cnsha_krinc: ['kr_berth_log', 'KRINC'], cnshk_krinc: ['kr_berth_log', 'KRINC'],
-    idjkt_cnsha: ['sitc_berth_log', 'CNSHA', 'all'],
-    krpus_vnsgn: ['sitc_berth_log', 'VNSGN', 'all'], hkhkg_vnsgn: ['sitc_berth_log', 'VNSGN', 'all'],
-    hkhkg_vnhph: ['sitc_berth_log', 'VNHPH', 'all'],
-    krpus_idjkt: ['sitc_berth_log', 'IDJKT', 'all'], hkhkg_idjkt: ['sitc_berth_log', 'IDJKT', 'all']
+  // 2026-12-25 user: "중간에 콜링포트들의 접안 대기도 같이 표현" — lanes that are not SITC/WHL lane-mode
+  // show every port of the lane's actual rotation (POL → calls → POD, from port_calls_asia), each with the
+  // measured wait of all vessels in the logs (PORT-MIS for Busan/Incheon, SITC + Wan Hai elsewhere), last 60 days.
+  var PORT_CODE = {
+    'BUSAN': 'KRPUS', 'INCHEON': 'KRINC', 'SHANGHAI': 'CNSHA', 'NINGBO': 'CNNGB', 'SHEKOU': 'CNSHK', 'XIAMEN': 'CNXMN',
+    'NANSHA': 'CNNSA', 'QINZHOU': 'CNQZH', 'HONG KONG': 'HKHKG', 'JAKARTA': 'IDJKT', 'LAEM CHABANG': 'THLCH',
+    'DA NANG': 'VNDAD', 'HAIPHONG': 'VNHPH', 'HO CHI MINH': 'VNSGN', 'KAOHSIUNG': 'TWKHH', 'TAIPEI': 'TWTPE',
+    'KEELUNG (TAIPEI)': 'TWTPE', 'TAICHUNG': 'TWTXG'
   };
+  var LANE_CODE = { twkel: 'TWKHH' };
   var BW_CARRIERS = ['SITC', 'WHL'];
   function parseT(s) { if (!s) return NaN; return new Date(String(s).replace(/\//g, '-').replace(' ', 'T')).getTime(); }
 
-  function bwPodDraw(el, id) {
-    var cfg = BW_POD[id], lane = dash.data(id), log = dash.data(cfg[0]);
-    if (lane.status === 'loading' || log.status === 'loading') { el.classList.add('dash-skeleton'); return; }
+  function bwRouteDraw(el, id) {
+    var pcs = dash.data('port_calls_asia'), logs = ['sitc_berth_log', 'whl_berth_log', 'kr_berth_log'].map(function (k) { return dash.data(k); });
+    if (pcs.status === 'loading' || logs.some(function (g) { return g.status === 'loading'; })) { el.classList.add('dash-skeleton'); return; }
     el.classList.remove('dash-skeleton');
     el.replaceChildren();
     function msg(t) { var p = document.createElement('p'); p.className = 'lx-mkt-empty'; p.textContent = t; el.appendChild(p); }
-    if (lane.status !== 'ok' || log.status !== 'ok') { msg('Failed to load'); return; }
-    var vs = {};
-    (lane.data || []).forEach(function (r) { vs[String(r.vessel || '').trim().toUpperCase()] = 1; });
-    var cut = Date.now() - WINDOW_DAYS * 864e5, by = {};
-    (log.data || []).forEach(function (r) {
-      if (r.portCode !== cfg[1]) return;
-      if (cfg[2] !== 'all' && !vs[String(r.vessel || '').trim().toUpperCase()]) return;
-      var t = parseT(r.atb), w = Number(r.wait_days);
-      if (!(t >= cut) || !(w >= 0)) return;
-      (by[r.port] = by[r.port] || []).push(w);
+    // Rotation order: average position of each port across this lane's voyages.
+    var pos = {}, label = {};
+    function addPort(name, rank) {
+      var n = String(name || '').trim().toUpperCase(); if (!n) return;
+      var c = PORT_CODE[n]; if (!c) c = 'X:' + n;
+      (pos[c] = pos[c] || []).push(rank); if (!label[c]) label[c] = n;
+    }
+    var byVoy = {};
+    (pcs.status === 'ok' ? pcs.data || [] : []).forEach(function (r) {
+      if (r.routeId !== id) return;
+      var k = r.vessel + '|' + r.voyage; (byVoy[k] = byVoy[k] || []).push(r);
     });
-    bwBars(el, by, msg, '최근 60일 이 노선 모선의 도착항 접안 실측이 아직 없습니다.');
+    Object.keys(byVoy).forEach(function (k) {
+      var rows = byVoy[k].slice().sort(function (a, b) { return a.seq - b.seq; });
+      rows.forEach(function (r, i) { addPort(r.port, rows.length > 1 ? i / (rows.length - 1) : 0); });
+    });
+    var ends = id.split('_');
+    function endCode(x) { return LANE_CODE[x] || String(x || '').toUpperCase(); }
+    // Keep ports that at least a quarter of the lane's voyages call (POL/POD always kept).
+    var nVoy = Object.keys(byVoy).length;
+    var cnt = {};
+    Object.keys(byVoy).forEach(function (k) {
+      var seenP = {};
+      byVoy[k].forEach(function (r) { var n = String(r.port || '').trim().toUpperCase(); var c = PORT_CODE[n] || 'X:' + n; if (!seenP[c]) { seenP[c] = 1; cnt[c] = (cnt[c] || 0) + 1; } });
+    });
+    var keepEnds = [endCode(ends[0]), endCode(ends[1])];
+    Object.keys(pos).forEach(function (c) { if (keepEnds.indexOf(c) === -1 && nVoy && (cnt[c] || 0) < nVoy * 0.25) delete pos[c]; });
+    keepEnds.forEach(function (c, i) { if (!pos[c]) { pos[c] = [i]; } });
+    var cut = Date.now() - WINDOW_DAYS * 864e5, by = {}, logName = {};
+    logs.forEach(function (g) {
+      (g.status === 'ok' ? g.data || [] : []).forEach(function (r) {
+        if (!pos[r.portCode]) return;
+        var t = parseT(r.atb), w = Number(r.wait_days);
+        if (!(t >= cut) || !(w >= 0)) return;
+        (by[r.portCode] = by[r.portCode] || []).push(w);
+        if (!label[r.portCode]) label[r.portCode] = String(r.port || r.portCode).toUpperCase();
+      });
+    });
+    var order = Object.keys(pos).sort(function (a, b) {
+      var av = pos[a].reduce(function (s, x) { return s + x; }, 0) / pos[a].length;
+      var bv = pos[b].reduce(function (s, x) { return s + x; }, 0) / pos[b].length;
+      return av - bv;
+    });
+    var out = {}, seq = [];
+    order.forEach(function (c) { if (by[c]) { out[label[c]] = by[c]; seq.push(label[c]); } });
+    bwBars(el, out, msg, '이 구간 기항 항구들의 접안 실측 자료가 없습니다(선사 실적 비공개).', seq);
   }
-  function bwBars(el, by, msg, emptyText) {
+  function bwBars(el, by, msg, emptyText, order) {
     var rows = Object.keys(by).map(function (p) {
       var v = by[p], s = 0, m = 0;
       v.forEach(function (x) { s += x; if (x > m) m = x; });
       return { port: p, avg: Math.round(s / v.length * 10) / 10, max: Math.round(m * 10) / 10, calls: v.length };
-    }).sort(function (a, b) { return b.avg - a.avg; });
+    }).sort(order ? function (a, b) { return order.indexOf(a.port) - order.indexOf(b.port); } : function (a, b) { return b.avg - a.avg; });
     if (!rows.length) { msg(emptyText); return; }
     var W = el.clientWidth || 600, rowH = 24, top = 4;
     var H = top + rows.length * rowH + 4;
@@ -6312,7 +6345,7 @@ window.lxMktMulti = function (el, rows) {
   }
 
   function bwDraw(el, id) {
-    if (BW_POD[id]) { bwPodDraw(el, id); return; }
+    if (!BW_ENDS[id]) { bwRouteDraw(el, id); return; }
     var lane = dash.data(id), log = dash.data('sitc_berth_log'), wlog = dash.data('whl_berth_log');
     if (lane.status === 'loading' || log.status === 'loading' || wlog.status === 'loading') { el.classList.add('dash-skeleton'); return; }
     el.classList.remove('dash-skeleton');
@@ -6357,7 +6390,7 @@ window.lxMktMulti = function (el, rows) {
       return { port: p, avg: Math.round(s / v.length * 10) / 10, max: Math.round(m * 10) / 10, calls: v.length };
     }).sort(function (a, b) { return b.avg - a.avg; });
     if (!rows.length) {
-      msg(Object.keys(vs).length ? '수집 중 — 이 노선 모선의 최근 60일 출발항~도착항 구간 접안 실측이 아직 없습니다.' : '현재 이 노선 스케줄에 SITC·완하이 모선이 없습니다.');
+      bwRouteDraw(el, id);
       return;
     }
     var W = el.clientWidth || 600, rowH = 24, top = 4;
