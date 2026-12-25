@@ -3634,5 +3634,50 @@
   "change": "Removed",
   "old": "01-28 (Thu)",
   "new": ""
+ },
+ {
+  "id": "2026-12-25-0-Busan|MAERSK ENSENADA",
+  "date": "2026-12-25",
+  "pol": "Busan",
+  "vessel": "MAERSK ENSENADA",
+  "change": "ETA changed",
+  "old": "02-11 (Thu)",
+  "new": "02-04 (Thu)"
+ },
+ {
+  "id": "2026-12-25-1-Busan|MAERSK EL ALTO",
+  "date": "2026-12-25",
+  "pol": "Busan",
+  "vessel": "MAERSK EL ALTO",
+  "change": "ETD changed",
+  "old": "01-02 (Sat)",
+  "new": "01-03 (Sun)"
+ },
+ {
+  "id": "2026-12-25-2-Shanghai|CHASTINE MAERSK",
+  "date": "2026-12-25",
+  "pol": "Shanghai",
+  "vessel": "CHASTINE MAERSK",
+  "change": "New sailing",
+  "old": "",
+  "new": "02-19 (Fri)"
+ },
+ {
+  "id": "2026-12-25-3-Yantian|MAERSK LAVRAS",
+  "date": "2026-12-25",
+  "pol": "Yantian",
+  "vessel": "MAERSK LAVRAS",
+  "change": "ETA changed",
+  "old": "02-18 (Thu)",
+  "new": "02-11 (Thu)"
+ },
+ {
+  "id": "2026-12-25-4-Nansha|CHATHAM P",
+  "date": "2026-12-25",
+  "pol": "Nansha",
+  "vessel": "CHATHAM P",
+  "change": "New sailing",
+  "old": "",
+  "new": "01-28 (Thu)"
  }
 ]

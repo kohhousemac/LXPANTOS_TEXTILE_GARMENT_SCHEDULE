@@ -180,87 +180,96 @@
   "status": "departed"
  },
  {
-  "carrier": "CMA CGM",
   "vessel": "THESEUS",
   "voyage": "TWS0U0E19",
   "service": "TWS",
-  "etd": "12-26 (Sat)",
-  "eta": "02-07 (Sun)",
-  "tt": 43,
   "rotation": "Haiphong → Hong Kong → Kaohsiung → Yantian → Colon → Savannah → New York",
-  "prevEtd": "12-25 (Fri)",
+  "carrier": "CMA CGM",
+  "etd": "12-25 (Fri)",
+  "eta": "02-07 (Sun)",
+  "tt": 44,
+  "prevEtd": "12-26 (Sat)",
   "prevEta": "02-07 (Sun)",
-  "prevTt": 44,
-  "status": "changed",
+  "prevTt": 43,
   "changedFields": [
    "etd",
    "tt"
-  ]
+  ],
+  "status": "changed"
  },
  {
-  "carrier": "CMA CGM",
   "vessel": "EVER MERCY",
   "voyage": "TWS0W0E19",
   "service": "TWS",
+  "rotation": "Haiphong → Hong Kong → Kaohsiung → Yantian → Colon → Savannah → New York",
+  "carrier": "CMA CGM",
   "etd": "01-01 (Fri)",
   "eta": "02-12 (Fri)",
   "tt": 42,
-  "rotation": "Haiphong → Hong Kong → Kaohsiung → Yantian → Colon → Savannah → New York",
   "prevEtd": "01-01 (Fri)",
   "prevEta": "02-12 (Fri)",
   "prevTt": 42,
-  "status": "same",
-  "changedFields": []
+  "changedFields": [],
+  "status": "same"
  },
  {
-  "carrier": "MSC",
   "vessel": "MSC CRISTINA",
   "voyage": "GU652W",
   "service": "AMERICA SERVICE",
+  "rotation": "Haiphong → Vung Tau → Singapore → New York",
+  "carrier": "MSC",
   "etd": "01-04 (Mon)",
   "eta": "02-05 (Fri)",
   "tt": 32,
-  "rotation": "Haiphong → Vung Tau → Singapore → New York",
   "prevEtd": "01-04 (Mon)",
-  "prevEta": "02-04 (Thu)",
-  "prevTt": 31,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
+  "prevEta": "02-05 (Fri)",
+  "prevTt": 32,
+  "changedFields": [],
+  "status": "same"
  },
  {
-  "carrier": "CMA CGM",
   "vessel": "EVER MAGNA",
   "voyage": "TWS100E19",
   "service": "TWS",
+  "rotation": "Haiphong → Hong Kong → Kaohsiung → Yantian → Colon → Savannah → New York",
+  "carrier": "CMA CGM",
   "etd": "01-16 (Sat)",
   "eta": "02-26 (Fri)",
   "tt": 41,
-  "rotation": "Haiphong → Hong Kong → Kaohsiung → Yantian → Colon → Savannah → New York",
   "prevEtd": "01-16 (Sat)",
   "prevEta": "02-26 (Fri)",
   "prevTt": 41,
-  "status": "same",
-  "changedFields": []
+  "changedFields": [],
+  "status": "same"
  },
  {
-  "carrier": "MSC",
   "vessel": "MSC DANIT",
   "voyage": "GU701W",
   "service": "AMERICA SERVICE",
+  "rotation": "Haiphong → Vung Tau → Singapore → New York",
+  "carrier": "MSC",
   "etd": "01-18 (Mon)",
   "eta": "02-18 (Thu)",
   "tt": 31,
-  "rotation": "Haiphong → Vung Tau → Singapore → New York",
-  "prevEtd": "01-17 (Sun)",
+  "prevEtd": "01-18 (Mon)",
   "prevEta": "02-18 (Thu)",
-  "prevTt": 32,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 31,
+  "changedFields": [],
+  "status": "same"
+ },
+ {
+  "carrier": "CMA CGM",
+  "vessel": "EVER MEED",
+  "voyage": "TWS120E19",
+  "service": "TWS",
+  "etd": "01-22 (Fri)",
+  "eta": "03-05 (Fri)",
+  "tt": 42,
+  "rotation": "Haiphong → Hong Kong → Kaohsiung → Yantian → Colon → Savannah → New York",
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "status": "new",
+  "changedFields": []
  }
 ]
