@@ -53,121 +53,121 @@
   "prevTt": 33
  },
  {
+  "carrier": "YANG MING",
   "vessel": "MSC OLIVER",
   "voyage": "MD32649W",
   "service": "MD3",
-  "carrier": "YANG MING",
   "etd": "12-28 (Mon)",
   "eta": "01-29 (Fri)",
   "tt": 32,
   "prevEtd": "12-27 (Sun)",
   "prevEta": "01-28 (Thu)",
   "prevTt": 32,
+  "status": "changed",
   "changedFields": [
    "etd",
    "eta"
-  ],
-  "status": "changed"
+  ]
  },
  {
+  "carrier": "YANG MING",
   "vessel": "MSC ANNA",
   "voyage": "MD32651W",
   "service": "MD3",
-  "carrier": "YANG MING",
   "etd": "12-29 (Tue)",
   "eta": "02-03 (Wed)",
   "tt": 36,
   "prevEtd": "12-27 (Sun)",
   "prevEta": "02-03 (Wed)",
   "prevTt": 38,
+  "status": "changed",
   "changedFields": [
    "etd",
    "tt"
-  ],
-  "status": "changed"
+  ]
  },
  {
+  "carrier": "YANG MING",
   "vessel": "MSC TESSA",
   "voyage": "MD32653W",
   "service": "MD3",
-  "carrier": "YANG MING",
   "etd": "01-09 (Sat)",
   "eta": "02-17 (Wed)",
   "tt": 39,
   "prevEtd": "01-09 (Sat)",
   "prevEta": "02-17 (Wed)",
   "prevTt": 39,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
+  "carrier": "YANG MING",
   "vessel": "MSC MAYA",
   "voyage": "MD32701W",
   "service": "MD3",
-  "carrier": "YANG MING",
   "etd": "01-16 (Sat)",
   "eta": "02-24 (Wed)",
   "tt": 39,
   "prevEtd": "01-16 (Sat)",
   "prevEta": "02-24 (Wed)",
   "prevTt": 39,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
+  "carrier": "YANG MING",
   "vessel": "MSC ISTANBUL",
   "voyage": "MD32703W",
   "service": "MD3",
-  "carrier": "YANG MING",
   "etd": "01-30 (Sat)",
   "eta": "03-10 (Wed)",
   "tt": 39,
   "prevEtd": "01-30 (Sat)",
   "prevEta": "03-10 (Wed)",
   "prevTt": 39,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
+  "carrier": "YANG MING",
   "vessel": "MSC LONDON",
   "voyage": "MD32704W",
   "service": "MD3",
-  "carrier": "YANG MING",
   "etd": "02-06 (Sat)",
   "eta": "03-17 (Wed)",
   "tt": 39,
   "prevEtd": "02-06 (Sat)",
   "prevEta": "03-17 (Wed)",
   "prevTt": 39,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
+  "carrier": "YANG MING",
   "vessel": "MSC MIRJA",
   "voyage": "MD32705W",
   "service": "MD3",
-  "carrier": "YANG MING",
   "etd": "02-13 (Sat)",
   "eta": "03-24 (Wed)",
   "tt": 39,
   "prevEtd": "02-13 (Sat)",
   "prevEta": "03-24 (Wed)",
   "prevTt": 39,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  },
  {
+  "carrier": "YANG MING",
   "vessel": "MSC SIXIN",
   "voyage": "MD32706W",
   "service": "MD3",
-  "carrier": "YANG MING",
   "etd": "02-21 (Sun)",
   "eta": "03-31 (Wed)",
   "tt": 38,
   "prevEtd": "02-21 (Sun)",
   "prevEta": "03-31 (Wed)",
   "prevTt": 38,
-  "changedFields": [],
-  "status": "same"
+  "status": "same",
+  "changedFields": []
  }
 ]

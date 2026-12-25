@@ -31,7 +31,7 @@
   "group": "vn_id",
   "updateDate": "12/25",
   "newCount": 0,
-  "changedCount": 0,
+  "changedCount": 1,
   "excludedCount": 0,
   "vesselCount": 5
  },
@@ -43,7 +43,7 @@
   "group": "vn_id",
   "updateDate": "12/25",
   "newCount": 0,
-  "changedCount": 3,
+  "changedCount": 6,
   "excludedCount": 0,
   "vesselCount": 18
  },
@@ -55,7 +55,7 @@
   "group": "cn",
   "updateDate": "12/25",
   "newCount": 0,
-  "changedCount": 6,
+  "changedCount": 9,
   "excludedCount": 0,
   "vesselCount": 28
  },
@@ -67,7 +67,7 @@
   "group": "cn",
   "updateDate": "12/25",
   "newCount": 1,
-  "changedCount": 6,
+  "changedCount": 7,
   "excludedCount": 0,
   "vesselCount": 28
  },
@@ -90,10 +90,10 @@
   "pod": "Ho Chi Minh",
   "group": "cn",
   "updateDate": "12/25",
-  "newCount": 0,
+  "newCount": 10,
   "changedCount": 9,
-  "excludedCount": 1,
-  "vesselCount": 33
+  "excludedCount": 0,
+  "vesselCount": 43
  },
  {
   "routeId": "cnnsa_vnsgn",
@@ -163,7 +163,7 @@
   "group": "hk",
   "updateDate": "12/25",
   "newCount": 0,
-  "changedCount": 5,
+  "changedCount": 8,
   "excludedCount": 0,
   "vesselCount": 14
  },
@@ -187,8 +187,8 @@
   "group": "kr",
   "updateDate": "12/25",
   "newCount": 7,
-  "changedCount": 18,
-  "excludedCount": 2,
+  "changedCount": 19,
+  "excludedCount": 0,
   "vesselCount": 58
  },
  {
@@ -198,10 +198,10 @@
   "pod": "Busan",
   "group": "kr",
   "updateDate": "12/25",
-  "newCount": 12,
-  "changedCount": 18,
-  "excludedCount": 3,
-  "vesselCount": 63
+  "newCount": 13,
+  "changedCount": 19,
+  "excludedCount": 0,
+  "vesselCount": 65
  },
  {
   "routeId": "vnsgn_krinc",
@@ -210,9 +210,9 @@
   "pod": "Incheon",
   "group": "kr",
   "updateDate": "12/25",
-  "newCount": 10,
-  "changedCount": 11,
-  "excludedCount": 4,
+  "newCount": 9,
+  "changedCount": 12,
+  "excludedCount": 0,
   "vesselCount": 46
  },
  {
@@ -224,7 +224,7 @@
   "updateDate": "12/25",
   "newCount": 2,
   "changedCount": 21,
-  "excludedCount": 6,
+  "excludedCount": 0,
   "vesselCount": 45
  },
  {
@@ -234,10 +234,10 @@
   "pod": "Incheon",
   "group": "kr",
   "updateDate": "12/25",
-  "newCount": 4,
+  "newCount": 6,
   "changedCount": 16,
-  "excludedCount": 4,
-  "vesselCount": 48
+  "excludedCount": 0,
+  "vesselCount": 50
  },
  {
   "routeId": "krpus_vnsgn",
@@ -248,7 +248,7 @@
   "updateDate": "12/25",
   "newCount": 4,
   "changedCount": 8,
-  "excludedCount": 14,
+  "excludedCount": 10,
   "vesselCount": 25
  },
  {
@@ -260,7 +260,7 @@
   "updateDate": "12/25",
   "newCount": 0,
   "changedCount": 0,
-  "excludedCount": 4,
+  "excludedCount": 5,
   "vesselCount": 3
  },
  {
@@ -272,7 +272,7 @@
   "updateDate": "12/25",
   "newCount": 0,
   "changedCount": 2,
-  "excludedCount": 1,
+  "excludedCount": 0,
   "vesselCount": 8
  },
  {
@@ -283,7 +283,7 @@
   "group": "cn",
   "updateDate": "12/25",
   "newCount": 0,
-  "changedCount": 6,
+  "changedCount": 7,
   "excludedCount": 0,
   "vesselCount": 19
  },
@@ -320,7 +320,7 @@
   "updateDate": "12/25",
   "newCount": 7,
   "changedCount": 17,
-  "excludedCount": 4,
+  "excludedCount": 0,
   "vesselCount": 27
  },
  {
@@ -330,8 +330,8 @@
   "pod": "Incheon",
   "group": "kr",
   "updateDate": "12/25",
-  "newCount": 3,
-  "changedCount": 2,
+  "newCount": 2,
+  "changedCount": 3,
   "excludedCount": 0,
   "vesselCount": 13
  },
@@ -342,9 +342,9 @@
   "pod": "Busan",
   "group": "kr",
   "updateDate": "12/25",
-  "newCount": 3,
-  "changedCount": 4,
-  "excludedCount": 2,
+  "newCount": 2,
+  "changedCount": 5,
+  "excludedCount": 0,
   "vesselCount": 19
  },
  {
@@ -368,7 +368,7 @@
   "updateDate": "12/25",
   "newCount": 0,
   "changedCount": 9,
-  "excludedCount": 1,
+  "excludedCount": 0,
   "vesselCount": 26
  },
  {
@@ -403,9 +403,9 @@
   "group": "kr",
   "updateDate": "12/25",
   "newCount": 5,
-  "changedCount": 11,
-  "excludedCount": 1,
-  "vesselCount": 52
+  "changedCount": 13,
+  "excludedCount": 0,
+  "vesselCount": 54
  },
  {
   "routeId": "cnshk_krpus",
@@ -414,10 +414,10 @@
   "pod": "Busan",
   "group": "kr",
   "updateDate": "12/25",
-  "newCount": 4,
-  "changedCount": 16,
-  "excludedCount": 4,
-  "vesselCount": 57
+  "newCount": 2,
+  "changedCount": 15,
+  "excludedCount": 10,
+  "vesselCount": 47
  },
  {
   "routeId": "vnhph_uslax",
@@ -474,15 +474,15 @@
   "pod": "Haiphong",
   "group": "kr_pol",
   "updateDate": "12/25",
-  "newCount": 2,
+  "newCount": 3,
   "changedCount": 11,
-  "excludedCount": 6,
+  "excludedCount": 3,
   "vesselCount": 26
  },
  {
   "routeId": "cnngb_vnhph",
   "newCount": 2,
-  "changedCount": 3,
+  "changedCount": 4,
   "excludedCount": 0,
   "updateDate": "12/25",
   "vesselCount": 12,
@@ -494,7 +494,7 @@
  {
   "routeId": "cnngb_vnsgn",
   "newCount": 1,
-  "changedCount": 2,
+  "changedCount": 3,
   "excludedCount": 0,
   "updateDate": "12/25",
   "vesselCount": 7,
@@ -558,10 +558,10 @@
   "pod": "Caucedo",
   "group": "ca",
   "updateDate": "12/25",
-  "newCount": 6,
+  "newCount": 7,
   "changedCount": 1,
   "excludedCount": 0,
-  "vesselCount": 9
+  "vesselCount": 10
  },
  {
   "routeId": "cnshk_docau",
@@ -570,10 +570,10 @@
   "pod": "Caucedo",
   "group": "ca",
   "updateDate": "12/25",
-  "newCount": 4,
+  "newCount": 6,
   "changedCount": 2,
   "excludedCount": 0,
-  "vesselCount": 8
+  "vesselCount": 10
  },
  {
   "routeId": "krpus_uslgb",

@@ -17,83 +17,83 @@
   "carrier": "WHL",
   "vessel": "WAN HAI 376",
   "voyage": "S038",
-  "service": "Taiwan - PRC - Indonesia Service",
+  "service": "TPI",
   "etd": "12-20 (Sun)",
-  "eta": "01-02 (Sat)",
-  "tt": 13,
+  "eta": "01-01 (Fri)",
+  "tt": 12,
   "prevEtd": "12-20 (Sun)",
   "prevEta": "01-02 (Sat)",
   "prevTt": 13,
-  "changedFields": [],
-  "status": "departed"
+  "status": "departed",
+  "changedFields": []
  },
  {
+  "carrier": "WHL",
   "vessel": "WAN HAI 352",
   "voyage": "S050",
-  "service": "Taiwan - PRC - Indonesia Service",
-  "carrier": "WHL",
+  "service": "TPI",
   "etd": "12-31 (Thu)",
   "eta": "01-10 (Sun)",
   "tt": 10,
   "prevEtd": "12-31 (Thu)",
   "prevEta": "01-09 (Sat)",
   "prevTt": 9,
+  "status": "changed",
   "changedFields": [
    "eta",
    "tt"
-  ],
-  "status": "changed"
+  ]
  },
  {
+  "carrier": "WHL",
   "vessel": "WAN HAI 375",
   "voyage": "S028",
-  "service": "Taiwan - PRC - Indonesia Service",
-  "carrier": "WHL",
+  "service": "TPI",
   "etd": "01-02 (Sat)",
   "eta": "01-13 (Wed)",
   "tt": 11,
   "prevEtd": "01-02 (Sat)",
   "prevEta": "01-12 (Tue)",
   "prevTt": 10,
+  "status": "changed",
   "changedFields": [
    "eta",
    "tt"
-  ],
-  "status": "changed"
+  ]
  },
  {
+  "carrier": "WHL",
   "vessel": "WAN HAI 376",
   "voyage": "S039",
-  "service": "Taiwan - PRC - Indonesia Service",
-  "carrier": "WHL",
-  "etd": "01-16 (Sat)",
-  "eta": "01-27 (Wed)",
+  "service": "TPI",
+  "etd": "01-13 (Wed)",
+  "eta": "01-24 (Sun)",
   "tt": 11,
   "prevEtd": "01-16 (Sat)",
-  "prevEta": "01-25 (Mon)",
-  "prevTt": 9,
+  "prevEta": "01-27 (Wed)",
+  "prevTt": 11,
+  "status": "changed",
   "changedFields": [
-   "eta",
-   "tt"
-  ],
-  "status": "changed"
+   "etd",
+   "eta"
+  ]
  },
  {
+  "carrier": "WHL",
   "vessel": "WAN HAI 352",
   "voyage": "S051",
-  "service": "Taiwan - PRC - Indonesia Service",
-  "carrier": "WHL",
+  "service": "TPI",
   "etd": "01-21 (Thu)",
   "eta": "01-31 (Sun)",
   "tt": 10,
   "prevEtd": "01-19 (Tue)",
   "prevEta": "01-28 (Thu)",
   "prevTt": 9,
+  "status": "changed",
   "changedFields": [
    "etd",
    "eta",
    "tt"
-  ],
-  "status": "changed"
+  ]
  }
 ]
