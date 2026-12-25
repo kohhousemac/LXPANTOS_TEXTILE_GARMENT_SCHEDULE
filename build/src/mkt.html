@@ -209,7 +209,10 @@ window.lxMktMulti = function (el, rows) {
     cnsha_krpus: ['kr_berth_log', 'KRPUS'], cnshk_krpus: ['kr_berth_log', 'KRPUS'],
     vnsgn_krinc: ['kr_berth_log', 'KRINC'], vnhph_krinc: ['kr_berth_log', 'KRINC'], idjkt_krinc: ['kr_berth_log', 'KRINC'],
     cnsha_krinc: ['kr_berth_log', 'KRINC'], cnshk_krinc: ['kr_berth_log', 'KRINC'],
-    idjkt_cnsha: ['sitc_berth_log', 'CNSHA', 'all']
+    idjkt_cnsha: ['sitc_berth_log', 'CNSHA', 'all'],
+    krpus_vnsgn: ['sitc_berth_log', 'VNSGN', 'all'], hkhkg_vnsgn: ['sitc_berth_log', 'VNSGN', 'all'],
+    hkhkg_vnhph: ['sitc_berth_log', 'VNHPH', 'all'],
+    krpus_idjkt: ['sitc_berth_log', 'IDJKT', 'all'], hkhkg_idjkt: ['sitc_berth_log', 'IDJKT', 'all']
   };
   var BW_CARRIERS = ['SITC', 'WHL'];
   function parseT(s) { if (!s) return NaN; return new Date(String(s).replace(/\//g, '-').replace(' ', 'T')).getTime(); }

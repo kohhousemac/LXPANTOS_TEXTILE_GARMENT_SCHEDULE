@@ -100,8 +100,11 @@ for _r in ('vnsgn_krpus', 'vnhph_krpus', 'idjkt_krpus', 'cnsha_krpus', 'cnshk_kr
     BW_SUB[_r] = 'PORT-MIS 실측(해수부) · 이 구간 모선의 부산항 입항→접안 · 정박지 대기 없이 바로 접안하면 0일 · 최근 60일'
 for _r in ('vnsgn_krinc', 'vnhph_krinc', 'idjkt_krinc', 'cnsha_krinc', 'cnshk_krinc'):
     BW_SUB[_r] = 'PORT-MIS 실측(해수부) · 이 구간 모선의 인천항 입항→접안 · 정박지 대기 없이 바로 접안하면 0일 · 최근 60일'
+# 2026-12-25 user: "다른 곳은 여기에 이렇게 배치 한거 아녔어?" — move the old bottom strip lanes into the side panel.
+for _r, _p in (('krpus_vnsgn', '호치민'), ('hkhkg_vnsgn', '호치민'), ('hkhkg_vnhph', '하이퐁'), ('krpus_idjkt', '자카르타'), ('hkhkg_idjkt', '자카르타')):
+    BW_SUB[_r] = f'SITC 모선 실측 · {_p}항 입항(ATA)→접안(ATB) · 이 구간 선사는 실측 비공개라 같은 기간 {_p} 입항 SITC 전 모선 기준 · 최근 60일'
 BW_PANEL = '''        <div class="lx-mkt-wrap"><p class="lx-mkt-title">Port berthing wait<span class="lx-mkt-sub">{sub}</span></p><div class="lx-bw dash-skeleton" data-draw="bw-{route}" data-source="{log} {route}"></div></div>'''
-BERTH_MINI = {'vnsgn_idsrg', 'hkhkg_vnhph', 'hkhkg_vnsgn', 'hkhkg_idjkt', 'krpus_vnsgn', 'krpus_idjkt', 'krpus_trist'}
+BERTH_MINI = set()  # 2026-12-25: bottom strip retired; berthing wait lives in the side panel
 
 TT = {}  # routeId -> average transit stats (tt_stats.py), filled in main()
 
