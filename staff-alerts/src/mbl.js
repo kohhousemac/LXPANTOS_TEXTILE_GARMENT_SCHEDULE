@@ -12,7 +12,7 @@
 //                            GET  /api/mbl/admin/list, POST /api/mbl/admin/cc-remove
 //                            POST /api/mbl/<id>/report  {status, ...}
 
-import { esc, sendMail } from './mail.js';
+import { esc, sendMail, rootThreadIndex, childThreadIndex } from './mail.js';
 
 // Every carrier the schedule pages collect. Key = what the form sends.
 export const CARRIERS = {
@@ -106,8 +106,50 @@ export function normThread(x) {
   if (!/^[A-Za-z0-9+/]{30,400}={0,2}$/.test(threadIndex)) threadIndex = '';
   return { messageId, references, subject, topic, threadIndex };
 }
-// Subject of every mail for this tracking: the thread's reply subject when one is linked.
-const subj = (t, own) => (t.thread && t.thread.subject ? 'RE: ' + t.thread.subject : own);
+// ---------- one mail conversation per tracking (2026-12-26 user: "전날 트레이싱도 보이고 그 위에 오늘 트레이싱도 보이게 쌓이게") ----------
+// Every mail of a tracking keeps one subject and replies to the previous mail (In-Reply-To / References /
+// Thread-Index), so Outlook and Gmail show a single conversation. Each mail also carries the earlier mails
+// below today's, newest first, like a forwarded trail. Uploaded Outlook thread → the chain starts from it.
+const HISTORY_MAX = 14;
+const baseSubject = (t) => (t.thread && t.thread.subject ? t.thread.subject
+  : `[LX Pantos] MBL ${t.mbl}${hblText(t) ? ' / HBL ' + hblText(t) : ''} — arrival tracking (${carrierEn(t.carrier)})`);
+const chainSubject = (t) => ((t.thread && t.thread.subject) || (t.chain && t.chain.last) ? 'RE: ' + baseSubject(t) : baseSubject(t));
+function chainThread(t) {
+  const c = t.chain || {}, th = t.thread || {};
+  const refs = [...(th.references || []), ...(th.messageId ? [th.messageId] : []), ...(c.ids || [])];
+  const parentIndex = c.index || th.threadIndex || '';
+  const ownIndex = (parentIndex && childThreadIndex(parentIndex)) || rootThreadIndex();
+  return { messageId: c.last || th.messageId || '', references: [...new Set(refs)], ownIndex, topic: th.topic || baseSubject(t) };
+}
+const kstStamp = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 16).replace('T', ' ');
+// entry = {date, when, subject, heading, sub, body} — what the earlier mail showed (map image left out).
+async function chainSend(env, t, heading, sub, body, inline = [], entry = null) {
+  const th = chainThread(t);
+  const subject = chainSubject(t);
+  const html = frame(heading, sub, body, historyBlock(t, entry && entry.date));
+  const res = await sendMail(env, [t.email], subject, html, t.cc || [], inline, th);
+  t.chain = { last: res.messageId, ids: [...((t.chain && t.chain.ids) || []), res.messageId].slice(-12), index: th.ownIndex };
+  if (entry) {
+    entry.subject = subject;
+    t.history = [entry, ...(t.history || []).filter((e) => e.date !== entry.date)].slice(0, HISTORY_MAX);
+  }
+  return res;
+}
+// Earlier mails, newest first, under today's card (Outlook-style "From / Sent / Subject" header for each).
+function historyBlock(t, skipDate) {
+  const h = (t.history || []).filter((e) => e.date !== skipDate);
+  if (!h.length) return '';
+  const from = 'LX Pantos Vessel Alerts';
+  return `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:640px">
+<tr><td style="padding:26px 4px 4px;${f(12, MUTED, true, 'letter-spacing:1px')}">EARLIER REPORTS · NEWEST FIRST</td></tr></table>
+${h.map((e) => `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:640px">
+<tr><td style="padding:14px 4px 8px;border-top:2px solid #c9c2b6;${f(12, '#4a463f', false, 'line-height:1.6')}">
+<b>From:</b> ${from}<br><b>Sent:</b> ${esc(e.when || e.date)} (KST)<br><b>Subject:</b> ${esc(e.subject || '')}</td></tr></table>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff" style="width:100%;max-width:640px;background:#ffffff;border:1px solid ${LINE};border-left:4px solid #c9c2b6">
+${gap(18)}<tr><td class="px" style="padding:0 28px"><div style="${f(18, INK, true, 'line-height:1.3')}">${e.heading || ''}</div>
+${e.sub ? `<div style="${f(13, '#4a463f', false, 'margin:6px 0 0;line-height:1.55')}">${e.sub}</div>` : ''}</td></tr>
+${e.body || ''}${gap(20)}</table>`).join('')}`;
+}
 const kstDate = (d = new Date()) => new Date(d.getTime() + 9 * 3600e3).toISOString().slice(0, 10);
 
 async function listAll(env) {
@@ -140,7 +182,7 @@ const section = (title, inner) => `${gap(22)}<tr><td class="px" style="padding:0
 
 // Full document with charset + viewport (2026-12-18: mails looked broken on phones and some clients).
 // Card is fluid up to 640px; Outlook desktop (Word engine, no max-width) gets a fixed 640 table via MSO comments.
-function frame(heading, sub, body) {
+function frame(heading, sub, body, after = '') {
   return `<!doctype html><html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1"><meta name="x-apple-disable-message-reformatting">
 <style>@media only screen and (max-width:620px){.px{padding-left:16px!important;padding-right:16px!important}.outer{padding:0!important}}</style></head>
@@ -165,6 +207,7 @@ ${gap(26)}<tr><td class="px" style="padding:0 28px 24px">
 LX Pantos Textile / Garment Schedule · MBL arrival tracking<br>
 Values are read from the carrier's public tracking page and may change at the carrier's discretion.</td></tr></table>
 </td></tr></table>
+${after}
 <!--[if mso]></td></tr></table><![endif]-->
 </td></tr></table></body></html>`;
 }
@@ -177,8 +220,9 @@ ${rows.filter(Boolean).map(([k, v], i) => `<tr><td width="110" valign="top" styl
 const pill = (text, color, bg) => `<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="${bg}" style="background:${bg};padding:5px 14px;border-radius:12px;${f(12, color, true)}">${text}</td></tr></table>`;
 
 export async function confirmMail(env, t) {
-  const html = frame('Tracking started', `We'll check the carrier's tracking page every morning (Korea time) and send you a daily report until arrival at the port of discharge is confirmed. Tracking then ends automatically.`,
-    section('Registration', kv([
+  const heading = 'Tracking started';
+  const sub = `We'll check the carrier's tracking page every morning (Korea time) and send you a daily report until arrival at the port of discharge is confirmed. Each report is sent as a reply in this same mail conversation, with the earlier reports below it. Tracking then ends automatically.`;
+  const body = section('Registration', kv([
       ['MBL', esc(t.mbl)],
       hblText(t) ? ['HBL', esc(hblText(t))] : null,
       t.customer ? ['Customer', esc(t.customer)] : null,
@@ -189,8 +233,8 @@ export async function confirmMail(env, t) {
       ['To', esc(t.email)],
       (t.cc || []).length ? ['Cc', esc(t.cc.join(', '))] : null,
       t.thread ? ['Mail thread', esc('RE: ' + (t.thread.subject || '(no subject)'))] : null,
-    ])));
-  await sendMail(env, [t.email], subj(t, `[LX Pantos] MBL ${t.mbl}${hblText(t) ? ' / HBL ' + hblText(t) : ''} — arrival tracking started (${carrierEn(t.carrier)})`), html, t.cc || [], [], t.thread);
+    ]));
+  await chainSend(env, t, heading, sub, body, [], { date: kstDate() + ' start', when: kstStamp(), heading, sub: '', body });
 }
 
 
@@ -209,18 +253,30 @@ function dayDiff(a, b) {
 const plural = (n, w) => `${n} ${w}${Math.abs(n) === 1 ? '' : 's'}`;
 
 // Vessel position block: map image (inline, cid:vesselmap) + what VesselFinder shows. No raw coordinates/speed/course.
-function posSection(r) {
+function posSection(r, withMap = true) {
   const p = r.position;
   if (!p) return '';
   const now = [p.area, p.status].filter(Boolean).join(' · ');
   const note = `VesselFinder${p.received ? ' · ' + esc(p.received) : ''}${p.approx ? ' · approximate area' : ''}`;
   return section(`Vessel position&nbsp;&nbsp;<span style="${f(12, MUTED)}">${note}</span>`,
-    `${r.hasMap ? `<img src="cid:vesselmap" alt="Vessel position map" width="584" style="display:block;width:100%;max-width:584px;height:auto;border:1px solid ${LINE}"><div style="font-size:0;line-height:0;height:10px">&nbsp;</div>` : ''}
+    `${r.hasMap && withMap ? `<img src="cid:vesselmap" alt="Vessel position map" width="584" style="display:block;width:100%;max-width:584px;height:auto;border:1px solid ${LINE}"><div style="font-size:0;line-height:0;height:10px">&nbsp;</div>` : ''}
 ${kv([now ? ['Now', esc(now)] : null, p.destination ? ['Next port', esc(p.destination)] : null, p.lastPort ? ['Last port', esc(p.lastPort)] : null])}
 ${p.url ? `<div style="${f(12, RED, true, 'margin:10px 0 0')}"><a href="${esc(p.url)}" style="color:${RED};text-decoration:none">View on VesselFinder &rarr;</a></div>` : ''}`);
 }
 
 export async function reportMail(env, t, r, prev, inline = []) {
+  // Trackings from before the chain (no history yet): yesterday's report goes under today's once.
+  if (!(t.history || []).length && prev && prev.checkedAt) {
+    const p = reportParts(t, prev, null, false);
+    t.history = [{ date: String(prev.checkedAt).slice(0, 10), when: prev.checkedAt, subject: 'Previous report', heading: p.tagLine + p.heading, sub: p.sub, body: p.body }];
+  }
+  const now = reportParts(t, r, prev, true);
+  const hist = reportParts(t, r, prev, false);
+  await chainSend(env, t, now.tagLine + now.heading, now.sub, now.body, inline,
+    { date: kstDate(), when: r.checkedAt || kstStamp(), heading: hist.tagLine + hist.heading, sub: hist.sub, body: hist.body });
+}
+
+function reportParts(t, r, prev, withMap) {
   // Original (first reported) date struck through, new date beside it with the day difference.
   const first = t.first || {};
   const dateBlock = (key, actual) => {
@@ -286,7 +342,7 @@ ${evs.map((e, i) => `<tr>
   const topRow = `${pill(esc(STATUS_EN[r.status] || r.status), color, STATUS_BG[r.status] || '#fbe6e3')}${moves.length ? `<div style="font-size:0;line-height:0;height:10px">&nbsp;</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="#fbe6e3" style="background:#fbe6e3;border-left:4px solid #c0392b;padding:10px 14px;${f(15, '#c0392b', true, 'line-height:1.6')}">${moves.join('<br>')}</td></tr></table>` : ''}`;
   const body = `${gap(14)}<tr><td class="px" style="padding:0 28px">${topRow}</td></tr>
-${route}${details}${posSection(r)}${events}
+${route}${details}${posSection(r, withMap)}${events}
 ${gap(8)}<tr><td class="px" style="padding:0 28px;${f(12, MUTED)}">Checked ${esc(r.checkedAt || '')} KST${r.sourceUrl ? ` · <a href="${esc(r.sourceUrl)}" style="color:${RED};text-decoration:none;font-weight:bold">Carrier page &rarr;</a>` : ''}</td></tr>
 ${endNote ? `${gap(14)}<tr><td class="px" style="padding:0 28px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="${final ? '#e2f3ea' : SOFT}" style="padding:12px 16px;${f(13, final ? '#1f6b47' : INK)}">${endNote}</td></tr></table></td></tr>` : ''}`;
 
@@ -296,11 +352,11 @@ ${endNote ? `${gap(14)}<tr><td class="px" style="padding:0 28px"><table role="pr
       return `${w} ${first.eta.slice(5, 10)} → ${r.eta.slice(5, 10)}`; })()
     : (() => { const d = first.etd && r.etd && first.etd !== r.etd && !r.atd ? dayDiff(first.etd, r.etd) : null;
       return `ETA ${r.eta || '-'}${d ? ` · ETD ${d > 0 ? `delayed ${plural(d, 'day')}` : `${plural(-d, 'day')} earlier`}` : ''}`; })();
-  // In a linked thread the subject must stay "RE: <original>" (a different subject splits the Outlook
-  // conversation), so the day's status tag moves to the top of the mail instead.
-  const threadTag = t.thread ? `<div style="${f(12, MUTED, true, 'letter-spacing:.5px;margin:0 0 6px')}">${esc(tag)} · ${esc(kstDate().slice(5).replace('-', '/'))}</div>` : '';
-  await sendMail(env, [t.email], subj(t, `[LX Pantos] MBL ${t.mbl}${hblText(t) ? ' / HBL ' + hblText(t) : ''} — ${tag} (${kstDate().slice(5).replace('-', '/')})`),
-    frame(threadTag + `MBL ${esc(t.mbl)}${hblText(t) ? `<div style="${f(14, MUTED, false, 'margin-top:4px')}">HBL ${esc(hblText(t))}</div>` : ''}`, r.summary ? esc(r.summary) : '', body), t.cc || [], inline, t.thread);
+  // The subject stays the same for the whole tracking (a different subject splits the conversation),
+  // so the day's status tag sits at the top of the mail.
+  const day = String(r.checkedAt || kstDate()).slice(5, 10).replace('-', '/');
+  const tagLine = `<div style="${f(12, MUTED, true, 'letter-spacing:.5px;margin:0 0 6px')}">${esc(tag)} · ${esc(day)}</div>`;
+  return { tagLine, heading: `MBL ${esc(t.mbl)}${hblText(t) ? `<div style="${f(14, MUTED, false, 'margin-top:4px')}">HBL ${esc(hblText(t))}</div>` : ''}`, sub: r.summary ? esc(r.summary) : '', body };
 }
 
 // Plain page for the stop link.
@@ -321,9 +377,8 @@ async function stoppedMail(env, t) {
       frame('Tracking stopped', `Tracking of this vessel was stopped at the request of ${esc(t.stoppedBy || t.email)}. No more mails will be sent.`,
         section('Vessel', kv([['Vessel', esc(t.vessel)], t.voyage ? ['Voyage', esc(t.voyage)] : null, ['Carrier', esc(carrierEn(t.carrier))], ['Destination', esc(t.port)]]))), t.cc || []);
   }
-  await sendMail(env, [t.email], subj(t, `[LX Pantos] MBL ${t.mbl}${hblText(t) ? ' / HBL ' + hblText(t) : ''} — tracking stopped`),
-    frame('Tracking stopped', `Tracking of this MBL was stopped at the request of ${esc(t.stoppedBy || t.email)}. No more mails will be sent.`,
-      section('Shipment', kv([['MBL', esc(t.mbl)], hblText(t) ? ['HBL', esc(hblText(t))] : null, ['Carrier', esc(carrierEn(t.carrier))]]))), t.cc || [], [], t.thread);
+  await chainSend(env, t, 'Tracking stopped', `Tracking of this MBL was stopped at the request of ${esc(t.stoppedBy || t.email)}. No more mails will be sent.`,
+    section('Shipment', kv([['MBL', esc(t.mbl)], hblText(t) ? ['HBL', esc(hblText(t))] : null, ['Carrier', esc(carrierEn(t.carrier))]])));
 }
 
 // ---------- handlers ----------
@@ -371,7 +426,7 @@ async function register(env, body, { ip = 'local' } = {}) {
   };
   await put(env, t);
   await env.BOOKINGS.put(ipKey, String(n + 1), { expirationTtl: 2 * 86400 });
-  try { await confirmMail(env, t); } catch (e) { console.error('confirm mail', e); }
+  try { await confirmMail(env, t); await put(env, t); } catch (e) { console.error('confirm mail', e); }
   return [201, { ok: true, id: t.id, threaded: !!thread }, t];
 }
 

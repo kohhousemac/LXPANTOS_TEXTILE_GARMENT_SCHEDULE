@@ -173,7 +173,16 @@ const asciiHtml = (html) => html.replace(/[^\x00-\x7f]/gu, (c) => `&#${c.codePoi
 // Reply headers so a mail lands in an existing Outlook / Gmail conversation (2026-12-20: MBL tracking
 // registered from an uploaded .eml/.msg). thread = {messageId, references[], threadIndex, topic}.
 // Thread-Index: Outlook's conversation index — parent's 22+ bytes plus one 5-byte child block (MS-OXOMSG 2.2.1.3).
-function childThreadIndex(parentB64) {
+// New conversation index (22 bytes: 0x01, 5 FILETIME bytes, 16-byte GUID) for a conversation we start ourselves.
+export function rootThreadIndex() {
+  const ft = (BigInt(Date.now()) + 11644473600000n) * 10000n;
+  const out = new Uint8Array(22);
+  out[0] = 1;
+  for (let i = 0; i < 5; i++) out[1 + i] = Number((ft >> BigInt(56 - 8 * i)) & 255n);
+  out.set(crypto.getRandomValues(new Uint8Array(16)), 6);
+  return btoa(String.fromCharCode(...out));
+}
+export function childThreadIndex(parentB64) {
   try {
     const p = Uint8Array.from(atob(parentB64), (c) => c.charCodeAt(0));
     if (p.length < 22 || (p.length - 22) % 5) return '';
@@ -195,15 +204,16 @@ function childThreadIndex(parentB64) {
 }
 export function threadHeaders(thread) {
   if (!thread || !thread.messageId) return [];
-  const refs = [...(thread.references || []).filter((r) => r !== thread.messageId), thread.messageId].slice(-10);
+  let refs = [...(thread.references || []).filter((r) => r !== thread.messageId), thread.messageId];
+  if (refs.length > 10) refs = [refs[0], ...refs.slice(-9)];   // keep the conversation's first mail
   const out = [`In-Reply-To: ${thread.messageId}`, `References: ${refs.join('\r\n ')}`];
-  const ti = thread.threadIndex ? childThreadIndex(thread.threadIndex) : '';
+  const ti = thread.ownIndex || (thread.threadIndex ? childThreadIndex(thread.threadIndex) : '');
   if (ti) out.push(`Thread-Index: ${ti}`);
   if (thread.topic) out.push(`Thread-Topic: ${encWord(thread.topic)}`);
   return out;
 }
 
-function buildMessage(from, fromName, to, subject, html, cc = [], inline = [], thread = null) {
+function buildMessage(from, fromName, to, subject, html, cc = [], inline = [], thread = null, messageId = '') {
   const wrap = (x) => x.replace(/.{76}/g, '$&\r\n');
   const body = wrap(b64(asciiHtml(html)));
   // Inline images (e.g. the vessel position map) go in a multipart/related body, referenced as cid:...
@@ -221,14 +231,16 @@ function buildMessage(from, fromName, to, subject, html, cc = [], inline = [], t
     ...(cc.length ? [`Cc: ${cc.join(', ')}`] : []),
     `Subject: ${encWord(subject)}`,
     `Date: ${new Date().toUTCString()}`,
-    `Message-ID: <${crypto.randomUUID()}@lxpantosfashionstaff>`,
+    `Message-ID: ${messageId || `<${crypto.randomUUID()}@lxpantosfashionstaff>`}`,
     ...threadHeaders(thread),
+    ...(thread && thread.ownIndex && !thread.messageId ? [`Thread-Index: ${thread.ownIndex}`] : []),
+    ...(thread && thread.topic && !thread.messageId ? [`Thread-Topic: ${encWord(thread.topic)}`] : []),
     'MIME-Version: 1.0',
     ...(parts ? [`Content-Type: ${parts.type}`, '', parts.body] : ['Content-Type: text/html; charset=UTF-8', 'Content-Transfer-Encoding: base64', '', body]),
   ].join('\r\n');
 }
 
-async function smtpSend(env, to, subject, html, cc = [], inline = [], thread = null) {
+async function smtpSend(env, to, subject, html, cc = [], inline = [], thread = null, messageId = '') {
   const host = env.SMTP_HOST || 'smtp.gmail.com';
   const port = Number(env.SMTP_PORT || 465);
   const socket = connect({ hostname: host, port }, { secureTransport: env.SMTP_TLS === 'off' ? 'off' : 'on' });
@@ -266,7 +278,7 @@ async function smtpSend(env, to, subject, html, cc = [], inline = [], thread = n
     await send(`MAIL FROM:<${env.SMTP_USER}>`); await reply(250);
     for (const r of [...to, ...cc]) { await send(`RCPT TO:<${r}>`); await reply('250|251'); }
     await send('DATA'); await reply(354);
-    await send(buildMessage(env.SMTP_USER, env.MAIL_FROM_NAME || 'LX Pantos Vessel Alerts', to, subject, html, cc, inline, thread) + '\r\n.');
+    await send(buildMessage(env.SMTP_USER, env.MAIL_FROM_NAME || 'LX Pantos Vessel Alerts', to, subject, html, cc, inline, thread, messageId) + '\r\n.');
     await reply(250);
     await send('QUIT');
   } finally {
@@ -274,14 +286,17 @@ async function smtpSend(env, to, subject, html, cc = [], inline = [], thread = n
   }
 }
 
+// Returns {sent|logged, messageId} — the Message-ID lets the next mail reply to this one (MBL daily chain).
 export async function sendMail(env, to, subject, html, cc = [], inline = [], thread = null) {
+  const messageId = `<${crypto.randomUUID()}@lxpantosfashionstaff>`;
   if (env.MAIL_MODE !== 'gmail') {
     console.log(`[MAIL:log] to=${to.join(',')}${cc.length ? ' cc=' + cc.join(',') : ''} subject=${subject}${thread && thread.messageId ? ' in-reply-to=' + thread.messageId : ''}`);
-    return { logged: true };
+    if (env.MAIL_LOG_HTML) console.log(html);
+    return { logged: true, messageId };
   }
   if (!env.SMTP_USER || !env.SMTP_PASS) throw new Error('Gmail is not set up (SMTP_USER / SMTP_PASS).');
-  await smtpSend(env, to, subject, html, cc, inline, thread);
-  return { sent: true };
+  await smtpSend(env, to, subject, html, cc, inline, thread, messageId);
+  return { sent: true, messageId };
 }
 
 // ---------- Excel upload result mail (redesigned 2026-12-21) ----------
