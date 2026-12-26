@@ -632,6 +632,10 @@ def main():
         <label><span>도착항 Destination</span><input name="port" required maxlength="60" autocomplete="off" placeholder="예) Shanghai"></label>
         <label class="lx-mbl-wide"><span>메일 E-mail</span><input name="email" type="email" required maxlength="80" autocomplete="email" placeholder="name@lxpantos.com"></label>
         <label class="lx-mbl-wide"><span>참조 CC <em>선택 · 쉼표로 구분 · 최대 5명 · @lxpantos.com</em></span><input name="cc" maxlength="300" autocomplete="off" spellcheck="false" placeholder="name2@lxpantos.com, name3@lxpantos.com"></label>
+        <div class="lx-mbl-wide lx-mbl-thread"><span class="lx-mbl-tlabel">메일 스레드 <em>선택 · Outlook 메일(.msg/.eml)을 올리면 매일 보고가 그 메일의 회신(RE:)으로 이어집니다</em></span>
+          <input type="file" id="lx-vsl-file" accept=".msg,.eml,message/rfc822,application/vnd.ms-outlook" hidden>
+          <button type="button" class="lx-mbl-drop" id="lx-vsl-drop">메일 파일을 여기로 끌어 놓거나 눌러서 선택<small>Outlook(Windows): 메일을 바탕화면으로 끌어 저장 → .msg · Mac/새 Outlook/웹: 다운로드 → .eml</small></button>
+          <div class="lx-mbl-tinfo" id="lx-vsl-tinfo" hidden></div></div>
         <label class="lx-mbl-wide"><span>비고 Remark <em>선택 · 메일에 함께 표기</em></span><input name="memo" maxlength="300" autocomplete="off" placeholder="예) 바이어명, 관련 MBL 등"></label>
         <button type="submit" class="lx-mbl-submit lx-mbl-wide">추적 시작</button>
       </form>

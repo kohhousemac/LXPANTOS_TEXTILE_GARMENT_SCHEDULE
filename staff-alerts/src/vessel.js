@@ -4,16 +4,19 @@
 // not AIS sites) and posts the port calls here; this Worker mails the daily report and ends tracking
 // when the carrier shows the vessel arrived at the destination port.
 //
-// Public (homepage, CORS):   POST /api/vsl       {vessel, voyage?, carrier, port, email, cc?, memo?}
+// Public (homepage, CORS):   POST /api/vsl       {vessel, voyage?, carrier, port, email, cc?, memo?, thread?}
 //                            POST /api/vsl/stop  {vessel, email}  → mails a confirm link (/mbl/stop?k=…)
 // Tracker (x-tracker-token): GET  /api/vsl/queue
 //                            POST /api/vsl/<id>/report  {status, summary, voyage, eta, ata, calls[], sourceUrl}
 // KV: "v:<id>" (kind "vsl"); stop keys share "sk:" with MBL tracking.
+// Mails (2026-12-26): one conversation per tracking like MBL tracking — fixed subject, each mail replies to
+// the previous one, earlier reports stacked below today's; optional uploaded Outlook mail (thread) to start from.
 
-import { esc, sendMail } from './mail.js';
+import { esc } from './mail.js';
 import {
   CARRIERS, cors, frame, section, kv, f, gap, label, pill, json, tokenOk, kstDate, carrierEn, dayDiff, plural, fmtDate,
   stopConfirmMail, RED, INK, MUTED, LINE, SOFT, KEEP_DONE_DAYS, STOP_KEY_HOURS, PER_IP_DAY, MAX_CC,
+  chainSend, normThread,
 } from './mbl.js';
 
 const MAIL_RE = /^[a-z0-9._%+-]+@lxpantos\.com$/;      // vessel tracking: LX Pantos staff only (user 2026-12-09)
@@ -45,8 +48,9 @@ const STATUS_COLOR = { en_route: '#1d5fc2', arrived: '#1f7a50', not_found: '#b83
 const STATUS_BG = { en_route: '#e3edfb', arrived: '#e2f3ea', not_found: '#fbe6e3', blocked: '#eeebe6' };
 
 async function confirmMail(env, t) {
-  const html = frame('Vessel tracking started', `We'll check the carrier's vessel schedule every morning (Korea time) and send you a daily report until the vessel arrives at ${esc(t.port)}. Tracking then ends automatically.`,
-    section('Registration', kv([
+  const heading = 'Vessel tracking started';
+  const sub = `We'll check the carrier's vessel schedule every morning (Korea time) and send you a daily report until the vessel arrives at ${esc(t.port)}. Each report is sent as a reply in this same mail conversation, with the earlier reports below it. Tracking then ends automatically.`;
+  const body = section('Registration', kv([
       ['Vessel', esc(t.vessel)],
       t.voyage ? ['Voyage', esc(t.voyage)] : null,
       ['Carrier', esc(carrierEn(t.carrier))],
@@ -54,11 +58,23 @@ async function confirmMail(env, t) {
       t.memo ? ['Remark', esc(t.memo)] : null,
       ['To', esc(t.email)],
       (t.cc || []).length ? ['Cc', esc(t.cc.join(', '))] : null,
-    ])));
-  await sendMail(env, [t.email], `[LX Pantos] Vessel ${vname(t)} — tracking started (${carrierEn(t.carrier)}, to ${t.port})`, html, t.cc || []);
+      t.thread ? ['Mail thread', esc('RE: ' + (t.thread.subject || '(no subject)'))] : null,
+    ]));
+  await chainSend(env, t, heading, sub, body, [], { date: kstDate() + ' start', when: kstStamp(), heading, sub: '', body });
 }
+const kstStamp = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 16).replace('T', ' ');
 
 export async function vesselReportMail(env, t, r, prev) {
+  // Trackings from before the chain (no history yet): yesterday's report goes under today's once.
+  if (!(t.history || []).length && prev && prev.checkedAt) {
+    const p = vesselParts(t, prev, null);
+    t.history = [{ date: String(prev.checkedAt).slice(0, 10), when: prev.checkedAt, subject: 'Previous report', heading: p.heading, sub: p.sub, body: p.body }];
+  }
+  const p = vesselParts(t, r, prev);
+  await chainSend(env, t, p.heading, p.sub, p.body, [], { date: kstDate(), when: r.checkedAt || kstStamp(), heading: p.heading, sub: p.sub, body: p.body });
+}
+
+function vesselParts(t, r, prev) {
   const first = t.first || {};
   const final = r.status === 'arrived';
   const stopped = !final && t.state !== 'active';
@@ -106,8 +122,10 @@ ${gap(10)}<tr><td class="px" style="padding:0 28px;${f(11, MUTED)}">To stop: hom
 
   const moved = first.eta && r.eta && first.eta !== r.eta && !final ? (() => { const d = dayDiff(first.eta, r.eta); return d ? ` · ETA ${d > 0 ? `delayed ${plural(d, 'day')}` : `${plural(-d, 'day')} earlier`}` : ''; })() : '';
   const tag = final ? 'Arrived' : r.status === 'not_found' ? 'Not found' : r.status === 'blocked' ? 'Carrier site unavailable' : `ETA ${r.eta ? shortD(r.eta) : '-'}${moved}`;
-  await sendMail(env, [t.email], `[LX Pantos] Vessel ${vname(t)} → ${t.port} — ${tag} (${kstDate().slice(5).replace('-', '/')})`,
-    frame(`${esc(vname(t))}`, r.summary ? esc(r.summary) : '', body), t.cc || []);
+  // Subject stays the same for the whole tracking; the day's status tag sits at the top of the mail.
+  const day = String(r.checkedAt || kstDate()).slice(5, 10).replace('-', '/');
+  const tagLine = `<div style="${f(12, MUTED, true, 'letter-spacing:.5px;margin:0 0 6px')}">${esc(tag)} · ${esc(day)}</div>`;
+  return { heading: tagLine + esc(vname(t)), sub: r.summary ? esc(r.summary) : '', body };
 }
 
 export async function handleVessel(request, env, url) {
@@ -130,6 +148,8 @@ export async function handleVessel(request, env, url) {
     const bad = cc.filter((e) => !MAIL_RE.test(e));
     if (bad.length) return json({ error: `CC도 @lxpantos.com 주소만 가능합니다: ${bad.join(', ')}` }, 400, c);
     if (cc.length > MAX_CC) return json({ error: `CC는 ${MAX_CC}명까지 넣을 수 있습니다.` }, 400, c);
+    const thread = normThread(b.thread);
+    if (b.thread && !thread) return json({ error: '첨부한 메일에서 회신에 필요한 정보(Message-ID)를 읽지 못했습니다. 받은 메일을 다시 저장해 올리거나, 메일 없이 등록해 주세요.' }, 400, c);
 
     const ipKey = 'vrl:' + kstDate() + ':' + (request.headers.get('cf-connecting-ip') || 'local');
     const n = Number(await env.BOOKINGS.get(ipKey)) || 0;
@@ -139,18 +159,20 @@ export async function handleVessel(request, env, url) {
     const dup = all.find((t) => t.vessel === vessel && t.voyage === voyage && t.email === email && t.port.toLowerCase() === port.toLowerCase());
     if (dup) {
       const merged = [...new Set([...(dup.cc || []), ...cc])].slice(0, MAX_CC);
-      const changed = merged.length !== (dup.cc || []).length || (memo && memo !== dup.memo);
+      const relink = thread && (!dup.thread || dup.thread.messageId !== thread.messageId);
+      const changed = relink || merged.length !== (dup.cc || []).length || (memo && memo !== dup.memo);
+      if (relink) { dup.thread = thread; dup.chain = null; }   // next mail replies in the newly uploaded thread
       if (changed) { dup.cc = merged; if (memo) dup.memo = memo; await put(env, dup); }
-      return json({ ok: true, already: true, id: dup.id, message: '이미 추적 중인 모선입니다.' }, 200, c);
+      return json({ ok: true, already: true, id: dup.id, threaded: !!dup.thread, message: '이미 추적 중인 모선입니다.' }, 200, c);
     }
     if (all.length >= ACTIVE_LIMIT) return json({ error: '현재 추적 건수가 많아 잠시 후 다시 시도해 주세요.' }, 429, c);
     if (all.filter((t) => t.email === email).length >= PER_EMAIL_LIMIT) return json({ error: `한 사람당 ${PER_EMAIL_LIMIT}건까지 추적할 수 있습니다.` }, 429, c);
-    const t = { id: crypto.randomUUID(), kind: 'vsl', vessel, voyage, carrier, port, memo, email, cc, state: 'active',
+    const t = { id: crypto.randomUUID(), kind: 'vsl', vessel, voyage, carrier, port, memo, email, cc, thread, state: 'active',
       createdAt: new Date().toISOString(), lastReport: null, notFound: 0, reports: 0 };
     await put(env, t);
     await env.BOOKINGS.put(ipKey, String(n + 1), { expirationTtl: 2 * 86400 });
-    try { await confirmMail(env, t); } catch (e) { console.error('vsl confirm mail', e); }
-    return json({ ok: true, id: t.id }, 201, c);
+    try { await confirmMail(env, t); await put(env, t); } catch (e) { console.error('vsl confirm mail', e); }
+    return json({ ok: true, id: t.id, threaded: !!thread }, 201, c);
   }
 
   // Stop request: same confirm-mail + button flow as MBL tracking (page handled at /mbl/stop).
@@ -189,7 +211,7 @@ export async function handleVessel(request, env, url) {
   }
   if (url.pathname === '/api/vsl/admin/list' && request.method === 'GET') {
     if (!tokenOk(request, env)) return json({ error: 'forbidden' }, 403);
-    const list = (await listAll(env)).map((t) => ({ id: t.id, vessel: t.vessel, voyage: t.voyage, carrier: t.carrier, port: t.port, email: t.email, cc: t.cc || [], state: t.state, createdAt: t.createdAt }));
+    const list = (await listAll(env)).map((t) => ({ id: t.id, vessel: t.vessel, voyage: t.voyage, carrier: t.carrier, port: t.port, email: t.email, cc: t.cc || [], state: t.state, createdAt: t.createdAt, thread: t.thread ? t.thread.subject || '(no subject)' : '' }));
     return json({ count: list.length, items: list });
   }
 

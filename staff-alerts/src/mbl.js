@@ -111,7 +111,9 @@ export function normThread(x) {
 // Thread-Index), so Outlook and Gmail show a single conversation. Each mail also carries the earlier mails
 // below today's, newest first, like a forwarded trail. Uploaded Outlook thread → the chain starts from it.
 const HISTORY_MAX = 14;
+// Vessel tracking (vessel.js, kind "vsl") uses the same chain (2026-12-26 user: "모선 추적도 똑같은 로직으로").
 const baseSubject = (t) => (t.thread && t.thread.subject ? t.thread.subject
+  : t.kind === 'vsl' ? `[LX Pantos] Vessel ${[t.vessel, t.voyage].filter(Boolean).join(' ')} → ${t.port} — vessel tracking (${carrierEn(t.carrier)})`
   : `[LX Pantos] MBL ${t.mbl}${hblText(t) ? ' / HBL ' + hblText(t) : ''} — arrival tracking (${carrierEn(t.carrier)})`);
 const chainSubject = (t) => ((t.thread && t.thread.subject) || (t.chain && t.chain.last) ? 'RE: ' + baseSubject(t) : baseSubject(t));
 function chainThread(t) {
@@ -123,7 +125,7 @@ function chainThread(t) {
 }
 const kstStamp = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 16).replace('T', ' ');
 // entry = {date, when, subject, heading, sub, body} — what the earlier mail showed (map image left out).
-async function chainSend(env, t, heading, sub, body, inline = [], entry = null) {
+export async function chainSend(env, t, heading, sub, body, inline = [], entry = null) {
   const th = chainThread(t);
   const subject = chainSubject(t);
   const html = frame(heading, sub, body, historyBlock(t, entry && entry.date));
@@ -373,9 +375,9 @@ async function stopConfirmMail(env, email, what0, owner, link) {
 async function stoppedMail(env, t) {
   if (t.kind === 'vsl') {
     const name = [t.vessel, t.voyage].filter(Boolean).join(' ');
-    return sendMail(env, [t.email], `[LX Pantos] Vessel ${name} — tracking stopped`,
-      frame('Tracking stopped', `Tracking of this vessel was stopped at the request of ${esc(t.stoppedBy || t.email)}. No more mails will be sent.`,
-        section('Vessel', kv([['Vessel', esc(t.vessel)], t.voyage ? ['Voyage', esc(t.voyage)] : null, ['Carrier', esc(carrierEn(t.carrier))], ['Destination', esc(t.port)]]))), t.cc || []);
+    void name;
+    return chainSend(env, t, 'Tracking stopped', `Tracking of this vessel was stopped at the request of ${esc(t.stoppedBy || t.email)}. No more mails will be sent.`,
+      section('Vessel', kv([['Vessel', esc(t.vessel)], t.voyage ? ['Voyage', esc(t.voyage)] : null, ['Carrier', esc(carrierEn(t.carrier))], ['Destination', esc(t.port)]])));
   }
   await chainSend(env, t, 'Tracking stopped', `Tracking of this MBL was stopped at the request of ${esc(t.stoppedBy || t.email)}. No more mails will be sent.`,
     section('Shipment', kv([['MBL', esc(t.mbl)], hblText(t) ? ['HBL', esc(hblText(t))] : null, ['Carrier', esc(carrierEn(t.carrier))]])));
@@ -413,7 +415,7 @@ async function register(env, body, { ip = 'local' } = {}) {
     const hbls = [...new Set([...(dup.hbl || []), ...hbl])].slice(0, 10);
     let refs = false;
     for (const [k, v] of [['customer', customer], ['po', po], ['fashion', fashion], ['memo', memo]]) if (v && v !== dup[k]) { dup[k] = v; refs = true; }
-    if (thread && (!dup.thread || dup.thread.messageId !== thread.messageId)) { dup.thread = thread; refs = true; }
+    if (thread && (!dup.thread || dup.thread.messageId !== thread.messageId)) { dup.thread = thread; dup.chain = null; refs = true; }   // next mail replies in the newly uploaded thread
     if (refs || merged.length !== (dup.cc || []).length || hbls.length !== (dup.hbl || []).length) { dup.cc = merged; dup.hbl = hbls; await put(env, dup); }
     return [200, { ok: true, already: true, id: dup.id, cc: dup.cc || [], threaded: !!dup.thread, message: '이미 추적 중인 MBL입니다.' }, dup];
   }

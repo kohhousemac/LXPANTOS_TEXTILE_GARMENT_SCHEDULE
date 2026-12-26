@@ -36,6 +36,51 @@
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !pop.hidden) { open(false); tog.focus(); } });
   document.addEventListener('mousedown', function (e) { if (!pop.hidden && !pop.contains(e.target) && !tog.contains(e.target)) open(false); });
 
+  // ---- mail thread (2026-12-26, same as MBL tracking): an uploaded Outlook .msg/.eml makes the daily mails
+  // replies in that thread. Read here in the browser; only its reply headers go to the server.
+  var thread = null, tFile = document.getElementById('lx-vsl-file'), tDrop = document.getElementById('lx-vsl-drop'), tInfo = document.getElementById('lx-vsl-tinfo');
+  function showThread(t, added, skipped) {
+    if (!tInfo) return;
+    tInfo.hidden = !t; tInfo.textContent = ''; if (tDrop) tDrop.hidden = !!t;
+    if (!t) return;
+    var d = document.createElement('div');
+    d.appendChild(document.createTextNode('연결됨: RE: ' + (t.subject || '(제목 없음)')));
+    var sm = document.createElement('small');
+    sm.textContent = '매일 보고 메일이 이 메일의 회신으로 갑니다.' + (added ? ' 메일 수신자 ' + added + '명을 CC에 넣었습니다.' : '') + (skipped ? ' @lxpantos.com 이 아닌 주소 ' + skipped + '개는 받지 않습니다.' : '');
+    d.appendChild(sm); tInfo.appendChild(d);
+    var x = document.createElement('button'); x.type = 'button'; x.textContent = '연결 해제';
+    x.addEventListener('click', function () { thread = null; showThread(null); if (tFile) tFile.value = ''; });
+    tInfo.appendChild(x);
+  }
+  function useFile(file) {
+    if (!file || !window.lxReadMailFile) return;
+    if (!/\.(msg|eml)$/i.test(file.name || '')) return say('Outlook 메일 파일(.msg 또는 .eml)만 올릴 수 있습니다.');
+    if (file.size > 40 * 1024 * 1024) return say('메일 파일이 너무 큽니다 (40MB 이하).');
+    say('메일 읽는 중…', true);
+    window.lxReadMailFile(file).then(function (m) {
+      if (!m.messageId) { thread = null; showThread(null); return say('이 메일에서 회신에 필요한 고유번호(Message-ID)를 찾지 못했습니다. 보내지 않은 초안일 수 있습니다. 받은 메일(또는 한 번 오간 회신 메일)을 저장해 올려 주세요.'); }
+      var subj0 = String(m.subject || '').replace(/^\s*(?:(?:re|fw|fwd|aw|wg|sv|vs|r|rv|tr|回复|回覆|转发|轉寄|답장|회신|전달)\s*(?:\[\d+\])?\s*[:：]\s*)+/i, '').trim();
+      thread = { messageId: m.messageId, references: m.references || [], subject: subj0, topic: m.topic || '', threadIndex: m.threadIndex || '' };
+      var email = f.email.value.trim().toLowerCase(), added = 0, skipped = 0;
+      var cc = f.cc.value.toLowerCase().split(/[,;\s]+/).filter(Boolean);
+      [m.from].concat(m.to || [], m.cc || []).forEach(function (a) {
+        a = String(a || '').toLowerCase(); if (!/@/.test(a) || a === email || cc.indexOf(a) !== -1) return;
+        if (!RE.test(a)) { skipped++; return; }
+        if (cc.length < 5) { cc.push(a); added++; }
+      });
+      f.cc.value = cc.join(', ');
+      say('');
+      showThread(thread, added, skipped);
+    }).catch(function () { thread = null; showThread(null); say('메일 파일을 읽지 못했습니다. Outlook에서 다시 저장해 올려 주세요.'); });
+  }
+  if (tFile && tDrop) {
+    tDrop.addEventListener('click', function () { tFile.click(); });
+    tFile.addEventListener('change', function () { useFile(tFile.files && tFile.files[0]); });
+    ['dragenter', 'dragover'].forEach(function (n) { tDrop.addEventListener(n, function (e) { e.preventDefault(); tDrop.classList.add('is-over'); }); });
+    ['dragleave', 'drop'].forEach(function (n) { tDrop.addEventListener(n, function () { tDrop.classList.remove('is-over'); }); });
+    tDrop.addEventListener('drop', function (e) { e.preventDefault(); var fl = e.dataTransfer && e.dataTransfer.files; if (fl && fl.length) useFile(fl[0]); else say('메일을 먼저 바탕화면 등에 파일로 저장한 뒤 그 파일을 끌어 놓아 주세요.'); });
+  }
+
   f.addEventListener('submit', function (ev) {
     ev.preventDefault();
     var vessel = f.vessel.value.trim().toUpperCase().replace(/\s+/g, ' '), voyage = f.voyage.value.trim().toUpperCase().replace(/\s+/g, '');
@@ -49,12 +94,14 @@
     if (bad.length) return say('CC도 @lxpantos.com 주소만 가능합니다: ' + bad.join(', '));
     if (cc.length > 5) return say('CC는 5명까지 넣을 수 있습니다.');
     var btn = f.querySelector('.lx-mbl-submit'); btn.disabled = true; say('등록 중…', true);
-    call('', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ vessel: vessel, voyage: voyage, carrier: carrier, port: port, email: email, cc: cc, memo: memo }) })
+    call('', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ vessel: vessel, voyage: voyage, carrier: carrier, port: port, email: email, cc: cc, memo: memo, thread: thread || undefined }) })
       .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
       .then(function (x) {
         if (!x.ok) return say(x.j.error || '등록하지 못했습니다.');
         try { localStorage.setItem('lxMblEmail', email); localStorage.setItem('lxVslCc', cc.join(', ')); } catch (e) {}
-        say(x.j.already ? vessel + '은(는) 이미 추적 중입니다.' : vessel + (voyage ? ' ' + voyage : '') + ' 추적을 시작했습니다. 확인 메일을 보냈고, 내일 오전부터 매일 선사 스케줄 기준 보고 메일이 갑니다.', true);
+        var th = thread ? ' 메일은 "RE: ' + (thread.subject || '') + '"로 이어집니다.' : ' 매일 메일은 한 대화로 이어지고, 전날 보고가 아래에 쌓입니다.';
+        say((x.j.already ? vessel + '은(는) 이미 추적 중입니다' + (thread ? ' (메일 스레드 반영).' : '.') : vessel + (voyage ? ' ' + voyage : '') + ' 추적을 시작했습니다. 확인 메일을 보냈고, 내일 오전부터 매일 선사 스케줄 기준 보고 메일이 갑니다.') + th, true);
+        thread = null; showThread(null); if (tFile) tFile.value = '';
         f.vessel.value = ''; f.voyage.value = ''; f.port.value = ''; f.memo.value = '';
       })
       .catch(function () { say('서버에 연결하지 못했습니다. 잠시 후 다시 시도해 주세요.'); })
