@@ -1,20 +1,6 @@
 [
  {
   "carrier": "SITC",
-  "vessel": "M. ATLAS",
-  "voyage": "2634S",
-  "service": "JTH",
-  "etd": "12-03 (Thu)",
-  "eta": "12-11 (Fri)",
-  "tt": 8,
-  "prevEtd": "12-03 (Thu)",
-  "prevEta": "12-11 (Fri)",
-  "prevTt": 8,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "SITC",
   "vessel": "SITC LIANYUNGANG",
   "voyage": "2634S",
   "service": "JTH",
@@ -33,11 +19,11 @@
   "voyage": "2656S",
   "service": "JTH",
   "etd": "12-18 (Fri)",
-  "eta": "12-27 (Sun)",
-  "tt": 9,
+  "eta": "12-28 (Mon)",
+  "tt": 10,
   "prevEtd": "12-18 (Fri)",
-  "prevEta": "12-26 (Sat)",
-  "prevTt": 8,
+  "prevEta": "12-27 (Sun)",
+  "prevTt": 9,
   "status": "departed",
   "changedFields": []
  },
@@ -47,12 +33,26 @@
   "voyage": "2636S",
   "service": "JTH",
   "etd": "12-24 (Thu)",
-  "eta": "01-01 (Fri)",
-  "tt": 8,
+  "eta": "01-02 (Sat)",
+  "tt": 9,
   "prevEtd": "12-24 (Thu)",
-  "prevEta": "01-02 (Sat)",
-  "prevTt": 9,
+  "prevEta": "01-01 (Fri)",
+  "prevTt": 8,
   "status": "departed",
+  "changedFields": []
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "SINAR BANGKA",
+  "voyage": "2634N",
+  "service": "CMI2",
+  "etd": "12-30 (Wed)",
+  "eta": "01-06 (Wed)",
+  "tt": 7,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "status": "new",
   "changedFields": []
  },
  {
@@ -60,16 +60,16 @@
   "vessel": "SITC LIANYUNGANG",
   "voyage": "2636S",
   "service": "JTH",
-  "etd": "12-31 (Thu)",
+  "etd": "01-01 (Fri)",
   "eta": "01-09 (Sat)",
-  "tt": 9,
-  "prevEtd": "12-30 (Wed)",
-  "prevEta": "01-08 (Fri)",
+  "tt": 8,
+  "prevEtd": "12-31 (Thu)",
+  "prevEta": "01-09 (Sat)",
   "prevTt": 9,
   "status": "changed",
   "changedFields": [
    "etd",
-   "eta"
+   "tt"
   ]
  },
  {
@@ -77,14 +77,17 @@
   "vessel": "ERASMUS OASIS",
   "voyage": "2702S",
   "service": "JTH",
-  "etd": "01-07 (Thu)",
-  "eta": "01-15 (Fri)",
+  "etd": "01-08 (Fri)",
+  "eta": "01-16 (Sat)",
   "tt": 8,
   "prevEtd": "01-07 (Thu)",
   "prevEta": "01-15 (Fri)",
   "prevTt": 8,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "SITC",
@@ -105,14 +108,17 @@
   "vessel": "SITC LIANYUNGANG",
   "voyage": "2702S",
   "service": "JTH",
-  "etd": "01-20 (Wed)",
+  "etd": "01-21 (Thu)",
   "eta": "01-29 (Fri)",
-  "tt": 9,
+  "tt": 8,
   "prevEtd": "01-20 (Wed)",
   "prevEta": "01-29 (Fri)",
   "prevTt": 9,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "carrier": "SITC",

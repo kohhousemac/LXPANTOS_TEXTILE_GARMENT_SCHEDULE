@@ -143,9 +143,9 @@
   "eta": "02-05 (Fri)",
   "tt": 43,
   "rotation": "Vung Tau → Yantian → Shanghai → Busan → Norfolk → New York",
-  "prevEtd": "12-23 (Wed)",
+  "prevEtd": "12-24 (Thu)",
   "prevEta": "02-05 (Fri)",
-  "prevTt": 44,
+  "prevTt": 43,
   "status": "departed",
   "changedFields": []
  },
@@ -203,14 +203,11 @@
   "eta": "02-26 (Fri)",
   "tt": 45,
   "rotation": "Vung Tau → Shekou → Shanghai → Busan → Norfolk → New York",
-  "prevEtd": "01-13 (Wed)",
+  "prevEtd": "01-12 (Tue)",
   "prevEta": "02-26 (Fri)",
-  "prevTt": 44,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 45,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "CMA CGM",
@@ -221,14 +218,11 @@
   "eta": "03-05 (Fri)",
   "tt": 45,
   "rotation": "Vung Tau → Yantian → Shanghai → Busan → Norfolk → New York",
-  "prevEtd": "01-21 (Thu)",
+  "prevEtd": "01-19 (Tue)",
   "prevEta": "03-05 (Fri)",
-  "prevTt": 43,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 45,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "MSC",

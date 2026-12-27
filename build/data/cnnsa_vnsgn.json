@@ -1,20 +1,6 @@
 [
  {
   "carrier": "COSCO",
-  "vessel": "MIYUNHE",
-  "voyage": "493S",
-  "service": "CVX1",
-  "etd": "12-07 (Mon)",
-  "eta": "12-11 (Fri)",
-  "tt": 4,
-  "prevEtd": "12-07 (Mon)",
-  "prevEta": "12-11 (Fri)",
-  "prevTt": 4,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "COSCO",
   "vessel": "INSIGHT",
   "voyage": "055S",
   "service": "CVX1",
@@ -46,13 +32,13 @@
   "vessel": "INSIGHT",
   "voyage": "056S",
   "service": "CVX1",
-  "etd": "12-25 (Fri)",
+  "etd": "12-26 (Sat)",
   "eta": "12-29 (Tue)",
-  "tt": 4,
+  "tt": 3,
   "prevEtd": "12-25 (Fri)",
   "prevEta": "12-29 (Tue)",
   "prevTt": 4,
-  "status": "same",
+  "status": "departed",
   "changedFields": []
  },
  {
@@ -133,10 +119,10 @@
   "etd": "02-05 (Fri)",
   "eta": "02-09 (Tue)",
   "tt": 4,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "status": "new",
+  "prevEtd": "02-05 (Fri)",
+  "prevEta": "02-09 (Tue)",
+  "prevTt": 4,
+  "status": "same",
   "changedFields": []
  }
 ]

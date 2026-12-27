@@ -1,34 +1,6 @@
 [
  {
   "carrier": "WHL",
-  "vessel": "INTERASIA FORWARD",
-  "voyage": "S193",
-  "service": "China-Vietnam Service",
-  "etd": "12-07 (Mon)",
-  "eta": "12-11 (Fri)",
-  "tt": 4,
-  "prevEtd": "12-07 (Mon)",
-  "prevEta": "12-11 (Fri)",
-  "prevTt": 4,
-  "status": "departed",
-  "changedFields": []
- },
- {
-  "carrier": "CNC",
-  "vessel": "TERATAKI",
-  "voyage": "NCX0A0S89",
-  "service": "NCX",
-  "etd": "12-09 (Wed)",
-  "eta": "12-12 (Sat)",
-  "tt": 3,
-  "prevEtd": "12-09 (Wed)",
-  "prevEta": "12-12 (Sat)",
-  "prevTt": 3,
-  "status": "departed",
-  "changedFields": []
- },
- {
-  "carrier": "WHL",
   "vessel": "WAN HAI 283",
   "voyage": "S125",
   "service": "CTK",
@@ -101,30 +73,12 @@
  },
  {
   "carrier": "WHL",
-  "vessel": "INTERASIA PURSUIT",
-  "voyage": "N101",
-  "service": "JCV",
-  "etd": "12-27 (Sun)",
-  "eta": "01-10 (Sun)",
-  "tt": 14,
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": null,
-  "rotation": "",
-  "prevEtd": "12-27 (Sun)",
-  "prevEta": "01-10 (Sun)",
-  "prevTt": 14,
-  "status": "same",
-  "changedFields": []
- },
- {
-  "carrier": "WHL",
   "vessel": "WAN HAI 283",
   "voyage": "S126",
   "service": "CTK",
-  "etd": "12-27 (Sun)",
+  "etd": "12-28 (Mon)",
   "eta": "12-30 (Wed)",
-  "tt": 3,
+  "tt": 2,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
@@ -132,8 +86,32 @@
   "prevEtd": "12-27 (Sun)",
   "prevEta": "12-30 (Wed)",
   "prevTt": 3,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
+ },
+ {
+  "carrier": "WHL",
+  "vessel": "INTERASIA PURSUIT",
+  "voyage": "N101",
+  "service": "JCV",
+  "etd": "12-30 (Wed)",
+  "eta": "01-10 (Sun)",
+  "tt": 11,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "rotation": "",
+  "prevEtd": "12-27 (Sun)",
+  "prevEta": "01-10 (Sun)",
+  "prevTt": 14,
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "carrier": "CNC",
@@ -141,8 +119,8 @@
   "voyage": "NCX0E0S89",
   "service": "NCX",
   "etd": "12-31 (Thu)",
-  "eta": "01-02 (Sat)",
-  "tt": 2,
+  "eta": "01-03 (Sun)",
+  "tt": 3,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
@@ -150,8 +128,11 @@
   "prevEtd": "12-31 (Thu)",
   "prevEta": "01-02 (Sat)",
   "prevTt": 2,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "WHL",
@@ -173,6 +154,27 @@
  },
  {
   "carrier": "WHL",
+  "vessel": "WAN HAI 315",
+  "voyage": "S273",
+  "service": "CV1",
+  "etd": "01-01 (Fri)",
+  "eta": "01-05 (Tue)",
+  "tt": 4,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "rotation": "",
+  "prevEtd": "01-02 (Sat)",
+  "prevEta": "01-06 (Wed)",
+  "prevTt": 4,
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
+ },
+ {
+  "carrier": "WHL",
   "vessel": "WAN HAI 290",
   "voyage": "S094",
   "service": "CTK",
@@ -184,29 +186,8 @@
   "altDates": null,
   "rotation": "",
   "prevEtd": "01-02 (Sat)",
-  "prevEta": "01-04 (Mon)",
-  "prevTt": 2,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
- },
- {
-  "carrier": "WHL",
-  "vessel": "WAN HAI 315",
-  "voyage": "S273",
-  "service": "CV1",
-  "etd": "01-02 (Sat)",
-  "eta": "01-06 (Wed)",
-  "tt": 4,
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": null,
-  "rotation": "",
-  "prevEtd": "01-02 (Sat)",
-  "prevEta": "01-06 (Wed)",
-  "prevTt": 4,
+  "prevEta": "01-05 (Tue)",
+  "prevTt": 3,
   "status": "same",
   "changedFields": []
  },
@@ -240,14 +221,11 @@
   "bookingClosed": false,
   "altDates": null,
   "rotation": "",
-  "prevEtd": "01-07 (Thu)",
+  "prevEtd": "01-08 (Fri)",
   "prevEta": "01-11 (Mon)",
-  "prevTt": 4,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 3,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "WHL",
@@ -286,6 +264,24 @@
   "changedFields": []
  },
  {
+  "carrier": "CNC",
+  "vessel": "SEA OF LUCK",
+  "voyage": "NV8000S89",
+  "service": "NV8",
+  "etd": "01-12 (Tue)",
+  "eta": "01-15 (Fri)",
+  "tt": 3,
+  "rotation": "Shekou → Ho Chi Minh",
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "status": "new",
+  "changedFields": []
+ },
+ {
   "carrier": "WHL",
   "vessel": "WAN HAI 290",
   "voyage": "S095",
@@ -298,13 +294,28 @@
   "altDates": null,
   "rotation": "",
   "prevEtd": "01-16 (Sat)",
-  "prevEta": "01-18 (Mon)",
-  "prevTt": 2,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
+  "prevEta": "01-19 (Tue)",
+  "prevTt": 3,
+  "status": "same",
+  "changedFields": []
+ },
+ {
+  "carrier": "CNC",
+  "vessel": "CALA PAGURO",
+  "voyage": "NV8020S89",
+  "service": "NV8",
+  "etd": "01-19 (Tue)",
+  "eta": "01-22 (Fri)",
+  "tt": 3,
+  "rotation": "Shekou → Ho Chi Minh",
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "status": "new",
+  "changedFields": []
  },
  {
   "carrier": "CNC",
@@ -372,14 +383,11 @@
   "bookingClosed": false,
   "altDates": null,
   "rotation": "",
-  "prevEtd": "01-23 (Sat)",
-  "prevEta": "01-27 (Wed)",
+  "prevEtd": "01-22 (Fri)",
+  "prevEta": "01-26 (Tue)",
   "prevTt": 4,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "WHL",
@@ -393,14 +401,11 @@
   "bookingClosed": false,
   "altDates": null,
   "rotation": "",
-  "prevEtd": "01-21 (Thu)",
-  "prevEta": "01-24 (Sun)",
+  "prevEtd": "01-23 (Sat)",
+  "prevEta": "01-26 (Tue)",
   "prevTt": 3,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "CNC",
@@ -418,6 +423,24 @@
   "prevEta": "01-28 (Thu)",
   "prevTt": 3,
   "status": "same",
+  "changedFields": []
+ },
+ {
+  "carrier": "CNC",
+  "vessel": "BLPL TRUST",
+  "voyage": "NV8040S89",
+  "service": "NV8",
+  "etd": "01-26 (Tue)",
+  "eta": "01-29 (Fri)",
+  "tt": 3,
+  "rotation": "Shekou → Ho Chi Minh",
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "status": "new",
   "changedFields": []
  },
  {
@@ -468,14 +491,11 @@
   "bookingClosed": false,
   "altDates": null,
   "rotation": "",
-  "prevEtd": "01-23 (Sat)",
-  "prevEta": "01-26 (Tue)",
+  "prevEtd": "01-30 (Sat)",
+  "prevEta": "02-02 (Tue)",
   "prevTt": 3,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "CNC",
@@ -493,6 +513,24 @@
   "prevEta": "02-04 (Thu)",
   "prevTt": 3,
   "status": "same",
+  "changedFields": []
+ },
+ {
+  "carrier": "CNC",
+  "vessel": "SEATRADE NEDERLAND",
+  "voyage": "NV8060S89",
+  "service": "NV8",
+  "etd": "02-02 (Tue)",
+  "eta": "02-05 (Fri)",
+  "tt": 3,
+  "rotation": "Shekou → Ho Chi Minh",
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "status": "new",
   "changedFields": []
  },
  {
@@ -525,14 +563,11 @@
   "bookingClosed": false,
   "altDates": null,
   "rotation": "",
-  "prevEtd": "02-03 (Wed)",
-  "prevEta": "02-06 (Sat)",
+  "prevEtd": "02-06 (Sat)",
+  "prevEta": "02-09 (Tue)",
   "prevTt": 3,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "CNC",
@@ -571,6 +606,45 @@
   "changedFields": []
  },
  {
+  "carrier": "CNC",
+  "vessel": "SEA OF LUCK",
+  "voyage": "NV8080S89",
+  "service": "NV8",
+  "etd": "02-09 (Tue)",
+  "eta": "02-12 (Fri)",
+  "tt": 3,
+  "rotation": "Shekou → Ho Chi Minh",
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "status": "new",
+  "changedFields": []
+ },
+ {
+  "carrier": "WHL",
+  "vessel": "WAN HAI 315",
+  "voyage": "S275",
+  "service": "CV1",
+  "etd": "02-11 (Thu)",
+  "eta": "02-15 (Mon)",
+  "tt": 4,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "rotation": "",
+  "prevEtd": "02-12 (Fri)",
+  "prevEta": "02-15 (Mon)",
+  "prevTt": 3,
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
+ },
+ {
   "carrier": "WHL",
   "vessel": "WAN HAI 289",
   "voyage": "S093",
@@ -590,28 +664,6 @@
  },
  {
   "carrier": "WHL",
-  "vessel": "WAN HAI 315",
-  "voyage": "S275",
-  "service": "CV1",
-  "etd": "02-12 (Fri)",
-  "eta": "02-15 (Mon)",
-  "tt": 3,
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": null,
-  "rotation": "",
-  "prevEtd": "02-13 (Sat)",
-  "prevEta": "02-17 (Wed)",
-  "prevTt": 4,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ]
- },
- {
-  "carrier": "WHL",
   "vessel": "WAN HAI 290",
   "voyage": "S097",
   "service": "CTK",
@@ -622,14 +674,11 @@
   "bookingClosed": false,
   "altDates": null,
   "rotation": "",
-  "prevEtd": "02-06 (Sat)",
-  "prevEta": "02-09 (Tue)",
+  "prevEtd": "02-13 (Sat)",
+  "prevEta": "02-16 (Tue)",
   "prevTt": 3,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "CNC",
@@ -647,6 +696,24 @@
   "prevEta": "02-18 (Thu)",
   "prevTt": 3,
   "status": "same",
+  "changedFields": []
+ },
+ {
+  "carrier": "CNC",
+  "vessel": "CALA PAGURO",
+  "voyage": "NV80A0S89",
+  "service": "NV8",
+  "etd": "02-16 (Tue)",
+  "eta": "02-19 (Fri)",
+  "tt": 3,
+  "rotation": "Shekou → Ho Chi Minh",
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "status": "new",
   "changedFields": []
  },
  {
@@ -679,10 +746,10 @@
   "bookingClosed": false,
   "altDates": null,
   "rotation": "",
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "status": "new",
+  "prevEtd": "02-19 (Fri)",
+  "prevEta": "02-21 (Sun)",
+  "prevTt": 2,
+  "status": "same",
   "changedFields": []
  },
  {
@@ -697,10 +764,10 @@
   "bookingClosed": false,
   "altDates": null,
   "rotation": "",
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "status": "new",
+  "prevEtd": "02-20 (Sat)",
+  "prevEta": "02-23 (Tue)",
+  "prevTt": 3,
+  "status": "same",
   "changedFields": []
  },
  {
@@ -733,6 +800,24 @@
   "bookingClosed": false,
   "altDates": null,
   "rotation": "",
+  "prevEtd": "02-22 (Mon)",
+  "prevEta": "02-26 (Fri)",
+  "prevTt": 4,
+  "status": "same",
+  "changedFields": []
+ },
+ {
+  "carrier": "CNC",
+  "vessel": "BLPL TRUST",
+  "voyage": "NV80C0S89",
+  "service": "NV8",
+  "etd": "02-23 (Tue)",
+  "eta": "02-26 (Fri)",
+  "tt": 3,
+  "rotation": "Shekou → Ho Chi Minh",
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": null,
   "prevEta": null,
   "prevTt": null,
@@ -751,10 +836,10 @@
   "bookingClosed": false,
   "altDates": null,
   "rotation": "",
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "status": "new",
+  "prevEtd": "02-26 (Fri)",
+  "prevEta": "02-28 (Sun)",
+  "prevTt": 2,
+  "status": "same",
   "changedFields": []
  },
  {
@@ -769,10 +854,10 @@
   "bookingClosed": false,
   "altDates": null,
   "rotation": "",
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "status": "new",
+  "prevEtd": "02-27 (Sat)",
+  "prevEta": "03-02 (Tue)",
+  "prevTt": 3,
+  "status": "same",
   "changedFields": []
  },
  {
@@ -805,6 +890,24 @@
   "bookingClosed": false,
   "altDates": null,
   "rotation": "",
+  "prevEtd": "03-01 (Mon)",
+  "prevEta": "03-05 (Fri)",
+  "prevTt": 4,
+  "status": "same",
+  "changedFields": []
+ },
+ {
+  "carrier": "CNC",
+  "vessel": "SEATRADE NEDERLAND",
+  "voyage": "NV80E0S89",
+  "service": "NV8",
+  "etd": "03-02 (Tue)",
+  "eta": "03-05 (Fri)",
+  "tt": 3,
+  "rotation": "Shekou → Ho Chi Minh",
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": null,
   "prevEta": null,
   "prevTt": null,
@@ -823,10 +926,10 @@
   "bookingClosed": false,
   "altDates": null,
   "rotation": "",
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "status": "new",
+  "prevEtd": "03-05 (Fri)",
+  "prevEta": "03-07 (Sun)",
+  "prevTt": 2,
+  "status": "same",
   "changedFields": []
  },
  {
@@ -841,10 +944,10 @@
   "bookingClosed": false,
   "altDates": null,
   "rotation": "",
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "status": "new",
+  "prevEtd": "03-06 (Sat)",
+  "prevEta": "03-09 (Tue)",
+  "prevTt": 3,
+  "status": "same",
   "changedFields": []
  },
  {
@@ -877,10 +980,10 @@
   "bookingClosed": false,
   "altDates": null,
   "rotation": "",
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "status": "new",
+  "prevEtd": "03-08 (Mon)",
+  "prevEta": "03-12 (Fri)",
+  "prevTt": 4,
+  "status": "same",
   "changedFields": []
  },
  {
@@ -895,6 +998,42 @@
   "bookingClosed": false,
   "altDates": null,
   "rotation": "",
+  "prevEtd": "03-12 (Fri)",
+  "prevEta": "03-14 (Sun)",
+  "prevTt": 2,
+  "status": "same",
+  "changedFields": []
+ },
+ {
+  "carrier": "WHL",
+  "vessel": "WAN HAI 290",
+  "voyage": "S099",
+  "service": "CTK",
+  "etd": "03-13 (Sat)",
+  "eta": "03-16 (Tue)",
+  "tt": 3,
+  "rotation": "",
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "status": "new",
+  "changedFields": []
+ },
+ {
+  "carrier": "WHL",
+  "vessel": "INTERASIA FORWARD",
+  "voyage": "S198",
+  "service": "CV1",
+  "etd": "03-15 (Mon)",
+  "eta": "03-19 (Fri)",
+  "tt": 4,
+  "rotation": "",
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": null,
   "prevEta": null,
   "prevTt": null,

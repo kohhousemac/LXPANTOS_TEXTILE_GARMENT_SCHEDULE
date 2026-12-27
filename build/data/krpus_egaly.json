@@ -1,20 +1,6 @@
 [
  {
   "carrier": "CMA CGM",
-  "vessel": "CMA CGM MONTE CRISTO",
-  "voyage": "PHX080W19",
-  "etd": "11-17 (Tue)",
-  "eta": "12-12 (Sat)",
-  "tt": 25,
-  "rotation": "Busan → Ningbo → Shekou → Singapore → Alexandria",
-  "prevEtd": "11-17 (Tue)",
-  "prevEta": "12-12 (Sat)",
-  "prevTt": 25,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "CMA CGM",
   "vessel": "CMA CGM D'ARTAGNAN",
   "voyage": "PHX0C0W19",
   "etd": "11-23 (Mon)",
@@ -84,11 +70,8 @@
   "prevEtd": "12-25 (Fri)",
   "prevEta": "01-24 (Sun)",
   "prevTt": 30,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
+  "status": "departed",
+  "changedFields": []
  },
  {
   "carrier": "CMA CGM",
@@ -100,13 +83,10 @@
   "tt": 27,
   "rotation": "Busan → Ningbo → Shekou → Singapore → Alexandria",
   "prevEtd": "01-01 (Fri)",
-  "prevEta": "01-30 (Sat)",
-  "prevTt": 29,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
+  "prevEta": "01-28 (Thu)",
+  "prevTt": 27,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "CMA CGM",
@@ -117,15 +97,11 @@
   "eta": "02-04 (Thu)",
   "tt": 26,
   "rotation": "Busan → Ningbo → Shekou → Singapore → Alexandria",
-  "prevEtd": "01-10 (Sun)",
-  "prevEta": "02-09 (Tue)",
-  "prevTt": 30,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ]
+  "prevEtd": "01-09 (Sat)",
+  "prevEta": "02-04 (Thu)",
+  "prevTt": 26,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "CMA CGM",
@@ -136,14 +112,11 @@
   "eta": "02-11 (Thu)",
   "tt": 28,
   "rotation": "Busan → Ningbo → Shekou → Singapore → Alexandria",
-  "prevEtd": "01-17 (Sun)",
-  "prevEta": "02-14 (Sun)",
+  "prevEtd": "01-14 (Thu)",
+  "prevEta": "02-11 (Thu)",
   "prevTt": 28,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "CMA CGM",
@@ -154,14 +127,11 @@
   "eta": "02-22 (Mon)",
   "tt": 27,
   "rotation": "Busan → Ningbo → Shekou → Singapore → Alexandria",
-  "prevEtd": "01-23 (Sat)",
-  "prevEta": "02-19 (Fri)",
+  "prevEtd": "01-26 (Tue)",
+  "prevEta": "02-22 (Mon)",
   "prevTt": 27,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "CMA CGM",

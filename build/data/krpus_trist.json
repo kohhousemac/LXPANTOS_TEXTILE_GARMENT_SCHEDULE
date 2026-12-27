@@ -1,19 +1,6 @@
 [
  {
   "carrier": "YANG MING",
-  "vessel": "MSC REEF",
-  "voyage": "MD32643W",
-  "etd": "11-08 (Sun)",
-  "eta": "12-11 (Fri)",
-  "tt": 33,
-  "prevEtd": "11-08 (Sun)",
-  "prevEta": "12-11 (Fri)",
-  "prevTt": 33,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "YANG MING",
   "vessel": "MSC ISTANBUL",
   "voyage": "MD32644W",
   "etd": "11-17 (Tue)",
@@ -60,14 +47,11 @@
   "etd": "12-28 (Mon)",
   "eta": "01-29 (Fri)",
   "tt": 32,
-  "prevEtd": "12-27 (Sun)",
-  "prevEta": "01-28 (Thu)",
+  "prevEtd": "12-28 (Mon)",
+  "prevEta": "01-29 (Fri)",
   "prevTt": 32,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "YANG MING",
@@ -77,14 +61,11 @@
   "etd": "12-29 (Tue)",
   "eta": "02-03 (Wed)",
   "tt": 36,
-  "prevEtd": "12-27 (Sun)",
+  "prevEtd": "12-29 (Tue)",
   "prevEta": "02-03 (Wed)",
-  "prevTt": 38,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 36,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "YANG MING",

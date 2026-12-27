@@ -1,20 +1,5 @@
 [
  {
-  "carrier": "MSC",
-  "vessel": "MSC VITTORIA",
-  "voyage": "GU644W",
-  "service": "",
-  "etd": "11-10 (Tue)",
-  "eta": "12-12 (Sat)",
-  "tt": 32,
-  "rotation": "Haiphong → Vung Tau → Singapore → New York",
-  "prevEtd": "11-10 (Tue)",
-  "prevEta": "12-12 (Sat)",
-  "prevTt": 32,
-  "changedFields": [],
-  "status": "departed"
- },
- {
   "carrier": "CMA CGM",
   "vessel": "EVER MACRO",
   "voyage": "TWS0I0E19",
@@ -184,18 +169,15 @@
   "vessel": "THESEUS",
   "voyage": "TWS0U0E19",
   "service": "TWS",
-  "etd": "12-25 (Fri)",
+  "etd": "12-26 (Sat)",
   "eta": "02-07 (Sun)",
-  "tt": 44,
+  "tt": 43,
   "rotation": "Haiphong → Hong Kong → Kaohsiung → Yantian → Colon → Savannah → New York",
-  "prevEtd": "12-26 (Sat)",
+  "prevEtd": "12-25 (Fri)",
   "prevEta": "02-07 (Sun)",
-  "prevTt": 43,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 44,
+  "status": "departed",
+  "changedFields": []
  },
  {
   "carrier": "CMA CGM",
@@ -262,14 +244,17 @@
   "vessel": "EVER MEED",
   "voyage": "TWS120E19",
   "service": "TWS",
-  "etd": "01-22 (Fri)",
+  "etd": "01-21 (Thu)",
   "eta": "03-05 (Fri)",
-  "tt": 42,
+  "tt": 43,
   "rotation": "Haiphong → Hong Kong → Kaohsiung → Yantian → Colon → Savannah → New York",
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "status": "new",
-  "changedFields": []
+  "prevEtd": "01-22 (Fri)",
+  "prevEta": "03-05 (Fri)",
+  "prevTt": 42,
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  }
 ]

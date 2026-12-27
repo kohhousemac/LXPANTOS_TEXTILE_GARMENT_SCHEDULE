@@ -19,8 +19,8 @@
   "voyage": "0567-073S",
   "service": "VMI",
   "etd": "12-18 (Fri)",
-  "eta": "12-27 (Sun)",
-  "tt": 9,
+  "eta": "12-28 (Mon)",
+  "tt": 10,
   "prevEtd": "12-18 (Fri)",
   "prevEta": "12-27 (Sun)",
   "prevTt": 9,
@@ -46,14 +46,17 @@
   "vessel": "EVER CHASTE",
   "voyage": "0570-100S",
   "service": "VMI",
-  "etd": "01-07 (Thu)",
-  "eta": "01-15 (Fri)",
+  "etd": "01-09 (Sat)",
+  "eta": "01-17 (Sun)",
   "tt": 8,
   "prevEtd": "01-07 (Thu)",
   "prevEta": "01-15 (Fri)",
   "prevTt": 8,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "EMC",
@@ -75,12 +78,29 @@
   "voyage": "0572-095S",
   "service": "VMI",
   "etd": "01-15 (Fri)",
-  "eta": "01-24 (Sun)",
-  "tt": 9,
+  "eta": "01-23 (Sat)",
+  "tt": 8,
   "prevEtd": "01-15 (Fri)",
   "prevEta": "01-24 (Sun)",
   "prevTt": 9,
-  "status": "same",
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
+ },
+ {
+  "carrier": "EMC",
+  "vessel": "EVER CHASTE",
+  "voyage": "0573-101S",
+  "service": "VMI",
+  "etd": "01-24 (Sun)",
+  "eta": "02-02 (Tue)",
+  "tt": 9,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "status": "new",
   "changedFields": []
  }
 ]

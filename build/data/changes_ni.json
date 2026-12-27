@@ -3679,5 +3679,41 @@
   "change": "New sailing",
   "old": "",
   "new": "01-28 (Thu)"
+ },
+ {
+  "id": "2026-12-28-0-Busan|MAERSK ENSENADA",
+  "date": "2026-12-28",
+  "pol": "Busan",
+  "vessel": "MAERSK ENSENADA",
+  "change": "ETD changed",
+  "old": "12-27 (Sun)",
+  "new": "02-20 (Sat)"
+ },
+ {
+  "id": "2026-12-28-1-Busan|MAERSK ENSENADA",
+  "date": "2026-12-28",
+  "pol": "Busan",
+  "vessel": "MAERSK ENSENADA",
+  "change": "ETA changed",
+  "old": "02-04 (Thu)",
+  "new": "04-01 (Thu)"
+ },
+ {
+  "id": "2026-12-28-2-Ho Chi Minh|SHIMANAMI BAY",
+  "date": "2026-12-28",
+  "pol": "Ho Chi Minh",
+  "vessel": "SHIMANAMI BAY",
+  "change": "ETD changed",
+  "old": "12-26 (Sat)",
+  "new": "12-28 (Mon)"
+ },
+ {
+  "id": "2026-12-28-3-Shanghai|SEASPAN GLORY",
+  "date": "2026-12-28",
+  "pol": "Shanghai",
+  "vessel": "SEASPAN GLORY",
+  "change": "ETD changed",
+  "old": "12-29 (Tue)",
+  "new": "12-31 (Thu)"
  }
 ]

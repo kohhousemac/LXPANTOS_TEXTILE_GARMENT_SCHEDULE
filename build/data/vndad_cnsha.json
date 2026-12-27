@@ -15,21 +15,6 @@
  },
  {
   "carrier": "SITC",
-  "vessel": "SITC DALIAN",
-  "voyage": "2639N",
-  "service": "CJV7",
-  "etd": "12-07 (Mon)",
-  "eta": "12-11 (Fri)",
-  "tt": 4,
-  "rotation": "",
-  "prevEtd": "12-07 (Mon)",
-  "prevEta": "12-11 (Fri)",
-  "prevTt": 4,
-  "status": "departed",
-  "changedFields": []
- },
- {
-  "carrier": "SITC",
   "vessel": "SITC MINHE",
   "voyage": "2631N",
   "service": "CJV6",
@@ -63,8 +48,8 @@
   "voyage": "2641N",
   "service": "CJV3",
   "etd": "12-18 (Fri)",
-  "eta": "12-24 (Thu)",
-  "tt": 6,
+  "eta": "12-25 (Fri)",
+  "tt": 7,
   "rotation": "",
   "prevEtd": "12-18 (Fri)",
   "prevEta": "12-24 (Thu)",
@@ -106,15 +91,18 @@
   "vessel": "SITC MINHE",
   "voyage": "2633N",
   "service": "CJV6",
-  "etd": "12-31 (Thu)",
-  "eta": "01-15 (Fri)",
+  "etd": "01-01 (Fri)",
+  "eta": "01-16 (Sat)",
   "tt": 15,
   "rotation": "",
   "prevEtd": "12-31 (Thu)",
   "prevEta": "01-15 (Fri)",
   "prevTt": 15,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "MSK",
@@ -125,14 +113,11 @@
   "eta": "01-07 (Thu)",
   "tt": 5,
   "rotation": "Da Nang → Shanghai",
-  "prevEtd": "01-01 (Fri)",
-  "prevEta": "01-06 (Wed)",
+  "prevEtd": "01-02 (Sat)",
+  "prevEta": "01-07 (Thu)",
   "prevTt": 5,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -140,14 +125,17 @@
   "voyage": "2701N",
   "service": "CJV7",
   "etd": "01-07 (Thu)",
-  "eta": "01-11 (Mon)",
-  "tt": 4,
+  "eta": "01-10 (Sun)",
+  "tt": 3,
   "rotation": "",
   "prevEtd": "01-07 (Thu)",
   "prevEta": "01-11 (Mon)",
   "prevTt": 4,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "MSK",
@@ -180,21 +168,6 @@
   "changedFields": []
  },
  {
-  "carrier": "SITC",
-  "vessel": "SITC QINGDAO",
-  "voyage": "2701N",
-  "service": "CJV7",
-  "etd": "01-16 (Sat)",
-  "eta": "01-20 (Wed)",
-  "tt": 4,
-  "rotation": "",
-  "prevEtd": "01-16 (Sat)",
-  "prevEta": "01-20 (Wed)",
-  "prevTt": 4,
-  "status": "same",
-  "changedFields": []
- },
- {
   "carrier": "MSK",
   "vessel": "MAERSK SIHANOUKVIL",
   "voyage": "701N",
@@ -211,18 +184,39 @@
  },
  {
   "carrier": "SITC",
+  "vessel": "SITC QINGDAO",
+  "voyage": "2701N",
+  "service": "CJV7",
+  "etd": "01-17 (Sun)",
+  "eta": "01-20 (Wed)",
+  "tt": 3,
+  "rotation": "",
+  "prevEtd": "01-16 (Sat)",
+  "prevEta": "01-20 (Wed)",
+  "prevTt": 4,
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
+ },
+ {
+  "carrier": "SITC",
   "vessel": "SITC MINHE",
   "voyage": "2703N",
   "service": "CJV6",
-  "etd": "01-22 (Fri)",
+  "etd": "01-23 (Sat)",
   "eta": "02-05 (Fri)",
-  "tt": 14,
+  "tt": 13,
   "rotation": "",
   "prevEtd": "01-22 (Fri)",
   "prevEta": "02-05 (Fri)",
   "prevTt": 14,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "carrier": "MSK",
@@ -244,30 +238,36 @@
   "vessel": "SITC QINGDAO",
   "voyage": "2703N",
   "service": "CJV7",
-  "etd": "01-26 (Tue)",
+  "etd": "01-27 (Wed)",
   "eta": "01-30 (Sat)",
-  "tt": 4,
+  "tt": 3,
   "rotation": "",
   "prevEtd": "01-26 (Tue)",
   "prevEta": "01-30 (Sat)",
   "prevTt": 4,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "carrier": "SITC",
   "vessel": "SITC YIHE",
   "voyage": "2703N",
   "service": "CJV6",
-  "etd": "01-26 (Tue)",
+  "etd": "01-27 (Wed)",
   "eta": "02-10 (Wed)",
-  "tt": 15,
+  "tt": 14,
   "rotation": "",
   "prevEtd": "01-26 (Tue)",
   "prevEta": "02-10 (Wed)",
   "prevTt": 15,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "carrier": "MSK",
@@ -294,12 +294,9 @@
   "tt": 15,
   "rotation": "",
   "prevEtd": "02-02 (Tue)",
-  "prevEta": "02-16 (Tue)",
-  "prevTt": 14,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
+  "prevEta": "02-17 (Wed)",
+  "prevTt": 15,
+  "status": "same",
+  "changedFields": []
  }
 ]

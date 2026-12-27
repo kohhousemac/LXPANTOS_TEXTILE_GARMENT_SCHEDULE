@@ -2,21 +2,6 @@
  {
   "carrier": "WHL",
   "vessel": "WAN HAI 105",
-  "voyage": "S472",
-  "service": "Taiwan-Haiphong Service",
-  "rotation": "",
-  "etd": "12-09 (Wed)",
-  "eta": "12-12 (Sat)",
-  "tt": 3,
-  "prevEtd": "12-09 (Wed)",
-  "prevEta": "12-12 (Sat)",
-  "prevTt": 3,
-  "status": "departed",
-  "changedFields": []
- },
- {
-  "carrier": "WHL",
-  "vessel": "WAN HAI 105",
   "voyage": "S473",
   "service": "HPH",
   "etd": "12-16 (Wed)",
@@ -71,7 +56,7 @@
   "prevEtd": "12-27 (Sun)",
   "prevEta": "12-30 (Wed)",
   "prevTt": 3,
-  "status": "same",
+  "status": "departed",
   "changedFields": []
  },
  {
@@ -98,15 +83,11 @@
   "eta": "01-05 (Tue)",
   "tt": 3,
   "rotation": "Keelung → Kaohsiung → Haiphong",
-  "prevEtd": "12-31 (Thu)",
-  "prevEta": "01-04 (Mon)",
-  "prevTt": 4,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ]
+  "prevEtd": "01-02 (Sat)",
+  "prevEta": "01-05 (Tue)",
+  "prevTt": 3,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "WHL",
