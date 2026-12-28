@@ -148,8 +148,8 @@
   "eta": "01-01 (Fri)",
   "tt": 10,
   "prevEtd": "12-22 (Tue)",
-  "prevEta": "12-31 (Thu)",
-  "prevTt": 9,
+  "prevEta": "01-01 (Fri)",
+  "prevTt": 10,
   "status": "departed",
   "changedFields": []
  },
@@ -288,23 +288,6 @@
  },
  {
   "carrier": "SITC",
-  "vessel": "SITC MINGDE",
-  "voyage": "2626S",
-  "service": "VTX2",
-  "etd": "01-07 (Thu)",
-  "eta": "01-13 (Wed)",
-  "tt": 6,
-  "prevEtd": "01-09 (Sat)",
-  "prevEta": "01-15 (Fri)",
-  "prevTt": 6,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
- },
- {
-  "carrier": "SITC",
   "vessel": "SITC ZHENGDE",
   "voyage": "2702S",
   "service": "VTX1",
@@ -314,6 +297,23 @@
   "prevEtd": "01-06 (Wed)",
   "prevEta": "01-10 (Sun)",
   "prevTt": 4,
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "SITC MINGDE",
+  "voyage": "2626S",
+  "service": "VTX2",
+  "etd": "01-07 (Thu)",
+  "eta": "01-13 (Wed)",
+  "tt": 6,
+  "prevEtd": "01-09 (Sat)",
+  "prevEta": "01-15 (Fri)",
+  "prevTt": 6,
   "status": "changed",
   "changedFields": [
    "etd",
@@ -360,13 +360,16 @@
   "voyage": "0406-522S",
   "service": "JCH",
   "etd": "01-13 (Wed)",
-  "eta": "01-20 (Wed)",
-  "tt": 7,
+  "eta": "01-19 (Tue)",
+  "tt": 6,
   "prevEtd": "01-13 (Wed)",
   "prevEta": "01-20 (Wed)",
   "prevTt": 7,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "SITC",
@@ -478,14 +481,14 @@
   "voyage": "2702S",
   "service": "VTX2",
   "etd": "01-23 (Sat)",
-  "eta": "01-31 (Sun)",
-  "tt": 8,
-  "prevEtd": "01-24 (Sun)",
+  "eta": "01-30 (Sat)",
+  "tt": 7,
+  "prevEtd": "01-23 (Sat)",
   "prevEta": "01-31 (Sun)",
-  "prevTt": 7,
+  "prevTt": 8,
   "status": "changed",
   "changedFields": [
-   "etd",
+   "eta",
    "tt"
   ]
  },
@@ -539,14 +542,17 @@
   "vessel": "SITC ZHENGDE",
   "voyage": "2704S",
   "service": "VTX1",
-  "etd": "01-31 (Sun)",
-  "eta": "02-05 (Fri)",
+  "etd": "02-01 (Mon)",
+  "eta": "02-06 (Sat)",
   "tt": 5,
   "prevEtd": "01-31 (Sun)",
   "prevEta": "02-05 (Fri)",
   "prevTt": 5,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "SITC",

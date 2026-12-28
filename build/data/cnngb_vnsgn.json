@@ -15,20 +15,6 @@
  },
  {
   "carrier": "SITC",
-  "vessel": "SITC CHANGDE",
-  "voyage": "2626S",
-  "service": "VTX6",
-  "etd": "12-21 (Mon)",
-  "eta": "12-31 (Thu)",
-  "tt": 10,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "SITC",
   "vessel": "SITC RUIDE",
   "voyage": "2626S",
   "service": "VTX2",
@@ -40,6 +26,20 @@
   "prevTt": 5,
   "status": "departed",
   "changedFields": []
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "SITC CHANGDE",
+  "voyage": "2626S",
+  "service": "VTX6",
+  "etd": "12-21 (Mon)",
+  "eta": "12-31 (Thu)",
+  "tt": 10,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "changedFields": [],
+  "status": "departed"
  },
  {
   "carrier": "SITC",
@@ -109,14 +109,14 @@
   "voyage": "2702S",
   "service": "VTX2",
   "etd": "01-25 (Mon)",
-  "eta": "01-31 (Sun)",
-  "tt": 6,
-  "prevEtd": "01-26 (Tue)",
+  "eta": "01-30 (Sat)",
+  "tt": 5,
+  "prevEtd": "01-25 (Mon)",
   "prevEta": "01-31 (Sun)",
-  "prevTt": 5,
+  "prevTt": 6,
   "status": "changed",
   "changedFields": [
-   "etd",
+   "eta",
    "tt"
   ]
  },

@@ -92,8 +92,8 @@
   "eta": "12-25 (Fri)",
   "tt": 5,
   "prevEtd": "12-20 (Sun)",
-  "prevEta": "12-24 (Thu)",
-  "prevTt": 4,
+  "prevEta": "12-25 (Fri)",
+  "prevTt": 5,
   "status": "departed",
   "changedFields": []
  },
@@ -106,8 +106,8 @@
   "eta": "01-01 (Fri)",
   "tt": 6,
   "prevEtd": "12-26 (Sat)",
-  "prevEta": "12-31 (Thu)",
-  "prevTt": 5,
+  "prevEta": "01-01 (Fri)",
+  "prevTt": 6,
   "status": "departed",
   "changedFields": []
  },
@@ -333,13 +333,16 @@
   "voyage": "2703N",
   "service": "CJV2",
   "etd": "01-29 (Fri)",
-  "eta": "02-02 (Tue)",
-  "tt": 4,
+  "eta": "02-03 (Wed)",
+  "tt": 5,
   "prevEtd": "01-29 (Fri)",
   "prevEta": "02-02 (Tue)",
   "prevTt": 4,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "SITC",

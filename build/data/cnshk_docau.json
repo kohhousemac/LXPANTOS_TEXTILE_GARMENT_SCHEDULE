@@ -262,5 +262,20 @@
   "prevTt": 49,
   "status": "same",
   "changedFields": []
+ },
+ {
+  "carrier": "CMA CGM",
+  "vessel": "CMA CGM CAPE COD",
+  "voyage": "PEX170E19",
+  "service": "PEX2",
+  "etd": "03-08 (Mon)",
+  "eta": "04-26 (Mon)",
+  "tt": 49,
+  "rotation": "Shekou → Hong Kong → Ningbo → Shanghai → Qingdao → Busan → Lazaro Cardenas → Balboa → Manzanillo (PA) → Cartagena → Turbo → Caucedo",
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "status": "new",
+  "changedFields": []
  }
 ]
