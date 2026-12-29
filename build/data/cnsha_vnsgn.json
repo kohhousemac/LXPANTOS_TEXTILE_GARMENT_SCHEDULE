@@ -228,14 +228,17 @@
   "vessel": "SITC MACAO",
   "voyage": "2628S",
   "service": "CVS2",
-  "etd": "01-01 (Fri)",
-  "eta": "01-06 (Wed)",
+  "etd": "01-02 (Sat)",
+  "eta": "01-07 (Thu)",
   "tt": 5,
   "prevEtd": "01-01 (Fri)",
   "prevEta": "01-06 (Wed)",
   "prevTt": 5,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "SITC",
@@ -259,14 +262,11 @@
   "etd": "01-05 (Tue)",
   "eta": "01-11 (Mon)",
   "tt": 6,
-  "prevEtd": "01-04 (Mon)",
-  "prevEta": "01-10 (Sun)",
+  "prevEtd": "01-05 (Tue)",
+  "prevEta": "01-11 (Mon)",
   "prevTt": 6,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -318,14 +318,11 @@
   "etd": "01-11 (Mon)",
   "eta": "01-20 (Wed)",
   "tt": 9,
-  "prevEtd": "01-10 (Sun)",
-  "prevEta": "01-19 (Tue)",
+  "prevEtd": "01-11 (Mon)",
+  "prevEta": "01-20 (Wed)",
   "prevTt": 9,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "EMC",
@@ -350,13 +347,10 @@
   "eta": "01-19 (Tue)",
   "tt": 5,
   "prevEtd": "01-14 (Thu)",
-  "prevEta": "01-18 (Mon)",
-  "prevTt": 4,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
+  "prevEta": "01-19 (Tue)",
+  "prevTt": 5,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -461,14 +455,17 @@
   "vessel": "SITC XIN",
   "voyage": "2702S",
   "service": "VTX1",
-  "etd": "01-25 (Mon)",
-  "eta": "01-30 (Sat)",
+  "etd": "01-26 (Tue)",
+  "eta": "01-31 (Sun)",
   "tt": 5,
   "prevEtd": "01-25 (Mon)",
   "prevEta": "01-30 (Sat)",
   "prevTt": 5,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "EMC",

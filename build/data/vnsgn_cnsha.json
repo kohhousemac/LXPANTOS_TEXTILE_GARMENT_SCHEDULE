@@ -213,14 +213,11 @@
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "01-05 (Tue)",
+  "prevEtd": "01-06 (Wed)",
   "prevEta": "01-12 (Tue)",
-  "prevTt": 7,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 6,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",
@@ -250,14 +247,11 @@
   "closedCarriers": "HEUNG-A / SINOKOR",
   "bookingClosed": true,
   "altDates": null,
-  "prevEtd": "01-13 (Wed)",
-  "prevEta": "01-22 (Fri)",
+  "prevEtd": "01-12 (Tue)",
+  "prevEta": "01-21 (Thu)",
   "prevTt": 9,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -287,14 +281,11 @@
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "01-12 (Tue)",
-  "prevEta": "01-17 (Sun)",
+  "prevEtd": "01-15 (Fri)",
+  "prevEta": "01-20 (Wed)",
   "prevTt": 5,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -331,26 +322,6 @@
   "changedFields": []
  },
  {
-  "carrier": "HEUNG-A / SINOKOR",
-  "vessel": "SAWASDEE SUNRISE",
-  "voyage": "2614N",
-  "service": "BTS",
-  "etd": "01-20 (Wed)",
-  "eta": "01-29 (Fri)",
-  "tt": 9,
-  "closedCarriers": "HEUNG-A / SINOKOR",
-  "bookingClosed": true,
-  "altDates": null,
-  "prevEtd": "01-19 (Tue)",
-  "prevEta": "01-28 (Thu)",
-  "prevTt": 9,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
- },
- {
   "carrier": "KMTC",
   "vessel": "KMTC SHANGHAI",
   "voyage": "2611N",
@@ -361,15 +332,28 @@
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "01-19 (Tue)",
-  "prevEta": "01-24 (Sun)",
-  "prevTt": 5,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ]
+  "prevEtd": "01-20 (Wed)",
+  "prevEta": "01-26 (Tue)",
+  "prevTt": 6,
+  "status": "same",
+  "changedFields": []
+ },
+ {
+  "carrier": "HEUNG-A / SINOKOR",
+  "vessel": "SAWASDEE SUNRISE",
+  "voyage": "2614N",
+  "service": "BTS",
+  "etd": "01-20 (Wed)",
+  "eta": "01-29 (Fri)",
+  "tt": 9,
+  "closedCarriers": "HEUNG-A / SINOKOR",
+  "bookingClosed": true,
+  "altDates": null,
+  "prevEtd": "01-20 (Wed)",
+  "prevEta": "01-29 (Fri)",
+  "prevTt": 9,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -399,14 +383,11 @@
   "closedCarriers": "HEUNG-A / SINOKOR",
   "bookingClosed": true,
   "altDates": null,
-  "prevEtd": "01-25 (Mon)",
-  "prevEta": "02-03 (Wed)",
+  "prevEtd": "01-24 (Sun)",
+  "prevEta": "02-02 (Tue)",
   "prevTt": 9,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "HEUNG-A / SINOKOR",

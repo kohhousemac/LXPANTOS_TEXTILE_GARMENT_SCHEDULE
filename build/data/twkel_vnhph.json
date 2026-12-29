@@ -144,13 +144,10 @@
   "tt": 5,
   "rotation": "Keelung → Kaohsiung → Haiphong",
   "prevEtd": "01-14 (Thu)",
-  "prevEta": "01-18 (Mon)",
-  "prevTt": 4,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
+  "prevEta": "01-19 (Tue)",
+  "prevTt": 5,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "WHL",

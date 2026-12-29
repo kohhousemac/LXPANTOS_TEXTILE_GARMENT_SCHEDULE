@@ -77,10 +77,10 @@
   "etd": "01-02 (Sat)",
   "eta": "01-12 (Tue)",
   "tt": 10,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "status": "new",
+  "prevEtd": "01-02 (Sat)",
+  "prevEta": "01-12 (Tue)",
+  "prevTt": 10,
+  "status": "same",
   "changedFields": []
  },
  {
@@ -95,34 +95,6 @@
   "prevEta": "01-13 (Wed)",
   "prevTt": 4,
   "status": "same",
-  "changedFields": []
- },
- {
-  "carrier": "SITC",
-  "vessel": "SITC RUNDE",
-  "voyage": "2628S",
-  "service": "VTX6",
-  "etd": "01-10 (Sun)",
-  "eta": "01-21 (Thu)",
-  "tt": 11,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "status": "new",
-  "changedFields": []
- },
- {
-  "carrier": "SITC",
-  "vessel": "SITC CHANGDE",
-  "voyage": "2702S",
-  "service": "VTX6",
-  "etd": "01-15 (Fri)",
-  "eta": "01-26 (Tue)",
-  "tt": 11,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "status": "new",
   "changedFields": []
  },
  {

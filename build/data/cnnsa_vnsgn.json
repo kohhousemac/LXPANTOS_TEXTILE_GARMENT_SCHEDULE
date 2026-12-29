@@ -49,14 +49,11 @@
   "etd": "01-04 (Mon)",
   "eta": "01-07 (Thu)",
   "tt": 3,
-  "prevEtd": "01-02 (Sat)",
-  "prevEta": "01-05 (Tue)",
+  "prevEtd": "01-04 (Mon)",
+  "prevEta": "01-07 (Thu)",
   "prevTt": 3,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "COSCO",

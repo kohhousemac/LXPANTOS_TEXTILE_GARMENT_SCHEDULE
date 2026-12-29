@@ -259,14 +259,11 @@
   "etd": "01-05 (Tue)",
   "eta": "01-08 (Fri)",
   "tt": 3,
-  "prevEtd": "01-04 (Mon)",
+  "prevEtd": "01-05 (Tue)",
   "prevEta": "01-08 (Fri)",
-  "prevTt": 4,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 3,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -347,13 +344,10 @@
   "eta": "01-13 (Wed)",
   "tt": 3,
   "prevEtd": "01-10 (Sun)",
-  "prevEta": "01-14 (Thu)",
-  "prevTt": 4,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
+  "prevEta": "01-13 (Wed)",
+  "prevTt": 3,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -556,14 +550,17 @@
   "vessel": "HF LUCKY",
   "voyage": "2704S",
   "service": "CJV3",
-  "etd": "02-03 (Wed)",
+  "etd": "02-02 (Tue)",
   "eta": "02-07 (Sun)",
-  "tt": 4,
+  "tt": 5,
   "prevEtd": "02-03 (Wed)",
   "prevEta": "02-07 (Sun)",
   "prevTt": 4,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "carrier": "SITC",
@@ -585,12 +582,15 @@
   "voyage": "2704S",
   "service": "CJV6",
   "etd": "02-08 (Mon)",
-  "eta": "02-13 (Sat)",
-  "tt": 5,
+  "eta": "02-14 (Sun)",
+  "tt": 6,
   "prevEtd": "02-08 (Mon)",
   "prevEta": "02-13 (Sat)",
   "prevTt": 5,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  }
 ]

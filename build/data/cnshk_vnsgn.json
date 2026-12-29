@@ -197,15 +197,11 @@
   "bookingClosed": false,
   "altDates": null,
   "rotation": "Shekou → Ho Chi Minh",
-  "prevEtd": "01-04 (Mon)",
-  "prevEta": "01-07 (Thu)",
-  "prevTt": 3,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ]
+  "prevEtd": "01-07 (Thu)",
+  "prevEta": "01-09 (Sat)",
+  "prevTt": 2,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "WHL",
@@ -276,15 +272,11 @@
   "bookingClosed": false,
   "altDates": null,
   "rotation": "Shekou → Ho Chi Minh",
-  "prevEtd": "01-11 (Mon)",
-  "prevEta": "01-14 (Thu)",
-  "prevTt": 3,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ]
+  "prevEtd": "01-15 (Fri)",
+  "prevEta": "01-17 (Sun)",
+  "prevTt": 2,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "WHL",
@@ -316,14 +308,11 @@
   "bookingClosed": false,
   "altDates": null,
   "rotation": "Shekou → Ho Chi Minh",
-  "prevEtd": "01-19 (Tue)",
-  "prevEta": "01-21 (Thu)",
+  "prevEtd": "01-20 (Wed)",
+  "prevEta": "01-22 (Fri)",
   "prevTt": 2,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "CNC",
@@ -452,14 +441,11 @@
   "bookingClosed": false,
   "altDates": null,
   "rotation": "Shekou → Ho Chi Minh",
-  "prevEtd": "01-25 (Mon)",
+  "prevEtd": "01-26 (Tue)",
   "prevEta": "01-28 (Thu)",
-  "prevTt": 3,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 2,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "WHL",
@@ -548,15 +534,11 @@
   "bookingClosed": false,
   "altDates": null,
   "rotation": "Shekou → Ho Chi Minh",
-  "prevEtd": "02-01 (Mon)",
-  "prevEta": "02-04 (Thu)",
-  "prevTt": 3,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ]
+  "prevEtd": "02-03 (Wed)",
+  "prevEta": "02-05 (Fri)",
+  "prevTt": 2,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "WHL",
@@ -613,24 +595,6 @@
   "changedFields": []
  },
  {
-  "carrier": "CNC",
-  "vessel": "SEA OF LUCK",
-  "voyage": "NV8080S89",
-  "service": "NV8",
-  "etd": "02-09 (Tue)",
-  "eta": "02-12 (Fri)",
-  "tt": 3,
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": null,
-  "rotation": "Shekou → Ho Chi Minh",
-  "prevEtd": "02-09 (Tue)",
-  "prevEta": "02-12 (Fri)",
-  "prevTt": 3,
-  "status": "same",
-  "changedFields": []
- },
- {
   "carrier": "WHL",
   "vessel": "INTERASIA FORWARD",
   "voyage": "S196",
@@ -645,6 +609,24 @@
   "prevEtd": "02-09 (Tue)",
   "prevEta": "02-13 (Sat)",
   "prevTt": 4,
+  "status": "same",
+  "changedFields": []
+ },
+ {
+  "carrier": "CNC",
+  "vessel": "SEA OF LUCK",
+  "voyage": "NV8080S89",
+  "service": "NV8",
+  "etd": "02-09 (Tue)",
+  "eta": "02-12 (Fri)",
+  "tt": 3,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "rotation": "Shekou → Ho Chi Minh",
+  "prevEtd": "02-09 (Tue)",
+  "prevEta": "02-12 (Fri)",
+  "prevTt": 3,
   "status": "same",
   "changedFields": []
  },
@@ -990,10 +972,10 @@
   "bookingClosed": false,
   "altDates": null,
   "rotation": "Shekou → Ho Chi Minh",
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "status": "new",
+  "prevEtd": "03-08 (Mon)",
+  "prevEta": "03-11 (Thu)",
+  "prevTt": 3,
+  "status": "same",
   "changedFields": []
  },
  {

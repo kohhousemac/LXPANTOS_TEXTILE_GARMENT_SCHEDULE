@@ -203,15 +203,11 @@
   "eta": "02-07 (Sun)",
   "tt": 31,
   "rotation": "Haiphong → Vung Tau → Singapore → New York",
-  "prevEtd": "01-04 (Mon)",
-  "prevEta": "02-05 (Fri)",
-  "prevTt": 32,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ]
+  "prevEtd": "01-07 (Thu)",
+  "prevEta": "02-07 (Sun)",
+  "prevTt": 31,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "CMA CGM",

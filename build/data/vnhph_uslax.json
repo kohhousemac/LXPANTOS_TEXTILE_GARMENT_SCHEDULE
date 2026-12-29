@@ -144,13 +144,10 @@
   "tt": 20,
   "rotation": "Haiphong → Yantian → Los Angeles",
   "prevEtd": "12-31 (Thu)",
-  "prevEta": "01-21 (Thu)",
-  "prevTt": 21,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
+  "prevEta": "01-20 (Wed)",
+  "prevTt": 20,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "WHL",
@@ -176,15 +173,11 @@
   "eta": "01-30 (Sat)",
   "tt": 20,
   "rotation": "Haiphong → Yantian → Los Angeles",
-  "prevEtd": "01-08 (Fri)",
-  "prevEta": "01-26 (Tue)",
-  "prevTt": 18,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ]
+  "prevEtd": "01-10 (Sun)",
+  "prevEta": "01-30 (Sat)",
+  "prevTt": 20,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "WHL",
@@ -240,14 +233,10 @@
   "eta": "02-14 (Sun)",
   "tt": 20,
   "rotation": "Haiphong → Yantian → Los Angeles",
-  "prevEtd": "01-21 (Thu)",
-  "prevEta": "02-07 (Sun)",
-  "prevTt": 17,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ]
+  "prevEtd": "01-25 (Mon)",
+  "prevEta": "02-14 (Sun)",
+  "prevTt": 20,
+  "status": "same",
+  "changedFields": []
  }
 ]

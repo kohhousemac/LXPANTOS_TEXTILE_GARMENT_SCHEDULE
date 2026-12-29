@@ -129,13 +129,10 @@
   "tt": 21,
   "rotation": "Vung Tau → Xiamen → Yantian → Long Beach",
   "prevEtd": "12-29 (Tue)",
-  "prevEta": "01-18 (Mon)",
-  "prevTt": 20,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
+  "prevEta": "01-19 (Tue)",
+  "prevTt": 21,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "WHL",
@@ -161,15 +158,11 @@
   "eta": "01-24 (Sun)",
   "tt": 20,
   "rotation": "Vung Tau → Yantian → Xiamen → Long Beach",
-  "prevEtd": "01-02 (Sat)",
-  "prevEta": "01-21 (Thu)",
-  "prevTt": 19,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ]
+  "prevEtd": "01-04 (Mon)",
+  "prevEta": "01-24 (Sun)",
+  "prevTt": 20,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "MSC",
@@ -180,14 +173,11 @@
   "eta": "01-28 (Thu)",
   "tt": 19,
   "rotation": "Vung Tau → Yantian → Xiamen → Long Beach",
-  "prevEtd": "01-08 (Fri)",
+  "prevEtd": "01-09 (Sat)",
   "prevEta": "01-28 (Thu)",
-  "prevTt": 20,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 19,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "WHL",

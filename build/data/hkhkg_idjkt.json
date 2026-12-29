@@ -62,13 +62,10 @@
   "bookingClosed": true,
   "altDates": null,
   "prevEtd": "12-29 (Tue)",
-  "prevEta": "01-05 (Tue)",
-  "prevTt": 7,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
+  "prevEta": "01-04 (Mon)",
+  "prevTt": 6,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",
@@ -92,8 +89,8 @@
   "vessel": "TIANJIN VOYAGER",
   "voyage": "2612S",
   "service": "KIS1",
-  "etd": "01-14 (Thu)",
-  "eta": "01-19 (Tue)",
+  "etd": "01-15 (Fri)",
+  "eta": "01-20 (Wed)",
   "tt": 5,
   "closedCarriers": null,
   "bookingClosed": false,
@@ -101,23 +98,26 @@
   "prevEtd": "01-14 (Thu)",
   "prevEta": "01-19 (Tue)",
   "prevTt": 5,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "KMTC",
   "vessel": "KMTC HOCHIMINH",
   "voyage": "2701S",
   "service": "KIS1",
-  "etd": "01-20 (Wed)",
+  "etd": "01-21 (Thu)",
   "eta": "01-27 (Wed)",
-  "tt": 7,
+  "tt": 6,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "01-21 (Thu)",
+  "prevEtd": "01-20 (Wed)",
   "prevEta": "01-27 (Wed)",
-  "prevTt": 6,
+  "prevTt": 7,
   "status": "changed",
   "changedFields": [
    "etd",
@@ -135,10 +135,10 @@
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "status": "new",
+  "prevEtd": "01-26 (Tue)",
+  "prevEta": "02-01 (Mon)",
+  "prevTt": 6,
+  "status": "same",
   "changedFields": []
  }
 ]
