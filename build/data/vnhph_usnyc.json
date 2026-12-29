@@ -199,15 +199,19 @@
   "vessel": "MSC CRISTINA",
   "voyage": "GU652W",
   "service": "AMERICA SERVICE",
-  "etd": "01-04 (Mon)",
-  "eta": "02-05 (Fri)",
-  "tt": 32,
+  "etd": "01-07 (Thu)",
+  "eta": "02-07 (Sun)",
+  "tt": 31,
   "rotation": "Haiphong → Vung Tau → Singapore → New York",
   "prevEtd": "01-04 (Mon)",
   "prevEta": "02-05 (Fri)",
   "prevTt": 32,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "CMA CGM",
@@ -248,13 +252,10 @@
   "eta": "03-05 (Fri)",
   "tt": 43,
   "rotation": "Haiphong → Hong Kong → Kaohsiung → Yantian → Colon → Savannah → New York",
-  "prevEtd": "01-22 (Fri)",
+  "prevEtd": "01-21 (Thu)",
   "prevEta": "03-05 (Fri)",
-  "prevTt": 42,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 43,
+  "status": "same",
+  "changedFields": []
  }
 ]

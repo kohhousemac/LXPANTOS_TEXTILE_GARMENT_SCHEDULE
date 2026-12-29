@@ -140,14 +140,17 @@
   "voyage": "JVH0I0S19",
   "service": "JVH",
   "etd": "01-14 (Thu)",
-  "eta": "01-18 (Mon)",
-  "tt": 4,
+  "eta": "01-19 (Tue)",
+  "tt": 5,
   "rotation": "Keelung → Kaohsiung → Haiphong",
   "prevEtd": "01-14 (Thu)",
   "prevEta": "01-18 (Mon)",
   "prevTt": 4,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "WHL",
@@ -177,6 +180,21 @@
   "prevEta": "01-25 (Mon)",
   "prevTt": 4,
   "status": "same",
+  "changedFields": []
+ },
+ {
+  "carrier": "WHL",
+  "vessel": "WAN HAI 105",
+  "voyage": "S479",
+  "service": "HPH",
+  "etd": "01-26 (Tue)",
+  "eta": "01-28 (Thu)",
+  "tt": 2,
+  "rotation": "",
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "status": "new",
   "changedFields": []
  }
 ]

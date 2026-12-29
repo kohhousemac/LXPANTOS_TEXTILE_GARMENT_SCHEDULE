@@ -3715,5 +3715,23 @@
   "change": "ETD changed",
   "old": "12-29 (Tue)",
   "new": "12-31 (Thu)"
+ },
+ {
+  "id": "2026-12-29-0-Busan|MAERSK EL ALTO",
+  "date": "2026-12-29",
+  "pol": "Busan",
+  "vessel": "MAERSK EL ALTO",
+  "change": "ETD changed",
+  "old": "01-03 (Sun)",
+  "new": "01-04 (Mon)"
+ },
+ {
+  "id": "2026-12-29-1-Yantian|MAERSK LIMA",
+  "date": "2026-12-29",
+  "pol": "Yantian",
+  "vessel": "MAERSK LIMA",
+  "change": "ETD changed",
+  "old": "12-31 (Thu)",
+  "new": "01-01 (Fri)"
  }
 ]

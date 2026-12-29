@@ -140,29 +140,17 @@
   "voyage": "GQ653N",
   "service": "PEARL",
   "etd": "12-31 (Thu)",
-  "eta": "01-21 (Thu)",
-  "tt": 21,
+  "eta": "01-20 (Wed)",
+  "tt": 20,
   "rotation": "Haiphong → Yantian → Los Angeles",
   "prevEtd": "12-31 (Thu)",
   "prevEta": "01-21 (Thu)",
   "prevTt": 21,
-  "status": "same",
-  "changedFields": []
- },
- {
-  "carrier": "MSC",
-  "vessel": "GREENLAND",
-  "voyage": "GQ701N",
-  "service": "PEARL",
-  "etd": "01-08 (Fri)",
-  "eta": "01-26 (Tue)",
-  "tt": 18,
-  "rotation": "Haiphong → Yantian → Los Angeles",
-  "prevEtd": "01-08 (Fri)",
-  "prevEta": "01-26 (Tue)",
-  "prevTt": 18,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "WHL",
@@ -178,6 +166,25 @@
   "prevTt": 28,
   "status": "same",
   "changedFields": []
+ },
+ {
+  "carrier": "MSC",
+  "vessel": "GREENLAND",
+  "voyage": "GQ701N",
+  "service": "PEARL",
+  "etd": "01-10 (Sun)",
+  "eta": "01-30 (Sat)",
+  "tt": 20,
+  "rotation": "Haiphong → Yantian → Los Angeles",
+  "prevEtd": "01-08 (Fri)",
+  "prevEta": "01-26 (Tue)",
+  "prevTt": 18,
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "WHL",
@@ -196,21 +203,6 @@
  },
  {
   "carrier": "MSC",
-  "vessel": "MSC BENIN",
-  "voyage": "GQ702N",
-  "service": "PEARL",
-  "etd": "01-21 (Thu)",
-  "eta": "02-07 (Sun)",
-  "tt": 17,
-  "rotation": "Haiphong → Yantian → Los Angeles",
-  "prevEtd": "01-21 (Thu)",
-  "prevEta": "02-07 (Sun)",
-  "prevTt": 17,
-  "status": "same",
-  "changedFields": []
- },
- {
-  "carrier": "MSC",
   "vessel": "MSC JOANNA",
   "voyage": "GQ703N",
   "service": "PEARL",
@@ -223,5 +215,39 @@
   "prevTt": 20,
   "status": "same",
   "changedFields": []
+ },
+ {
+  "carrier": "WHL",
+  "vessel": "WAN HAI A01",
+  "voyage": "E022",
+  "service": "AP1",
+  "etd": "01-23 (Sat)",
+  "eta": "02-17 (Wed)",
+  "tt": 25,
+  "rotation": "",
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "status": "new",
+  "changedFields": []
+ },
+ {
+  "carrier": "MSC",
+  "vessel": "MSC BENIN",
+  "voyage": "GQ702N",
+  "service": "PEARL",
+  "etd": "01-25 (Mon)",
+  "eta": "02-14 (Sun)",
+  "tt": 20,
+  "rotation": "Haiphong → Yantian → Los Angeles",
+  "prevEtd": "01-21 (Thu)",
+  "prevEta": "02-07 (Sun)",
+  "prevTt": 17,
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ]
  }
 ]

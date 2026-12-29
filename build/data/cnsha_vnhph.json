@@ -1,20 +1,6 @@
 [
  {
   "carrier": "SITC",
-  "vessel": "SNL DA LIAN",
-  "voyage": "2641S",
-  "service": "CJV5(SNL)",
-  "etd": "12-09 (Wed)",
-  "eta": "12-14 (Mon)",
-  "tt": 5,
-  "prevEtd": "12-09 (Wed)",
-  "prevEta": "12-14 (Mon)",
-  "prevTt": 5,
-  "status": "departed",
-  "changedFields": []
- },
- {
-  "carrier": "SITC",
   "vessel": "SITC FANGCHENG",
   "voyage": "2626S",
   "service": "CJV2",
@@ -43,6 +29,20 @@
  },
  {
   "carrier": "SITC",
+  "vessel": "SIRI BHUM",
+  "voyage": "2649S",
+  "service": "CJV5(SNL)",
+  "etd": "12-12 (Sat)",
+  "eta": "12-17 (Thu)",
+  "tt": 5,
+  "prevEtd": "12-12 (Sat)",
+  "prevEta": "12-17 (Thu)",
+  "prevTt": 5,
+  "status": "departed",
+  "changedFields": []
+ },
+ {
+  "carrier": "SITC",
   "vessel": "SITC SHIDAO",
   "voyage": "2634S",
   "service": "VTX7",
@@ -57,14 +57,14 @@
  },
  {
   "carrier": "SITC",
-  "vessel": "SIRI BHUM",
-  "voyage": "2649S",
-  "service": "CJV5(SNL)",
-  "etd": "12-12 (Sat)",
-  "eta": "12-17 (Thu)",
+  "vessel": "SITC DALIAN",
+  "voyage": "2640S",
+  "service": "CJV7",
+  "etd": "12-14 (Mon)",
+  "eta": "12-19 (Sat)",
   "tt": 5,
-  "prevEtd": "12-12 (Sat)",
-  "prevEta": "12-17 (Thu)",
+  "prevEtd": "12-14 (Mon)",
+  "prevEta": "12-19 (Sat)",
   "prevTt": 5,
   "status": "departed",
   "changedFields": []
@@ -80,20 +80,6 @@
   "prevEtd": "12-14 (Mon)",
   "prevEta": "12-18 (Fri)",
   "prevTt": 4,
-  "status": "departed",
-  "changedFields": []
- },
- {
-  "carrier": "SITC",
-  "vessel": "SITC DALIAN",
-  "voyage": "2640S",
-  "service": "CJV7",
-  "etd": "12-14 (Mon)",
-  "eta": "12-19 (Sat)",
-  "tt": 5,
-  "prevEtd": "12-14 (Mon)",
-  "prevEta": "12-19 (Sat)",
-  "prevTt": 5,
   "status": "departed",
   "changedFields": []
  },
@@ -206,7 +192,21 @@
   "prevEtd": "12-28 (Mon)",
   "prevEta": "01-01 (Fri)",
   "prevTt": 4,
-  "status": "same",
+  "status": "departed",
+  "changedFields": []
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "SITC MINHE",
+  "voyage": "2632S",
+  "service": "CJV6",
+  "etd": "12-28 (Mon)",
+  "eta": "01-02 (Sat)",
+  "tt": 5,
+  "prevEtd": "12-26 (Sat)",
+  "prevEta": "01-01 (Fri)",
+  "prevTt": 6,
+  "status": "departed",
   "changedFields": []
  },
  {
@@ -220,29 +220,8 @@
   "prevEtd": "12-27 (Sun)",
   "prevEta": "12-31 (Thu)",
   "prevTt": 4,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
- },
- {
-  "carrier": "SITC",
-  "vessel": "SITC MINHE",
-  "voyage": "2632S",
-  "service": "CJV6",
-  "etd": "12-28 (Mon)",
-  "eta": "01-02 (Sat)",
-  "tt": 5,
-  "prevEtd": "12-26 (Sat)",
-  "prevEta": "01-01 (Fri)",
-  "prevTt": 6,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ]
+  "status": "departed",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -260,36 +239,33 @@
  },
  {
   "carrier": "SITC",
-  "vessel": "SITC FANGCHENG",
-  "voyage": "2628S",
-  "service": "CJV2",
-  "etd": "01-04 (Mon)",
-  "eta": "01-08 (Fri)",
-  "tt": 4,
-  "prevEtd": "01-04 (Mon)",
-  "prevEta": "01-07 (Thu)",
-  "prevTt": 3,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
- },
- {
-  "carrier": "SITC",
   "vessel": "SITC SHIDAO",
   "voyage": "2636S",
   "service": "VTX7",
   "etd": "01-04 (Mon)",
   "eta": "01-08 (Fri)",
   "tt": 4,
-  "prevEtd": "01-03 (Sun)",
-  "prevEta": "01-07 (Thu)",
+  "prevEtd": "01-04 (Mon)",
+  "prevEta": "01-08 (Fri)",
+  "prevTt": 4,
+  "status": "same",
+  "changedFields": []
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "SITC FANGCHENG",
+  "voyage": "2628S",
+  "service": "CJV2",
+  "etd": "01-05 (Tue)",
+  "eta": "01-08 (Fri)",
+  "tt": 3,
+  "prevEtd": "01-04 (Mon)",
+  "prevEta": "01-08 (Fri)",
   "prevTt": 4,
   "status": "changed",
   "changedFields": [
    "etd",
-   "eta"
+   "tt"
   ]
  },
  {
@@ -368,11 +344,11 @@
   "voyage": "2632S",
   "service": "CJV2",
   "etd": "01-10 (Sun)",
-  "eta": "01-14 (Thu)",
-  "tt": 4,
+  "eta": "01-13 (Wed)",
+  "tt": 3,
   "prevEtd": "01-10 (Sun)",
-  "prevEta": "01-13 (Wed)",
-  "prevTt": 3,
+  "prevEta": "01-14 (Thu)",
+  "prevTt": 4,
   "status": "changed",
   "changedFields": [
    "eta",
@@ -415,14 +391,11 @@
   "etd": "01-17 (Sun)",
   "eta": "01-20 (Wed)",
   "tt": 3,
-  "prevEtd": "01-16 (Sat)",
+  "prevEtd": "01-17 (Sun)",
   "prevEta": "01-20 (Wed)",
-  "prevTt": 4,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 3,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -446,15 +419,11 @@
   "etd": "01-18 (Mon)",
   "eta": "01-24 (Sun)",
   "tt": 6,
-  "prevEtd": "01-17 (Sun)",
-  "prevEta": "01-22 (Fri)",
-  "prevTt": 5,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ]
+  "prevEtd": "01-18 (Mon)",
+  "prevEta": "01-24 (Sun)",
+  "prevTt": 6,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -478,14 +447,11 @@
   "etd": "01-22 (Fri)",
   "eta": "01-28 (Thu)",
   "tt": 6,
-  "prevEtd": "01-21 (Thu)",
-  "prevEta": "01-27 (Wed)",
+  "prevEtd": "01-22 (Fri)",
+  "prevEta": "01-28 (Thu)",
   "prevTt": 6,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -509,15 +475,11 @@
   "etd": "01-24 (Sun)",
   "eta": "01-27 (Wed)",
   "tt": 3,
-  "prevEtd": "01-22 (Fri)",
-  "prevEta": "01-24 (Sun)",
-  "prevTt": 2,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ]
+  "prevEtd": "01-24 (Sun)",
+  "prevEta": "01-27 (Wed)",
+  "prevTt": 3,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -527,14 +489,11 @@
   "etd": "01-25 (Mon)",
   "eta": "01-28 (Thu)",
   "tt": 3,
-  "prevEtd": "01-24 (Sun)",
+  "prevEtd": "01-25 (Mon)",
   "prevEta": "01-28 (Thu)",
-  "prevTt": 4,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 3,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -614,10 +573,10 @@
   "etd": "02-07 (Sun)",
   "eta": "02-10 (Wed)",
   "tt": 3,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "status": "new",
+  "prevEtd": "02-07 (Sun)",
+  "prevEta": "02-10 (Wed)",
+  "prevTt": 3,
+  "status": "same",
   "changedFields": []
  },
  {
@@ -628,13 +587,10 @@
   "etd": "02-08 (Mon)",
   "eta": "02-13 (Sat)",
   "tt": 5,
-  "prevEtd": "02-07 (Sun)",
+  "prevEtd": "02-08 (Mon)",
   "prevEta": "02-13 (Sat)",
-  "prevTt": 6,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 5,
+  "status": "same",
+  "changedFields": []
  }
 ]

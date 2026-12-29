@@ -1,20 +1,5 @@
 [
  {
-  "carrier": "MSC",
-  "vessel": "MSC VITTORIA",
-  "voyage": "GU644W",
-  "service": "AMERICA SERVICE",
-  "etd": "11-13 (Fri)",
-  "eta": "12-14 (Mon)",
-  "tt": 31,
-  "rotation": "Vung Tau → Singapore → New York",
-  "prevEtd": "11-13 (Fri)",
-  "prevEta": "12-14 (Mon)",
-  "prevTt": 31,
-  "changedFields": [],
-  "status": "departed"
- },
- {
   "carrier": "CMA CGM",
   "vessel": "CMA CGM INTEGRITY",
   "voyage": "CBX0I0E19",
@@ -154,15 +139,19 @@
   "vessel": "CMA CGM J. MADISON",
   "voyage": "CBX0W0E19",
   "service": "CBX",
-  "etd": "01-01 (Fri)",
-  "eta": "02-12 (Fri)",
-  "tt": 42,
+  "etd": "01-04 (Mon)",
+  "eta": "02-13 (Sat)",
+  "tt": 40,
   "rotation": "Vung Tau → Shekou → Shanghai → Busan → Norfolk → New York",
   "prevEtd": "01-01 (Fri)",
   "prevEta": "02-12 (Fri)",
   "prevTt": 42,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "CMA CGM",
@@ -170,29 +159,35 @@
   "voyage": "CBX0Y0E19",
   "service": "CBX",
   "etd": "01-05 (Tue)",
-  "eta": "02-19 (Fri)",
-  "tt": 45,
+  "eta": "02-17 (Wed)",
+  "tt": 43,
   "rotation": "Vung Tau → Shekou → Shanghai → Busan → Norfolk → New York",
   "prevEtd": "01-05 (Tue)",
   "prevEta": "02-19 (Fri)",
   "prevTt": 45,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "MSC",
   "vessel": "MSC CRISTINA",
   "voyage": "GU652W",
   "service": "AMERICA SERVICE",
-  "etd": "01-08 (Fri)",
-  "eta": "02-05 (Fri)",
+  "etd": "01-10 (Sun)",
+  "eta": "02-07 (Sun)",
   "tt": 28,
   "rotation": "Vung Tau → Singapore → New York",
   "prevEtd": "01-08 (Fri)",
   "prevEta": "02-05 (Fri)",
   "prevTt": 28,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "CMA CGM",

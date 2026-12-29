@@ -50,7 +50,7 @@
   "prevEtd": "12-28 (Mon)",
   "prevEta": "01-29 (Fri)",
   "prevTt": 32,
-  "status": "same",
+  "status": "departed",
   "changedFields": []
  },
  {
@@ -72,28 +72,34 @@
   "vessel": "MSC TESSA",
   "voyage": "MD32653W",
   "service": "MD3",
-  "etd": "01-09 (Sat)",
+  "etd": "01-13 (Wed)",
   "eta": "02-17 (Wed)",
-  "tt": 39,
+  "tt": 35,
   "prevEtd": "01-09 (Sat)",
   "prevEta": "02-17 (Wed)",
   "prevTt": 39,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "carrier": "YANG MING",
   "vessel": "MSC MAYA",
   "voyage": "MD32701W",
   "service": "MD3",
-  "etd": "01-16 (Sat)",
+  "etd": "01-17 (Sun)",
   "eta": "02-24 (Wed)",
-  "tt": 39,
+  "tt": 38,
   "prevEtd": "01-16 (Sat)",
   "prevEta": "02-24 (Wed)",
   "prevTt": 39,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "carrier": "YANG MING",
@@ -142,13 +148,30 @@
   "vessel": "MSC SIXIN",
   "voyage": "MD32706W",
   "service": "MD3",
-  "etd": "02-21 (Sun)",
+  "etd": "02-23 (Tue)",
   "eta": "03-31 (Wed)",
-  "tt": 38,
+  "tt": 36,
   "prevEtd": "02-21 (Sun)",
   "prevEta": "03-31 (Wed)",
   "prevTt": 38,
-  "status": "same",
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
+ },
+ {
+  "carrier": "YANG MING",
+  "vessel": "MSC ROME",
+  "voyage": "MD32707W",
+  "service": "MD3",
+  "etd": "02-27 (Sat)",
+  "eta": "04-07 (Wed)",
+  "tt": 39,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "status": "new",
   "changedFields": []
  }
 ]

@@ -46,14 +46,17 @@
   "vessel": "SINAR BANGKA",
   "voyage": "2634N",
   "service": "CMI2",
-  "etd": "12-30 (Wed)",
-  "eta": "01-06 (Wed)",
+  "etd": "12-29 (Tue)",
+  "eta": "01-05 (Tue)",
   "tt": 7,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "status": "new",
-  "changedFields": []
+  "prevEtd": "12-30 (Wed)",
+  "prevEta": "01-06 (Wed)",
+  "prevTt": 7,
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "SITC",
@@ -63,14 +66,11 @@
   "etd": "01-01 (Fri)",
   "eta": "01-09 (Sat)",
   "tt": 8,
-  "prevEtd": "12-31 (Thu)",
+  "prevEtd": "01-01 (Fri)",
   "prevEta": "01-09 (Sat)",
-  "prevTt": 9,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 8,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -78,15 +78,15 @@
   "voyage": "2702S",
   "service": "JTH",
   "etd": "01-08 (Fri)",
-  "eta": "01-16 (Sat)",
-  "tt": 8,
-  "prevEtd": "01-07 (Thu)",
-  "prevEta": "01-15 (Fri)",
+  "eta": "01-17 (Sun)",
+  "tt": 9,
+  "prevEtd": "01-08 (Fri)",
+  "prevEta": "01-16 (Sat)",
   "prevTt": 8,
   "status": "changed",
   "changedFields": [
-   "etd",
-   "eta"
+   "eta",
+   "tt"
   ]
  },
  {
@@ -111,27 +111,27 @@
   "etd": "01-21 (Thu)",
   "eta": "01-29 (Fri)",
   "tt": 8,
-  "prevEtd": "01-20 (Wed)",
+  "prevEtd": "01-21 (Thu)",
   "prevEta": "01-29 (Fri)",
-  "prevTt": 9,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 8,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
   "vessel": "ERASMUS OASIS",
   "voyage": "2704S",
   "service": "JTH",
-  "etd": "01-27 (Wed)",
+  "etd": "01-28 (Thu)",
   "eta": "02-05 (Fri)",
-  "tt": 9,
+  "tt": 8,
   "prevEtd": "01-27 (Wed)",
   "prevEta": "02-05 (Fri)",
   "prevTt": 9,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  }
 ]

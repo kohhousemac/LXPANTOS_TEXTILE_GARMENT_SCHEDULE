@@ -1,34 +1,6 @@
 [
  {
   "carrier": "SITC",
-  "vessel": "SITC YANTAI",
-  "voyage": "2633N",
-  "service": "CJV2",
-  "etd": "12-08 (Tue)",
-  "eta": "12-14 (Mon)",
-  "tt": 6,
-  "prevEtd": "12-08 (Tue)",
-  "prevEta": "12-14 (Mon)",
-  "prevTt": 6,
-  "status": "departed",
-  "changedFields": []
- },
- {
-  "carrier": "SITC",
-  "vessel": "SITC SHENZHEN",
-  "voyage": "2629N",
-  "service": "CJV3",
-  "etd": "12-09 (Wed)",
-  "eta": "12-14 (Mon)",
-  "tt": 5,
-  "prevEtd": "12-09 (Wed)",
-  "prevEta": "12-14 (Mon)",
-  "prevTt": 5,
-  "status": "departed",
-  "changedFields": []
- },
- {
-  "carrier": "SITC",
   "vessel": "SNL DA LIAN",
   "voyage": "2642N",
   "service": "CJV5(SNL)",
@@ -161,14 +133,11 @@
   "etd": "01-02 (Sat)",
   "eta": "01-06 (Wed)",
   "tt": 4,
-  "prevEtd": "01-01 (Fri)",
-  "prevEta": "01-05 (Tue)",
+  "prevEtd": "01-02 (Sat)",
+  "prevEta": "01-06 (Wed)",
   "prevTt": 4,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -190,13 +159,16 @@
   "voyage": "2701N",
   "service": "CJV2",
   "etd": "01-09 (Sat)",
-  "eta": "01-13 (Wed)",
-  "tt": 4,
+  "eta": "01-14 (Thu)",
+  "tt": 5,
   "prevEtd": "01-09 (Sat)",
   "prevEta": "01-13 (Wed)",
   "prevTt": 4,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "SITC",
@@ -228,6 +200,23 @@
  },
  {
   "carrier": "SITC",
+  "vessel": "SITC QINGDAO",
+  "voyage": "2701N",
+  "service": "CJV7",
+  "etd": "01-14 (Thu)",
+  "eta": "01-20 (Wed)",
+  "tt": 6,
+  "prevEtd": "01-15 (Fri)",
+  "prevEta": "01-20 (Wed)",
+  "prevTt": 5,
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
+ },
+ {
+  "carrier": "SITC",
   "vessel": "SITC ANHE",
   "voyage": "2703N",
   "service": "CJV2",
@@ -239,23 +228,6 @@
   "prevTt": 4,
   "status": "same",
   "changedFields": []
- },
- {
-  "carrier": "SITC",
-  "vessel": "SITC QINGDAO",
-  "voyage": "2701N",
-  "service": "CJV7",
-  "etd": "01-15 (Fri)",
-  "eta": "01-20 (Wed)",
-  "tt": 5,
-  "prevEtd": "01-14 (Thu)",
-  "prevEta": "01-20 (Wed)",
-  "prevTt": 6,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
  },
  {
   "carrier": "SITC",
@@ -336,13 +308,10 @@
   "eta": "02-03 (Wed)",
   "tt": 5,
   "prevEtd": "01-29 (Fri)",
-  "prevEta": "02-02 (Tue)",
-  "prevTt": 4,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
+  "prevEta": "02-03 (Wed)",
+  "prevTt": 5,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "SITC",

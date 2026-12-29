@@ -95,29 +95,30 @@
   "eta": "01-16 (Sat)",
   "tt": 15,
   "rotation": "",
-  "prevEtd": "12-31 (Thu)",
-  "prevEta": "01-15 (Fri)",
+  "prevEtd": "01-01 (Fri)",
+  "prevEta": "01-16 (Sat)",
   "prevTt": 15,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "MSK",
   "vessel": "MAERSK CHATTOGRAM",
   "voyage": "638N",
   "service": "SH2-SH2",
-  "etd": "01-02 (Sat)",
-  "eta": "01-07 (Thu)",
-  "tt": 5,
+  "etd": "01-06 (Wed)",
+  "eta": "01-10 (Sun)",
+  "tt": 4,
   "rotation": "Da Nang → Shanghai",
   "prevEtd": "01-02 (Sat)",
   "prevEta": "01-07 (Thu)",
   "prevTt": 5,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "SITC",
@@ -125,12 +126,12 @@
   "voyage": "2701N",
   "service": "CJV7",
   "etd": "01-07 (Thu)",
-  "eta": "01-11 (Mon)",
-  "tt": 4,
+  "eta": "01-10 (Sun)",
+  "tt": 3,
   "rotation": "",
   "prevEtd": "01-07 (Thu)",
-  "prevEta": "01-10 (Sun)",
-  "prevTt": 3,
+  "prevEta": "01-11 (Mon)",
+  "prevTt": 4,
   "status": "changed",
   "changedFields": [
    "eta",
@@ -172,13 +173,13 @@
   "vessel": "SITC QINGDAO",
   "voyage": "2701N",
   "service": "CJV7",
-  "etd": "01-17 (Sun)",
+  "etd": "01-16 (Sat)",
   "eta": "01-20 (Wed)",
-  "tt": 3,
+  "tt": 4,
   "rotation": "",
-  "prevEtd": "01-16 (Sat)",
+  "prevEtd": "01-17 (Sun)",
   "prevEta": "01-20 (Wed)",
-  "prevTt": 4,
+  "prevTt": 3,
   "status": "changed",
   "changedFields": [
    "etd",
@@ -210,13 +211,10 @@
   "tt": 15,
   "rotation": "",
   "prevEtd": "01-23 (Sat)",
-  "prevEta": "02-05 (Fri)",
-  "prevTt": 13,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
+  "prevEta": "02-07 (Sun)",
+  "prevTt": 15,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "MSK",
@@ -243,13 +241,10 @@
   "tt": 4,
   "rotation": "",
   "prevEtd": "01-27 (Wed)",
-  "prevEta": "01-30 (Sat)",
-  "prevTt": 3,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
+  "prevEta": "01-31 (Sun)",
+  "prevTt": 4,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -260,14 +255,11 @@
   "eta": "02-10 (Wed)",
   "tt": 14,
   "rotation": "",
-  "prevEtd": "01-26 (Tue)",
+  "prevEtd": "01-27 (Wed)",
   "prevEta": "02-10 (Wed)",
-  "prevTt": 15,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 14,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "MSK",

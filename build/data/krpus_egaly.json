@@ -78,30 +78,36 @@
   "vessel": "CMA CGM ALCESTE",
   "voyage": "PHX0O0W19",
   "service": "BEX2",
-  "etd": "01-01 (Fri)",
+  "etd": "01-02 (Sat)",
   "eta": "01-28 (Thu)",
-  "tt": 27,
+  "tt": 26,
   "rotation": "Busan → Ningbo → Shekou → Singapore → Alexandria",
   "prevEtd": "01-01 (Fri)",
   "prevEta": "01-28 (Thu)",
   "prevTt": 27,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "carrier": "CMA CGM",
   "vessel": "CMA CGM ANTIGONE",
   "voyage": "PHX0Q0W19",
   "service": "BEX2",
-  "etd": "01-09 (Sat)",
-  "eta": "02-04 (Thu)",
+  "etd": "01-10 (Sun)",
+  "eta": "02-05 (Fri)",
   "tt": 26,
   "rotation": "Busan → Ningbo → Shekou → Singapore → Alexandria",
   "prevEtd": "01-09 (Sat)",
   "prevEta": "02-04 (Thu)",
   "prevTt": 26,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "CMA CGM",
@@ -123,15 +129,18 @@
   "vessel": "CMA CGM EUGENIE",
   "voyage": "PHX0U0W19",
   "service": "BEX2",
-  "etd": "01-26 (Tue)",
-  "eta": "02-22 (Mon)",
+  "etd": "01-27 (Wed)",
+  "eta": "02-23 (Tue)",
   "tt": 27,
   "rotation": "Busan → Ningbo → Shekou → Singapore → Alexandria",
   "prevEtd": "01-26 (Tue)",
   "prevEta": "02-22 (Mon)",
   "prevTt": 27,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "CMA CGM",

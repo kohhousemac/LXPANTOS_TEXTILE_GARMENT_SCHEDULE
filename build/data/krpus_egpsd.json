@@ -136,21 +136,6 @@
  },
  {
   "carrier": "MSK",
-  "vessel": "MAERSK VIGO",
-  "voyage": "652S",
-  "service": "Asia Shuttle 5 / MED03",
-  "etd": "12-27 (Sun)",
-  "eta": "01-23 (Sat)",
-  "tt": 27,
-  "rotation": "Busan → Tanjung Pelepas → Port Said East",
-  "prevEtd": "12-27 (Sun)",
-  "prevEta": "01-23 (Sat)",
-  "prevTt": 27,
-  "status": "departed",
-  "changedFields": []
- },
- {
-  "carrier": "MSK",
   "vessel": "MAERSK KINLOSS",
   "voyage": "651E",
   "service": "TP7 / MED03",
@@ -161,6 +146,21 @@
   "prevEtd": "12-27 (Sun)",
   "prevEta": "01-30 (Sat)",
   "prevTt": 34,
+  "status": "departed",
+  "changedFields": []
+ },
+ {
+  "carrier": "MSK",
+  "vessel": "MAERSK VIGO",
+  "voyage": "652S",
+  "service": "Asia Shuttle 5 / MED03",
+  "etd": "12-27 (Sun)",
+  "eta": "01-23 (Sat)",
+  "tt": 27,
+  "rotation": "Busan → Tanjung Pelepas → Port Said East",
+  "prevEtd": "12-27 (Sun)",
+  "prevEta": "01-23 (Sat)",
+  "prevTt": 27,
   "status": "departed",
   "changedFields": []
  },
@@ -278,10 +278,10 @@
   "eta": "03-20 (Sat)",
   "tt": 28,
   "rotation": "Busan → Tanjung Pelepas → Port Said East",
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "status": "new",
+  "prevEtd": "02-20 (Sat)",
+  "prevEta": "03-20 (Sat)",
+  "prevTt": 28,
+  "status": "same",
   "changedFields": []
  }
 ]
