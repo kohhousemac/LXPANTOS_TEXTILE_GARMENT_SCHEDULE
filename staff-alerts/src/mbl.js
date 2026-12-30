@@ -113,6 +113,7 @@ export function normThread(x) {
 const HISTORY_MAX = 14;
 // Vessel tracking (vessel.js, kind "vsl") uses the same chain (2026-12-26 user: "모선 추적도 똑같은 로직으로").
 const baseSubject = (t) => (t.thread && t.thread.subject ? t.thread.subject
+  : t.kind === 'ktg' ? `[LX Pantos] KT&G 선적 전 모선 ${[t.vessel, t.voyage].filter(Boolean).join(' ')} · ${t.pol}${t.pod ? ' → ' + t.pod : ''}`
   : t.kind === 'vsl' ? `[LX Pantos] Vessel ${[t.vessel, t.voyage].filter(Boolean).join(' ')} → ${t.port} — vessel tracking (${carrierEn(t.carrier)})`
   : `[LX Pantos] MBL ${t.mbl}${hblText(t) ? ' / HBL ' + hblText(t) : ''} — arrival tracking (${carrierEn(t.carrier)})`);
 const chainSubject = (t) => ((t.thread && t.thread.subject) || (t.chain && t.chain.last) ? 'RE: ' + baseSubject(t) : baseSubject(t));
@@ -128,7 +129,7 @@ const kstStamp = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 
 export async function chainSend(env, t, heading, sub, body, inline = [], entry = null) {
   const th = chainThread(t);
   const subject = chainSubject(t);
-  const html = frame(heading, sub, body, historyBlock(t, entry && entry.date));
+  const html = frame(heading, sub, body, historyBlock(t, entry && entry.date), t.kind === 'ktg' ? 'KT&amp;G PRE-SHIPMENT' : undefined);
   const res = await sendMail(env, [t.email], subject, html, t.cc || [], inline, th);
   t.chain = { last: res.messageId, ids: [...((t.chain && t.chain.ids) || []), res.messageId].slice(-12), index: th.ownIndex };
   if (entry) {
@@ -184,7 +185,7 @@ const section = (title, inner) => `${gap(22)}<tr><td class="px" style="padding:0
 
 // Full document with charset + viewport (2026-12-18: mails looked broken on phones and some clients).
 // Card is fluid up to 640px; Outlook desktop (Word engine, no max-width) gets a fixed 640 table via MSO comments.
-function frame(heading, sub, body, after = '') {
+function frame(heading, sub, body, after = '', kicker = 'MBL ARRIVAL TRACKING') {
   return `<!doctype html><html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1"><meta name="x-apple-disable-message-reformatting">
 <style>@media only screen and (max-width:620px){.px{padding-left:16px!important;padding-right:16px!important}.outer{padding:0!important}}</style></head>
@@ -197,7 +198,7 @@ function frame(heading, sub, body, after = '') {
 <tr><td class="px" style="padding:18px 28px 16px;border-bottom:1px solid ${LINE}">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
 <td valign="middle"><img src="${LOGO}" alt="LX Pantos" height="24" style="display:block;border:0;height:24px"></td>
-<td valign="middle" align="right" style="${f(11, MUTED, true, 'letter-spacing:1px')}">MBL ARRIVAL TRACKING</td>
+<td valign="middle" align="right" style="${f(11, MUTED, true, 'letter-spacing:1px')}">${kicker}</td>
 </tr></table></td></tr>
 ${gap(24)}<tr><td class="px" style="padding:0 28px">
 <div style="${f(22, INK, true, 'line-height:1.3')}">${heading}</div>
@@ -206,7 +207,7 @@ ${sub ? `<div style="${f(14, '#4a463f', false, 'margin:8px 0 0;line-height:1.55'
 ${body}
 ${gap(26)}<tr><td class="px" style="padding:0 28px 24px">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="border-top:1px solid ${LINE};padding-top:14px;${f(11, '#9a948a', false, 'line-height:1.6')}">
-LX Pantos Textile / Garment Schedule · MBL arrival tracking<br>
+LX Pantos Textile / Garment Schedule · ${kicker === 'MBL ARRIVAL TRACKING' ? 'MBL arrival tracking' : kicker}<br>
 Values are read from the carrier's public tracking page and may change at the carrier's discretion.</td></tr></table>
 </td></tr></table>
 ${after}

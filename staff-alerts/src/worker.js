@@ -10,6 +10,7 @@ import { evaluate, todayKST, isCentralAmerica, routeIsCentralAmerica, isLcl, has
 import { alertMail, sendMail, esc, uploadResultMail } from './mail.js';
 import { handleMbl, tokenOk } from './mbl.js';
 import { handleVessel } from './vessel.js';
+import { handleKtg } from './preship.js';
 import { handleMarket } from './market.js';
 import { handleAuth, loginWithEmpno, accountSession, isAdmin } from './auth.js';
 
@@ -374,6 +375,8 @@ async function handle(request, env, ctx) {
     const admin = who ? isAdmin(env, (await accountSession(request, env))?.empno || '') : false;
     return (await handleMarket(request, env, url, { user: who, admin })) || json({ error: 'not found' }, 404);
   }
+  // KT&G pre-shipment vessel tracking (tracker token or signed-in staff; checked inside).
+  if (url.pathname === '/api/ktg' || url.pathname.startsWith('/api/ktg/')) return handleKtg(request, env, url, { user: await signedIn(request, env), cleanEmails });
   // Who is acting: the e-mail the session cookie was signed for.
   const user = await signedIn(request, env);
   if (!user) return json({ error: 'login' }, 401);

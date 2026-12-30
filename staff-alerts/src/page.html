@@ -150,7 +150,7 @@ td.err{color:var(--bad);font-size:12px}
     <h2><b class="step-no">3</b> Booking list upload (Excel)</h2>
     <p class="muted small" style="margin:0 0 14px">.xlsx, .xls or .csv, any column layout: <b>MBL no.</b>, POL, POD, vessel, voyage (SO no. and memo optional). Each booking is checked by its MBL number. Left out without listing: Central America (Guatemala, Nicaragua), LCL, vessels already sailed, and routes where no other sailing could arrive earlier. You get a result mail listing the other rows that could not be registered. Processed files are deleted from the server; only files still waiting are listed below.</p>
     <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
-      <input type="file" id="upFile" accept=".xlsx,.xls,.csv" style="width:auto">
+      <input type="file" id="upFile" accept=".xlsx,.xls,.csv" style="width:auto;max-width:100%">
       <button class="primary" id="upSend">Upload</button>
     </div>
     <p class="msg small" id="upMsg" style="margin:8px 0 0"></p>
@@ -225,6 +225,27 @@ td.err{color:var(--bad);font-size:12px}
       </div>
       <p class="msg small" id="adMsg" style="margin:8px 0 0"></p>
     </details>
+  </section>
+
+  <section class="card" id="ktgCard">
+    <h2>KT&amp;G 선적 전 모선 관리</h2>
+    <p class="muted small" style="margin:0 0 14px">부킹 리스트를 엑셀로 올리면 <b>매일 09시·15시(KST)</b>에 등록하고, 선사 사이트에서 모선 스케줄을 하루 한 번 확인합니다. ETD·ETA·항차가 바뀌거나 선적항을 스킵할 때만 올린 사람과 아래 담당자에게 메일이 갑니다. 선적항을 출항하면 자동으로 끝납니다.<br>필요한 열(순서·이름 자유): <b>BKG NO, VESSEL / VOYAGE, CARRIER</b>, POD, ETD, ETA. 선적항(POL) 열이 없으면 부산으로 봅니다. 이미 등록된 BKG NO는 건너뛰고 새 건만 추가하니 전체 리스트를 그대로 올려도 됩니다.</p>
+    <label for="kPics">메일 받을 KT&amp;G 담당자 (올린 사람은 자동 포함)</label>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px">
+      <input id="kPics" style="flex:1;min-width:220px" autocapitalize="none" placeholder="name@lxpantos.com, name2@lxpantos.com">
+      <button id="kPicSave">저장</button>
+    </div>
+    <label for="kFile">부킹 리스트 엑셀 (.xlsx, .xls, .csv)</label>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+      <input type="file" id="kFile" accept=".xlsx,.xls,.csv" style="width:auto;max-width:100%">
+      <button class="primary" id="kSend">업로드</button>
+    </div>
+    <p class="msg small" id="kMsg" role="status" style="margin:8px 0 0"></p>
+    <p class="muted small" id="kWait" style="margin:6px 0 0"></p>
+    <div class="tbl" style="margin-top:12px"><table>
+      <thead><tr><th>모선 / 항차</th><th>구간</th><th>부킹</th><th>처음 ETD</th><th>현재 ETD</th><th>ETA</th><th>상태</th><th></th></tr></thead>
+      <tbody id="kList"><tr><td colspan="8" class="muted">—</td></tr></tbody>
+    </table></div>
   </section>
 </main>
 <script>
@@ -332,7 +353,7 @@ async function loadApp() {
   $('adminCard').hidden = !info.admin;
   $('mktCard').hidden = !info.admin;
   if (info.admin) { loadAccess(); loadMarket(); }
-  loadUploads();
+  loadUploads(); loadKtg();
 }
 
 // ---------- 1. customer ----------
@@ -430,6 +451,46 @@ $('upSend').onclick = async () => {
     $('upFile').value = ''; loadUploads();
   } catch (e) { msg.className = 'msg small err'; msg.textContent = e.message; }
   $('upSend').disabled = false;
+};
+
+// ---------- KT&G pre-shipment vessels ----------
+const K_STATE = { departed: '출항 (종료)', stopped: '중단함', not_found: '조회 안 돼 종료', expired: '기간 만료' };
+const kSay = (t, ok) => { $('kMsg').className = 'msg small ' + (ok ? 'ok' : 'err'); $('kMsg').textContent = t; };
+async function loadKtg() {
+  try {
+    const d = await api('/api/ktg');
+    if (document.activeElement !== $('kPics')) $('kPics').value = d.emails.join(', ');
+    $('kWait').textContent = d.uploads.length ? '등록 대기 중: ' + d.uploads.map((u) => `${u.name} (${u.by.split('@')[0]})`).join(', ') : '';
+    $('kList').innerHTML = d.items.map((t) => {
+      const on = t.state === 'active';
+      const late = t.delay ? `<div class="small ${t.delay > 0 ? 'up' : 'down'}">${t.delay > 0 ? t.delay + '일 지연' : -t.delay + '일 앞당겨짐'}</div>` : '';
+      return `<tr${on ? '' : ' class="muted"'}><td><b>${esc(t.vessel)}</b> ${esc(t.voyage)}<div class="muted small">${esc(t.carrier)}</div></td><td>${esc(t.pol)} → ${esc(t.pod || '-')}</td>
+        <td class="small">${t.refs.map((r) => esc(r.bookingNo || r.bl || r.memo)).join('<br>') || '-'}</td><td>${esc(t.firstEtd || '-')}</td><td>${esc(t.etd || '-')}${late}</td><td>${esc(t.eta || '-')}</td>
+        <td>${esc(K_STATE[t.state] || t.status)}<div class="muted small">${esc(t.checkedAt)}</div></td><td>${on ? `<button class="small danger" data-kstop="${esc(t.id)}" data-v="${esc(t.vessel)}">중단</button>` : ''}</td></tr>`;
+    }).join('') || '<tr><td colspan="8" class="muted">추적 중인 모선이 없습니다.</td></tr>';
+  } catch (e) { $('kList').innerHTML = `<tr><td colspan="8" class="msg err">${esc(e.message)}</td></tr>`; }
+}
+$('kPicSave').onclick = async () => {
+  try {
+    const r = await api('/api/ktg/team', { method: 'PUT', body: JSON.stringify({ emails: $('kPics').value }) });
+    $('kPics').value = r.emails.join(', '); kSay('담당자를 저장했습니다.', true);
+  } catch (e) { kSay(e.message); }
+};
+$('kSend').onclick = async () => {
+  const file = $('kFile').files[0];
+  if (!file) return kSay('엑셀 파일을 선택해 주세요.');
+  $('kSend').disabled = true;
+  try {
+    await api('/api/ktg/uploads', { method: 'POST', body: file, headers: { 'x-filename': encodeURIComponent(file.name) } });
+    kSay('올렸습니다. 다음 처리(매일 09시·15시) 때 등록되고 결과 메일이 갑니다.', true);
+    $('kFile').value = ''; loadKtg();
+  } catch (e) { kSay(e.message); }
+  $('kSend').disabled = false;
+};
+$('kList').onclick = async (e) => {
+  const b = e.target.closest('[data-kstop]');
+  if (!b || !confirm(`${b.dataset.v} 추적을 중단할까요?`)) return;
+  try { await api(`/api/ktg/${b.dataset.kstop}/stop`, { method: 'POST' }); loadKtg(); } catch (err) { kSay(err.message); }
 };
 
 // ---------- market rate (admins) ----------
