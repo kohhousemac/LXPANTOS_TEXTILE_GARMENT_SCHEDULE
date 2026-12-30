@@ -113,7 +113,6 @@ export function normThread(x) {
 const HISTORY_MAX = 14;
 // Vessel tracking (vessel.js, kind "vsl") uses the same chain (2026-12-26 user: "모선 추적도 똑같은 로직으로").
 const baseSubject = (t) => (t.thread && t.thread.subject ? t.thread.subject
-  : t.kind === 'ktg' ? `[LX Pantos] KT&G 선적 전 모선 ${[t.vessel, t.voyage].filter(Boolean).join(' ')} · ${t.pol}${t.pod ? ' → ' + t.pod : ''}`
   : t.kind === 'vsl' ? `[LX Pantos] Vessel ${[t.vessel, t.voyage].filter(Boolean).join(' ')} → ${t.port} — vessel tracking (${carrierEn(t.carrier)})`
   : `[LX Pantos] MBL ${t.mbl}${hblText(t) ? ' / HBL ' + hblText(t) : ''} — arrival tracking (${carrierEn(t.carrier)})`);
 const chainSubject = (t) => ((t.thread && t.thread.subject) || (t.chain && t.chain.last) ? 'RE: ' + baseSubject(t) : baseSubject(t));
@@ -129,7 +128,7 @@ const kstStamp = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 
 export async function chainSend(env, t, heading, sub, body, inline = [], entry = null) {
   const th = chainThread(t);
   const subject = chainSubject(t);
-  const html = frame(heading, sub, body, historyBlock(t, entry && entry.date), t.kind === 'ktg' ? 'KT&amp;G PRE-SHIPMENT' : undefined);
+  const html = frame(heading, sub, body, historyBlock(t, entry && entry.date));
   const res = await sendMail(env, [t.email], subject, html, t.cc || [], inline, th);
   t.chain = { last: res.messageId, ids: [...((t.chain && t.chain.ids) || []), res.messageId].slice(-12), index: th.ownIndex };
   if (entry) {

@@ -1,16 +1,17 @@
 // KT&G pre-shipment vessel tracking (2026-12-30): staff upload an Excel list on the staff page; the daily
 // Claude tracker registers the rows, reads each vessel's schedule on the carrier's own site and reports here.
-// A mail goes out only when something changes (ETD / ETA day, voyage, port omitted, not found); tracking
-// ends with a last mail when the vessel leaves the loading port (POL).
+// Changes (ETD / ETA day, voyage, port omitted, not found) go into one notice mail after the Google Sheet is
+// updated; tracking ends when the vessel leaves the loading port (POL).
 //
 // Staff (signed in):         GET /api/ktg, POST /api/ktg/uploads, PUT /api/ktg/team {emails}, POST /api/ktg/<id>/stop
 // Tracker (x-tracker-token): GET /api/ktg/queue → {today, uploads, items, carriers}, GET /api/ktg/uploads/<id>/file
 //   POST /api/ktg/uploads/<id>/process {rows:[{row, vessel, voyage?, carrier, pol? (Busan), pod?, bookingNo?, bl?, cntr?, cutoff?, yard?, bonded?, etd?, eta?, memo?}], skipped:[{row, vessel, reason}]}
+//   POST /api/ktg/notify {sheetUrl} → one "sheet updated" mail with the news since the last one
 //   POST /api/ktg/<id>/report {status, voyage?, etd?, atd?, eta?, summary?, sourceUrl?}
-// KV: "k:<id>" trackings, "kup:<id>" / "kupf:<id>" waiting uploads, "kteam" PIC list.
+// KV: "k:<id>" trackings, "kup:<id>" / "kupf:<id>" waiting uploads, "kn:<id>" news not mailed yet, "kteam" PIC list.
 
 import { esc, sendMail } from './mail.js';
-import { CARRIERS, json, tokenOk, kstDate, dayDiff, carrierEn, chainSend, frame, section, kv, f, gap, pill, RED, INK, MUTED, LINE, SOFT, KEEP_DONE_DAYS } from './mbl.js';
+import { CARRIERS, json, tokenOk, kstDate, dayDiff, frame, section, f, gap, RED, INK, KEEP_DONE_DAYS } from './mbl.js';
 
 const UPLOAD_MAX = 5 * 1024 * 1024;
 const NOT_FOUND_STOP = 5;
@@ -24,7 +25,6 @@ const date = (v) => (/^\d{4}-\d{2}-\d{2}( \d{2}:\d{2})?$/.test(clip(v, 16)) ? cl
 const vname = (t) => [t.vessel, t.voyage].filter(Boolean).join(' ');
 const keyOf = (t) => [t.vessel, t.voyage, t.pol, t.pod].map((x) => String(x || '').toUpperCase().replace(/\s+/g, '')).join('|');
 const stamp = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 16).replace('T', ' ');
-const md = (v) => esc(String(v).slice(5, 10).replace('-', '/'));
 
 async function listKv(env, prefix) {
   const out = [];
@@ -73,42 +73,31 @@ export function applyReport(t, r, now = Date.now()) {
   return notes;
 }
 
-async function changeMail(env, t, notes) {
-  const r = t.last, g = t.good || {}, first = t.first || {};
-  const cell = (now, was) => `${esc(now || '-')}${was && now && dayDiff(was, now) ? ` <span style="${f(12, MUTED)}">(처음 <s>${esc(was)}</s>)</span>` : ''}`;
-  const done = r.status === 'departed';
-  const color = done ? '#1f7a50' : '#c0392b', bg = done ? '#e2f3ea' : '#fbe6e3';
-  const body = `${gap(14)}<tr><td class="px" style="padding:0 28px">${pill(esc(STATUS[r.status]), color, bg)}${gapDiv}
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="${bg}" style="background:${bg};border-left:4px solid ${color};padding:10px 14px;${f(15, color, true, 'line-height:1.6')}">${notes.map(esc).join('<br>')}</td></tr></table></td></tr>
-${section('모선 일정', kv([
-    ['모선 / 항차', esc([t.vessel, g.voyage || t.voyage].filter(Boolean).join(' '))],
-    ['선사', esc(carrierEn(t.carrier))],
-    ['구간', esc([t.pol, t.pod].filter(Boolean).join(' → '))],
-    [r.atd ? 'ATD (출항)' : 'ETD', cell(r.atd || g.etd, first.etd)],
-    ['ETA', cell(g.eta, first.eta)],
-  ]))}
-${section(`해당 부킹 ${t.refs.length}건`, `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid ${LINE}"><tr bgcolor="${SOFT}">${['부킹번호', 'B/L 번호', '메모'].map((h) => `<td style="padding:8px 12px;${f(11, MUTED, true)}">${h}</td>`).join('')}</tr>
-${t.refs.map((x) => `<tr>${[x.bookingNo, x.bl, x.memo].map((v) => `<td style="padding:8px 12px;border-top:1px solid ${LINE};${f(13, INK)}">${esc(v || '-')}</td>`).join('')}</tr>`).join('')}</table>`)}
-${gap(8)}<tr><td class="px" style="padding:0 28px;${f(12, MUTED)}">확인 ${esc(r.checkedAt)} KST${r.sourceUrl ? ` · <a href="${esc(r.sourceUrl)}" style="color:${RED};text-decoration:none;font-weight:bold">선사 화면 &rarr;</a>` : ''}<br>매일 확인하고, 일정이 바뀔 때만 메일을 보냅니다.</td></tr>`;
-  const heading = esc(vname(t));
-  t.cc = (await team(env)).filter((e) => e !== t.email);
-  await chainSend(env, t, heading, esc(r.summary || ''), body, [], { date: kstDate(), when: r.checkedAt, heading, sub: esc(r.summary || ''), body });
-}
-const gapDiv = '<div style="font-size:0;line-height:0;height:10px">&nbsp;</div>';
+// News waits in "kn:<id>" until the daily task has updated the Google Sheet; then one mail tells everyone
+// (2026-12-31 user: "구글시트를 업데이트 하고 업데이트 되었다고 메일만").
+const addNews = (env, n) => { const id = crypto.randomUUID(); return env.BOOKINGS.put('kn:' + id, JSON.stringify({ id, ...n }), { expirationTtl: 30 * 86400 }); };
 
-async function resultMail(env, u, res) {
-  const list = (rows) => `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid ${LINE}">${rows.map((c, i) => `<tr>${c.map((v) => `<td style="padding:8px 12px;${i ? `border-top:1px solid ${LINE};` : ''}${f(13)}">${esc(v)}</td>`).join('')}</tr>`).join('')}</table>`;
-  const html = frame(`새 부킹 ${res.added}건 추가 · 기존 ${res.repeated}건 유지`, `${esc(u.name)} — 매일 선사 스케줄을 확인하고, 선적항을 출항할 때까지 일정이 바뀌면 메일을 보냅니다.`,
-    (res.vessels.length ? section('등록된 모선', list(res.vessels.map((t) => [vname(t), `${t.pol} → ${t.pod || '-'}`, `ETD ${t.fileEtd || '-'}`, `부킹 ${t.refs.length}건`]))) : '')
-    + (res.moved.length ? section('모선이 바뀐 부킹', list(res.moved.map((m) => [m]))) : '')
-    + (res.errors.length ? section('등록 안 됨', list(res.errors.map((e) => [`${e.row}행`, e.vessel || '-', e.reason]))) : ''), '', 'KT&amp;G PRE-SHIPMENT');
-  await sendMail(env, [u.by], `[LX Pantos] KT&G 선적 전 모선 등록 결과 — 새 부킹 ${res.added}건 (${u.name})`, html);
+async function notify(env, sheetUrl) {
+  const news = await listKv(env, 'kn:');
+  if (!news.length) return json({ ok: true, mailed: false });
+  const added = news.reduce((n, x) => n + (x.added || 0), 0);
+  const changes = news.flatMap((x) => x.changes || []), errors = news.flatMap((x) => x.errors || []);
+  if (added || changes.length || errors.length) {
+    const to = [...new Set(news.map((x) => x.by))], cc = (await team(env)).filter((e) => !to.includes(e));
+    const lines = (rows) => `<div style="${f(13, INK, false, 'line-height:1.8')}">${rows.map(esc).join('<br>')}</div>`;
+    const html = frame('KT&amp;G 구글 시트가 업데이트되었습니다', `새 부킹 ${added}건 · 일정 변경 ${changes.length}건`,
+      `${gap(16)}<tr><td class="px" style="padding:0 28px"><a href="${esc(sheetUrl)}" style="${f(15, RED, true)}">구글 시트 열기 &rarr;</a></td></tr>`
+      + (changes.length ? section('일정 변경', lines(changes)) : '') + (errors.length ? section('등록 안 됨', lines(errors)) : ''), '', 'KT&amp;G PRE-SHIPMENT');
+    await sendMail(env, to, `[LX Pantos] KT&G 구글 시트 업데이트 — 새 부킹 ${added}건, 일정 변경 ${changes.length}건`, html, cc);
+  }
+  for (const x of news) await env.BOOKINGS.delete('kn:' + x.id);
+  return json({ ok: true, mailed: !!(added || changes.length || errors.length), added, changes: changes.length, errors: errors.length });
 }
 
 export async function handleKtg(request, env, url, { user, cleanEmails }) {
   const p = url.pathname, m = request.method;
   // ----- tracker -----
-  if (p === '/api/ktg/queue' || /^\/api\/ktg\/uploads\/./.test(p) || /\/report$/.test(p)) {
+  if (p === '/api/ktg/queue' || p === '/api/ktg/notify' || /^\/api\/ktg\/uploads\/./.test(p) || /\/report$/.test(p)) {
     if (!tokenOk(request, env)) return json({ error: 'forbidden' }, 403);
     if (p === '/api/ktg/queue' && m === 'GET') {
       const items = [], all = await listKv(env, 'k:');
@@ -118,6 +107,11 @@ export async function handleKtg(request, env, url, { user, cleanEmails }) {
         items.push({ id: t.id, vessel: t.vessel, voyage: t.good?.voyage || t.voyage, carrier: t.carrier, pol: t.pol, pod: t.pod, etd: t.good?.etd || t.fileEtd, eta: t.good?.eta || t.fileEta, last: t.last, reportedToday: t.lastDate === kstDate() });
       }
       return json({ today: kstDate(), uploads: await listKv(env, 'kup:'), items, sheet: sheetRows(all), carriers: Object.keys(CARRIERS) });
+    }
+    if (p === '/api/ktg/notify' && m === 'POST') {
+      const { sheetUrl } = (await request.json().catch(() => null)) || {};
+      if (!/^https:\/\/docs\.google\.com\/spreadsheets\/d\/[\w-]+/.test(sheetUrl || '')) return json({ error: 'sheetUrl must be a Google Sheets link' }, 400);
+      return notify(env, sheetUrl);
     }
     const u = /^\/api\/ktg\/uploads\/([0-9a-f-]{36})\/(file|process)$/.exec(p);
     if (u) {
@@ -142,9 +136,9 @@ export async function handleKtg(request, env, url, { user, cleanEmails }) {
       if (r.status === 'scheduled' && !r.etd) return json({ error: 'etd (YYYY-MM-DD or YYYY-MM-DD HH:MM) is required for scheduled' }, 400);
       const notes = applyReport(t, r);
       t.lastDate = kstDate();
-      if (notes.length) await changeMail(env, t, notes);   // before saving: a failed mail can be reported again
+      if (notes.length) await addNews(env, { by: t.email, changes: [`${vname(t)}: ${notes.join(' / ')}`] });
       await put(env, t);
-      return json({ ok: true, mailed: notes.length > 0, notes, state: t.state });
+      return json({ ok: true, notes, state: t.state });
     }
     return json({ error: 'not found' }, 404);
   }
@@ -244,10 +238,9 @@ async function processUpload(env, u, body) {
   const all = await listKv(env, 'k:');
   const { vessels, changed, added, repeated, moved } = mergeRows(all, body.rows.slice(0, 1000), u.by, errors);
   for (const t of changed) await put(env, t);
+  if (added || moved.length || errors.length) await addNews(env, { by: u.by, added, changes: moved.map((x) => `모선 변경 ${x}`), errors: errors.map((e) => `${u.name} ${e.row}행 ${e.vessel}: ${e.reason}`) });
   // Record first, bytes second: once the record is gone a retry gets 404 and can't register twice.
   await env.BOOKINGS.delete('kup:' + u.id);
   await env.BOOKINGS.delete('kupf:' + u.id);
-  let mailed = true;
-  try { await resultMail(env, u, { vessels, errors, added, repeated, moved }); } catch (e) { mailed = false; console.error('ktg result mail', e); }
-  return json({ ok: true, mailed, added, repeated, moved, vessels: vessels.map((t) => ({ id: t.id, vessel: vname(t), refs: t.refs.length })), errors });
+  return json({ ok: true, added, repeated, moved, vessels: vessels.map((t) => ({ id: t.id, vessel: vname(t), refs: t.refs.length })), errors });
 }
