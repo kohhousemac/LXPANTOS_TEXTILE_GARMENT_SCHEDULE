@@ -55,7 +55,8 @@ test('re-uploading the list: known bookings stay, new ones are added, a changed 
   all[0].good = { etd: '2027-01-08', voyage: '2702W' };
   r = mergeRows(all, [row({ bookingNo: 'b1 ' }), row({ bookingNo: 'B2', voyage: '2702W' }), row({ bookingNo: 'B3' })], 'other@x', e, now);
   assert.deepEqual([r.added, r.repeated, r.moved.length], [1, 2, 0]);
-  assert.equal(sheetRows(all).find((x) => x[0] === 'B1')[5], '2027-01-08');
+  assert.equal(sheetRows(all).find((x) => x[0] === 'B1')[10], '2027-01-08');
+  assert.match(sheetRows(all).find((x) => x[0] === 'B1')[12], /항차 2702W/);
   r = mergeRows(all, [row({ bookingNo: 'B3', vessel: 'HMM GDANSK', carrier: 'HMM' })], 'other@x', e, now);
   assert.deepEqual([r.added, r.moved.length, all[1].state, sheetRows(all).length], [0, 1, 'stopped', 3]);
   all[0].state = 'departed';

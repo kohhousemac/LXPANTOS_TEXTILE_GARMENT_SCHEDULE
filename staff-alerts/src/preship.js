@@ -6,6 +6,7 @@
 // Staff (signed in):         GET /api/ktg, POST /api/ktg/uploads, PUT /api/ktg/team {emails}, POST /api/ktg/<id>/stop
 // Tracker (x-tracker-token): GET /api/ktg/queue → {today, uploads, items, carriers}, GET /api/ktg/uploads/<id>/file
 //   POST /api/ktg/uploads/<id>/process {rows:[{row, vessel, voyage?, carrier, pol? (Busan), pod?, bookingNo?, bl?, cntr?, cutoff?, yard?, bonded?, etd?, eta?, memo?}], skipped:[{row, vessel, reason}]}
+//   POST /api/ktg/rows {rows} → same rows, read from the Google Sheet
 //   POST /api/ktg/notify {sheetUrl} → one "sheet updated" mail with the news since the last one
 //   POST /api/ktg/<id>/report {status, voyage?, etd?, atd?, eta?, summary?, sourceUrl?}
 // KV: "k:<id>" trackings, "kup:<id>" / "kupf:<id>" waiting uploads, "kn:<id>" news not mailed yet, "kteam" PIC list.
@@ -83,7 +84,9 @@ async function notify(env, sheetUrl) {
   const added = news.reduce((n, x) => n + (x.added || 0), 0);
   const changes = news.flatMap((x) => x.changes || []), errors = news.flatMap((x) => x.errors || []);
   if (added || changes.length || errors.length) {
-    const to = [...new Set(news.map((x) => x.by))], cc = (await team(env)).filter((e) => !to.includes(e));
+    const pics = await team(env), by = [...new Set(news.map((x) => x.by).filter(Boolean))];
+    const to = by.length ? by : pics, cc = pics.filter((e) => !to.includes(e));
+    if (!to.length) return json({ ok: true, mailed: false, reason: 'no PIC saved on the staff page' });   // news stays
     const lines = (rows) => `<div style="${f(13, INK, false, 'line-height:1.8')}">${rows.map(esc).join('<br>')}</div>`;
     const html = frame('KT&amp;G 구글 시트가 업데이트되었습니다', `새 부킹 ${added}건 · 일정 변경 ${changes.length}건`,
       `${gap(16)}<tr><td class="px" style="padding:0 28px"><a href="${esc(sheetUrl)}" style="${f(15, RED, true)}">구글 시트 열기 &rarr;</a></td></tr>`
@@ -97,7 +100,7 @@ async function notify(env, sheetUrl) {
 export async function handleKtg(request, env, url, { user, cleanEmails }) {
   const p = url.pathname, m = request.method;
   // ----- tracker -----
-  if (p === '/api/ktg/queue' || p === '/api/ktg/notify' || /^\/api\/ktg\/uploads\/./.test(p) || /\/report$/.test(p)) {
+  if (p === '/api/ktg/queue' || p === '/api/ktg/notify' || p === '/api/ktg/rows' || /^\/api\/ktg\/uploads\/./.test(p) || /\/report$/.test(p)) {
     if (!tokenOk(request, env)) return json({ error: 'forbidden' }, 403);
     if (p === '/api/ktg/queue' && m === 'GET') {
       const items = [], all = await listKv(env, 'k:');
@@ -107,6 +110,17 @@ export async function handleKtg(request, env, url, { user, cleanEmails }) {
         items.push({ id: t.id, vessel: t.vessel, voyage: t.good?.voyage || t.voyage, carrier: t.carrier, pol: t.pol, pod: t.pod, etd: t.good?.etd || t.fileEtd, eta: t.good?.eta || t.fileEta, last: t.last, reportedToday: t.lastDate === kstDate() });
       }
       return json({ today: kstDate(), uploads: await listKv(env, 'kup:'), items, sheet: sheetRows(all), carriers: Object.keys(CARRIERS) });
+    }
+    // Rows staff typed straight into the Google Sheet, sent on every run. Bad rows are only returned (the task
+    // writes the reason next to the row), or the same error would be mailed twice a day.
+    if (p === '/api/ktg/rows' && m === 'POST') {
+      const b = await request.json().catch(() => null);
+      if (!Array.isArray(b?.rows)) return json({ error: 'rows[] is required' }, 400);
+      const errors = [];
+      const { changed, added, repeated, moved } = mergeRows(await listKv(env, 'k:'), b.rows.slice(0, 1000), '', errors);
+      for (const t of changed) await put(env, t);
+      if (added || moved.length) await addNews(env, { by: '', added, changes: moved.map((x) => `모선 변경 ${x}`) });
+      return json({ ok: true, added, repeated, moved, errors });
     }
     if (p === '/api/ktg/notify' && m === 'POST') {
       const { sheetUrl } = (await request.json().catch(() => null)) || {};
@@ -228,9 +242,14 @@ export function mergeRows(all, rows, by, errors, now = Date.now()) {
   return { vessels: [...vessels], changed: [...changed], added, repeated, moved };
 }
 
-// One line per booking, in the column order of the KT&G Google Sheet (the daily task copies them there).
+// One line per booking for the KT&G Google Sheet: the ten columns as registered, then Revised ETD, Revised ETA
+// (what the carrier shows now, '' until read) and the tracking status. The daily task copies them there.
+const statusText = (t) => (t.state === 'departed' ? '출항 완료' : t.state !== 'active' ? '추적 종료'
+  : !t.last ? '첫 확인 전' : `${STATUS[t.last.status]} (${t.last.checkedAt} 확인)`)
+  + (t.good?.voyage && t.voyage && t.good.voyage.replace(/\s+/g, '') !== t.voyage ? ` · 항차 ${t.good.voyage}` : '');
 export const sheetRows = (all) => all.flatMap((t) => t.refs.filter((r) => r.bookingNo).map((r) => [r.bookingNo, r.cntr || '',
-  [t.vessel, t.good?.voyage || t.voyage].filter(Boolean).join(' / '), t.pod, r.cutoff || '', t.good?.etd || t.fileEtd || '', t.good?.eta || t.fileEta || '', t.carrier, r.yard || '', r.bonded || '']));
+  [t.vessel, t.voyage].filter(Boolean).join(' / '), t.pod, r.cutoff || '', t.fileEtd || '', t.fileEta || '', t.carrier, r.yard || '', r.bonded || '',
+  t.good?.etd || '', t.good?.eta || '', statusText(t)]));
 
 async function processUpload(env, u, body) {
   if (!body || !Array.isArray(body.rows)) return json({ error: 'rows[] is required' }, 400);
