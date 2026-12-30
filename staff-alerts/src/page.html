@@ -207,26 +207,6 @@ td.err{color:var(--bad);font-size:12px}
     </details>
   </section>
 
-  <section class="card" id="adminCard" hidden>
-    <details id="adminBox">
-      <summary><h2>Staff access</h2><span class="arrow"><span class="lbl"></span><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></summary>
-      <p class="muted small" style="margin:12px 0 14px">Only people listed here can sign in. New accounts start with password <b id="adInit">0000</b> and must set their own at the first sign-in. "Reset" puts it back to the initial password.</p>
-      <div id="adReqs"></div>
-      <div class="tbl"><table>
-        <thead><tr><th>Employee No.</th><th>Name</th><th>E-mail</th><th>Status</th><th></th></tr></thead>
-        <tbody id="adList"></tbody>
-      </table></div>
-      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;align-items:center">
-        <input id="adEmp" placeholder="Employee No." style="width:130px" inputmode="numeric">
-        <input id="adName" placeholder="Name" style="width:140px">
-        <input id="adEmail" placeholder="name@lxpantos.com" style="width:220px" autocapitalize="none">
-        <label class="small"><input type="checkbox" id="adNotify" checked> E-mail them</label>
-        <button id="adAdd">Add</button>
-      </div>
-      <p class="msg small" id="adMsg" style="margin:8px 0 0"></p>
-    </details>
-  </section>
-
   <section class="card" id="ktgCard">
     <h2>KT&amp;G 선적 전 모선 관리</h2>
     <p class="muted small" style="margin:0 0 14px">부킹 리스트를 엑셀로 올리면 <b>매일 09시·15시(KST)</b>에 등록하고, 선사 사이트에서 모선 스케줄을 하루 한 번 확인합니다. ETD·ETA·항차가 바뀌거나 선적항을 스킵할 때만 올린 사람과 아래 담당자에게 메일이 갑니다. 선적항을 출항하면 자동으로 끝납니다.<br>필요한 열(순서·이름 자유): <b>BKG NO, VESSEL / VOYAGE, CARRIER</b>, POD, ETD, ETA. 선적항(POL) 열이 없으면 부산으로 봅니다. 이미 등록된 BKG NO는 건너뛰고 새 건만 추가하니 전체 리스트를 그대로 올려도 됩니다.</p>
@@ -246,6 +226,26 @@ td.err{color:var(--bad);font-size:12px}
       <thead><tr><th>모선 / 항차</th><th>구간</th><th>부킹</th><th>처음 ETD</th><th>현재 ETD</th><th>ETA</th><th>상태</th><th></th></tr></thead>
       <tbody id="kList"><tr><td colspan="8" class="muted">—</td></tr></tbody>
     </table></div>
+  </section>
+
+  <section class="card" id="adminCard" hidden>
+    <details id="adminBox">
+      <summary><h2>Staff access</h2><span class="arrow"><span class="lbl"></span><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></summary>
+      <p class="muted small" style="margin:12px 0 14px">Only people listed here can sign in. New accounts start with password <b id="adInit">0000</b> and must set their own at the first sign-in. "Reset" puts it back to the initial password.</p>
+      <div id="adReqs"></div>
+      <div class="tbl"><table>
+        <thead><tr><th>Employee No.</th><th>Name</th><th>E-mail</th><th>Status</th><th></th></tr></thead>
+        <tbody id="adList"></tbody>
+      </table></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;align-items:center">
+        <input id="adEmp" placeholder="Employee No." style="width:130px" inputmode="numeric">
+        <input id="adName" placeholder="Name" style="width:140px">
+        <input id="adEmail" placeholder="name@lxpantos.com" style="width:220px" autocapitalize="none">
+        <label class="small"><input type="checkbox" id="adNotify" checked> E-mail them</label>
+        <button id="adAdd">Add</button>
+      </div>
+      <p class="msg small" id="adMsg" style="margin:8px 0 0"></p>
+    </details>
   </section>
 </main>
 <script>
