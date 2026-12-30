@@ -285,13 +285,16 @@
   "voyage": "2703N",
   "service": "CJV3",
   "etd": "01-25 (Mon)",
-  "eta": "01-28 (Thu)",
-  "tt": 3,
+  "eta": "01-29 (Fri)",
+  "tt": 4,
   "prevEtd": "01-25 (Mon)",
   "prevEta": "01-28 (Thu)",
   "prevTt": 3,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "SITC",

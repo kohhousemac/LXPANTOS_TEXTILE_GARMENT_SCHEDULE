@@ -221,23 +221,6 @@
   "changedFields": []
  },
  {
-  "carrier": "HEUNG-A / NAMSUNG / SINOKOR",
-  "vessel": "KMTC XIAMEN",
-  "voyage": "2610N",
-  "service": "ANX",
-  "etd": "01-03 (Sun)",
-  "eta": "01-19 (Tue)",
-  "tt": 16,
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": "HEUNG-A/SINOKOR 01-04→01-19",
-  "prevEtd": "01-03 (Sun)",
-  "prevEta": "01-19 (Tue)",
-  "prevTt": 16,
-  "status": "same",
-  "changedFields": []
- },
- {
   "carrier": "HEUNG-A / SINOKOR",
   "vessel": "HOCHIMINH VOYAGER",
   "voyage": "2611N",
@@ -255,6 +238,26 @@
   "changedFields": [
    "etd",
    "eta"
+  ]
+ },
+ {
+  "carrier": "HEUNG-A / NAMSUNG / SINOKOR",
+  "vessel": "KMTC XIAMEN",
+  "voyage": "2610N",
+  "service": "ANX",
+  "etd": "01-04 (Mon)",
+  "eta": "01-19 (Tue)",
+  "tt": 15,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "prevEtd": "01-03 (Sun)",
+  "prevEta": "01-19 (Tue)",
+  "prevTt": 16,
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
   ]
  },
  {
@@ -393,15 +396,15 @@
   "vessel": "STARSHIP JUPITER",
   "voyage": "2610N",
   "service": "ANX",
-  "etd": "01-15 (Fri)",
+  "etd": "01-16 (Sat)",
   "eta": "01-30 (Sat)",
-  "tt": 15,
+  "tt": 14,
   "closedCarriers": null,
   "bookingClosed": false,
-  "altDates": "HEUNG-A/SINOKOR 01-16→01-30",
-  "prevEtd": "01-16 (Sat)",
+  "altDates": null,
+  "prevEtd": "01-15 (Fri)",
   "prevEta": "01-30 (Sat)",
-  "prevTt": 14,
+  "prevTt": 15,
   "status": "changed",
   "changedFields": [
    "etd",

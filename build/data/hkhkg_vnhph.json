@@ -143,17 +143,21 @@
   "vessel": "STAR FRONTIER",
   "voyage": "2701S",
   "service": "IHS1",
-  "etd": "01-20 (Wed)",
-  "eta": "01-21 (Thu)",
-  "tt": 1,
+  "etd": "01-23 (Sat)",
+  "eta": "01-25 (Mon)",
+  "tt": 2,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
   "prevEtd": "01-20 (Wed)",
   "prevEta": "01-21 (Thu)",
   "prevTt": 1,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "KMTC",

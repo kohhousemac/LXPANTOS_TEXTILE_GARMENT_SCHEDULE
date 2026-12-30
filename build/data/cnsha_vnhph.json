@@ -420,23 +420,6 @@
  },
  {
   "carrier": "SITC",
-  "vessel": "SITC YIHE",
-  "voyage": "2702S",
-  "service": "CJV6",
-  "etd": "01-23 (Sat)",
-  "eta": "01-28 (Thu)",
-  "tt": 5,
-  "prevEtd": "01-22 (Fri)",
-  "prevEta": "01-28 (Thu)",
-  "prevTt": 6,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
- },
- {
-  "carrier": "SITC",
   "vessel": "SITC SHIDAO",
   "voyage": "2702S",
   "service": "VTX7",
@@ -448,6 +431,24 @@
   "prevTt": 3,
   "status": "same",
   "changedFields": []
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "SITC YIHE",
+  "voyage": "2702S",
+  "service": "CJV6",
+  "etd": "01-24 (Sun)",
+  "eta": "01-30 (Sat)",
+  "tt": 6,
+  "prevEtd": "01-23 (Sat)",
+  "prevEta": "01-28 (Thu)",
+  "prevTt": 5,
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "SITC",
@@ -541,14 +542,17 @@
   "vessel": "HF LUCKY",
   "voyage": "2704S",
   "service": "CJV3",
-  "etd": "02-02 (Tue)",
+  "etd": "02-03 (Wed)",
   "eta": "02-07 (Sun)",
-  "tt": 5,
+  "tt": 4,
   "prevEtd": "02-02 (Tue)",
   "prevEta": "02-07 (Sun)",
   "prevTt": 5,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "carrier": "SITC",

@@ -223,20 +223,5 @@
   "prevTt": 20,
   "status": "same",
   "changedFields": []
- },
- {
-  "carrier": "WHL",
-  "vessel": "WAN HAI A05",
-  "voyage": "E020",
-  "service": "AP1",
-  "etd": "01-27 (Wed)",
-  "eta": "02-21 (Sun)",
-  "tt": 25,
-  "rotation": "Haiphong → Los Angeles",
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "status": "new",
-  "changedFields": []
  }
 ]

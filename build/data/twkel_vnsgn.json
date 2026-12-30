@@ -57,20 +57,6 @@
  },
  {
   "carrier": "WHL",
-  "vessel": "WAN HAI 291",
-  "voyage": "S073",
-  "service": "Japan Kansai-Vietnam Service",
-  "etd": "12-31 (Thu)",
-  "eta": "01-04 (Mon)",
-  "tt": 4,
-  "prevEtd": "12-31 (Thu)",
-  "prevEta": "01-04 (Mon)",
-  "prevTt": 4,
-  "status": "same",
-  "changedFields": []
- },
- {
-  "carrier": "WHL",
   "vessel": "WAN HAI 308",
   "voyage": "S065",
   "service": "Korea-Vietnam Service",

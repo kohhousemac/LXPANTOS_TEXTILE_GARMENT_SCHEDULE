@@ -200,14 +200,17 @@
   "voyage": "2703N",
   "service": "CJV6",
   "etd": "01-23 (Sat)",
-  "eta": "02-06 (Sat)",
-  "tt": 14,
+  "eta": "02-07 (Sun)",
+  "tt": 15,
   "rotation": "",
   "prevEtd": "01-23 (Sat)",
   "prevEta": "02-06 (Sat)",
   "prevTt": 14,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "MSK",
@@ -247,15 +250,18 @@
   "vessel": "SITC YIHE",
   "voyage": "2703N",
   "service": "CJV6",
-  "etd": "01-27 (Wed)",
+  "etd": "01-29 (Fri)",
   "eta": "02-11 (Thu)",
-  "tt": 15,
+  "tt": 13,
   "rotation": "",
   "prevEtd": "01-27 (Wed)",
   "prevEta": "02-11 (Thu)",
   "prevTt": 15,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "carrier": "MSK",

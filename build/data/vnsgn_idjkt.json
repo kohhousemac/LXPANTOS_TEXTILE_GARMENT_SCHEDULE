@@ -396,16 +396,19 @@
   "voyage": "2703S",
   "service": "CMI2",
   "etd": "01-31 (Sun)",
-  "eta": "02-02 (Tue)",
-  "tt": 2,
+  "eta": "02-03 (Wed)",
+  "tt": 3,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
   "prevEtd": "01-31 (Sun)",
   "prevEta": "02-02 (Tue)",
   "prevTt": 2,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "GSL",
@@ -430,16 +433,19 @@
   "voyage": "2701S",
   "service": "ANX",
   "etd": "02-05 (Fri)",
-  "eta": "02-10 (Wed)",
-  "tt": 5,
+  "eta": "02-11 (Thu)",
+  "tt": 6,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
   "prevEtd": "02-05 (Fri)",
   "prevEta": "02-10 (Wed)",
   "prevTt": 5,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "SITC",

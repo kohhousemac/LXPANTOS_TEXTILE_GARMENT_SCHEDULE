@@ -164,14 +164,17 @@
   "vessel": "SITC YUANHE",
   "voyage": "2702S",
   "service": "CJV4",
-  "etd": "01-19 (Tue)",
-  "eta": "01-24 (Sun)",
+  "etd": "01-20 (Wed)",
+  "eta": "01-25 (Mon)",
   "tt": 5,
   "prevEtd": "01-19 (Tue)",
   "prevEta": "01-24 (Sun)",
   "prevTt": 5,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "SITC",

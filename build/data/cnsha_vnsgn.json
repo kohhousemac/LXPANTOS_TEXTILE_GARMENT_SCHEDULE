@@ -225,6 +225,23 @@
  },
  {
   "carrier": "SITC",
+  "vessel": "SUNRISE DRAGON",
+  "voyage": "2630S",
+  "service": "VTX2",
+  "etd": "01-01 (Fri)",
+  "eta": "01-06 (Wed)",
+  "tt": 5,
+  "prevEtd": "01-02 (Sat)",
+  "prevEta": "01-07 (Thu)",
+  "prevTt": 5,
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
+ },
+ {
+  "carrier": "SITC",
   "vessel": "SITC MACAO",
   "voyage": "2628S",
   "service": "CVS2",
@@ -236,23 +253,6 @@
   "prevTt": 5,
   "status": "same",
   "changedFields": []
- },
- {
-  "carrier": "SITC",
-  "vessel": "SUNRISE DRAGON",
-  "voyage": "2630S",
-  "service": "VTX2",
-  "etd": "01-02 (Sat)",
-  "eta": "01-07 (Thu)",
-  "tt": 5,
-  "prevEtd": "01-02 (Sat)",
-  "prevEta": "01-06 (Wed)",
-  "prevTt": 4,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
  },
  {
   "carrier": "EMC",
@@ -311,20 +311,6 @@
   "changedFields": []
  },
  {
-  "carrier": "SITC",
-  "vessel": "SITC SHANDONG",
-  "voyage": "2628S",
-  "service": "VTX3",
-  "etd": "01-11 (Mon)",
-  "eta": "01-20 (Wed)",
-  "tt": 9,
-  "prevEtd": "01-11 (Mon)",
-  "prevEta": "01-20 (Wed)",
-  "prevTt": 9,
-  "status": "same",
-  "changedFields": []
- },
- {
   "carrier": "EMC",
   "vessel": "UNI-POPULAR",
   "voyage": "0406-522S",
@@ -363,20 +349,6 @@
   "prevEtd": "01-15 (Fri)",
   "prevEta": "01-22 (Fri)",
   "prevTt": 7,
-  "status": "same",
-  "changedFields": []
- },
- {
-  "carrier": "SITC",
-  "vessel": "SITC FUJIAN",
-  "voyage": "2702S",
-  "service": "VTX3",
-  "etd": "01-16 (Sat)",
-  "eta": "01-25 (Mon)",
-  "tt": 9,
-  "prevEtd": "01-16 (Sat)",
-  "prevEta": "01-25 (Mon)",
-  "prevTt": 9,
   "status": "same",
   "changedFields": []
  },
@@ -456,14 +428,14 @@
   "voyage": "2702S",
   "service": "VTX1",
   "etd": "01-27 (Wed)",
-  "eta": "01-31 (Sun)",
-  "tt": 4,
-  "prevEtd": "01-26 (Tue)",
+  "eta": "02-01 (Mon)",
+  "tt": 5,
+  "prevEtd": "01-27 (Wed)",
   "prevEta": "01-31 (Sun)",
-  "prevTt": 5,
+  "prevTt": 4,
   "status": "changed",
   "changedFields": [
-   "etd",
+   "eta",
    "tt"
   ]
  },
@@ -552,6 +524,20 @@
   "prevEta": "02-12 (Fri)",
   "prevTt": 7,
   "status": "same",
+  "changedFields": []
+ },
+ {
+  "carrier": "EMC",
+  "vessel": "EVER CENTER",
+  "voyage": "0410-095S",
+  "service": "JCH",
+  "etd": "02-10 (Wed)",
+  "eta": "02-17 (Wed)",
+  "tt": 7,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "status": "new",
   "changedFields": []
  },
  {

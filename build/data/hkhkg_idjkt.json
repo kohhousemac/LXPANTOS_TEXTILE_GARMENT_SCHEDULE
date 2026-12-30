@@ -107,16 +107,19 @@
   "voyage": "2701S",
   "service": "KIS1",
   "etd": "01-21 (Thu)",
-  "eta": "01-27 (Wed)",
-  "tt": 6,
+  "eta": "01-28 (Thu)",
+  "tt": 7,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
   "prevEtd": "01-21 (Thu)",
   "prevEta": "01-27 (Wed)",
   "prevTt": 6,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "KMTC",
