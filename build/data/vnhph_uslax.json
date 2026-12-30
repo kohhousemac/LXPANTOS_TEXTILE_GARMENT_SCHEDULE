@@ -1,21 +1,6 @@
 [
  {
   "carrier": "MSC",
-  "vessel": "EXPRESS ROME",
-  "voyage": "GQ647N",
-  "service": "PEARL",
-  "etd": "11-25 (Wed)",
-  "eta": "12-15 (Tue)",
-  "tt": 20,
-  "rotation": "Haiphong → Yantian → Los Angeles",
-  "prevEtd": "11-25 (Wed)",
-  "prevEta": "12-15 (Tue)",
-  "prevTt": 20,
-  "changedFields": [],
-  "status": "departed"
- },
- {
-  "carrier": "MSC",
   "vessel": "MSC CAROLE",
   "voyage": "GQ648N",
   "service": "PEARL",
@@ -127,7 +112,7 @@
   "etd": "12-26 (Sat)",
   "eta": "01-20 (Wed)",
   "tt": 25,
-  "rotation": "Haiphong → Los Angeles (직항)",
+  "rotation": "Haiphong → Los Angeles",
   "prevEtd": "12-26 (Sat)",
   "prevEta": "01-20 (Wed)",
   "prevTt": 25,
@@ -157,7 +142,7 @@
   "etd": "01-08 (Fri)",
   "eta": "02-05 (Fri)",
   "tt": 28,
-  "rotation": "Haiphong → Los Angeles (직항)",
+  "rotation": "Haiphong → Los Angeles",
   "prevEtd": "01-08 (Fri)",
   "prevEta": "02-05 (Fri)",
   "prevTt": 28,
@@ -187,7 +172,7 @@
   "etd": "01-15 (Fri)",
   "eta": "02-09 (Tue)",
   "tt": 25,
-  "rotation": "Haiphong → Los Angeles (직항)",
+  "rotation": "Haiphong → Los Angeles",
   "prevEtd": "01-15 (Fri)",
   "prevEta": "02-09 (Tue)",
   "prevTt": 25,
@@ -217,11 +202,11 @@
   "etd": "01-23 (Sat)",
   "eta": "02-17 (Wed)",
   "tt": 25,
-  "rotation": "",
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "status": "new",
+  "rotation": "Haiphong → Los Angeles",
+  "prevEtd": "01-23 (Sat)",
+  "prevEta": "02-17 (Wed)",
+  "prevTt": 25,
+  "status": "same",
   "changedFields": []
  },
  {
@@ -237,6 +222,21 @@
   "prevEta": "02-14 (Sun)",
   "prevTt": 20,
   "status": "same",
+  "changedFields": []
+ },
+ {
+  "carrier": "WHL",
+  "vessel": "WAN HAI A05",
+  "voyage": "E020",
+  "service": "AP1",
+  "etd": "01-27 (Wed)",
+  "eta": "02-21 (Sun)",
+  "tt": 25,
+  "rotation": "Haiphong → Los Angeles",
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "status": "new",
   "changedFields": []
  }
 ]

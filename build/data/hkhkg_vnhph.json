@@ -38,17 +38,20 @@
   "vessel": "SUNNY KALMIA",
   "voyage": "2624S",
   "service": "IHS1",
-  "etd": "01-01 (Fri)",
+  "etd": "12-31 (Thu)",
   "eta": "01-02 (Sat)",
-  "tt": 1,
+  "tt": 2,
   "closedCarriers": "KMTC",
   "bookingClosed": true,
   "altDates": null,
   "prevEtd": "01-01 (Fri)",
   "prevEta": "01-02 (Sat)",
   "prevTt": 1,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "carrier": "KMTC",

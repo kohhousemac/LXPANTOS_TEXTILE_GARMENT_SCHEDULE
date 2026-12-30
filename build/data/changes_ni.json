@@ -3733,5 +3733,113 @@
   "change": "ETD changed",
   "old": "12-31 (Thu)",
   "new": "01-01 (Fri)"
+ },
+ {
+  "id": "2026-12-30-0-Busan|MAERSK EDINBURGH",
+  "date": "2026-12-30",
+  "pol": "Busan",
+  "vessel": "MAERSK EDINBURGH",
+  "change": "ETD changed",
+  "old": "01-16 (Sat)",
+  "new": "01-18 (Mon)"
+ },
+ {
+  "id": "2026-12-30-1-Busan|SEASPAN PRIDE",
+  "date": "2026-12-30",
+  "pol": "Busan",
+  "vessel": "SEASPAN PRIDE",
+  "change": "ETD changed",
+  "old": "01-23 (Sat)",
+  "new": "01-25 (Mon)"
+ },
+ {
+  "id": "2026-12-30-2-Busan|MAERSK EINDHOVEN",
+  "date": "2026-12-30",
+  "pol": "Busan",
+  "vessel": "MAERSK EINDHOVEN",
+  "change": "ETD changed",
+  "old": "01-30 (Sat)",
+  "new": "02-01 (Mon)"
+ },
+ {
+  "id": "2026-12-30-3-Shanghai|MAERSK EMDEN",
+  "date": "2026-12-30",
+  "pol": "Shanghai",
+  "vessel": "MAERSK EMDEN",
+  "change": "ETD changed",
+  "old": "01-22 (Fri)",
+  "new": "01-26 (Tue)"
+ },
+ {
+  "id": "2026-12-30-4-Yantian|MAERSK YUKON",
+  "date": "2026-12-30",
+  "pol": "Yantian",
+  "vessel": "MAERSK YUKON",
+  "change": "ETD changed",
+  "old": "01-07 (Thu)",
+  "new": "01-08 (Fri)"
+ },
+ {
+  "id": "2026-12-30-5-Yantian|MAERSK YUKON",
+  "date": "2026-12-30",
+  "pol": "Yantian",
+  "vessel": "MAERSK YUKON",
+  "change": "ETA changed",
+  "old": "02-25 (Thu)",
+  "new": "03-04 (Thu)"
+ },
+ {
+  "id": "2026-12-30-6-Yantian|MAERSK SHIVLING",
+  "date": "2026-12-30",
+  "pol": "Yantian",
+  "vessel": "MAERSK SHIVLING",
+  "change": "ETD changed",
+  "old": "01-21 (Thu)",
+  "new": "01-24 (Sun)"
+ },
+ {
+  "id": "2026-12-30-7-Yantian|MAERSK SHIVLING",
+  "date": "2026-12-30",
+  "pol": "Yantian",
+  "vessel": "MAERSK SHIVLING",
+  "change": "ETA changed",
+  "old": "03-11 (Thu)",
+  "new": "03-18 (Thu)"
+ },
+ {
+  "id": "2026-12-30-8-Yantian|MAERSK SALTORO",
+  "date": "2026-12-30",
+  "pol": "Yantian",
+  "vessel": "MAERSK SALTORO",
+  "change": "ETD changed",
+  "old": "01-28 (Thu)",
+  "new": "02-01 (Mon)"
+ },
+ {
+  "id": "2026-12-30-9-Yantian|MAERSK SALTORO",
+  "date": "2026-12-30",
+  "pol": "Yantian",
+  "vessel": "MAERSK SALTORO",
+  "change": "ETA changed",
+  "old": "03-18 (Thu)",
+  "new": "03-25 (Thu)"
+ },
+ {
+  "id": "2026-12-30-10-Ho Chi Minh|AMALFI BAY",
+  "date": "2026-12-30",
+  "pol": "Ho Chi Minh",
+  "vessel": "AMALFI BAY",
+  "change": "Removed",
+  "old": "01-01 (Fri)",
+  "new": ""
+ },
+ {
+  "id": "2026-12-30-11-Shanghai|SEASPAN DEVELOPMEN",
+  "date": "2026-12-30",
+  "pol": "Shanghai",
+  "vessel": "SEASPAN DEVELOPMEN",
+  "change": "Removed",
+  "old": "01-15 (Fri)",
+  "new": ""
  }
 ]

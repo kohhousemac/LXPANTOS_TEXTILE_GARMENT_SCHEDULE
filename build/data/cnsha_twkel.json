@@ -38,33 +38,57 @@
   "vessel": "CUL XIAMEN",
   "voyage": "2701E",
   "service": "HDT",
-  "etd": "01-13 (Wed)",
-  "eta": "01-14 (Thu)",
-  "tt": 1,
+  "etd": "01-10 (Sun)",
+  "eta": "01-12 (Tue)",
+  "tt": 2,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
   "prevEtd": "01-13 (Wed)",
   "prevEta": "01-14 (Thu)",
   "prevTt": 1,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "CUL",
   "vessel": "CUL XIAMEN",
   "voyage": "2702E",
   "service": "HDT",
-  "etd": "01-20 (Wed)",
+  "etd": "01-17 (Sun)",
   "eta": "01-21 (Thu)",
-  "tt": 1,
+  "tt": 4,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
   "prevEtd": "01-20 (Wed)",
   "prevEta": "01-21 (Thu)",
   "prevTt": 1,
-  "status": "same",
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
+ },
+ {
+  "carrier": "CUL",
+  "vessel": "CUL XIAMEN",
+  "voyage": "2703E",
+  "service": "HDT",
+  "etd": "01-27 (Wed)",
+  "eta": "01-28 (Thu)",
+  "tt": 1,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "status": "new",
   "changedFields": []
  }
 ]

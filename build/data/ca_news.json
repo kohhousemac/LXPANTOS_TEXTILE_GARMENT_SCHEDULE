@@ -5,26 +5,26 @@
   "hasIssue": true,
   "headline": "",
   "url": "",
-  "holiday": "연말 반일 휴무 (12/31)",
-  "updatedAt": "2026-12-28T11:06:40Z"
+  "holiday": "연말 반일 (12/31), 새해 (01/01)",
+  "updatedAt": "2026-12-29T11:06:27Z"
  },
  {
   "country": "니카라과",
   "flag": "🇳🇮",
-  "hasIssue": false,
+  "hasIssue": true,
   "headline": "",
   "url": "",
-  "holiday": "",
-  "updatedAt": "2026-12-28T11:06:40Z"
+  "holiday": "새해 (01/01)",
+  "updatedAt": "2026-12-29T11:06:27Z"
  },
  {
   "country": "파나마",
   "flag": "🇵🇦",
   "hasIssue": true,
-  "headline": "파나마운하 네오파나막스 최대 흘수 50→49피트 축소 시행 (12/27)",
-  "url": "https://diariolalibertad.com/2026/12/27/canal-de-panama-reduce-calado-de-buques-por-historica-sequia-y-anticipa-mas-restricciones-en-2027/",
-  "holiday": "",
-  "updatedAt": "2026-12-28T11:06:40Z"
+  "headline": "파나마운하, 12월 강우에도 물 부족 지속 — 하루 통항 34→32회 축소 전망",
+  "url": "https://mascontainer.com/canal-de-panama-enfrenta-un-deficit-de-agua-pese-a-las-lluvias/",
+  "holiday": "새해 (01/01)",
+  "updatedAt": "2026-12-29T11:06:27Z"
  },
  {
   "country": "엘살바도르",
@@ -32,7 +32,7 @@
   "hasIssue": true,
   "headline": "",
   "url": "",
-  "holiday": "연말 휴무 (12/31)",
-  "updatedAt": "2026-12-28T11:06:40Z"
+  "holiday": "연말 휴무 (12/31), 새해 (01/01)",
+  "updatedAt": "2026-12-29T11:06:27Z"
  }
 ]

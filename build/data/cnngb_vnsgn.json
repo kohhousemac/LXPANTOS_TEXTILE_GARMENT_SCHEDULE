@@ -21,11 +21,11 @@
   "etd": "12-21 (Mon)",
   "eta": "12-31 (Thu)",
   "tt": 10,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "changedFields": [],
-  "status": "departed"
+  "prevEtd": "12-21 (Mon)",
+  "prevEta": "12-31 (Thu)",
+  "prevTt": 10,
+  "status": "departed",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -95,6 +95,20 @@
   "prevEta": "01-13 (Wed)",
   "prevTt": 4,
   "status": "same",
+  "changedFields": []
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "SITC RUNDE",
+  "voyage": "2628S",
+  "service": "VTX6",
+  "etd": "01-11 (Mon)",
+  "eta": "01-21 (Thu)",
+  "tt": 10,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "status": "new",
   "changedFields": []
  },
  {

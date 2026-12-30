@@ -35,11 +35,12 @@
   "etd": "11-17 (Tue)",
   "eta": "01-04 (Mon)",
   "tt": 48,
+  "rotation": "Shekou → Hong Kong → Nansha → Shanghai → Qingdao → Busan → Manzanillo (MX) → Balboa → Manzanillo (PA) → Cartagena → Turbo → Caucedo",
   "prevEtd": "11-17 (Tue)",
   "prevEta": "01-04 (Mon)",
   "prevTt": 48,
-  "changedFields": [],
-  "status": "departed"
+  "status": "departed",
+  "changedFields": []
  },
  {
   "carrier": "CMA CGM",
@@ -47,13 +48,14 @@
   "voyage": "PEX0B0E19",
   "service": "PEX2",
   "etd": "11-28 (Sat)",
-  "eta": "01-11 (Mon)",
-  "tt": 44,
+  "eta": "01-14 (Thu)",
+  "tt": 47,
+  "rotation": "Shekou → Hong Kong → Ningbo → Qingdao → Busan → Manzanillo (PA) → Cartagena → Caucedo",
   "prevEtd": "11-28 (Sat)",
   "prevEta": "01-11 (Mon)",
   "prevTt": 44,
-  "changedFields": [],
-  "status": "departed"
+  "status": "departed",
+  "changedFields": []
  },
  {
   "carrier": "CMA CGM",
@@ -63,11 +65,12 @@
   "etd": "12-02 (Wed)",
   "eta": "01-18 (Mon)",
   "tt": 47,
+  "rotation": "Shekou → Hong Kong → Xiamen → Shanghai → Qingdao → Manzanillo (MX) → Manzanillo (PA) → Cartagena → Turbo → Caucedo",
   "prevEtd": "12-02 (Wed)",
   "prevEta": "01-18 (Mon)",
   "prevTt": 47,
-  "changedFields": [],
-  "status": "departed"
+  "status": "departed",
+  "changedFields": []
  },
  {
   "carrier": "CMA CGM",
@@ -106,7 +109,7 @@
   "etd": "12-23 (Wed)",
   "eta": "02-08 (Mon)",
   "tt": 47,
-  "rotation": "Shekou → Nansha → Hong Kong → Shanghai → Qingdao → Busan → Manzanillo (MX) → Balboa → Manzanillo (PA) → Cartagena → Turbo → Caucedo",
+  "rotation": "Shekou → Nansha → Hong Kong → Shanghai → Busan → Manzanillo (MX) → Balboa → Manzanillo (PA) → Cartagena → Turbo → Caucedo",
   "prevEtd": "12-23 (Wed)",
   "prevEta": "02-08 (Mon)",
   "prevTt": 47,
@@ -125,7 +128,7 @@
   "prevEtd": "12-29 (Tue)",
   "prevEta": "02-15 (Mon)",
   "prevTt": 48,
-  "status": "same",
+  "status": "departed",
   "changedFields": []
  },
  {

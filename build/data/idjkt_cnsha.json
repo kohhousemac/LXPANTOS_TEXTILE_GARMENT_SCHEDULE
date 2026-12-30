@@ -141,11 +141,11 @@
   "voyage": "2609N",
   "service": "ANX",
   "etd": "12-18 (Fri)",
-  "eta": "01-04 (Mon)",
-  "tt": 17,
+  "eta": "01-06 (Wed)",
+  "tt": 19,
   "closedCarriers": "HEUNG-A / NAMSUNG / SINOKOR",
   "bookingClosed": true,
-  "altDates": "HEUNG-A/SINOKOR 12-18→01-06",
+  "altDates": null,
   "prevEtd": "12-18 (Fri)",
   "prevEta": "01-04 (Mon)",
   "prevTt": 17,
@@ -175,8 +175,8 @@
   "voyage": "2635N",
   "service": "KCI",
   "etd": "12-27 (Sun)",
-  "eta": "01-13 (Wed)",
-  "tt": 17,
+  "eta": "01-14 (Thu)",
+  "tt": 18,
   "closedCarriers": "NAMSUNG",
   "bookingClosed": true,
   "altDates": null,
@@ -197,10 +197,10 @@
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "status": "new",
+  "prevEtd": "12-31 (Thu)",
+  "prevEta": "01-19 (Tue)",
+  "prevTt": 19,
+  "status": "same",
   "changedFields": []
  },
  {
@@ -214,28 +214,8 @@
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "12-31 (Thu)",
+  "prevEtd": "01-01 (Fri)",
   "prevEta": "01-11 (Mon)",
-  "prevTt": 11,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
- },
- {
-  "carrier": "HEUNG-A / SINOKOR",
-  "vessel": "HOCHIMINH VOYAGER",
-  "voyage": "2611N",
-  "service": "PCI",
-  "etd": "01-03 (Sun)",
-  "eta": "01-13 (Wed)",
-  "tt": 10,
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": null,
-  "prevEtd": "01-03 (Sun)",
-  "prevEta": "01-13 (Wed)",
   "prevTt": 10,
   "status": "same",
   "changedFields": []
@@ -259,11 +239,31 @@
  },
  {
   "carrier": "HEUNG-A / SINOKOR",
+  "vessel": "HOCHIMINH VOYAGER",
+  "voyage": "2611N",
+  "service": "PCI",
+  "etd": "01-04 (Mon)",
+  "eta": "01-14 (Thu)",
+  "tt": 10,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "prevEtd": "01-03 (Sun)",
+  "prevEta": "01-13 (Wed)",
+  "prevTt": 10,
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
+ },
+ {
+  "carrier": "HEUNG-A / SINOKOR",
   "vessel": "INCHEON VOYAGER",
   "voyage": "2610N",
   "service": "PCI2",
-  "etd": "01-06 (Wed)",
-  "eta": "01-18 (Mon)",
+  "etd": "01-08 (Fri)",
+  "eta": "01-20 (Wed)",
   "tt": 12,
   "closedCarriers": null,
   "bookingClosed": false,
@@ -271,8 +271,11 @@
   "prevEtd": "01-06 (Wed)",
   "prevEta": "01-18 (Mon)",
   "prevTt": 12,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "NAMSUNG",
@@ -330,8 +333,8 @@
   "vessel": "STARSHIP VENUS",
   "voyage": "2611N",
   "service": "KCI",
-  "etd": "01-10 (Sun)",
-  "eta": "01-26 (Tue)",
+  "etd": "01-11 (Mon)",
+  "eta": "01-27 (Wed)",
   "tt": 16,
   "closedCarriers": null,
   "bookingClosed": false,
@@ -339,22 +342,25 @@
   "prevEtd": "01-10 (Sun)",
   "prevEta": "01-26 (Tue)",
   "prevTt": 16,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "HEUNG-A / SINOKOR",
   "vessel": "HEUNG-A BANGKOK",
   "voyage": "2701N",
   "service": "PCI2",
-  "etd": "01-12 (Tue)",
-  "eta": "01-25 (Mon)",
+  "etd": "01-14 (Thu)",
+  "eta": "01-27 (Wed)",
   "tt": 13,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "01-11 (Mon)",
-  "prevEta": "01-24 (Sun)",
+  "prevEtd": "01-12 (Tue)",
+  "prevEta": "01-25 (Mon)",
   "prevTt": 13,
   "status": "changed",
   "changedFields": [
@@ -367,8 +373,8 @@
   "vessel": "QINGDAO VOYAGER",
   "voyage": "2610N",
   "service": "PCI",
-  "etd": "01-12 (Tue)",
-  "eta": "01-23 (Sat)",
+  "etd": "01-15 (Fri)",
+  "eta": "01-26 (Tue)",
   "tt": 11,
   "closedCarriers": null,
   "bookingClosed": false,
@@ -376,25 +382,31 @@
   "prevEtd": "01-12 (Tue)",
   "prevEta": "01-23 (Sat)",
   "prevTt": 11,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "HEUNG-A / NAMSUNG / SINOKOR",
   "vessel": "STARSHIP JUPITER",
   "voyage": "2610N",
   "service": "ANX",
-  "etd": "01-16 (Sat)",
+  "etd": "01-15 (Fri)",
   "eta": "01-30 (Sat)",
-  "tt": 14,
+  "tt": 15,
   "closedCarriers": null,
   "bookingClosed": false,
-  "altDates": null,
+  "altDates": "HEUNG-A/SINOKOR 01-16→01-30",
   "prevEtd": "01-16 (Sat)",
   "prevEta": "01-30 (Sat)",
   "prevTt": 14,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "carrier": "HEUNG-A / SINOKOR",
@@ -436,14 +448,14 @@
   "voyage": "2610N",
   "service": "ANX",
   "etd": "01-20 (Wed)",
-  "eta": "02-18 (Thu)",
-  "tt": 29,
+  "eta": "02-04 (Thu)",
+  "tt": 15,
   "closedCarriers": null,
   "bookingClosed": false,
-  "altDates": "HEUNG-A/SINOKOR 01-20→02-05",
+  "altDates": null,
   "prevEtd": "01-20 (Wed)",
-  "prevEta": "02-04 (Thu)",
-  "prevTt": 15,
+  "prevEta": "02-18 (Thu)",
+  "prevTt": 29,
   "status": "changed",
   "changedFields": [
    "eta",
@@ -455,8 +467,8 @@
   "vessel": "SURABAYA VOYAGER",
   "voyage": "2703N",
   "service": "PCI",
-  "etd": "01-23 (Sat)",
-  "eta": "02-04 (Thu)",
+  "etd": "01-22 (Fri)",
+  "eta": "02-03 (Wed)",
   "tt": 12,
   "closedCarriers": null,
   "bookingClosed": false,
@@ -464,8 +476,11 @@
   "prevEtd": "01-23 (Sat)",
   "prevEta": "02-04 (Thu)",
   "prevTt": 12,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "NAMSUNG",

@@ -93,15 +93,19 @@
   "vessel": "CMA CGM ANTIGONE",
   "voyage": "PHX0Q0W19",
   "service": "BEX2",
-  "etd": "01-10 (Sun)",
-  "eta": "02-05 (Fri)",
-  "tt": 26,
+  "etd": "01-09 (Sat)",
+  "eta": "02-03 (Wed)",
+  "tt": 25,
   "rotation": "Busan → Ningbo → Shekou → Singapore → Alexandria",
   "prevEtd": "01-10 (Sun)",
   "prevEta": "02-05 (Fri)",
   "prevTt": 26,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "CMA CGM",

@@ -140,8 +140,8 @@
   "voyage": "TWS0S0E19",
   "service": "TWS",
   "etd": "12-18 (Fri)",
-  "eta": "01-29 (Fri)",
-  "tt": 42,
+  "eta": "02-02 (Tue)",
+  "tt": 46,
   "rotation": "Haiphong → Hong Kong → Kaohsiung → Yantian → Colon → Savannah → New York",
   "prevEtd": "12-18 (Fri)",
   "prevEta": "01-29 (Fri)",
@@ -170,12 +170,12 @@
   "voyage": "TWS0U0E19",
   "service": "TWS",
   "etd": "12-26 (Sat)",
-  "eta": "02-07 (Sun)",
-  "tt": 43,
+  "eta": "02-08 (Mon)",
+  "tt": 44,
   "rotation": "Haiphong → Hong Kong → Kaohsiung → Yantian → Colon → Savannah → New York",
-  "prevEtd": "12-25 (Fri)",
+  "prevEtd": "12-26 (Sat)",
   "prevEta": "02-07 (Sun)",
-  "prevTt": 44,
+  "prevTt": 43,
   "status": "departed",
   "changedFields": []
  },
@@ -184,15 +184,18 @@
   "vessel": "EVER MERCY",
   "voyage": "TWS0W0E19",
   "service": "TWS",
-  "etd": "01-01 (Fri)",
+  "etd": "01-02 (Sat)",
   "eta": "02-12 (Fri)",
-  "tt": 42,
+  "tt": 41,
   "rotation": "Haiphong → Hong Kong → Kaohsiung → Yantian → Colon → Savannah → New York",
   "prevEtd": "01-01 (Fri)",
   "prevEta": "02-12 (Fri)",
   "prevTt": 42,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "carrier": "MSC",
@@ -252,6 +255,21 @@
   "prevEta": "03-05 (Fri)",
   "prevTt": 43,
   "status": "same",
+  "changedFields": []
+ },
+ {
+  "carrier": "MSC",
+  "vessel": "MSC COTE D'IVOIRE",
+  "voyage": "GU702W",
+  "service": "AMERICA SERVICE",
+  "etd": "01-27 (Wed)",
+  "eta": "02-27 (Sat)",
+  "tt": 31,
+  "rotation": "Haiphong → Vung Tau → Singapore → New York",
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "status": "new",
   "changedFields": []
  }
 ]

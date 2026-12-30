@@ -1,20 +1,6 @@
 [
  {
   "carrier": "SITC",
-  "vessel": "SITC FANGCHENG",
-  "voyage": "2626S",
-  "service": "CJV2",
-  "etd": "12-11 (Fri)",
-  "eta": "12-15 (Tue)",
-  "tt": 4,
-  "prevEtd": "12-11 (Fri)",
-  "prevEta": "12-15 (Tue)",
-  "prevTt": 4,
-  "status": "departed",
-  "changedFields": []
- },
- {
-  "carrier": "SITC",
   "vessel": "SITC SHENGDE",
   "voyage": "2626S",
   "service": "VTX1",
@@ -38,20 +24,6 @@
   "prevEtd": "12-12 (Sat)",
   "prevEta": "12-17 (Thu)",
   "prevTt": 5,
-  "status": "departed",
-  "changedFields": []
- },
- {
-  "carrier": "SITC",
-  "vessel": "SITC SHIDAO",
-  "voyage": "2634S",
-  "service": "VTX7",
-  "etd": "12-12 (Sat)",
-  "eta": "12-15 (Tue)",
-  "tt": 3,
-  "prevEtd": "12-12 (Sat)",
-  "prevEta": "12-15 (Tue)",
-  "prevTt": 3,
   "status": "departed",
   "changedFields": []
  },
@@ -169,20 +141,6 @@
  },
  {
   "carrier": "SITC",
-  "vessel": "SIRI BHUM",
-  "voyage": "2651S",
-  "service": "CJV5(SNL)",
-  "etd": "12-26 (Sat)",
-  "eta": "12-30 (Wed)",
-  "tt": 4,
-  "prevEtd": "12-26 (Sat)",
-  "prevEta": "12-30 (Wed)",
-  "prevTt": 4,
-  "status": "departed",
-  "changedFields": []
- },
- {
-  "carrier": "SITC",
   "vessel": "HF FORTUNE",
   "voyage": "2640S",
   "service": "VTX7",
@@ -203,9 +161,9 @@
   "etd": "12-28 (Mon)",
   "eta": "01-02 (Sat)",
   "tt": 5,
-  "prevEtd": "12-26 (Sat)",
-  "prevEta": "01-01 (Fri)",
-  "prevTt": 6,
+  "prevEtd": "12-28 (Mon)",
+  "prevEta": "01-02 (Sat)",
+  "prevTt": 5,
   "status": "departed",
   "changedFields": []
  },
@@ -217,8 +175,22 @@
   "etd": "12-28 (Mon)",
   "eta": "01-01 (Fri)",
   "tt": 4,
-  "prevEtd": "12-27 (Sun)",
-  "prevEta": "12-31 (Thu)",
+  "prevEtd": "12-28 (Mon)",
+  "prevEta": "01-01 (Fri)",
+  "prevTt": 4,
+  "status": "departed",
+  "changedFields": []
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "SIRI BHUM",
+  "voyage": "2651S",
+  "service": "CJV5(SNL)",
+  "etd": "12-29 (Tue)",
+  "eta": "01-02 (Sat)",
+  "tt": 4,
+  "prevEtd": "12-26 (Sat)",
+  "prevEta": "12-30 (Wed)",
   "prevTt": 4,
   "status": "departed",
   "changedFields": []
@@ -228,14 +200,17 @@
   "vessel": "SITC YANTAI",
   "voyage": "2634S",
   "service": "CJV2",
-  "etd": "12-30 (Wed)",
+  "etd": "12-31 (Thu)",
   "eta": "01-03 (Sun)",
-  "tt": 4,
+  "tt": 3,
   "prevEtd": "12-30 (Wed)",
   "prevEta": "01-03 (Sun)",
   "prevTt": 4,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "carrier": "SITC",
@@ -295,20 +270,6 @@
  },
  {
   "carrier": "SITC",
-  "vessel": "SIRI BHUM",
-  "voyage": "2701S",
-  "service": "CJV5(SNL)",
-  "etd": "01-09 (Sat)",
-  "eta": "01-13 (Wed)",
-  "tt": 4,
-  "prevEtd": "01-09 (Sat)",
-  "prevEta": "01-13 (Wed)",
-  "prevTt": 4,
-  "status": "same",
-  "changedFields": []
- },
- {
-  "carrier": "SITC",
   "vessel": "GW GUANGDE",
   "voyage": "2702S",
   "service": "VTX7",
@@ -351,6 +312,24 @@
  },
  {
   "carrier": "SITC",
+  "vessel": "SIRI BHUM",
+  "voyage": "2701S",
+  "service": "CJV5(SNL)",
+  "etd": "01-11 (Mon)",
+  "eta": "01-16 (Sat)",
+  "tt": 5,
+  "prevEtd": "01-09 (Sat)",
+  "prevEta": "01-13 (Wed)",
+  "prevTt": 4,
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ]
+ },
+ {
+  "carrier": "SITC",
   "vessel": "HF LUCKY",
   "voyage": "2702S",
   "service": "CJV3",
@@ -383,13 +362,16 @@
   "voyage": "2702S",
   "service": "VTX7",
   "etd": "01-17 (Sun)",
-  "eta": "01-20 (Wed)",
-  "tt": 3,
+  "eta": "01-21 (Thu)",
+  "tt": 4,
   "prevEtd": "01-17 (Sun)",
   "prevEta": "01-20 (Wed)",
   "prevTt": 3,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "SITC",
@@ -424,42 +406,34 @@
   "vessel": "SITC YANTAI",
   "voyage": "2702S",
   "service": "CJV3",
-  "etd": "01-19 (Tue)",
+  "etd": "01-20 (Wed)",
   "eta": "01-24 (Sun)",
-  "tt": 5,
+  "tt": 4,
   "prevEtd": "01-19 (Tue)",
   "prevEta": "01-24 (Sun)",
   "prevTt": 5,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "carrier": "SITC",
   "vessel": "SITC YIHE",
   "voyage": "2702S",
   "service": "CJV6",
-  "etd": "01-22 (Fri)",
+  "etd": "01-23 (Sat)",
   "eta": "01-28 (Thu)",
-  "tt": 6,
+  "tt": 5,
   "prevEtd": "01-22 (Fri)",
   "prevEta": "01-28 (Thu)",
   "prevTt": 6,
-  "status": "same",
-  "changedFields": []
- },
- {
-  "carrier": "SITC",
-  "vessel": "SIRI BHUM",
-  "voyage": "2703S",
-  "service": "CJV5(SNL)",
-  "etd": "01-23 (Sat)",
-  "eta": "01-27 (Wed)",
-  "tt": 4,
-  "prevEtd": "01-23 (Sat)",
-  "prevEta": "01-27 (Wed)",
-  "prevTt": 4,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "carrier": "SITC",
@@ -474,6 +448,23 @@
   "prevTt": 3,
   "status": "same",
   "changedFields": []
+ },
+ {
+  "carrier": "SITC",
+  "vessel": "SIRI BHUM",
+  "voyage": "2703S",
+  "service": "CJV5(SNL)",
+  "etd": "01-25 (Mon)",
+  "eta": "01-29 (Fri)",
+  "tt": 4,
+  "prevEtd": "01-23 (Sat)",
+  "prevEta": "01-27 (Wed)",
+  "prevTt": 4,
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "SITC",
@@ -553,14 +544,11 @@
   "etd": "02-02 (Tue)",
   "eta": "02-07 (Sun)",
   "tt": 5,
-  "prevEtd": "02-03 (Wed)",
+  "prevEtd": "02-02 (Tue)",
   "prevEta": "02-07 (Sun)",
-  "prevTt": 4,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 5,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -585,12 +573,9 @@
   "eta": "02-14 (Sun)",
   "tt": 6,
   "prevEtd": "02-08 (Mon)",
-  "prevEta": "02-13 (Sat)",
-  "prevTt": 5,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
+  "prevEta": "02-14 (Sun)",
+  "prevTt": 6,
+  "status": "same",
+  "changedFields": []
  }
 ]

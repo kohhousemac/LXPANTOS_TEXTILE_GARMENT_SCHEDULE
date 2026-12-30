@@ -140,14 +140,17 @@
   "voyage": "CBX0W0E19",
   "service": "CBX",
   "etd": "01-04 (Mon)",
-  "eta": "02-13 (Sat)",
-  "tt": 40,
+  "eta": "02-12 (Fri)",
+  "tt": 39,
   "rotation": "Vung Tau → Shekou → Shanghai → Busan → Norfolk → New York",
   "prevEtd": "01-04 (Mon)",
   "prevEta": "02-13 (Sat)",
   "prevTt": 40,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "CMA CGM",
@@ -222,6 +225,21 @@
   "prevEta": "02-18 (Thu)",
   "prevTt": 28,
   "status": "same",
+  "changedFields": []
+ },
+ {
+  "carrier": "CMA CGM",
+  "vessel": "CMA CGM T. JEFFERSON",
+  "voyage": "CBX140E19",
+  "service": "CBX",
+  "etd": "01-26 (Tue)",
+  "eta": "03-12 (Fri)",
+  "tt": 45,
+  "rotation": "Vung Tau → Yantian → Shanghai → Busan → Norfolk → New York",
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "status": "new",
   "changedFields": []
  }
 ]

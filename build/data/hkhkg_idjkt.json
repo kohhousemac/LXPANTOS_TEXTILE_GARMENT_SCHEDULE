@@ -64,7 +64,7 @@
   "prevEtd": "12-29 (Tue)",
   "prevEta": "01-04 (Mon)",
   "prevTt": 6,
-  "status": "same",
+  "status": "departed",
   "changedFields": []
  },
  {
@@ -95,14 +95,11 @@
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "01-14 (Thu)",
-  "prevEta": "01-19 (Tue)",
+  "prevEtd": "01-15 (Fri)",
+  "prevEta": "01-20 (Wed)",
   "prevTt": 5,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",
@@ -115,14 +112,11 @@
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "01-20 (Wed)",
+  "prevEtd": "01-21 (Thu)",
   "prevEta": "01-27 (Wed)",
-  "prevTt": 7,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 6,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",

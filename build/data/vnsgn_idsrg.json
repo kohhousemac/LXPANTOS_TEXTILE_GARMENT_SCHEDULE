@@ -46,28 +46,34 @@
   "vessel": "EVER CHASTE",
   "voyage": "0570-100S",
   "service": "VMI",
-  "etd": "01-09 (Sat)",
-  "eta": "01-17 (Sun)",
+  "etd": "01-08 (Fri)",
+  "eta": "01-16 (Sat)",
   "tt": 8,
   "prevEtd": "01-09 (Sat)",
   "prevEta": "01-17 (Sun)",
   "prevTt": 8,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "EMC",
   "vessel": "EVER CONSIST",
   "voyage": "0571-074S",
   "service": "VMI",
-  "etd": "01-10 (Sun)",
-  "eta": "01-19 (Tue)",
+  "etd": "01-11 (Mon)",
+  "eta": "01-20 (Wed)",
   "tt": 9,
   "prevEtd": "01-10 (Sun)",
   "prevEta": "01-19 (Tue)",
   "prevTt": 9,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "EMC",

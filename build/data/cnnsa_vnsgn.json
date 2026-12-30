@@ -1,20 +1,6 @@
 [
  {
   "carrier": "COSCO",
-  "vessel": "INSIGHT",
-  "voyage": "055S",
-  "service": "CVX1",
-  "etd": "12-12 (Sat)",
-  "eta": "12-15 (Tue)",
-  "tt": 3,
-  "prevEtd": "12-12 (Sat)",
-  "prevEta": "12-15 (Tue)",
-  "prevTt": 3,
-  "status": "departed",
-  "changedFields": []
- },
- {
-  "carrier": "COSCO",
   "vessel": "MIYUNHE",
   "voyage": "494S",
   "service": "CVX1",
@@ -93,34 +79,6 @@
   "tt": 4,
   "prevEtd": "01-22 (Fri)",
   "prevEta": "01-26 (Tue)",
-  "prevTt": 4,
-  "status": "same",
-  "changedFields": []
- },
- {
-  "carrier": "COSCO",
-  "vessel": "MIYUNHE",
-  "voyage": "497S",
-  "service": "CVX1",
-  "etd": "01-29 (Fri)",
-  "eta": "02-02 (Tue)",
-  "tt": 4,
-  "prevEtd": "01-29 (Fri)",
-  "prevEta": "02-02 (Tue)",
-  "prevTt": 4,
-  "status": "same",
-  "changedFields": []
- },
- {
-  "carrier": "COSCO",
-  "vessel": "INSIGHT",
-  "voyage": "059S",
-  "service": "CVX1",
-  "etd": "02-05 (Fri)",
-  "eta": "02-09 (Tue)",
-  "tt": 4,
-  "prevEtd": "02-05 (Fri)",
-  "prevEta": "02-09 (Tue)",
   "prevTt": 4,
   "status": "same",
   "changedFields": []

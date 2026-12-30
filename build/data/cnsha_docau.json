@@ -21,20 +21,22 @@
   "etd": "11-28 (Sat)",
   "eta": "01-04 (Mon)",
   "tt": 37,
+  "rotation": "Shanghai → Qingdao → Busan → Manzanillo (MX) → Balboa → Manzanillo (PA) → Cartagena → Turbo → Caucedo",
   "prevEtd": "11-28 (Sat)",
   "prevEta": "01-04 (Mon)",
   "prevTt": 37,
-  "changedFields": [],
-  "status": "departed"
+  "status": "departed",
+  "changedFields": []
  },
  {
-  "service": "PEX2",
   "carrier": "CMA CGM",
   "vessel": "CMA CGM CAPE COD",
   "voyage": "PEX0D0E19",
+  "service": "PEX2",
   "etd": "12-11 (Fri)",
   "eta": "01-18 (Mon)",
   "tt": 38,
+  "rotation": "Shanghai → Qingdao → Manzanillo (MX) → Manzanillo (PA) → Cartagena → Turbo → Caucedo",
   "prevEtd": "12-11 (Fri)",
   "prevEta": "01-18 (Mon)",
   "prevTt": 38,
@@ -61,15 +63,18 @@
   "vessel": "CMA CGM CYRANO",
   "voyage": "PEX0J0E19",
   "service": "PEX2",
-  "etd": "12-30 (Wed)",
+  "etd": "12-31 (Thu)",
   "eta": "02-08 (Mon)",
-  "tt": 40,
+  "tt": 39,
   "rotation": "Shanghai → Busan → Manzanillo (MX) → Balboa → Manzanillo (PA) → Cartagena → Turbo → Caucedo",
   "prevEtd": "12-30 (Wed)",
   "prevEta": "02-08 (Mon)",
   "prevTt": 40,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "carrier": "CMA CGM",
