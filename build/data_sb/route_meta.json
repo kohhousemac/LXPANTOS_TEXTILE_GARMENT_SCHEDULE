@@ -1,0 +1,62 @@
+[
+ {
+  "routeId": "cntsn_krpus",
+  "label": "Xingang → Busan",
+  "pol": "Xingang",
+  "pod": "Busan",
+  "group": "sb",
+  "updateDate": "12/31",
+  "newCount": 0,
+  "changedCount": 0,
+  "excludedCount": 0,
+  "vesselCount": 65
+ },
+ {
+  "routeId": "cntsn_krkan",
+  "label": "Xingang → Gwangyang",
+  "pol": "Xingang",
+  "pod": "Gwangyang",
+  "group": "sb",
+  "updateDate": "12/31",
+  "newCount": 0,
+  "changedCount": 0,
+  "excludedCount": 9,
+  "vesselCount": 28
+ },
+ {
+  "routeId": "cntsn_krptk",
+  "label": "Xingang → Pyeongtaek",
+  "pol": "Xingang",
+  "pod": "Pyeongtaek",
+  "group": "sb",
+  "updateDate": "12/31",
+  "newCount": 0,
+  "changedCount": 0,
+  "excludedCount": 3,
+  "vesselCount": 13
+ },
+ {
+  "routeId": "krinc_cntsn",
+  "label": "Incheon → Xingang",
+  "pol": "Incheon",
+  "pod": "Xingang",
+  "group": "sb",
+  "updateDate": "12/31",
+  "newCount": 0,
+  "changedCount": 0,
+  "excludedCount": 0,
+  "vesselCount": 10
+ },
+ {
+  "routeId": "krinc_cnsha",
+  "label": "Incheon → Shanghai",
+  "pol": "Incheon",
+  "pod": "Shanghai",
+  "group": "sb",
+  "updateDate": "12/31",
+  "newCount": 0,
+  "changedCount": 0,
+  "excludedCount": 0,
+  "vesselCount": 28
+ }
+]

@@ -105,6 +105,7 @@ body { background: var(--color-bg); letter-spacing: -0.005em; word-break: keep-a
 .lx-footer h3 { color: #fff; font-size: .85rem; margin: 0 0 .5rem; font-weight: 700; }
 .lx-footer p { margin: 0; }
 .lx-footer img { height: 22px; filter: brightness(0) invert(1); opacity: .9; margin-bottom: .6rem; }
+.lx-footer a.lx-foot-sb, .lx-footer a.lx-foot-sb:visited { color: #000; text-decoration: none; margin-left: .5rem; }
 .lx-site-foot { display: none; }
 
 @media (max-width: 40rem) {

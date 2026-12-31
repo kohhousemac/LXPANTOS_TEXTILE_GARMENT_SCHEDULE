@@ -1,0 +1,16 @@
+<style>
+/* 이성범스케쥴 page: LX Pantos red mixed with a Sinotrans blue, on the same layout as the homepage */
+:root { --sb-blue: #0b4ea2; --sb-blue-deep: #072f66; }
+.sb-x { color: #9aa0a8; font-weight: 400; margin: 0 .1rem 0 .7rem; }
+.sb-sino { font-weight: 800; letter-spacing: .02em; color: var(--sb-blue); margin-left: .6rem; font-size: 1.12rem; }
+.lx-hero { background: linear-gradient(100deg, #5a0f1e 0%, #2a1226 42%, var(--sb-blue-deep) 100%); }
+.lx-topbar { border-bottom: 0; box-shadow: none; }
+.lx-topbar::after { content: ""; display: block; height: 3px; background: linear-gradient(90deg, var(--lx-accent-fill) 0 50%, var(--sb-blue) 50% 100%); }
+#net-asia { margin-top: 1.25rem; }
+.lx-dl-link { margin-left: auto; white-space: nowrap; }
+#net-asia > .lx-group > .lx-nav { flex-wrap: wrap; }
+.lx-subnav-btn[aria-selected="true"] { background: var(--sb-blue); border-color: var(--sb-blue); color: #fff; }
+.lx-lane-head .lx-arrow { color: var(--sb-blue); }
+.sb-foot-sino { color: #fff; font-weight: 800; letter-spacing: .02em; margin-left: .55rem; }
+@media (max-width: 40rem) { .sb-x { margin-left: .4rem; } .sb-sino { margin-left: .3rem; font-size: 1rem; } }
+</style>

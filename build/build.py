@@ -51,6 +51,8 @@ def _mkt_ids():
 MKT_IDS = _mkt_ids()
 
 LANE_NOTES = {
+    'cntsn_krkan': '직항이라도 다른 항구를 돌아 16일 이상 걸리는 항차는 제외했습니다.',
+    'cntsn_krptk': '선사 화면의 도착일이 출항일보다 빠르거나 같은 항차는 제외했습니다.',
     'krpus_uslgb': 'HMM·YML: PS6(→Los Angeles)·MP2(→Long Beach) / SM: CPX(→Long Beach) · 공동운항은 운항선사 일정 기준, 다른 선사 일정은 선사 태그에 마우스',
     'krpus_usoak': 'HMM·YML: PS6·MP2 · 공동운항은 운항선사 일정 기준',
     'krpus_ussea': 'SM: PNS',
@@ -523,6 +525,101 @@ def lane_nav():
 MBL_CARRIERS = [('KMTC','KMTC (고려해운)'),('SINOKOR','SINOKOR (장금상선)'),('HEUNG-A','HEUNG-A (흥아라인)'),('NAMSUNG','NAMSUNG (남성해운)'),('PANOCEAN','PAN OCEAN (팬오션)'),('DONGJIN','DONGJIN (동진상선)'),('SM LINE','SM LINE (SM상선)'),('HMM','HMM'),('SITC','SITC'),('EMC','EVERGREEN (EMC)'),('WHL','WAN HAI (WHL)'),('YML','YANG MING (YML)'),('GSL','GOLD STAR LINE (GSL)'),('CNC','CNC'),('CMA CGM','CMA CGM'),('MSC','MSC'),('MSK','MAERSK (MSK)'),('ZIM','ZIM'),('HLC','HAPAG-LLOYD (HLC)'),('OOCL','OOCL')]
 
 
+SB_DATA = ROOT / 'build' / 'data_sb'
+SB_NAME = {'txg': 'Xingang', 'pus': 'Busan', 'kan': 'Gwangyang', 'ptk': 'Pyeongtaek', 'inc': 'Incheon', 'sha': 'Shanghai'}
+SB_LANES = [('txg', [('pus', 'cntsn_krpus'), ('kan', 'cntsn_krkan'), ('ptk', 'cntsn_krptk')]),
+            ('inc', [('txg', 'krinc_cntsn'), ('sha', 'krinc_cnsha')])]
+
+def sb_page(logo):
+    """이성범스케쥴 (sungbum.html), linked from the footer: same lane layout as the homepage, direct sailings only.
+    Its rows live in build/data_sb, not build/data, because the data sync mirrors build/data from the dashboard and
+    commits only build/data and index.html. For the same reason nothing here may depend on the build time."""
+    data = {p.stem: json.loads(p.read_text(encoding='utf-8')) for p in sorted(SB_DATA.glob('*.json'))}
+    data_js = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+    ids = [r for _, pods in SB_LANES for _, r in pods]
+    upd = data['route_meta'][0]['updateDate']
+    tabs, groups = [], []
+    for i, (pol, pods) in enumerate(SB_LANES):
+        tabs.append(f'<button class="lx-nav-btn" id="tab-pol-{pol}" role="tab" aria-selected="{"false" if i else "true"}" aria-controls="polgroup-{pol}" data-pol="{pol}">{SB_NAME[pol]}</button>')
+        sub = ''.join(f'<button class="lx-subnav-btn" id="tab-pod-{pol}-{pod}" role="tab" aria-selected="{"false" if j else "true"}" aria-controls="page-{pol}-{pod}" data-pod="{pod}">{SB_NAME[pod]}</button>' for j, (pod, _) in enumerate(pods))
+        lanes = ''.join(lane_page(f'page-{pol}-{pod}', f'tab-pod-{pol}-{pod}', pod, r, SB_NAME[pol], SB_NAME[pod], j > 0) for j, (pod, r) in enumerate(pods))
+        # no port-call / market-rate / berthing data for these lanes
+        lanes = '\n'.join(l for l in lanes.split('\n') if 'lx-pc-wrap' not in l and 'lx-mkt-wrap' not in l)
+        groups.append(f'''
+  <section class="lx-group" id="polgroup-{pol}" data-pol="{pol}" role="tabpanel" aria-labelledby="tab-pol-{pol}"{" hidden" if i else ""}>
+    <p class="lx-group-label">POD</p>
+    <nav class="lx-subnav" role="tablist" aria-label="Destination port (ex {SB_NAME[pol]})">{sub}</nav>{lanes}
+  </section>''')
+    js = rd('main.html').replace('__ROUTE_IDS__', json.dumps(ids))
+    for old, new in (("'KMTC': 'https", "'PANCON': 'https://www.pancon.co.kr/pan/pageLink.pcl?link=index&nationals=KR',\n    'KMTC': 'https"),
+                     ("MSK: '#0f5fa8'", "MSK: '#0f5fa8', PANCON: '#15803d'"),
+                     ("'lx-cf-on-v1'", "'lx-sb-cf-on-v1'"),
+                     ("'lx-stage-filter-v1'", "'lx-sb-stage-filter-v1'"),
+                     ("'Shanghai': 'CN(SHANGHAI)'", "'Xingang': 'CN(XINGANG)', 'Gwangyang': 'KR(GWANGYANG)', 'Pyeongtaek': 'KR(PYEONGTAEK)', 'Shanghai': 'CN(SHANGHAI)'"),
+                     ('LX_Pantos_Asia_Schedule_', 'LX_Pantos_Sinotrans_Schedule_')):
+        assert js.count(old) == 1, old
+        js = js.replace(old, new)
+    page = f'''<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이성범스케쥴 | LX Pantos × SINOTRANS</title>
+<link rel="icon" href="{logo}">
+{rd('base.css')}
+{rd('page.css')}
+{rd('extra.css')}
+{rd('theme.css')}
+{rd('sungbum.css')}
+</head>
+<body>
+<div class="lx-page-wrap">
+<header class="lx-topbar">
+  <div class="lx-topbar-in">
+    <a class="lx-brand" href="./"><img src="{logo}" alt="LX Pantos"><span class="sb-x" aria-hidden="true">×</span><span class="sb-sino">SINOTRANS</span></a>
+    <button type="button" class="lx-dl-link" id="lx-download-xlsx" title="전체 스케쥴 엑셀 다운로드">다운로드</button>
+  </div>
+</header>
+<section class="lx-hero">
+  <div class="lx-hero-in">
+    <p class="lx-hero-eyebrow">Xingang · Incheon · Direct only</p>
+    <h1>이성범 <span class="thin">스케쥴</span></h1>
+    <p class="lx-hero-sub">한국–중국 직항 선박 스케줄을 선사별로 모았습니다.</p>
+    <span class="lx-updated-pill">Update {upd}</span>
+  </div>
+</section>
+<div class="lx-dash">
+  <section class="lx-group" id="net-asia" data-net="asia">
+  <div class="lx-group">
+    <button type="button" class="lx-btn lx-btn-sm" id="lx-copy-all-asia" style="align-self: flex-start;">Copy all</button>
+  </div>
+  <div class="lx-infostrip">
+  <div class="lx-group" id="lx-holidays-group">
+    <p class="lx-group-label">🗓️ Upcoming holidays · 45일 이내 (KR · CN)</p>
+    <div class="lx-holidays" id="lx-holidays" data-draw="holidays-banner" data-source="holidays" aria-label="Upcoming holidays"></div>
+  </div>
+  </div>
+  <div class="lx-group">
+    <p class="lx-group-label">POL</p>
+    <nav class="lx-nav" role="tablist" aria-label="Departure port">{''.join(tabs)}</nav>
+  </div>{''.join(groups)}
+  </section>
+</div>
+<footer class="lx-footer">
+  <div class="lx-footer-in">
+    <div><img src="{logo}" alt="LX Pantos"><span class="sb-foot-sino">× SINOTRANS</span><p>선사 공개 스케줄 기준이며 변경될 수 있습니다. 부킹 전 선사에 확인해 주세요.</p></div>
+  </div>
+</footer>
+</div>
+<script>window.__LX_STATIC__ = {data_js};</script>
+{SHIM}
+{js}
+</body>
+</html>
+'''
+    (ROOT / 'sungbum.html').write_text(page, encoding='utf-8')
+
+
 def main():
     import tt_stats
     TT.update(tt_stats.stats(tt_stats.update()))
@@ -692,7 +789,7 @@ def main():
 </div>
 <footer class="lx-footer">
   <div class="lx-footer-in">
-    <div><img src="{logo}" alt="LX Pantos"><p>Textile / Garment Schedule</p><p>사이트 생성 {built}</p></div>
+    <div><img src="{logo}" alt="LX Pantos"><p>Textile / Garment Schedule <a class="lx-foot-sb" href="./sungbum.html">이성범스케쥴</a></p><p>사이트 생성 {built}</p></div>
   </div>
 </footer>
 </div>
@@ -715,6 +812,7 @@ def main():
 </html>
 '''
     (ROOT / 'index.html').write_text(page, encoding='utf-8')
+    sb_page(logo)
     print('wrote index.html', len(page), 'bytes;', len(data), 'datasets')
 
 if __name__ == '__main__':
