@@ -1,6 +1,6 @@
 [
  {
-  "carrier": "KMTC / NAMSUNG",
+  "carrier": "KMTC",
   "vessel": "PEGASUS GRACE",
   "voyage": "2647E",
   "service": "CNS1",
@@ -8,7 +8,7 @@
   "eta": "01-03 (Sun)",
   "tt": 2,
   "closedCarriers": "KMTC",
-  "bookingClosed": false,
+  "bookingClosed": true,
   "altDates": null,
   "prevEtd": "01-01 (Fri)",
   "prevEta": "01-03 (Sun)",
@@ -32,6 +32,26 @@
   "prevTt": 3,
   "status": "unchanged",
   "changedFields": []
+ },
+ {
+  "carrier": "NAMSUNG",
+  "vessel": "PEGASUS GRACE",
+  "voyage": "2647E",
+  "service": "BXQ",
+  "etd": "01-02 (Sat)",
+  "eta": "01-04 (Mon)",
+  "tt": 2,
+  "closedCarriers": "NAMSUNG",
+  "bookingClosed": true,
+  "altDates": null,
+  "prevEtd": "01-01 (Fri)",
+  "prevEta": "01-03 (Sun)",
+  "prevTt": 2,
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "SINOKOR",
@@ -1102,6 +1122,23 @@
   "prevEta": "03-02 (Tue)",
   "prevTt": 2,
   "status": "unchanged",
+  "changedFields": []
+ },
+ {
+  "carrier": "KMTC",
+  "vessel": "SKY FLOWER",
+  "voyage": "2704E",
+  "service": "CKJ",
+  "etd": "03-01 (Mon)",
+  "eta": "03-05 (Fri)",
+  "tt": 4,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "prevEtd": "03-01 (Mon)",
+  "prevEta": "03-05 (Fri)",
+  "prevTt": 4,
+  "status": "new",
   "changedFields": []
  }
 ]

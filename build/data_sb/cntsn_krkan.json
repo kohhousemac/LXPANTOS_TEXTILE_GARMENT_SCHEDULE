@@ -1,6 +1,6 @@
 [
  {
-  "carrier": "KMTC / NAMSUNG",
+  "carrier": "KMTC",
   "vessel": "PEGASUS GRACE",
   "voyage": "2647E",
   "service": "CNS1",
@@ -8,13 +8,33 @@
   "eta": "01-04 (Mon)",
   "tt": 3,
   "closedCarriers": "KMTC",
-  "bookingClosed": false,
+  "bookingClosed": true,
   "altDates": null,
   "prevEtd": "01-01 (Fri)",
   "prevEta": "01-04 (Mon)",
   "prevTt": 3,
   "status": "unchanged",
   "changedFields": []
+ },
+ {
+  "carrier": "NAMSUNG",
+  "vessel": "PEGASUS GRACE",
+  "voyage": "2647E",
+  "service": "BXQ",
+  "etd": "01-02 (Sat)",
+  "eta": "01-05 (Tue)",
+  "tt": 3,
+  "closedCarriers": "NAMSUNG",
+  "bookingClosed": true,
+  "altDates": null,
+  "prevEtd": "01-01 (Fri)",
+  "prevEta": "01-04 (Mon)",
+  "prevTt": 3,
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "SINOKOR",
@@ -73,16 +93,19 @@
   "voyage": "2701E",
   "service": "BXQ",
   "etd": "01-08 (Fri)",
-  "eta": "01-11 (Mon)",
-  "tt": 3,
+  "eta": "01-12 (Tue)",
+  "tt": 4,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
   "prevEtd": "01-08 (Fri)",
   "prevEta": "01-11 (Mon)",
   "prevTt": 3,
-  "status": "unchanged",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "SINOKOR",
@@ -141,16 +164,19 @@
   "voyage": "2702E",
   "service": "BXQ",
   "etd": "01-15 (Fri)",
-  "eta": "01-18 (Mon)",
-  "tt": 3,
+  "eta": "01-19 (Tue)",
+  "tt": 4,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
   "prevEtd": "01-15 (Fri)",
   "prevEta": "01-18 (Mon)",
   "prevTt": 3,
-  "status": "unchanged",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "SINOKOR",
@@ -442,10 +468,10 @@
   "changedFields": []
  },
  {
-  "carrier": "NAMSUNG",
+  "carrier": "KMTC / NAMSUNG",
   "vessel": "PEGASUS GRACE",
   "voyage": "2708E",
-  "service": "BXQ",
+  "service": "CNS1",
   "etd": "02-25 (Thu)",
   "eta": "03-01 (Mon)",
   "tt": 4,

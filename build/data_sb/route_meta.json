@@ -6,10 +6,10 @@
   "pod": "Busan",
   "group": "sb",
   "updateDate": "12/31",
-  "newCount": 0,
-  "changedCount": 0,
+  "newCount": 1,
+  "changedCount": 1,
   "excludedCount": 0,
-  "vesselCount": 65
+  "vesselCount": 67
  },
  {
   "routeId": "cntsn_krkan",
@@ -19,9 +19,9 @@
   "group": "sb",
   "updateDate": "12/31",
   "newCount": 0,
-  "changedCount": 0,
+  "changedCount": 3,
   "excludedCount": 9,
-  "vesselCount": 28
+  "vesselCount": 29
  },
  {
   "routeId": "cntsn_krptk",
@@ -54,9 +54,9 @@
   "pod": "Shanghai",
   "group": "sb",
   "updateDate": "12/31",
-  "newCount": 0,
-  "changedCount": 0,
+  "newCount": 1,
+  "changedCount": 4,
   "excludedCount": 0,
-  "vesselCount": 44
+  "vesselCount": 43
  }
 ]

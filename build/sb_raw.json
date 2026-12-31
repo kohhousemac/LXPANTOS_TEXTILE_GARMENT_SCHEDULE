@@ -14,78 +14,6 @@
      "status": "unchanged"
     },
     {
-     "vessel": "PEGASUS GRACE",
-     "voyage": "2701E",
-     "etd": "2027-01-07",
-     "eta": "2027-01-10",
-     "service": "CNS1",
-     "closed": true,
-     "status": "unchanged"
-    },
-    {
-     "vessel": "PEGASUS GRACE",
-     "voyage": "2702E",
-     "etd": "2027-01-14",
-     "eta": "2027-01-17",
-     "service": "CNS1",
-     "closed": true,
-     "status": "unchanged"
-    },
-    {
-     "vessel": "PEGASUS GRACE",
-     "voyage": "2703E",
-     "etd": "2027-01-21",
-     "eta": "2027-01-23",
-     "service": "CNS1",
-     "closed": false,
-     "status": "unchanged"
-    },
-    {
-     "vessel": "PEGASUS GRACE",
-     "voyage": "2704E",
-     "etd": "2027-01-28",
-     "eta": "2027-01-30",
-     "service": "CNS1",
-     "closed": false,
-     "status": "unchanged"
-    },
-    {
-     "vessel": "PEGASUS GRACE",
-     "voyage": "2705E",
-     "etd": "2027-02-04",
-     "eta": "2027-02-06",
-     "service": "CNS1",
-     "closed": false,
-     "status": "unchanged"
-    },
-    {
-     "vessel": "PEGASUS GRACE",
-     "voyage": "2706E",
-     "etd": "2027-02-11",
-     "eta": "2027-02-13",
-     "service": "CNS1",
-     "closed": false,
-     "status": "unchanged"
-    },
-    {
-     "vessel": "PEGASUS GRACE",
-     "voyage": "2707E",
-     "etd": "2027-02-18",
-     "eta": "2027-02-20",
-     "service": "CNS1",
-     "closed": false,
-     "status": "unchanged"
-    },
-    {
-     "vessel": "PEGASUS GRACE",
-     "voyage": "2708E",
-     "etd": "2027-02-25",
-     "eta": "2027-02-27",
-     "service": "CNS1",
-     "closed": false,
-     "status": "unchanged"
-    },
-    {
      "vessel": "SUNNY CANNA",
      "voyage": "2616E",
      "etd": "2027-01-04",
@@ -100,6 +28,15 @@
      "etd": "2027-01-06",
      "eta": "2027-01-09",
      "service": "NCJ",
+     "closed": true,
+     "status": "unchanged"
+    },
+    {
+     "vessel": "PEGASUS GRACE",
+     "voyage": "2701E",
+     "etd": "2027-01-07",
+     "eta": "2027-01-10",
+     "service": "CNS1",
      "closed": true,
      "status": "unchanged"
     },
@@ -140,6 +77,15 @@
      "status": "unchanged"
     },
     {
+     "vessel": "PEGASUS GRACE",
+     "voyage": "2702E",
+     "etd": "2027-01-14",
+     "eta": "2027-01-17",
+     "service": "CNS1",
+     "closed": true,
+     "status": "unchanged"
+    },
+    {
      "vessel": "X-PRESS CASSIOPEIA",
      "voyage": "26050E",
      "etd": "2027-01-18",
@@ -155,6 +101,15 @@
      "eta": "2027-01-24",
      "service": "CKJ",
      "closed": true,
+     "status": "unchanged"
+    },
+    {
+     "vessel": "PEGASUS GRACE",
+     "voyage": "2703E",
+     "etd": "2027-01-21",
+     "eta": "2027-01-23",
+     "service": "CNS1",
+     "closed": false,
      "status": "unchanged"
     },
     {
@@ -181,6 +136,15 @@
      "etd": "2027-01-25",
      "eta": "2027-01-28",
      "service": "NCJ",
+     "closed": false,
+     "status": "unchanged"
+    },
+    {
+     "vessel": "PEGASUS GRACE",
+     "voyage": "2704E",
+     "etd": "2027-01-28",
+     "eta": "2027-01-30",
+     "service": "CNS1",
      "closed": false,
      "status": "unchanged"
     },
@@ -212,6 +176,15 @@
      "status": "unchanged"
     },
     {
+     "vessel": "PEGASUS GRACE",
+     "voyage": "2705E",
+     "etd": "2027-02-04",
+     "eta": "2027-02-06",
+     "service": "CNS1",
+     "closed": false,
+     "status": "unchanged"
+    },
+    {
      "vessel": "SUNNY CLOVER",
      "voyage": "2702E",
      "etd": "2027-02-04",
@@ -221,8 +194,17 @@
      "status": "unchanged"
     },
     {
-     "vessel": "SUNNY CANNA",
-     "voyage": "2702E",
+     "vessel": "PEGASUS GRACE",
+     "voyage": "2706E",
+     "etd": "2027-02-11",
+     "eta": "2027-02-13",
+     "service": "CNS1",
+     "closed": false,
+     "status": "unchanged"
+    },
+    {
+     "vessel": "STAR CLIPPER",
+     "voyage": "2703E",
      "etd": "2027-02-12",
      "eta": "2027-02-16",
      "service": "NCJ",
@@ -230,8 +212,8 @@
      "status": "unchanged"
     },
     {
-     "vessel": "STAR CLIPPER",
-     "voyage": "2703E",
+     "vessel": "SUNNY CANNA",
+     "voyage": "2702E",
      "etd": "2027-02-12",
      "eta": "2027-02-16",
      "service": "NCJ",
@@ -257,6 +239,15 @@
      "status": "unchanged"
     },
     {
+     "vessel": "PEGASUS GRACE",
+     "voyage": "2707E",
+     "etd": "2027-02-18",
+     "eta": "2027-02-20",
+     "service": "CNS1",
+     "closed": false,
+     "status": "unchanged"
+    },
+    {
      "vessel": "SUNNY CLOVER",
      "voyage": "2703E",
      "etd": "2027-02-18",
@@ -273,6 +264,24 @@
      "service": "NCJ",
      "closed": false,
      "status": "unchanged"
+    },
+    {
+     "vessel": "PEGASUS GRACE",
+     "voyage": "2708E",
+     "etd": "2027-02-25",
+     "eta": "2027-02-27",
+     "service": "CNS1",
+     "closed": false,
+     "status": "unchanged"
+    },
+    {
+     "vessel": "SKY FLOWER",
+     "voyage": "2704E",
+     "etd": "2027-03-01",
+     "eta": "2027-03-05",
+     "service": "CKJ",
+     "closed": false,
+     "status": "new"
     }
    ]
   },
@@ -283,9 +292,29 @@
     {
      "vessel": "PEGASUS GRACE",
      "voyage": "2647E",
-     "etd": "2027-01-01",
-     "eta": "2027-01-03",
+     "etd": "2027-01-02",
+     "eta": "2027-01-04",
      "service": "BXQ",
+     "closed": true,
+     "status": "changed",
+     "prevEtd": "2027-01-01",
+     "prevEta": "2027-01-03"
+    },
+    {
+     "vessel": "SUNNY CANNA",
+     "voyage": "2616E",
+     "etd": "2027-01-04",
+     "eta": "2027-01-08",
+     "service": "NCJ",
+     "closed": false,
+     "status": "unchanged"
+    },
+    {
+     "vessel": "STAR CLIPPER",
+     "voyage": "2701E",
+     "etd": "2027-01-06",
+     "eta": "2027-01-09",
+     "service": "NCJ",
      "closed": false,
      "status": "unchanged"
     },
@@ -295,6 +324,15 @@
      "etd": "2027-01-08",
      "eta": "2027-01-10",
      "service": "BXQ",
+     "closed": false,
+     "status": "unchanged"
+    },
+    {
+     "vessel": "SUNNY CAMELLIA",
+     "voyage": "2701E",
+     "etd": "2027-01-13",
+     "eta": "2027-01-17",
+     "service": "NCJ",
      "closed": false,
      "status": "unchanged"
     },
@@ -317,11 +355,38 @@
      "status": "unchanged"
     },
     {
+     "vessel": "STAR CLIPPER",
+     "voyage": "2702E",
+     "etd": "2027-01-24",
+     "eta": "2027-01-27",
+     "service": "NCJ",
+     "closed": false,
+     "status": "unchanged"
+    },
+    {
+     "vessel": "SUNNY CANNA",
+     "voyage": "2701E",
+     "etd": "2027-01-24",
+     "eta": "2027-01-28",
+     "service": "NCJ",
+     "closed": false,
+     "status": "unchanged"
+    },
+    {
      "vessel": "PEGASUS GRACE",
      "voyage": "2704E",
      "etd": "2027-01-28",
      "eta": "2027-01-30",
      "service": "BXQ",
+     "closed": false,
+     "status": "unchanged"
+    },
+    {
+     "vessel": "SUNNY CAMELLIA",
+     "voyage": "2702E",
+     "etd": "2027-02-03",
+     "eta": "2027-02-07",
+     "service": "NCJ",
      "closed": false,
      "status": "unchanged"
     },
@@ -344,78 +409,6 @@
      "status": "unchanged"
     },
     {
-     "vessel": "PEGASUS GRACE",
-     "voyage": "2707E",
-     "etd": "2027-02-18",
-     "eta": "2027-02-20",
-     "service": "BXQ",
-     "closed": false,
-     "status": "unchanged"
-    },
-    {
-     "vessel": "PEGASUS GRACE",
-     "voyage": "2708E",
-     "etd": "2027-02-25",
-     "eta": "2027-02-27",
-     "service": "BXQ",
-     "closed": false,
-     "status": "unchanged"
-    },
-    {
-     "vessel": "SUNNY CANNA",
-     "voyage": "2616E",
-     "etd": "2027-01-04",
-     "eta": "2027-01-08",
-     "service": "NCJ",
-     "closed": false,
-     "status": "unchanged"
-    },
-    {
-     "vessel": "STAR CLIPPER",
-     "voyage": "2701E",
-     "etd": "2027-01-06",
-     "eta": "2027-01-09",
-     "service": "NCJ",
-     "closed": false,
-     "status": "unchanged"
-    },
-    {
-     "vessel": "SUNNY CAMELLIA",
-     "voyage": "2701E",
-     "etd": "2027-01-13",
-     "eta": "2027-01-17",
-     "service": "NCJ",
-     "closed": false,
-     "status": "unchanged"
-    },
-    {
-     "vessel": "STAR CLIPPER",
-     "voyage": "2702E",
-     "etd": "2027-01-24",
-     "eta": "2027-01-27",
-     "service": "NCJ",
-     "closed": false,
-     "status": "unchanged"
-    },
-    {
-     "vessel": "SUNNY CANNA",
-     "voyage": "2701E",
-     "etd": "2027-01-24",
-     "eta": "2027-01-28",
-     "service": "NCJ",
-     "closed": false,
-     "status": "unchanged"
-    },
-    {
-     "vessel": "SUNNY CAMELLIA",
-     "voyage": "2702E",
-     "etd": "2027-02-03",
-     "eta": "2027-02-07",
-     "service": "NCJ",
-     "closed": false,
-     "status": "unchanged"
-    },
-    {
      "vessel": "STAR CLIPPER",
      "voyage": "2703E",
      "etd": "2027-02-14",
@@ -434,11 +427,29 @@
      "status": "unchanged"
     },
     {
+     "vessel": "PEGASUS GRACE",
+     "voyage": "2707E",
+     "etd": "2027-02-18",
+     "eta": "2027-02-20",
+     "service": "BXQ",
+     "closed": false,
+     "status": "unchanged"
+    },
+    {
      "vessel": "SUNNY CAMELLIA",
      "voyage": "2703E",
      "etd": "2027-02-24",
      "eta": "2027-02-28",
      "service": "NCJ",
+     "closed": false,
+     "status": "unchanged"
+    },
+    {
+     "vessel": "PEGASUS GRACE",
+     "voyage": "2708E",
+     "etd": "2027-02-25",
+     "eta": "2027-02-27",
+     "service": "BXQ",
      "closed": false,
      "status": "unchanged"
     }
@@ -767,6 +778,15 @@
      "service": "CNS1",
      "closed": false,
      "status": "unchanged"
+    },
+    {
+     "vessel": "PEGASUS GRACE",
+     "voyage": "2708E",
+     "etd": "2027-02-25",
+     "eta": "2027-03-01",
+     "service": "CNS1",
+     "closed": false,
+     "status": "new"
     }
    ]
   },
@@ -777,29 +797,35 @@
     {
      "vessel": "PEGASUS GRACE",
      "voyage": "2647E",
-     "etd": "2027-01-01",
-     "eta": "2027-01-04",
+     "etd": "2027-01-02",
+     "eta": "2027-01-05",
      "service": "BXQ",
-     "closed": false,
-     "status": "unchanged"
+     "closed": true,
+     "status": "changed",
+     "prevEtd": "2027-01-01",
+     "prevEta": "2027-01-04"
     },
     {
      "vessel": "PEGASUS GRACE",
      "voyage": "2701E",
      "etd": "2027-01-08",
-     "eta": "2027-01-11",
+     "eta": "2027-01-12",
      "service": "BXQ",
      "closed": false,
-     "status": "unchanged"
+     "status": "changed",
+     "prevEtd": "2027-01-08",
+     "prevEta": "2027-01-11"
     },
     {
      "vessel": "PEGASUS GRACE",
      "voyage": "2702E",
      "etd": "2027-01-15",
-     "eta": "2027-01-18",
+     "eta": "2027-01-19",
      "service": "BXQ",
      "closed": false,
-     "status": "unchanged"
+     "status": "changed",
+     "prevEtd": "2027-01-15",
+     "prevEta": "2027-01-18"
     },
     {
      "vessel": "PEGASUS GRACE",
@@ -1251,17 +1277,19 @@
      "etd": "2027-01-03",
      "eta": "2027-01-06",
      "service": "CI2",
-     "closed": false,
+     "closed": true,
      "status": "unchanged"
     },
     {
      "vessel": "XIN MING ZHOU 20",
      "voyage": "2702W",
      "etd": "2027-01-03",
-     "eta": "2027-01-04",
+     "eta": "2027-01-06",
      "service": "CI2",
      "closed": true,
-     "status": "unchanged"
+     "status": "changed",
+     "prevEtd": "2027-01-03",
+     "prevEta": "2027-01-04"
     },
     {
      "vessel": "PANCON GLORY",
@@ -1273,37 +1301,32 @@
      "status": "unchanged"
     },
     {
-     "vessel": "XIN MING ZHOU 20",
-     "voyage": "2703W",
-     "etd": "2027-01-07",
-     "eta": "2027-01-10",
-     "service": "CI2",
-     "closed": false,
-     "status": "unchanged"
-    },
-    {
      "vessel": "PEGASUS TERA",
      "voyage": "2701W",
      "etd": "2027-01-09",
-     "eta": "2027-01-13",
+     "eta": "2027-01-12",
      "service": "CI2",
      "closed": false,
-     "status": "unchanged"
+     "status": "changed",
+     "prevEtd": "2027-01-09",
+     "prevEta": "2027-01-13"
+    },
+    {
+     "vessel": "XIN MING ZHOU 20",
+     "voyage": "2703W",
+     "etd": "2027-01-09",
+     "eta": "2027-01-13",
+     "service": "CI2",
+     "closed": true,
+     "status": "changed",
+     "prevEtd": "2027-01-07",
+     "prevEta": "2027-01-10"
     },
     {
      "vessel": "PANCON GLORY",
      "voyage": "2640W",
      "etd": "2027-01-11",
      "eta": "2027-01-13",
-     "service": "CI2",
-     "closed": false,
-     "status": "unchanged"
-    },
-    {
-     "vessel": "XIN MING ZHOU 20",
-     "voyage": "2704W",
-     "etd": "2027-01-13",
-     "eta": "2027-01-16",
      "service": "CI2",
      "closed": false,
      "status": "unchanged"
@@ -1329,11 +1352,13 @@
     {
      "vessel": "XIN MING ZHOU 20",
      "voyage": "2705W",
-     "etd": "2027-01-18",
+     "etd": "2027-01-17",
      "eta": "2027-01-21",
      "service": "CI2",
      "closed": false,
-     "status": "unchanged"
+     "status": "changed",
+     "prevEtd": "2027-01-18",
+     "prevEta": "2027-01-21"
     },
     {
      "vessel": "PANCON GLORY",
@@ -1655,6 +1680,15 @@
      "service": "IS1",
      "closed": false,
      "status": "unchanged"
+    },
+    {
+     "vessel": "PANCON GLORY",
+     "voyage": "2707W",
+     "etd": "2027-03-01",
+     "eta": "2027-03-05",
+     "service": "INS",
+     "closed": false,
+     "status": "new"
     }
    ]
   }
