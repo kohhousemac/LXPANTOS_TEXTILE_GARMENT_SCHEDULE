@@ -10,6 +10,7 @@
 .sb-title { position: relative; z-index: 2; align-self: center; padding: 0 1rem 0 1.25rem; color: #fff; }
 .sb-title h1 { margin: 0; color: #fff; font-size: 1.85rem; line-height: 1.2; font-weight: 800; white-space: nowrap; }
 .sb-title h1 span { font-weight: 300; }
+.sb-tiger { display: inline-block; margin: 0 .3em 0 .25em; font-style: normal; font-size: 1.12em; line-height: 1; vertical-align: -.06em; }
 .sb-title p { margin: .3rem 0 0; color: #fff; opacity: .88; font-size: .88rem; white-space: nowrap; }
 .sb-ship { position: absolute; z-index: 1; right: max(1.25rem, calc((100vw - 1480px) / 2 + 1.25rem)); bottom: 0; height: 6.4rem; width: auto; overflow: visible; }
 .sb-tools { flex-direction: row; gap: .5rem; }
@@ -23,7 +24,7 @@
   .sb-logos { clip-path: none; justify-content: center; padding: .5rem 1.25rem; gap: 1.1rem; }
   .sb-logo-lx { height: 1.9rem; } .sb-logo-sino { height: 3.9rem; } .sb-div { height: 2.5rem; }
   .sb-title { align-self: flex-start; padding: .7rem 1.25rem .85rem; }
-  .sb-title h1 { font-size: 1.4rem; } .sb-title p { font-size: .8rem; margin-top: .15rem; }
-  .sb-ship { height: 3.7rem; right: .75rem; }
+  .sb-title h1 { font-size: 1.3rem; } .sb-title p { font-size: .8rem; margin-top: .15rem; }
+  .sb-ship { height: 2.6rem; right: .5rem; }
 }
 </style>

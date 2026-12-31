@@ -581,7 +581,7 @@ def sb_page(logo):
     <img class="sb-logo-sino" src="{rd('sinotrans_logo.txt').strip()}" alt="SINOTRANS 中国外运">
   </div>
   <div class="sb-title">
-    <h1>TIGER <span>SCHEDULE</span></h1>
+    <h1>TIGER<i class="sb-tiger" aria-hidden="true">🐯</i><span>SCHEDULE</span></h1>
     <p>한국–중국 직항 · Update {upd}</p>
   </div>
   {rd('sungbum_ship.svg')}
