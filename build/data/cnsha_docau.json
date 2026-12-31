@@ -60,24 +60,6 @@
  },
  {
   "carrier": "CMA CGM",
-  "vessel": "CMA CGM CYRANO",
-  "voyage": "PEX0J0E19",
-  "service": "PEX2",
-  "etd": "12-31 (Thu)",
-  "eta": "02-08 (Mon)",
-  "tt": 39,
-  "rotation": "Shanghai → Busan → Manzanillo (MX) → Balboa → Manzanillo (PA) → Cartagena → Turbo → Caucedo",
-  "prevEtd": "12-30 (Wed)",
-  "prevEta": "02-08 (Mon)",
-  "prevTt": 40,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
- },
- {
-  "carrier": "CMA CGM",
   "vessel": "CSCL ZEEBRUGGE",
   "voyage": "PEX0L0E19",
   "service": "PEX2",
@@ -90,6 +72,24 @@
   "prevTt": 44,
   "status": "same",
   "changedFields": []
+ },
+ {
+  "carrier": "CMA CGM",
+  "vessel": "CMA CGM CYRANO",
+  "voyage": "PEX0J0E19",
+  "service": "PEX2",
+  "etd": "01-03 (Sun)",
+  "eta": "02-08 (Mon)",
+  "tt": 36,
+  "rotation": "Shanghai → Busan → Manzanillo (MX) → Balboa → Manzanillo (PA) → Cartagena → Turbo → Caucedo",
+  "prevEtd": "12-31 (Thu)",
+  "prevEta": "02-08 (Mon)",
+  "prevTt": 39,
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "carrier": "CMA CGM",

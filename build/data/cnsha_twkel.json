@@ -27,6 +27,7 @@
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
+  "rotation": "Shanghai → Taipei",
   "prevEtd": "01-03 (Sun)",
   "prevEta": "01-05 (Tue)",
   "prevTt": 2,
@@ -44,15 +45,12 @@
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "01-13 (Wed)",
-  "prevEta": "01-14 (Thu)",
-  "prevTt": 1,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ]
+  "rotation": "Shanghai → Taipei",
+  "prevEtd": "01-10 (Sun)",
+  "prevEta": "01-12 (Tue)",
+  "prevTt": 2,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "CUL",
@@ -65,14 +63,12 @@
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "01-20 (Wed)",
+  "rotation": "Shanghai → Taipei",
+  "prevEtd": "01-17 (Sun)",
   "prevEta": "01-21 (Thu)",
-  "prevTt": 1,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 4,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "CUL",
@@ -85,10 +81,11 @@
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "status": "new",
+  "rotation": "Shanghai → Taipei",
+  "prevEtd": "01-27 (Wed)",
+  "prevEta": "01-28 (Thu)",
+  "prevTt": 1,
+  "status": "same",
   "changedFields": []
  }
 ]

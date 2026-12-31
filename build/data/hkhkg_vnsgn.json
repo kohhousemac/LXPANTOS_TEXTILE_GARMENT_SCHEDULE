@@ -1,23 +1,6 @@
 [
  {
   "carrier": "KMTC",
-  "vessel": "CA MANILA",
-  "voyage": "2617S",
-  "service": "KTS",
-  "etd": "12-12 (Sat)",
-  "eta": "12-16 (Wed)",
-  "tt": 4,
-  "closedCarriers": "KMTC",
-  "bookingClosed": true,
-  "altDates": null,
-  "prevEtd": "12-12 (Sat)",
-  "prevEta": "12-16 (Wed)",
-  "prevTt": 4,
-  "status": "departed",
-  "changedFields": []
- },
- {
-  "carrier": "KMTC",
   "vessel": "SAWASDEE VEGA",
   "voyage": "2615S",
   "service": "VTS",
@@ -157,19 +140,19 @@
   "vessel": "SAWASDEE ATLANTIC",
   "voyage": "2613S",
   "service": "KTS",
-  "etd": "01-01 (Fri)",
-  "eta": "01-03 (Sun)",
+  "etd": "01-02 (Sat)",
+  "eta": "01-04 (Mon)",
   "tt": 2,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "12-31 (Thu)",
+  "prevEtd": "01-01 (Fri)",
   "prevEta": "01-03 (Sun)",
-  "prevTt": 3,
+  "prevTt": 2,
   "status": "changed",
   "changedFields": [
    "etd",
-   "tt"
+   "eta"
   ]
  },
  {
@@ -201,13 +184,10 @@
   "bookingClosed": false,
   "altDates": null,
   "prevEtd": "01-06 (Wed)",
-  "prevEta": "01-08 (Fri)",
-  "prevTt": 2,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
+  "prevEta": "01-09 (Sat)",
+  "prevTt": 3,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",
@@ -220,14 +200,11 @@
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "01-07 (Thu)",
+  "prevEtd": "01-08 (Fri)",
   "prevEta": "01-10 (Sun)",
-  "prevTt": 3,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 2,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",
@@ -240,14 +217,11 @@
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "01-08 (Fri)",
+  "prevEtd": "01-09 (Sat)",
   "prevEta": "01-11 (Mon)",
-  "prevTt": 3,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 2,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",
@@ -277,14 +251,11 @@
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "01-09 (Sat)",
-  "prevEta": "01-12 (Tue)",
+  "prevEtd": "01-11 (Mon)",
+  "prevEta": "01-14 (Thu)",
   "prevTt": 3,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",
@@ -294,8 +265,8 @@
   "etd": "01-12 (Tue)",
   "eta": "01-15 (Fri)",
   "tt": 3,
-  "closedCarriers": null,
-  "bookingClosed": false,
+  "closedCarriers": "KMTC",
+  "bookingClosed": true,
   "altDates": null,
   "prevEtd": "01-12 (Tue)",
   "prevEta": "01-15 (Fri)",
@@ -309,14 +280,14 @@
   "voyage": "2701S",
   "service": "VTS",
   "etd": "01-14 (Thu)",
-  "eta": "01-17 (Sun)",
-  "tt": 3,
+  "eta": "01-16 (Sat)",
+  "tt": 2,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
   "prevEtd": "01-14 (Thu)",
-  "prevEta": "01-16 (Sat)",
-  "prevTt": 2,
+  "prevEta": "01-17 (Sun)",
+  "prevTt": 3,
   "status": "changed",
   "changedFields": [
    "eta",
@@ -362,19 +333,19 @@
   "vessel": "SAWASDEE ATLANTIC",
   "voyage": "2701S",
   "service": "KTS",
-  "etd": "01-22 (Fri)",
-  "eta": "01-24 (Sun)",
+  "etd": "01-23 (Sat)",
+  "eta": "01-25 (Mon)",
   "tt": 2,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "01-21 (Thu)",
+  "prevEtd": "01-22 (Fri)",
   "prevEta": "01-24 (Sun)",
-  "prevTt": 3,
+  "prevTt": 2,
   "status": "changed",
   "changedFields": [
    "etd",
-   "tt"
+   "eta"
   ]
  },
  {
@@ -400,15 +371,18 @@
   "voyage": "2701S",
   "service": "VTS",
   "etd": "01-27 (Wed)",
-  "eta": "01-29 (Fri)",
-  "tt": 2,
+  "eta": "01-30 (Sat)",
+  "tt": 3,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "status": "new",
-  "changedFields": []
+  "prevEtd": "01-27 (Wed)",
+  "prevEta": "01-29 (Fri)",
+  "prevTt": 2,
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  }
 ]

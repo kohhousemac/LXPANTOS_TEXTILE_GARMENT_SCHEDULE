@@ -19,13 +19,17 @@
   "voyage": "S050",
   "service": "Taiwan - PRC - Indonesia Service",
   "etd": "12-31 (Thu)",
-  "eta": "01-10 (Sun)",
-  "tt": 10,
+  "eta": "01-11 (Mon)",
+  "tt": 11,
+  "rotation": "Taipei → Jakarta",
   "prevEtd": "12-31 (Thu)",
   "prevEta": "01-10 (Sun)",
   "prevTt": 10,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "WHL",
@@ -35,6 +39,7 @@
   "etd": "01-02 (Sat)",
   "eta": "01-13 (Wed)",
   "tt": 11,
+  "rotation": "Taipei → Jakarta",
   "prevEtd": "01-02 (Sat)",
   "prevEta": "01-13 (Wed)",
   "prevTt": 11,
@@ -49,6 +54,7 @@
   "etd": "01-13 (Wed)",
   "eta": "01-24 (Sun)",
   "tt": 11,
+  "rotation": "Taipei → Jakarta",
   "prevEtd": "01-13 (Wed)",
   "prevEta": "01-24 (Sun)",
   "prevTt": 11,
@@ -60,14 +66,18 @@
   "vessel": "WAN HAI 352",
   "voyage": "S051",
   "service": "Taiwan - PRC - Indonesia Service",
-  "etd": "01-21 (Thu)",
+  "etd": "01-22 (Fri)",
   "eta": "01-31 (Sun)",
-  "tt": 10,
+  "tt": 9,
+  "rotation": "Taipei → Jakarta",
   "prevEtd": "01-21 (Thu)",
   "prevEta": "01-31 (Sun)",
   "prevTt": 10,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "carrier": "WHL",
@@ -77,6 +87,7 @@
   "etd": "01-25 (Mon)",
   "eta": "02-02 (Tue)",
   "tt": 8,
+  "rotation": "Taipei → Jakarta",
   "prevEtd": "01-25 (Mon)",
   "prevEta": "02-02 (Tue)",
   "prevTt": 8,

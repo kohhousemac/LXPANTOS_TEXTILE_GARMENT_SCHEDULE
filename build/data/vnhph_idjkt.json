@@ -46,8 +46,8 @@
   "vessel": "SINAR BANGKA",
   "voyage": "2634N",
   "service": "CMI2",
-  "etd": "12-29 (Tue)",
-  "eta": "01-05 (Tue)",
+  "etd": "12-30 (Wed)",
+  "eta": "01-06 (Wed)",
   "tt": 7,
   "prevEtd": "12-29 (Tue)",
   "prevEta": "01-05 (Tue)",
@@ -61,13 +61,16 @@
   "voyage": "2636S",
   "service": "JTH",
   "etd": "01-01 (Fri)",
-  "eta": "01-09 (Sat)",
-  "tt": 8,
+  "eta": "01-10 (Sun)",
+  "tt": 9,
   "prevEtd": "01-01 (Fri)",
   "prevEta": "01-09 (Sat)",
   "prevTt": 8,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "SITC",
@@ -78,13 +81,10 @@
   "eta": "01-16 (Sat)",
   "tt": 8,
   "prevEtd": "01-08 (Fri)",
-  "prevEta": "01-17 (Sun)",
-  "prevTt": 9,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
+  "prevEta": "01-16 (Sat)",
+  "prevTt": 8,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -122,13 +122,10 @@
   "etd": "01-27 (Wed)",
   "eta": "02-05 (Fri)",
   "tt": 9,
-  "prevEtd": "01-28 (Thu)",
+  "prevEtd": "01-27 (Wed)",
   "prevEta": "02-05 (Fri)",
-  "prevTt": 8,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 9,
+  "status": "same",
+  "changedFields": []
  }
 ]

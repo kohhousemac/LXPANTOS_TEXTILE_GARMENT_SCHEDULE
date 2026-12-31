@@ -49,14 +49,11 @@
   "etd": "01-08 (Fri)",
   "eta": "01-16 (Sat)",
   "tt": 8,
-  "prevEtd": "01-09 (Sat)",
-  "prevEta": "01-17 (Sun)",
+  "prevEtd": "01-08 (Fri)",
+  "prevEta": "01-16 (Sat)",
   "prevTt": 8,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "EMC",
@@ -66,14 +63,11 @@
   "etd": "01-11 (Mon)",
   "eta": "01-20 (Wed)",
   "tt": 9,
-  "prevEtd": "01-10 (Sun)",
-  "prevEta": "01-19 (Tue)",
+  "prevEtd": "01-11 (Mon)",
+  "prevEta": "01-20 (Wed)",
   "prevTt": 9,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "EMC",

@@ -113,13 +113,10 @@
   "bookingClosed": false,
   "altDates": null,
   "prevEtd": "01-21 (Thu)",
-  "prevEta": "01-27 (Wed)",
-  "prevTt": 6,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
+  "prevEta": "01-28 (Thu)",
+  "prevTt": 7,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",

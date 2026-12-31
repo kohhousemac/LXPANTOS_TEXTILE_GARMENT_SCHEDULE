@@ -97,15 +97,11 @@
   "eta": "02-03 (Wed)",
   "tt": 25,
   "rotation": "Busan → Ningbo → Shekou → Singapore → Alexandria",
-  "prevEtd": "01-10 (Sun)",
-  "prevEta": "02-05 (Fri)",
-  "prevTt": 26,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ]
+  "prevEtd": "01-09 (Sat)",
+  "prevEta": "02-03 (Wed)",
+  "prevTt": 25,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "CMA CGM",

@@ -82,5 +82,39 @@
   "prevTt": 4,
   "status": "same",
   "changedFields": []
+ },
+ {
+  "carrier": "COSCO",
+  "vessel": "MIYUNHE",
+  "voyage": "497S",
+  "service": "CVX1",
+  "etd": "01-29 (Fri)",
+  "eta": "02-02 (Tue)",
+  "tt": 4,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "status": "new",
+  "changedFields": []
+ },
+ {
+  "carrier": "COSCO",
+  "vessel": "INSIGHT",
+  "voyage": "059S",
+  "service": "CVX1",
+  "etd": "02-05 (Fri)",
+  "eta": "02-09 (Tue)",
+  "tt": 4,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "status": "new",
+  "changedFields": []
  }
 ]

@@ -1,23 +1,6 @@
 [
  {
   "carrier": "MSK",
-  "vessel": "MAERSK EL BANCO",
-  "voyage": "644W",
-  "etd": "11-15 (Sun)",
-  "eta": "12-16 (Wed)",
-  "tt": 31,
-  "rotation": "Busan → Ulsan → Ningbo → Shanghai → Tanjung Pelepas → Jeddah → Port Said East",
-  "prevEtd": "11-15 (Sun)",
-  "prevEta": "12-16 (Wed)",
-  "prevTt": 31,
-  "changedFields": [],
-  "status": "departed",
-  "service": "",
-  "ts": "",
-  "transship": false
- },
- {
-  "carrier": "MSK",
   "vessel": "COLORADO EXPRESS",
   "voyage": "646E",
   "etd": "11-20 (Fri)",
@@ -187,6 +170,9 @@
   "transship": false
  },
  {
+  "transship": true,
+  "ts": "Tanjung Pelepas",
+  "secondVessel": "MORTEN MAERSK / 653W",
   "carrier": "MSK",
   "vessel": "MAERSK VARNA",
   "voyage": "653S",
@@ -195,19 +181,16 @@
   "eta": "01-30 (Sat)",
   "tt": 26,
   "rotation": "Busan → Tanjung Pelepas → Port Said",
-  "transship": true,
-  "ts": "Tanjung Pelepas",
-  "secondVessel": "MORTEN MAERSK / 653W",
-  "prevEtd": "01-02 (Sat)",
+  "prevEtd": "01-04 (Mon)",
   "prevEta": "01-30 (Sat)",
-  "prevTt": 28,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 26,
+  "status": "same",
+  "changedFields": []
  },
  {
+  "transship": true,
+  "ts": "Tanjung Pelepas",
+  "secondVessel": "MARIE MAERSK / 701W",
   "carrier": "MSK",
   "vessel": "MAERSK VALLVIK",
   "voyage": "701S",
@@ -216,9 +199,6 @@
   "eta": "02-06 (Sat)",
   "tt": 28,
   "rotation": "Busan → Tanjung Pelepas → Port Said",
-  "transship": true,
-  "ts": "Tanjung Pelepas",
-  "secondVessel": "MARIE MAERSK / 701W",
   "prevEtd": "01-09 (Sat)",
   "prevEta": "02-06 (Sat)",
   "prevTt": 28,
@@ -226,6 +206,9 @@
   "changedFields": []
  },
  {
+  "transship": true,
+  "ts": "Tanjung Pelepas",
+  "secondVessel": "MARGRETHE MAERSK / 702W",
   "carrier": "MSK",
   "vessel": "MAERSK VIGO",
   "voyage": "702S",
@@ -234,9 +217,6 @@
   "eta": "02-13 (Sat)",
   "tt": 28,
   "rotation": "Busan → Tanjung Pelepas → Port Said",
-  "transship": true,
-  "ts": "Tanjung Pelepas",
-  "secondVessel": "MARGRETHE MAERSK / 702W",
   "prevEtd": "01-16 (Sat)",
   "prevEta": "02-13 (Sat)",
   "prevTt": 28,
@@ -244,6 +224,9 @@
   "changedFields": []
  },
  {
+  "transship": true,
+  "ts": "Tanjung Pelepas",
+  "secondVessel": "MAJESTIC MAERSK / 703W",
   "carrier": "MSK",
   "vessel": "MAERSK VARNA",
   "voyage": "703S",
@@ -252,9 +235,6 @@
   "eta": "02-20 (Sat)",
   "tt": 28,
   "rotation": "Busan → Tanjung Pelepas → Port Said",
-  "transship": true,
-  "ts": "Tanjung Pelepas",
-  "secondVessel": "MAJESTIC MAERSK / 703W",
   "prevEtd": "01-23 (Sat)",
   "prevEta": "02-20 (Sat)",
   "prevTt": 28,
@@ -262,6 +242,9 @@
   "changedFields": []
  },
  {
+  "transship": true,
+  "ts": "Tanjung Pelepas",
+  "secondVessel": "MAERSK MC-KINNEY M / 704W",
   "carrier": "MSK",
   "vessel": "MAERSK VALLVIK",
   "voyage": "704S",
@@ -270,9 +253,6 @@
   "eta": "02-27 (Sat)",
   "tt": 28,
   "rotation": "Busan → Tanjung Pelepas → Port Said",
-  "transship": true,
-  "ts": "Tanjung Pelepas",
-  "secondVessel": "MAERSK MC-KINNEY M / 704W",
   "prevEtd": "01-30 (Sat)",
   "prevEta": "02-27 (Sat)",
   "prevTt": 28,
@@ -280,6 +260,9 @@
   "changedFields": []
  },
  {
+  "transship": true,
+  "ts": "Tanjung Pelepas",
+  "secondVessel": "MARIT MAERSK / 705W",
   "carrier": "MSK",
   "vessel": "MAERSK VIGO",
   "voyage": "705S",
@@ -288,9 +271,6 @@
   "eta": "03-06 (Sat)",
   "tt": 28,
   "rotation": "Busan → Tanjung Pelepas → Port Said",
-  "transship": true,
-  "ts": "Tanjung Pelepas",
-  "secondVessel": "MARIT MAERSK / 705W",
   "prevEtd": "02-06 (Sat)",
   "prevEta": "03-06 (Sat)",
   "prevTt": 28,
@@ -298,6 +278,9 @@
   "changedFields": []
  },
  {
+  "transship": true,
+  "ts": "Tanjung Pelepas",
+  "secondVessel": "MOGENS MAERSK / 706W",
   "carrier": "MSK",
   "vessel": "MAERSK VARNA",
   "voyage": "706S",
@@ -306,9 +289,6 @@
   "eta": "03-13 (Sat)",
   "tt": 28,
   "rotation": "Busan → Tanjung Pelepas → Port Said",
-  "transship": true,
-  "ts": "Tanjung Pelepas",
-  "secondVessel": "MOGENS MAERSK / 706W",
   "prevEtd": "02-13 (Sat)",
   "prevEta": "03-13 (Sat)",
   "prevTt": 28,
@@ -316,6 +296,9 @@
   "changedFields": []
  },
  {
+  "transship": true,
+  "ts": "Tanjung Pelepas",
+  "secondVessel": "MAREN MAERSK / 707W",
   "carrier": "MSK",
   "vessel": "MAERSK VALLVIK",
   "voyage": "707S",
@@ -324,9 +307,6 @@
   "eta": "03-20 (Sat)",
   "tt": 28,
   "rotation": "Busan → Tanjung Pelepas → Port Said",
-  "transship": true,
-  "ts": "Tanjung Pelepas",
-  "secondVessel": "MAREN MAERSK / 707W",
   "prevEtd": "02-20 (Sat)",
   "prevEta": "03-20 (Sat)",
   "prevTt": 28,

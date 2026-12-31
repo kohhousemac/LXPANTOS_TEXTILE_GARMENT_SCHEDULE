@@ -20,7 +20,7 @@
   "last_shift_from": "LAZARO CARDENAS (12/21, +0.6일)",
   "skipped_ports": "",
   "first_seen": "2026-10-27",
-  "collected_at": "2026-12-30 08:02"
+  "collected_at": "2026-12-31 08:00"
  },
  {
   "key": "WAN HAI V01 E005",
@@ -43,7 +43,7 @@
   "last_shift_from": "PUERTO QUETZAL (12/25, +0.2일)",
   "skipped_ports": "BUSAN NEW PORT, LAZARO CARDENAS",
   "first_seen": "2026-10-27",
-  "collected_at": "2026-12-30 08:02"
+  "collected_at": "2026-12-31 08:00"
  },
  {
   "key": "WAN HAI A13 E012",
@@ -54,19 +54,19 @@
   "sha_status": "SKIP",
   "ngb_etd": "2026-11-29 05:18",
   "ngb_status": "ACTUAL",
-  "pq_eta": "2026-12-29 01:30",
-  "pq_etd": "2026-12-31 03:00",
+  "pq_eta": "2026-12-30 08:30",
+  "pq_etd": "2026-12-31 10:00",
   "pq_status": "ESTIMATED",
-  "transit_days": 30,
+  "transit_days": 31,
   "stage": "항해 중",
-  "eta_shift_days": null,
-  "delay_note": "NINGBO 선석대기 1.9일",
+  "eta_shift_days": 1.3,
+  "delay_note": "PUERTO QUETZAL부터 +1.3일 변동 · NINGBO 선석대기 1.9일",
   "wait_port": "NINGBO",
   "wait_days": 1.9,
-  "last_shift_from": "LAZARO CARDENAS (12/28, +0.3일)",
+  "last_shift_from": "PUERTO QUETZAL (12/31, +1.3일)",
   "skipped_ports": "",
   "first_seen": "2026-10-27",
-  "collected_at": "2026-12-30 08:02"
+  "collected_at": "2026-12-31 08:00"
  },
  {
   "key": "YM ORCHID E200",
@@ -89,7 +89,7 @@
   "last_shift_from": "SHANGHAI (12/01, -2.0일)",
   "skipped_ports": "ENSENADA, LAZARO CARDENAS",
   "first_seen": "2026-10-27",
-  "collected_at": "2026-12-30 08:02"
+  "collected_at": "2026-12-31 08:00"
  },
  {
   "key": "WAN HAI A02 E019",
@@ -112,7 +112,7 @@
   "last_shift_from": "CALLAO (12/22, -2.8일)",
   "skipped_ports": "BUSAN NEW PORT",
   "first_seen": "2026-10-27",
-  "collected_at": "2026-12-30 08:02"
+  "collected_at": "2026-12-31 08:00"
  },
  {
   "key": "WAN HAI A17 E014",
@@ -135,7 +135,7 @@
   "last_shift_from": "ENSENADA (12/23, +0.5일)",
   "skipped_ports": "LAZARO CARDENAS",
   "first_seen": "2026-10-27",
-  "collected_at": "2026-12-30 08:02"
+  "collected_at": "2026-12-31 08:00"
  },
  {
   "key": "CSCL SPRING E069",
@@ -158,7 +158,7 @@
   "last_shift_from": "MANZANILLO (12/18, +3.0일)",
   "skipped_ports": "BUSAN NEW PORT",
   "first_seen": "2026-10-27",
-  "collected_at": "2026-12-30 08:02"
+  "collected_at": "2026-12-31 08:00"
  },
  {
   "key": "KOTA CEPAT E088",
@@ -181,7 +181,7 @@
   "last_shift_from": "",
   "skipped_ports": "",
   "first_seen": "2026-10-27",
-  "collected_at": "2026-12-30 08:02"
+  "collected_at": "2026-12-31 08:00"
  },
  {
   "key": "KOTA EMERALD E010",
@@ -197,14 +197,14 @@
   "pq_status": "ESTIMATED",
   "transit_days": 27,
   "stage": "항해 중",
-  "eta_shift_days": 4.4,
-  "delay_note": "SHANGHAI부터 +3.4일 변동 · SHEKOU 선석대기 4.2일",
+  "eta_shift_days": null,
+  "delay_note": "SHEKOU 선석대기 4.2일",
   "wait_port": "SHEKOU",
   "wait_days": 4.2,
   "last_shift_from": "SHANGHAI (12/30, +3.4일)",
   "skipped_ports": "BUSAN NEW PORT",
   "first_seen": "2026-10-27",
-  "collected_at": "2026-12-30 08:02"
+  "collected_at": "2026-12-31 08:00"
  },
  {
   "key": "WAN HAI 711 E005",
@@ -227,30 +227,30 @@
   "last_shift_from": "QINGDAO (12/25, +0.6일)",
   "skipped_ports": "LAZARO CARDENAS",
   "first_seen": "2026-10-27",
-  "collected_at": "2026-12-30 08:02"
+  "collected_at": "2026-12-31 08:00"
  },
  {
   "key": "WAN HAI V02 E005",
   "vessel": "WAN HAI V02",
   "service": "ASA",
   "voyage": "E005",
-  "sha_etd": "2027-01-03 23:00",
+  "sha_etd": "2027-01-03 15:00",
   "sha_status": "ESTIMATED",
   "ngb_etd": "2026-12-30 02:30",
   "ngb_status": "ACTUAL",
-  "pq_eta": "2027-01-25 11:00",
-  "pq_etd": "2027-01-26 19:00",
+  "pq_eta": "2027-01-25 03:00",
+  "pq_etd": "2027-01-26 11:00",
   "pq_status": "ESTIMATED",
   "transit_days": 26,
   "stage": "항해 중",
-  "eta_shift_days": 1.6,
-  "delay_note": "NINGBO부터 -1.4일 변동 · LAZARO CARDENAS 선석대기 4.2일",
+  "eta_shift_days": -0.3,
+  "delay_note": "SHANGHAI부터 -0.3일 변동 · LAZARO CARDENAS 선석대기 4.2일",
   "wait_port": "LAZARO CARDENAS",
   "wait_days": 4.2,
-  "last_shift_from": "NINGBO (12/30, -1.4일)",
+  "last_shift_from": "SHANGHAI (12/31, -0.3일)",
   "skipped_ports": "BUSAN NEW PORT",
   "first_seen": "2026-10-27",
-  "collected_at": "2026-12-30 08:02"
+  "collected_at": "2026-12-31 08:00"
  },
  {
   "key": "KOTA MANZANILLO E028",
@@ -273,21 +273,21 @@
   "last_shift_from": "",
   "skipped_ports": "",
   "first_seen": "2026-10-27",
-  "collected_at": "2026-12-30 08:02"
+  "collected_at": "2026-12-31 08:00"
  },
  {
   "key": "WAN HAI A12 E013",
   "vessel": "WAN HAI A12",
   "service": "ASA",
   "voyage": "E013",
-  "sha_etd": "2027-01-02 00:00",
+  "sha_etd": "2027-01-03 00:00",
   "sha_status": "ESTIMATED",
-  "ngb_etd": "2027-01-03 19:00",
+  "ngb_etd": "2027-01-04 19:00",
   "ngb_status": "ESTIMATED",
   "pq_eta": "2027-01-30 10:00",
   "pq_etd": "2027-01-31 18:00",
   "pq_status": "ESTIMATED",
-  "transit_days": 28,
+  "transit_days": 27,
   "stage": "선적 예정",
   "eta_shift_days": null,
   "delay_note": "QINGDAO 선석대기 1.4일",
@@ -296,7 +296,7 @@
   "last_shift_from": "SHANGHAI (12/21, -0.8일)",
   "skipped_ports": "",
   "first_seen": "2026-12-04",
-  "collected_at": "2026-12-30 08:02"
+  "collected_at": "2026-12-31 08:00"
  },
  {
   "key": "WAN HAI A07 E024",
@@ -312,14 +312,14 @@
   "pq_status": "ESTIMATED",
   "transit_days": 24,
   "stage": "선적 예정",
-  "eta_shift_days": 0.9,
-  "delay_note": "KAOHSIUNG부터 +1.0일 변동",
+  "eta_shift_days": null,
+  "delay_note": "",
   "wait_port": "",
   "wait_days": null,
   "last_shift_from": "KAOHSIUNG (12/30, +1.0일)",
   "skipped_ports": "MANZANILLO, BUSAN NEW PORT, LAZARO CARDENAS",
   "first_seen": "2026-10-27",
-  "collected_at": "2026-12-30 08:02"
+  "collected_at": "2026-12-31 08:00"
  },
  {
   "key": "YM MASCULINITY E110",
@@ -335,14 +335,14 @@
   "pq_status": "ESTIMATED",
   "transit_days": 36,
   "stage": "선적 예정",
-  "eta_shift_days": 1.4,
-  "delay_note": "NINGBO부터 -2.0일 변동",
+  "eta_shift_days": null,
+  "delay_note": "",
   "wait_port": "",
   "wait_days": null,
   "last_shift_from": "NINGBO (12/30, -2.0일)",
   "skipped_ports": "",
   "first_seen": "2026-12-08",
-  "collected_at": "2026-12-30 08:02"
+  "collected_at": "2026-12-31 08:00"
  },
  {
   "key": "KOTA EAGLE E011",
@@ -365,7 +365,7 @@
   "last_shift_from": "NINGBO (12/24, +0.3일)",
   "skipped_ports": "BUSAN NEW PORT",
   "first_seen": "2026-10-27",
-  "collected_at": "2026-12-30 08:02"
+  "collected_at": "2026-12-31 08:00"
  },
  {
   "key": "YM MUTUALITY E116",
@@ -381,14 +381,14 @@
   "pq_status": "ESTIMATED",
   "transit_days": 31,
   "stage": "선적 예정",
-  "eta_shift_days": 1.4,
-  "delay_note": "SHANGHAI부터 -2.0일 변동",
+  "eta_shift_days": null,
+  "delay_note": "",
   "wait_port": "",
   "wait_days": null,
   "last_shift_from": "SHANGHAI (12/30, -2.0일)",
   "skipped_ports": "",
   "first_seen": "2026-12-08",
-  "collected_at": "2026-12-30 08:02"
+  "collected_at": "2026-12-31 08:00"
  },
  {
   "key": "WAN HAI A06 E017",
@@ -411,7 +411,7 @@
   "last_shift_from": "",
   "skipped_ports": "MANZANILLO, BUSAN NEW PORT",
   "first_seen": "2026-12-04",
-  "collected_at": "2026-12-30 08:02"
+  "collected_at": "2026-12-31 08:00"
  },
  {
   "key": "KOTA PELANGI E052",
@@ -434,7 +434,7 @@
   "last_shift_from": "CALLAO (12/21, +0.5일)",
   "skipped_ports": "BUSAN NEW PORT",
   "first_seen": "2026-10-27",
-  "collected_at": "2026-12-30 08:02"
+  "collected_at": "2026-12-31 08:00"
  },
  {
   "key": "KOTA CANTIK E104",
@@ -457,7 +457,7 @@
   "last_shift_from": "",
   "skipped_ports": "",
   "first_seen": "2026-10-27",
-  "collected_at": "2026-12-30 08:02"
+  "collected_at": "2026-12-31 08:00"
  },
  {
   "key": "EVER FORTUNE E030",
@@ -480,53 +480,30 @@
   "last_shift_from": "",
   "skipped_ports": "BUSAN NEW PORT",
   "first_seen": "2026-11-13",
-  "collected_at": "2026-12-30 08:02"
- },
- {
-  "key": "BUDGET VESSEL- JOIN E001",
-  "vessel": "BUDGET VESSEL- JOIN",
-  "service": "AS2",
-  "voyage": "E001",
-  "sha_etd": "2027-01-24 08:00",
-  "sha_status": "LONGTERM",
-  "ngb_etd": "2027-01-21 14:00",
-  "ngb_status": "LONGTERM",
-  "pq_eta": "2027-02-24 12:00",
-  "pq_etd": "2027-02-26 23:00",
-  "pq_status": "LONGTERM",
-  "transit_days": 34,
-  "stage": "선적 예정",
-  "eta_shift_days": null,
-  "delay_note": "",
-  "wait_port": "",
-  "wait_days": null,
-  "last_shift_from": "",
-  "skipped_ports": "",
-  "first_seen": "2026-12-18",
-  "collected_at": "2026-12-30 08:02"
+  "collected_at": "2026-12-31 08:00"
  },
  {
   "key": "WAN HAI A16 E014",
   "vessel": "WAN HAI A16",
   "service": "ASA",
   "voyage": "E014",
-  "sha_etd": "2027-02-04 09:00",
+  "sha_etd": "2027-02-05 20:00",
   "sha_status": "ESTIMATED",
-  "ngb_etd": "2027-02-01 14:00",
+  "ngb_etd": "2027-02-03 02:00",
   "ngb_status": "ESTIMATED",
-  "pq_eta": "2027-03-03 12:00",
-  "pq_etd": "2027-03-05 23:00",
+  "pq_eta": "2027-03-05 13:00",
+  "pq_etd": "2027-03-08 00:00",
   "pq_status": "ESTIMATED",
   "transit_days": 30,
   "stage": "선적 예정",
-  "eta_shift_days": null,
-  "delay_note": "",
+  "eta_shift_days": 2.0,
+  "delay_note": "NINGBO부터 +1.5일 변동",
   "wait_port": "",
   "wait_days": null,
-  "last_shift_from": "",
+  "last_shift_from": "NINGBO (12/31, +1.5일)",
   "skipped_ports": "CALLAO, BUSAN NEW PORT",
   "first_seen": "2026-12-08",
-  "collected_at": "2026-12-30 08:02"
+  "collected_at": "2026-12-31 08:00"
  },
  {
   "key": "WAN HAI A02 E020",
@@ -549,7 +526,7 @@
   "last_shift_from": "NINGBO (12/09, -1.6일)",
   "skipped_ports": "BUSAN NEW PORT",
   "first_seen": "2026-11-23",
-  "collected_at": "2026-12-30 08:02"
+  "collected_at": "2026-12-31 08:00"
  },
  {
   "key": "WAN HAI V01 E006",
@@ -572,7 +549,7 @@
   "last_shift_from": "",
   "skipped_ports": "LAZARO CARDENAS",
   "first_seen": "2026-11-30",
-  "collected_at": "2026-12-30 08:02"
+  "collected_at": "2026-12-31 08:00"
  },
  {
   "key": "YM ORCHID E201",
@@ -595,7 +572,7 @@
   "last_shift_from": "",
   "skipped_ports": "ENSENADA, LAZARO CARDENAS",
   "first_seen": "2026-12-07",
-  "collected_at": "2026-12-30 08:02"
+  "collected_at": "2026-12-31 08:00"
  },
  {
   "key": "CSCL SPRING E070",
@@ -618,7 +595,7 @@
   "last_shift_from": "KAOHSIUNG (12/21, +5.5일)",
   "skipped_ports": "",
   "first_seen": "2026-12-07",
-  "collected_at": "2026-12-30 08:02"
+  "collected_at": "2026-12-31 08:00"
  },
  {
   "key": "KOTA EMERALD E011",
@@ -641,7 +618,7 @@
   "last_shift_from": "KAOHSIUNG (12/21, +0.2일)",
   "skipped_ports": "",
   "first_seen": "2026-12-14",
-  "collected_at": "2026-12-30 08:02"
+  "collected_at": "2026-12-31 08:00"
  },
  {
   "key": "WAN HAI A17 E015",
@@ -664,7 +641,7 @@
   "last_shift_from": "NINGBO (12/17, +7.0일)",
   "skipped_ports": "LAZARO CARDENAS",
   "first_seen": "2026-12-07",
-  "collected_at": "2026-12-30 08:02"
+  "collected_at": "2026-12-31 08:00"
  },
  {
   "key": "KOTA CEPAT E089",
@@ -687,30 +664,30 @@
   "last_shift_from": "NINGBO (12/17, +7.0일)",
   "skipped_ports": "",
   "first_seen": "2026-12-14",
-  "collected_at": "2026-12-30 08:02"
+  "collected_at": "2026-12-31 08:00"
  },
  {
   "key": "WAN HAI V02 E006",
   "vessel": "WAN HAI V02",
   "service": "ASA",
   "voyage": "E006",
-  "sha_etd": "2027-03-18 15:00",
+  "sha_etd": "2027-03-18 07:00",
   "sha_status": "ESTIMATED",
-  "ngb_etd": "2027-03-16 13:00",
+  "ngb_etd": "2027-03-16 05:00",
   "ngb_status": "ESTIMATED",
-  "pq_eta": "2027-04-07 22:00",
-  "pq_etd": "2027-04-09 06:00",
+  "pq_eta": "2027-04-07 14:00",
+  "pq_etd": "2027-04-08 22:00",
   "pq_status": "ESTIMATED",
   "transit_days": 22,
   "stage": "선적 예정",
-  "eta_shift_days": 1.6,
-  "delay_note": "LAZARO CARDENAS부터 +1.6일 변동",
+  "eta_shift_days": -0.3,
+  "delay_note": "LAZARO CARDENAS부터 -0.3일 변동",
   "wait_port": "",
   "wait_days": null,
-  "last_shift_from": "LAZARO CARDENAS (12/30, +1.6일)",
+  "last_shift_from": "LAZARO CARDENAS (12/31, -0.3일)",
   "skipped_ports": "",
   "first_seen": "2026-12-21",
-  "collected_at": "2026-12-30 08:02"
+  "collected_at": "2026-12-31 08:00"
  },
  {
   "key": "WAN HAI 711 E006",
@@ -733,7 +710,7 @@
   "last_shift_from": "NINGBO (12/17, +7.0일)",
   "skipped_ports": "",
   "first_seen": "2026-12-16",
-  "collected_at": "2026-12-30 08:02"
+  "collected_at": "2026-12-31 08:00"
  },
  {
   "key": "KOTA MANZANILLO E029",
@@ -756,7 +733,7 @@
   "last_shift_from": "",
   "skipped_ports": "",
   "first_seen": "2026-12-22",
-  "collected_at": "2026-12-30 08:02"
+  "collected_at": "2026-12-31 08:00"
  },
  {
   "key": "WAN HAI A12 E014",
@@ -779,7 +756,7 @@
   "last_shift_from": "",
   "skipped_ports": "",
   "first_seen": "2026-12-22",
-  "collected_at": "2026-12-30 08:02"
+  "collected_at": "2026-12-31 08:00"
  },
  {
   "key": "YM MUTUALITY E117",
@@ -802,7 +779,7 @@
   "last_shift_from": "NINGBO (12/08, +84.0일)",
   "skipped_ports": "",
   "first_seen": "2026-11-20",
-  "collected_at": "2026-12-30 08:02"
+  "collected_at": "2026-12-31 08:00"
  },
  {
   "key": "YM MASCULINITY E111",
@@ -825,29 +802,6 @@
   "last_shift_from": "NINGBO (12/17, +14.0일)",
   "skipped_ports": "",
   "first_seen": "2026-11-20",
-  "collected_at": "2026-12-30 08:02"
- },
- {
-  "key": "BUDGET VESSEL- JOIN E002",
-  "vessel": "BUDGET VESSEL- JOIN",
-  "service": "AS2",
-  "voyage": "E002",
-  "sha_etd": "2027-04-18 08:00",
-  "sha_status": "LONGTERM",
-  "ngb_etd": "2027-04-15 14:00",
-  "ngb_status": "LONGTERM",
-  "pq_eta": "2027-05-19 12:00",
-  "pq_etd": "2027-05-21 23:00",
-  "pq_status": "LONGTERM",
-  "transit_days": 34,
-  "stage": "선적 예정",
-  "eta_shift_days": null,
-  "delay_note": "",
-  "wait_port": "",
-  "wait_days": null,
-  "last_shift_from": "",
-  "skipped_ports": "",
-  "first_seen": "2026-12-18",
-  "collected_at": "2026-12-30 08:02"
+  "collected_at": "2026-12-31 08:00"
  }
 ]

@@ -92,8 +92,8 @@
   "etd": "12-31 (Thu)",
   "eta": "01-13 (Wed)",
   "tt": 13,
-  "closedCarriers": null,
-  "bookingClosed": false,
+  "closedCarriers": "NAMSUNG",
+  "bookingClosed": true,
   "altDates": null,
   "prevEtd": "12-31 (Thu)",
   "prevEta": "01-13 (Wed)",
@@ -114,23 +114,6 @@
   "altDates": null,
   "prevEtd": "01-04 (Mon)",
   "prevEta": "01-15 (Fri)",
-  "prevTt": 11,
-  "status": "same",
-  "changedFields": []
- },
- {
-  "carrier": "NAMSUNG",
-  "vessel": "INTERASIA ENGAGE",
-  "voyage": "0047N",
-  "service": "KCI",
-  "etd": "01-08 (Fri)",
-  "eta": "01-19 (Tue)",
-  "tt": 11,
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": null,
-  "prevEtd": "01-08 (Fri)",
-  "prevEta": "01-19 (Tue)",
   "prevTt": 11,
   "status": "same",
   "changedFields": []
@@ -180,13 +163,31 @@
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "01-10 (Sun)",
-  "prevEta": "01-22 (Fri)",
+  "prevEtd": "01-11 (Mon)",
+  "prevEta": "01-23 (Sat)",
   "prevTt": 12,
+  "status": "same",
+  "changedFields": []
+ },
+ {
+  "carrier": "NAMSUNG",
+  "vessel": "INTERASIA ENGAGE",
+  "voyage": "0047N",
+  "service": "KCI",
+  "etd": "01-12 (Tue)",
+  "eta": "01-24 (Sun)",
+  "tt": 12,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "prevEtd": "01-08 (Fri)",
+  "prevEta": "01-19 (Tue)",
+  "prevTt": 11,
   "status": "changed",
   "changedFields": [
    "etd",
-   "eta"
+   "eta",
+   "tt"
   ]
  },
  {
@@ -200,14 +201,11 @@
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "01-17 (Sun)",
+  "prevEtd": "01-16 (Sat)",
   "prevEta": "01-26 (Tue)",
-  "prevTt": 9,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 10,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",
@@ -220,14 +218,11 @@
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "01-16 (Sat)",
-  "prevEta": "01-26 (Tue)",
+  "prevEtd": "01-17 (Sun)",
+  "prevEta": "01-27 (Wed)",
   "prevTt": 10,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "HEUNG-A / KMTC / NAMSUNG / SINOKOR",

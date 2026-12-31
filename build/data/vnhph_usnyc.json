@@ -188,14 +188,11 @@
   "eta": "02-12 (Fri)",
   "tt": 41,
   "rotation": "Haiphong → Hong Kong → Kaohsiung → Yantian → Colon → Savannah → New York",
-  "prevEtd": "01-01 (Fri)",
+  "prevEtd": "01-02 (Sat)",
   "prevEta": "02-12 (Fri)",
-  "prevTt": 42,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 41,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "MSC",
@@ -266,10 +263,10 @@
   "eta": "02-27 (Sat)",
   "tt": 31,
   "rotation": "Haiphong → Vung Tau → Singapore → New York",
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "status": "new",
+  "prevEtd": "01-27 (Wed)",
+  "prevEta": "02-27 (Sat)",
+  "prevTt": 31,
+  "status": "same",
   "changedFields": []
  }
 ]

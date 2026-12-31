@@ -64,12 +64,8 @@
   "prevEtd": "12-29 (Tue)",
   "prevEta": "02-03 (Wed)",
   "prevTt": 36,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ]
+  "status": "departed",
+  "changedFields": []
  },
  {
   "carrier": "YANG MING",

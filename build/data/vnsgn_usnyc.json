@@ -144,13 +144,10 @@
   "tt": 39,
   "rotation": "Vung Tau → Shekou → Shanghai → Busan → Norfolk → New York",
   "prevEtd": "01-04 (Mon)",
-  "prevEta": "02-13 (Sat)",
-  "prevTt": 40,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
+  "prevEta": "02-12 (Fri)",
+  "prevTt": 39,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "CMA CGM",
@@ -158,14 +155,17 @@
   "voyage": "CBX0Y0E19",
   "service": "CBX",
   "etd": "01-05 (Tue)",
-  "eta": "02-17 (Wed)",
-  "tt": 43,
+  "eta": "02-19 (Fri)",
+  "tt": 45,
   "rotation": "Vung Tau → Shekou → Shanghai → Busan → Norfolk → New York",
   "prevEtd": "01-05 (Tue)",
   "prevEta": "02-17 (Wed)",
   "prevTt": 43,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "MSC",
@@ -236,10 +236,10 @@
   "eta": "03-12 (Fri)",
   "tt": 45,
   "rotation": "Vung Tau → Yantian → Shanghai → Busan → Norfolk → New York",
-  "prevEtd": null,
-  "prevEta": null,
-  "prevTt": null,
-  "status": "new",
+  "prevEtd": "01-26 (Tue)",
+  "prevEta": "03-12 (Fri)",
+  "prevTt": 45,
+  "status": "same",
   "changedFields": []
  }
 ]

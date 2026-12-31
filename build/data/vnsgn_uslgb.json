@@ -173,30 +173,28 @@
   "eta": "01-28 (Thu)",
   "tt": 20,
   "rotation": "Vung Tau → Yantian → Xiamen → Long Beach",
-  "prevEtd": "01-09 (Sat)",
+  "prevEtd": "01-08 (Fri)",
   "prevEta": "01-28 (Thu)",
-  "prevTt": 19,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 20,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "WHL",
   "vessel": "ONE SINGAPORE",
   "voyage": "E522",
   "service": "AP1",
-  "etd": "01-12 (Tue)",
-  "eta": "02-05 (Fri)",
-  "tt": 24,
+  "etd": "01-10 (Sun)",
+  "eta": "01-31 (Sun)",
+  "tt": 21,
   "rotation": "Cai Mep → Los Angeles",
-  "prevEtd": "01-11 (Mon)",
+  "prevEtd": "01-12 (Tue)",
   "prevEta": "02-05 (Fri)",
-  "prevTt": 25,
+  "prevTt": 24,
   "status": "changed",
   "changedFields": [
    "etd",
+   "eta",
    "tt"
   ]
  },
@@ -224,14 +222,11 @@
   "eta": "02-09 (Tue)",
   "tt": 22,
   "rotation": "Cai Mep → Los Angeles",
-  "prevEtd": "01-17 (Sun)",
+  "prevEtd": "01-18 (Mon)",
   "prevEta": "02-09 (Tue)",
-  "prevTt": 23,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 22,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "MSC",
@@ -268,16 +263,17 @@
   "vessel": "WAN HAI A01",
   "voyage": "E022",
   "service": "AP1",
-  "etd": "01-26 (Tue)",
-  "eta": "02-17 (Wed)",
-  "tt": 22,
+  "etd": "01-28 (Thu)",
+  "eta": "02-20 (Sat)",
+  "tt": 23,
   "rotation": "Cai Mep → Los Angeles",
-  "prevEtd": "01-25 (Mon)",
+  "prevEtd": "01-26 (Tue)",
   "prevEta": "02-17 (Wed)",
-  "prevTt": 23,
+  "prevTt": 22,
   "status": "changed",
   "changedFields": [
    "etd",
+   "eta",
    "tt"
   ]
  }

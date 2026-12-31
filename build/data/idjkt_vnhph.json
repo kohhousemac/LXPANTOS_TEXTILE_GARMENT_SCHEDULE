@@ -143,11 +143,26 @@
   "tt": 8,
   "rotation": "",
   "prevEtd": "12-31 (Thu)",
-  "prevEta": "01-07 (Thu)",
-  "prevTt": 7,
+  "prevEta": "01-08 (Fri)",
+  "prevTt": 8,
+  "status": "same",
+  "changedFields": []
+ },
+ {
+  "carrier": "MSK",
+  "vessel": "OKEE CORNELIA",
+  "voyage": "653N",
+  "service": "IA15",
+  "etd": "01-02 (Sat)",
+  "eta": "01-12 (Tue)",
+  "tt": 10,
+  "rotation": "Jakarta → Haiphong",
+  "prevEtd": "01-03 (Sun)",
+  "prevEta": "01-12 (Tue)",
+  "prevTt": 9,
   "status": "changed",
   "changedFields": [
-   "eta",
+   "etd",
    "tt"
   ]
  },
@@ -160,21 +175,6 @@
   "eta": "01-12 (Tue)",
   "tt": 9,
   "rotation": "",
-  "prevEtd": "01-03 (Sun)",
-  "prevEta": "01-12 (Tue)",
-  "prevTt": 9,
-  "status": "same",
-  "changedFields": []
- },
- {
-  "carrier": "MSK",
-  "vessel": "OKEE CORNELIA",
-  "voyage": "653N",
-  "service": "IA15",
-  "etd": "01-03 (Sun)",
-  "eta": "01-12 (Tue)",
-  "tt": 9,
-  "rotation": "Jakarta → Haiphong",
   "prevEtd": "01-03 (Sun)",
   "prevEta": "01-12 (Tue)",
   "prevTt": 9,
@@ -216,15 +216,18 @@
   "vessel": "SITC LIANYUNGANG",
   "voyage": "2701N",
   "service": "JTH",
-  "etd": "01-10 (Sun)",
-  "eta": "01-19 (Tue)",
+  "etd": "01-11 (Mon)",
+  "eta": "01-20 (Wed)",
   "tt": 9,
   "rotation": "",
   "prevEtd": "01-10 (Sun)",
   "prevEta": "01-19 (Tue)",
   "prevTt": 9,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "MSK",
@@ -250,14 +253,11 @@
   "eta": "01-26 (Tue)",
   "tt": 9,
   "rotation": "",
-  "prevEtd": "01-18 (Mon)",
-  "prevEta": "01-27 (Wed)",
+  "prevEtd": "01-17 (Sun)",
+  "prevEta": "01-26 (Tue)",
   "prevTt": 9,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "EMC",
@@ -268,15 +268,11 @@
   "eta": "01-28 (Thu)",
   "tt": 10,
   "rotation": "",
-  "prevEtd": "01-19 (Tue)",
-  "prevEta": "01-25 (Mon)",
-  "prevTt": 6,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ]
+  "prevEtd": "01-18 (Mon)",
+  "prevEta": "01-28 (Thu)",
+  "prevTt": 10,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "EMC",
@@ -288,13 +284,10 @@
   "tt": 5,
   "rotation": "",
   "prevEtd": "01-22 (Fri)",
-  "prevEta": "01-31 (Sun)",
-  "prevTt": 9,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
+  "prevEta": "01-27 (Wed)",
+  "prevTt": 5,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "SITC",
@@ -380,13 +373,27 @@
   "eta": "02-17 (Wed)",
   "tt": 7,
   "rotation": "",
-  "prevEtd": "02-08 (Mon)",
-  "prevEta": "02-15 (Mon)",
+  "prevEtd": "02-10 (Wed)",
+  "prevEta": "02-17 (Wed)",
   "prevTt": 7,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta"
-  ]
+  "status": "same",
+  "changedFields": []
+ },
+ {
+  "carrier": "EMC",
+  "vessel": "EVER CHASTE",
+  "voyage": "0573-101N",
+  "service": "VMI",
+  "etd": "02-11 (Thu)",
+  "eta": "02-15 (Mon)",
+  "tt": 4,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "status": "new",
+  "changedFields": []
  }
 ]

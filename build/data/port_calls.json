@@ -1,269 +1,5 @@
 [
  {
-  "key": "BUDGET VESSEL- JOIN|NINGBO|W000|E001",
-  "vessel": "BUDGET VESSEL- JOIN",
-  "service": "AS2",
-  "port": "NINGBO",
-  "in_voy": "W000",
-  "eta": "2027-01-20 08:00",
-  "etb": "",
-  "out_voy": "E001",
-  "etd": "2027-01-21 14:00",
-  "status": "LONGTERM"
- },
- {
-  "key": "BUDGET VESSEL- JOIN|SHANGHAI|W000|E001",
-  "vessel": "BUDGET VESSEL- JOIN",
-  "service": "AS2",
-  "port": "SHANGHAI",
-  "in_voy": "W000",
-  "eta": "2027-01-22 03:00",
-  "etb": "",
-  "out_voy": "E001",
-  "etd": "2027-01-24 08:00",
-  "status": "LONGTERM"
- },
- {
-  "key": "BUDGET VESSEL- JOIN|QINGDAO|W000|E001",
-  "vessel": "BUDGET VESSEL- JOIN",
-  "service": "AS2",
-  "port": "QINGDAO",
-  "in_voy": "W000",
-  "eta": "2027-01-25 16:00",
-  "etb": "",
-  "out_voy": "E001",
-  "etd": "2027-01-26 10:00",
-  "status": "LONGTERM"
- },
- {
-  "key": "BUDGET VESSEL- JOIN|BUSAN NEW PORT|W000|E001",
-  "vessel": "BUDGET VESSEL- JOIN",
-  "service": "AS2",
-  "port": "BUSAN NEW PORT",
-  "in_voy": "W000",
-  "eta": "2027-01-27 22:00",
-  "etb": "",
-  "out_voy": "E001",
-  "etd": "2027-01-29 04:00",
-  "status": "LONGTERM"
- },
- {
-  "key": "BUDGET VESSEL- JOIN|ENSENADA|E001|W001",
-  "vessel": "BUDGET VESSEL- JOIN",
-  "service": "AS2",
-  "port": "ENSENADA",
-  "in_voy": "E001",
-  "eta": "2027-02-12 03:00",
-  "etb": "",
-  "out_voy": "W001",
-  "etd": "2027-02-13 01:00",
-  "status": "LONGTERM"
- },
- {
-  "key": "BUDGET VESSEL- JOIN|MANZANILLO|E001|W001",
-  "vessel": "BUDGET VESSEL- JOIN",
-  "service": "AS2",
-  "port": "MANZANILLO",
-  "in_voy": "E001",
-  "eta": "2027-02-17 01:00",
-  "etb": "",
-  "out_voy": "W001",
-  "etd": "2027-02-18 14:00",
-  "status": "LONGTERM"
- },
- {
-  "key": "BUDGET VESSEL- JOIN|LAZARO CARDENAS|E001|W001",
-  "vessel": "BUDGET VESSEL- JOIN",
-  "service": "AS2",
-  "port": "LAZARO CARDENAS",
-  "in_voy": "E001",
-  "eta": "2027-02-19 07:00",
-  "etb": "",
-  "out_voy": "W001",
-  "etd": "2027-02-21 21:00",
-  "status": "LONGTERM"
- },
- {
-  "key": "BUDGET VESSEL- JOIN|PUERTO QUETZAL|E001|W001",
-  "vessel": "BUDGET VESSEL- JOIN",
-  "service": "AS2",
-  "port": "PUERTO QUETZAL",
-  "in_voy": "E001",
-  "eta": "2027-02-24 12:00",
-  "etb": "",
-  "out_voy": "W001",
-  "etd": "2027-02-26 23:00",
-  "status": "LONGTERM"
- },
- {
-  "key": "BUDGET VESSEL- JOIN|BUENAVENTURA|E001|W001",
-  "vessel": "BUDGET VESSEL- JOIN",
-  "service": "AS2",
-  "port": "BUENAVENTURA",
-  "in_voy": "E001",
-  "eta": "2027-03-01 15:00",
-  "etb": "",
-  "out_voy": "W001",
-  "etd": "2027-03-02 20:00",
-  "status": "LONGTERM"
- },
- {
-  "key": "BUDGET VESSEL- JOIN|CALLAO|E001|W001",
-  "vessel": "BUDGET VESSEL- JOIN",
-  "service": "AS2",
-  "port": "CALLAO",
-  "in_voy": "E001",
-  "eta": "2027-03-06 12:00",
-  "etb": "",
-  "out_voy": "W001",
-  "etd": "2027-03-07 11:00",
-  "status": "LONGTERM"
- },
- {
-  "key": "BUDGET VESSEL- JOIN|SAN ANTONIO|E001|W001",
-  "vessel": "BUDGET VESSEL- JOIN",
-  "service": "AS2",
-  "port": "SAN ANTONIO",
-  "in_voy": "E001",
-  "eta": "2027-03-11 03:00",
-  "etb": "",
-  "out_voy": "W001",
-  "etd": "2027-03-12 15:00",
-  "status": "LONGTERM"
- },
- {
-  "key": "BUDGET VESSEL- JOIN|NINGBO|W001|E002",
-  "vessel": "BUDGET VESSEL- JOIN",
-  "service": "AS2",
-  "port": "NINGBO",
-  "in_voy": "W001",
-  "eta": "2027-04-14 08:00",
-  "etb": "",
-  "out_voy": "E002",
-  "etd": "2027-04-15 14:00",
-  "status": "LONGTERM"
- },
- {
-  "key": "BUDGET VESSEL- JOIN|SHANGHAI|W001|E002",
-  "vessel": "BUDGET VESSEL- JOIN",
-  "service": "AS2",
-  "port": "SHANGHAI",
-  "in_voy": "W001",
-  "eta": "2027-04-16 03:00",
-  "etb": "",
-  "out_voy": "E002",
-  "etd": "2027-04-18 08:00",
-  "status": "LONGTERM"
- },
- {
-  "key": "BUDGET VESSEL- JOIN|QINGDAO|W001|E002",
-  "vessel": "BUDGET VESSEL- JOIN",
-  "service": "AS2",
-  "port": "QINGDAO",
-  "in_voy": "W001",
-  "eta": "2027-04-19 16:00",
-  "etb": "",
-  "out_voy": "E002",
-  "etd": "2027-04-20 10:00",
-  "status": "LONGTERM"
- },
- {
-  "key": "BUDGET VESSEL- JOIN|BUSAN NEW PORT|W001|E002",
-  "vessel": "BUDGET VESSEL- JOIN",
-  "service": "AS2",
-  "port": "BUSAN NEW PORT",
-  "in_voy": "W001",
-  "eta": "2027-04-21 22:00",
-  "etb": "",
-  "out_voy": "E002",
-  "etd": "2027-04-23 04:00",
-  "status": "LONGTERM"
- },
- {
-  "key": "BUDGET VESSEL- JOIN|ENSENADA|E002|W002",
-  "vessel": "BUDGET VESSEL- JOIN",
-  "service": "AS2",
-  "port": "ENSENADA",
-  "in_voy": "E002",
-  "eta": "2027-05-07 03:00",
-  "etb": "",
-  "out_voy": "W002",
-  "etd": "2027-05-08 01:00",
-  "status": "LONGTERM"
- },
- {
-  "key": "BUDGET VESSEL- JOIN|MANZANILLO|E002|W002",
-  "vessel": "BUDGET VESSEL- JOIN",
-  "service": "AS2",
-  "port": "MANZANILLO",
-  "in_voy": "E002",
-  "eta": "2027-05-12 01:00",
-  "etb": "",
-  "out_voy": "W002",
-  "etd": "2027-05-13 14:00",
-  "status": "LONGTERM"
- },
- {
-  "key": "BUDGET VESSEL- JOIN|LAZARO CARDENAS|E002|W002",
-  "vessel": "BUDGET VESSEL- JOIN",
-  "service": "AS2",
-  "port": "LAZARO CARDENAS",
-  "in_voy": "E002",
-  "eta": "2027-05-14 07:00",
-  "etb": "",
-  "out_voy": "W002",
-  "etd": "2027-05-16 21:00",
-  "status": "LONGTERM"
- },
- {
-  "key": "BUDGET VESSEL- JOIN|PUERTO QUETZAL|E002|W002",
-  "vessel": "BUDGET VESSEL- JOIN",
-  "service": "AS2",
-  "port": "PUERTO QUETZAL",
-  "in_voy": "E002",
-  "eta": "2027-05-19 12:00",
-  "etb": "",
-  "out_voy": "W002",
-  "etd": "2027-05-21 23:00",
-  "status": "LONGTERM"
- },
- {
-  "key": "BUDGET VESSEL- JOIN|BUENAVENTURA|E002|W002",
-  "vessel": "BUDGET VESSEL- JOIN",
-  "service": "AS2",
-  "port": "BUENAVENTURA",
-  "in_voy": "E002",
-  "eta": "2027-05-24 15:00",
-  "etb": "",
-  "out_voy": "W002",
-  "etd": "2027-05-25 20:00",
-  "status": "LONGTERM"
- },
- {
-  "key": "BUDGET VESSEL- JOIN|CALLAO|E002|W002",
-  "vessel": "BUDGET VESSEL- JOIN",
-  "service": "AS2",
-  "port": "CALLAO",
-  "in_voy": "E002",
-  "eta": "2027-05-29 12:00",
-  "etb": "",
-  "out_voy": "W002",
-  "etd": "2027-05-30 11:00",
-  "status": "LONGTERM"
- },
- {
-  "key": "BUDGET VESSEL- JOIN|SAN ANTONIO|E002|W002",
-  "vessel": "BUDGET VESSEL- JOIN",
-  "service": "AS2",
-  "port": "SAN ANTONIO",
-  "in_voy": "E002",
-  "eta": "2027-06-03 03:00",
-  "etb": "",
-  "out_voy": "W002",
-  "etd": "2027-06-04 15:00",
-  "status": "LONGTERM"
- },
- {
   "key": "CSCL SPRING|GUAYAQUIL|E068|W068",
   "vessel": "CSCL SPRING",
   "service": "ASA",
@@ -725,10 +461,10 @@
   "service": "ASA",
   "port": "MANZANILLO",
   "in_voy": "W029",
-  "eta": "2027-01-01 17:00",
-  "etb": "",
+  "eta": "2027-01-02 05:00",
+  "etb": "2027-01-02 06:00",
   "out_voy": "W029",
-  "etd": "2027-01-03 23:00",
+  "etd": "2027-01-04 02:00",
   "status": "ESTIMATED"
  },
  {
@@ -886,18 +622,6 @@
   "out_voy": "W030",
   "etd": "2027-04-04 02:00",
   "status": "ESTIMATED"
- },
- {
-  "key": "KOTA CANTIK|NINGBO|W102|E103",
-  "vessel": "KOTA CANTIK",
-  "service": "AS2",
-  "port": "NINGBO",
-  "in_voy": "W102",
-  "eta": "2026-10-28 08:00",
-  "etb": "2026-10-28 21:20",
-  "out_voy": "E103",
-  "etd": "2026-10-30 10:30",
-  "status": "ACTUAL"
  },
  {
   "key": "KOTA CANTIK|SHANGHAI|W102|E103",
@@ -1150,18 +874,6 @@
   "out_voy": "W104",
   "etd": "2027-03-05 15:00",
   "status": "ESTIMATED"
- },
- {
-  "key": "KOTA CEPAT|PUERTO QUETZAL|E087|W087",
-  "vessel": "KOTA CEPAT",
-  "service": "AS2",
-  "port": "PUERTO QUETZAL",
-  "in_voy": "E087",
-  "eta": "2026-10-29 12:00",
-  "etb": "2026-10-29 18:20",
-  "out_voy": "W087",
-  "etd": "2026-10-30 09:00",
-  "status": "ACTUAL"
  },
  {
   "key": "KOTA CEPAT|BUENAVENTURA|E087|W087",
@@ -2478,9 +2190,9 @@
   "port": "MANZANILLO",
   "in_voy": "W051",
   "eta": "2026-12-29 16:00",
-  "etb": "",
+  "etb": "2026-12-29 22:00",
   "out_voy": "W051",
-  "etd": "2026-12-31 18:00",
+  "etd": "2026-12-31 10:00",
   "status": "ESTIMATED"
  },
  {
@@ -3080,8 +2792,8 @@
   "eta": "2026-12-28 15:00",
   "etb": "2026-12-28 18:06",
   "out_voy": "W019",
-  "etd": "2026-12-30 04:00",
-  "status": "ESTIMATED"
+  "etd": "2026-12-30 03:36",
+  "status": "ACTUAL"
  },
  {
   "key": "WAN HAI A02|GUAYAQUIL|E019|W019",
@@ -3089,8 +2801,8 @@
   "service": "ASA",
   "port": "GUAYAQUIL",
   "in_voy": "E019",
-  "eta": "2026-12-31 22:00",
-  "etb": "",
+  "eta": "2027-01-02 09:00",
+  "etb": "2027-01-02 14:00",
   "out_voy": "W019",
   "etd": "2027-01-03 18:00",
   "status": "ESTIMATED"
@@ -3642,9 +3354,9 @@
   "port": "KAOHSIUNG",
   "in_voy": "W023",
   "eta": "2027-01-01 18:00",
-  "etb": "",
+  "etb": "2027-01-02 17:00",
   "out_voy": "E024",
-  "etd": "2027-01-03 17:00",
+  "etd": "2027-01-03 21:00",
   "status": "ESTIMATED"
  },
  {
@@ -3653,7 +3365,7 @@
   "service": "ASA",
   "port": "SHEKOU",
   "in_voy": "W023",
-  "eta": "2027-01-04 16:00",
+  "eta": "2027-01-04 19:00",
   "etb": "",
   "out_voy": "E024",
   "etd": "2027-01-06 11:00",
@@ -3810,9 +3522,9 @@
   "port": "SHANGHAI",
   "in_voy": "W012",
   "eta": "2026-12-31 12:00",
-  "etb": "2027-01-01 00:00",
+  "etb": "",
   "out_voy": "E013",
-  "etd": "2027-01-02 00:00",
+  "etd": "2027-01-03 00:00",
   "status": "ESTIMATED"
  },
  {
@@ -3821,10 +3533,10 @@
   "service": "ASA",
   "port": "NINGBO",
   "in_voy": "W012",
-  "eta": "2027-01-02 10:00",
+  "eta": "2027-01-03 10:00",
   "etb": "",
   "out_voy": "E013",
-  "etd": "2027-01-03 19:00",
+  "etd": "2027-01-04 19:00",
   "status": "ESTIMATED"
  },
  {
@@ -3833,10 +3545,10 @@
   "service": "ASA",
   "port": "KAOHSIUNG",
   "in_voy": "W012",
-  "eta": "2027-01-05 00:00",
+  "eta": "2027-01-06 00:00",
   "etb": "",
   "out_voy": "E013",
-  "etd": "2027-01-05 18:00",
+  "etd": "2027-01-06 18:00",
   "status": "ESTIMATED"
  },
  {
@@ -3845,10 +3557,10 @@
   "service": "ASA",
   "port": "HONG KONG",
   "in_voy": "W012",
-  "eta": "2027-01-06 18:00",
+  "eta": "2027-01-07 18:00",
   "etb": "",
   "out_voy": "E013",
-  "etd": "2027-01-07 02:00",
+  "etd": "2027-01-08 02:00",
   "status": "ESTIMATED"
  },
  {
@@ -3857,10 +3569,10 @@
   "service": "ASA",
   "port": "SHEKOU",
   "in_voy": "W012",
-  "eta": "2027-01-07 06:00",
+  "eta": "2027-01-08 06:00",
   "etb": "",
   "out_voy": "E013",
-  "etd": "2027-01-08 06:00",
+  "etd": "2027-01-09 06:00",
   "status": "ESTIMATED"
  },
  {
@@ -4181,10 +3893,10 @@
   "service": "AS2",
   "port": "PUERTO QUETZAL",
   "in_voy": "E012",
-  "eta": "2026-12-29 01:30",
-  "etb": "2026-12-30 09:00",
+  "eta": "2026-12-30 08:30",
+  "etb": "2026-12-30 13:36",
   "out_voy": "W012",
-  "etd": "2026-12-31 03:00",
+  "etd": "2026-12-31 10:00",
   "status": "ESTIMATED"
  },
  {
@@ -4193,7 +3905,7 @@
   "service": "AS2",
   "port": "BUENAVENTURA",
   "in_voy": "E012",
-  "eta": "2027-01-03 03:30",
+  "eta": "2027-01-02 23:30",
   "etb": "",
   "out_voy": "W012",
   "etd": "2027-01-04 23:30",
@@ -4529,10 +4241,10 @@
   "service": "ASA",
   "port": "NINGBO",
   "in_voy": "W013",
-  "eta": "2027-01-31 08:00",
+  "eta": "2027-02-01 20:00",
   "etb": "",
   "out_voy": "E014",
-  "etd": "2027-02-01 14:00",
+  "etd": "2027-02-03 02:00",
   "status": "ESTIMATED"
  },
  {
@@ -4541,10 +4253,10 @@
   "service": "ASA",
   "port": "SHANGHAI",
   "in_voy": "W013",
-  "eta": "2027-02-02 04:00",
+  "eta": "2027-02-03 15:00",
   "etb": "",
   "out_voy": "E014",
-  "etd": "2027-02-04 09:00",
+  "etd": "2027-02-05 20:00",
   "status": "ESTIMATED"
  },
  {
@@ -4553,10 +4265,10 @@
   "service": "ASA",
   "port": "QINGDAO",
   "in_voy": "W013",
-  "eta": "2027-02-05 17:00",
+  "eta": "2027-02-07 04:00",
   "etb": "",
   "out_voy": "E014",
-  "etd": "2027-02-06 11:00",
+  "etd": "2027-02-08 22:00",
   "status": "ESTIMATED"
  },
  {
@@ -4565,10 +4277,10 @@
   "service": "ASA",
   "port": "BUSAN NEW PORT",
   "in_voy": "W013",
-  "eta": "2027-02-07 23:00",
+  "eta": "2027-02-10 10:00",
   "etb": "",
   "out_voy": "E014",
-  "etd": "2027-02-09 05:00",
+  "etd": "2027-02-11 06:00",
   "status": "ESTIMATED"
  },
  {
@@ -4577,10 +4289,10 @@
   "service": "ASA",
   "port": "ENSENADA",
   "in_voy": "E014",
-  "eta": "2027-02-21 10:30",
+  "eta": "2027-02-23 11:30",
   "etb": "",
   "out_voy": "W014",
-  "etd": "2027-02-22 08:30",
+  "etd": "2027-02-24 09:30",
   "status": "ESTIMATED"
  },
  {
@@ -4589,10 +4301,10 @@
   "service": "ASA",
   "port": "MANZANILLO",
   "in_voy": "E014",
-  "eta": "2027-02-25 01:30",
+  "eta": "2027-02-27 02:30",
   "etb": "",
   "out_voy": "W014",
-  "etd": "2027-02-26 14:30",
+  "etd": "2027-02-28 15:30",
   "status": "ESTIMATED"
  },
  {
@@ -4601,10 +4313,10 @@
   "service": "ASA",
   "port": "LAZARO CARDENAS",
   "in_voy": "E014",
-  "eta": "2027-02-27 00:00",
+  "eta": "2027-03-01 01:00",
   "etb": "",
   "out_voy": "W014",
-  "etd": "2027-02-28 21:00",
+  "etd": "2027-03-02 22:00",
   "status": "ESTIMATED"
  },
  {
@@ -4613,10 +4325,10 @@
   "service": "ASA",
   "port": "PUERTO QUETZAL",
   "in_voy": "E014",
-  "eta": "2027-03-03 12:00",
+  "eta": "2027-03-05 13:00",
   "etb": "",
   "out_voy": "W014",
-  "etd": "2027-03-05 23:00",
+  "etd": "2027-03-08 00:00",
   "status": "ESTIMATED"
  },
  {
@@ -4625,10 +4337,10 @@
   "service": "ASA",
   "port": "BUENAVENTURA",
   "in_voy": "E014",
-  "eta": "2027-03-08 15:00",
+  "eta": "2027-03-10 16:00",
   "etb": "",
   "out_voy": "W014",
-  "etd": "2027-03-09 20:00",
+  "etd": "2027-03-11 21:00",
   "status": "ESTIMATED"
  },
  {
@@ -4637,10 +4349,10 @@
   "service": "ASA",
   "port": "CALLAO",
   "in_voy": "E014",
-  "eta": "2027-03-13 12:00",
+  "eta": "2027-03-15 13:00",
   "etb": "",
   "out_voy": "W014",
-  "etd": "2027-03-14 11:00",
+  "etd": "2027-03-16 12:00",
   "status": "ESTIMATED"
  },
  {
@@ -4649,10 +4361,10 @@
   "service": "ASA",
   "port": "SAN ANTONIO",
   "in_voy": "E014",
-  "eta": "2027-03-18 03:00",
+  "eta": "2027-03-20 04:00",
   "etb": "",
   "out_voy": "W014",
-  "etd": "2027-03-19 15:00",
+  "etd": "2027-03-21 16:00",
   "status": "ESTIMATED"
  },
  {
@@ -4733,8 +4445,8 @@
   "service": "AS2",
   "port": "ENSENADA",
   "in_voy": "E014",
-  "eta": "2026-12-29 20:00",
-  "etb": "2026-12-29 21:30",
+  "eta": "2026-12-29 18:30",
+  "etb": "2026-12-29 21:18",
   "out_voy": "W014",
   "etd": "2026-12-30 14:00",
   "status": "ESTIMATED"
@@ -4746,7 +4458,7 @@
   "port": "MANZANILLO",
   "in_voy": "E014",
   "eta": "2027-01-02 12:00",
-  "etb": "",
+  "etb": "2027-01-02 07:00",
   "out_voy": "W014",
   "etd": "2027-01-04 01:00",
   "status": "ESTIMATED"
@@ -5348,7 +5060,7 @@
   "eta": "2026-12-30 15:00",
   "etb": "",
   "out_voy": "E005",
-  "etd": "2027-01-03 23:00",
+  "etd": "2027-01-03 15:00",
   "status": "ESTIMATED"
  },
  {
@@ -5357,10 +5069,10 @@
   "service": "ASA",
   "port": "MANZANILLO",
   "in_voy": "E005",
-  "eta": "2027-01-20 04:00",
+  "eta": "2027-01-19 20:00",
   "etb": "",
   "out_voy": "E005",
-  "etd": "2027-01-22 00:00",
+  "etd": "2027-01-21 16:00",
   "status": "ESTIMATED"
  },
  {
@@ -5369,10 +5081,10 @@
   "service": "ASA",
   "port": "LAZARO CARDENAS",
   "in_voy": "E005",
-  "eta": "2027-01-22 15:00",
+  "eta": "2027-01-22 07:00",
   "etb": "",
   "out_voy": "W005",
-  "etd": "2027-01-23 11:00",
+  "etd": "2027-01-23 03:00",
   "status": "ESTIMATED"
  },
  {
@@ -5381,10 +5093,10 @@
   "service": "ASA",
   "port": "PUERTO QUETZAL",
   "in_voy": "E005",
-  "eta": "2027-01-25 11:00",
+  "eta": "2027-01-25 03:00",
   "etb": "",
   "out_voy": "W005",
-  "etd": "2027-01-26 19:00",
+  "etd": "2027-01-26 11:00",
   "status": "ESTIMATED"
  },
  {
@@ -5393,10 +5105,10 @@
   "service": "ASA",
   "port": "CALLAO",
   "in_voy": "E005",
-  "eta": "2027-02-01 01:00",
+  "eta": "2027-01-31 17:00",
   "etb": "",
   "out_voy": "W005",
-  "etd": "2027-02-02 02:00",
+  "etd": "2027-02-01 18:00",
   "status": "ESTIMATED"
  },
  {
@@ -5405,10 +5117,10 @@
   "service": "ASA",
   "port": "GUAYAQUIL",
   "in_voy": "E005",
-  "eta": "2027-02-04 03:00",
+  "eta": "2027-02-03 19:00",
   "etb": "",
   "out_voy": "W005",
-  "etd": "2027-02-07 00:00",
+  "etd": "2027-02-06 16:00",
   "status": "ESTIMATED"
  },
  {
@@ -5417,10 +5129,10 @@
   "service": "ASA",
   "port": "MANZANILLO",
   "in_voy": "W005",
-  "eta": "2027-02-13 13:00",
+  "eta": "2027-02-13 05:00",
   "etb": "",
   "out_voy": "W005",
-  "etd": "2027-02-15 19:00",
+  "etd": "2027-02-15 11:00",
   "status": "ESTIMATED"
  },
  {
@@ -5429,10 +5141,10 @@
   "service": "ASA",
   "port": "BUSAN NEW PORT",
   "in_voy": "W005",
-  "eta": "2027-03-04 11:00",
+  "eta": "2027-03-04 03:00",
   "etb": "",
   "out_voy": "W005",
-  "etd": "2027-03-05 12:00",
+  "etd": "2027-03-05 04:00",
   "status": "ESTIMATED"
  },
  {
@@ -5441,10 +5153,10 @@
   "service": "ASA",
   "port": "KAOHSIUNG",
   "in_voy": "W005",
-  "eta": "2027-03-07 16:00",
+  "eta": "2027-03-07 08:00",
   "etb": "",
   "out_voy": "E006",
-  "etd": "2027-03-09 20:00",
+  "etd": "2027-03-09 12:00",
   "status": "ESTIMATED"
  },
  {
@@ -5453,10 +5165,10 @@
   "service": "ASA",
   "port": "SHEKOU",
   "in_voy": "W005",
-  "eta": "2027-03-10 19:00",
+  "eta": "2027-03-10 11:00",
   "etb": "",
   "out_voy": "E006",
-  "etd": "2027-03-12 14:00",
+  "etd": "2027-03-12 06:00",
   "status": "ESTIMATED"
  },
  {
@@ -5465,10 +5177,10 @@
   "service": "ASA",
   "port": "HONG KONG",
   "in_voy": "W005",
-  "eta": "2027-03-12 18:00",
+  "eta": "2027-03-12 10:00",
   "etb": "",
   "out_voy": "E006",
-  "etd": "2027-03-13 09:00",
+  "etd": "2027-03-13 01:00",
   "status": "ESTIMATED"
  },
  {
@@ -5477,10 +5189,10 @@
   "service": "ASA",
   "port": "NINGBO",
   "in_voy": "W005",
-  "eta": "2027-03-15 04:00",
+  "eta": "2027-03-14 20:00",
   "etb": "",
   "out_voy": "E006",
-  "etd": "2027-03-16 13:00",
+  "etd": "2027-03-16 05:00",
   "status": "ESTIMATED"
  },
  {
@@ -5489,10 +5201,10 @@
   "service": "ASA",
   "port": "SHANGHAI",
   "in_voy": "W005",
-  "eta": "2027-03-17 05:00",
+  "eta": "2027-03-16 21:00",
   "etb": "",
   "out_voy": "E006",
-  "etd": "2027-03-18 15:00",
+  "etd": "2027-03-18 07:00",
   "status": "ESTIMATED"
  },
  {
@@ -5501,10 +5213,10 @@
   "service": "ASA",
   "port": "MANZANILLO",
   "in_voy": "E006",
-  "eta": "2027-04-02 19:00",
+  "eta": "2027-04-02 11:00",
   "etb": "",
   "out_voy": "E006",
-  "etd": "2027-04-04 15:00",
+  "etd": "2027-04-04 07:00",
   "status": "ESTIMATED"
  },
  {
@@ -5513,10 +5225,10 @@
   "service": "ASA",
   "port": "LAZARO CARDENAS",
   "in_voy": "E006",
-  "eta": "2027-04-05 06:00",
+  "eta": "2027-04-04 22:00",
   "etb": "",
   "out_voy": "W006",
-  "etd": "2027-04-06 02:00",
+  "etd": "2027-04-05 18:00",
   "status": "ESTIMATED"
  },
  {
@@ -5525,10 +5237,10 @@
   "service": "ASA",
   "port": "PUERTO QUETZAL",
   "in_voy": "E006",
-  "eta": "2027-04-07 22:00",
+  "eta": "2027-04-07 14:00",
   "etb": "",
   "out_voy": "W006",
-  "etd": "2027-04-09 06:00",
+  "etd": "2027-04-08 22:00",
   "status": "ESTIMATED"
  },
  {
@@ -5537,10 +5249,10 @@
   "service": "ASA",
   "port": "CALLAO",
   "in_voy": "E006",
-  "eta": "2027-04-14 12:00",
+  "eta": "2027-04-14 04:00",
   "etb": "",
   "out_voy": "W006",
-  "etd": "2027-04-15 13:00",
+  "etd": "2027-04-15 05:00",
   "status": "ESTIMATED"
  },
  {
@@ -5549,10 +5261,10 @@
   "service": "ASA",
   "port": "GUAYAQUIL",
   "in_voy": "E006",
-  "eta": "2027-04-17 14:00",
+  "eta": "2027-04-17 06:00",
   "etb": "",
   "out_voy": "W006",
-  "etd": "2027-04-20 11:00",
+  "etd": "2027-04-20 03:00",
   "status": "ESTIMATED"
  },
  {
@@ -5561,10 +5273,10 @@
   "service": "ASA",
   "port": "MANZANILLO",
   "in_voy": "W006",
-  "eta": "2027-04-27 00:00",
+  "eta": "2027-04-26 16:00",
   "etb": "",
   "out_voy": "W006",
-  "etd": "2027-04-29 06:00",
+  "etd": "2027-04-28 22:00",
   "status": "ESTIMATED"
  },
  {
@@ -5573,10 +5285,10 @@
   "service": "ASA",
   "port": "BUSAN NEW PORT",
   "in_voy": "W006",
-  "eta": "2027-05-17 17:00",
+  "eta": "2027-05-17 09:00",
   "etb": "",
   "out_voy": "W006",
-  "etd": "2027-05-18 18:00",
+  "etd": "2027-05-18 10:00",
   "status": "ESTIMATED"
  },
  {
@@ -5586,7 +5298,7 @@
   "port": "NINGBO",
   "in_voy": "W109",
   "eta": "2026-12-28 08:00",
-  "etb": "2026-12-30 08:00",
+  "etb": "2026-12-30 08:12",
   "out_voy": "E110",
   "etd": "2026-12-31 02:00",
   "status": "ESTIMATED"

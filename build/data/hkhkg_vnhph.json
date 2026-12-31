@@ -38,19 +38,19 @@
   "vessel": "SUNNY KALMIA",
   "voyage": "2624S",
   "service": "IHS1",
-  "etd": "12-31 (Thu)",
-  "eta": "01-02 (Sat)",
+  "etd": "01-01 (Fri)",
+  "eta": "01-03 (Sun)",
   "tt": 2,
   "closedCarriers": "KMTC",
   "bookingClosed": true,
   "altDates": null,
-  "prevEtd": "01-01 (Fri)",
+  "prevEtd": "12-31 (Thu)",
   "prevEta": "01-02 (Sat)",
-  "prevTt": 1,
+  "prevTt": 2,
   "status": "changed",
   "changedFields": [
    "etd",
-   "tt"
+   "eta"
   ]
  },
  {
@@ -58,8 +58,8 @@
   "vessel": "STAR EXPLORER",
   "voyage": "2625S",
   "service": "BIH",
-  "etd": "01-03 (Sun)",
-  "eta": "01-04 (Mon)",
+  "etd": "01-04 (Mon)",
+  "eta": "01-05 (Tue)",
   "tt": 1,
   "closedCarriers": "KMTC",
   "bookingClosed": true,
@@ -67,8 +67,11 @@
   "prevEtd": "01-03 (Sun)",
   "prevEta": "01-04 (Mon)",
   "prevTt": 1,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "KMTC",
@@ -92,25 +95,28 @@
   "vessel": "STAR SKIPPER",
   "voyage": "2625S",
   "service": "BIH",
-  "etd": "01-13 (Wed)",
+  "etd": "01-12 (Tue)",
   "eta": "01-14 (Thu)",
-  "tt": 1,
+  "tt": 2,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
   "prevEtd": "01-13 (Wed)",
   "prevEta": "01-14 (Thu)",
   "prevTt": 1,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "carrier": "KMTC",
   "vessel": "SUNNY KALMIA",
   "voyage": "2701S",
   "service": "IHS1",
-  "etd": "01-14 (Thu)",
-  "eta": "01-15 (Fri)",
+  "etd": "01-15 (Fri)",
+  "eta": "01-16 (Sat)",
   "tt": 1,
   "closedCarriers": null,
   "bookingClosed": false,
@@ -118,16 +124,19 @@
   "prevEtd": "01-14 (Thu)",
   "prevEta": "01-15 (Fri)",
   "prevTt": 1,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "KMTC",
   "vessel": "STAR EXPLORER",
   "voyage": "2701S",
   "service": "BIH",
-  "etd": "01-17 (Sun)",
-  "eta": "01-18 (Mon)",
+  "etd": "01-18 (Mon)",
+  "eta": "01-19 (Tue)",
   "tt": 1,
   "closedCarriers": null,
   "bookingClosed": false,
@@ -135,8 +144,11 @@
   "prevEtd": "01-17 (Sun)",
   "prevEta": "01-18 (Mon)",
   "prevTt": 1,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "KMTC",
@@ -149,15 +161,11 @@
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "01-20 (Wed)",
-  "prevEta": "01-21 (Thu)",
-  "prevTt": 1,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ]
+  "prevEtd": "01-23 (Sat)",
+  "prevEta": "01-25 (Mon)",
+  "prevTt": 2,
+  "status": "same",
+  "changedFields": []
  },
  {
   "carrier": "KMTC",
