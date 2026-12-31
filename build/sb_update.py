@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """TIGER SCHEDULE (sungbum.html) data update.
 
-Usage: python3 build/sb_update.py input.txt|input.json [--today YYYY-MM-DD] [--force]
+Usage: python3 build/sb_update.py diff.txt [msk.json ...] [--today YYYY-MM-DD] [--force]
 
-input.txt  = the lines sbDiff() in build/sb_collect.js returned (ok|..., +|..., -|...); count and checksum are verified.
-input.json = hand-read carriers (MSK, EAS):
+Give all files of a day in ONE run (New/Changed marks are per run).
+diff.txt  = the lines sbDiff() in build/sb_collect.js returned (ok|..., +|..., -|...); count and checksum are verified.
+msk.json  = hand-read carriers (MSK, EAS):
 {"<lane>": {"<CARRIER>": [{"vessel","voyage","etd":"YYYY-MM-DD","eta":"YYYY-MM-DD","service","closed":bool}]}}
 Only put a lane/carrier in when its site was really read (an empty list means the site shows no direct sailing).
 A lane/carrier that is missing keeps its previous rows. Per-carrier rows live in build/sb_raw.json; the page's
@@ -57,8 +58,13 @@ def main():
     a = sys.argv[1:]; force = '--force' in a
     today = iso(a[a.index('--today') + 1]) if '--today' in a else D.datetime.now(D.timezone(D.timedelta(hours=9))).date()
     raw = json.loads(RAW.read_text(encoding='utf-8'))
-    text = Path(a[0]).read_text(encoding='utf-8')
-    new, exc = (json.loads(text), {}) if text.lstrip().startswith('{') else from_diff(text, raw, today)
+    new, exc = {}, {}
+    for f in a:
+        if not f.endswith(('.txt', '.json')): continue
+        text = Path(f).read_text(encoding='utf-8')
+        n, e = (json.loads(text), {}) if text.lstrip().startswith('{') else from_diff(text, raw, today)
+        for lane, cs in n.items(): new.setdefault(lane, {}).update(cs)
+        exc.update(e)
     end, refused, done = today + D.timedelta(days=WINDOW), [], []
     for lane, cs in new.items():
         for c, rows in cs.items():
