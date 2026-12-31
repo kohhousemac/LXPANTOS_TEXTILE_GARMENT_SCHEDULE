@@ -574,27 +574,23 @@ def sb_page(logo):
 </head>
 <body>
 <div class="lx-page-wrap">
-<header class="lx-topbar">
-  <div class="lx-topbar-in">
-    <a class="lx-brand" href="./"><img src="{logo}" alt="LX Pantos"><span class="sb-x" aria-hidden="true">×</span><span class="sb-sino">SINOTRANS</span></a>
-    <button type="button" class="lx-dl-link" id="lx-download-xlsx" title="전체 스케쥴 엑셀 다운로드">다운로드</button>
+<header class="sb-banner">
+  <div class="sb-logos">
+    <a href="./" title="홈페이지로"><img class="sb-logo-lx" src="{logo}" alt="LX Pantos"></a>
+    <span class="sb-div" aria-hidden="true"></span>
+    <img class="sb-logo-sino" src="{rd('sinotrans_logo.txt').strip()}" alt="SINOTRANS 中国外运">
   </div>
+  <div class="sb-title">
+    <h1>이성범 <span>스케쥴</span></h1>
+    <p>한국–중국 직항 · Update {upd}</p>
+  </div>
+  {rd('sungbum_ship.svg')}
 </header>
-<section class="lx-hero sb-hero">
-  <div class="lx-hero-in">
-    <div class="sb-hero-txt">
-      <p class="sb-duo"><span class="sb-duo-lx">LX PANTOS</span><span class="sb-duo-x" aria-label="and">×</span><span class="sb-duo-sino">SINOTRANS</span></p>
-      <h1>이성범 <span class="thin">스케쥴</span></h1>
-      <p class="lx-hero-sub">신강 · 인천 출발 한국–중국 직항 스케줄</p>
-      <span class="lx-updated-pill">Update {upd}</span>
-    </div>
-    {rd('sungbum_ship.svg')}
-  </div>
-</section>
 <div class="lx-dash">
   <section class="lx-group" id="net-asia" data-net="asia">
-  <div class="lx-group">
+  <div class="lx-group sb-tools">
     <button type="button" class="lx-btn lx-btn-sm" id="lx-copy-all-asia" style="align-self: flex-start;">Copy all</button>
+    <button type="button" class="lx-btn lx-btn-sm" id="lx-download-xlsx" title="전체 스케쥴 엑셀 다운로드">엑셀 다운로드</button>
   </div>
   <div class="lx-infostrip">
   <div class="lx-group" id="lx-holidays-group">
@@ -610,7 +606,7 @@ def sb_page(logo):
 </div>
 <footer class="lx-footer">
   <div class="lx-footer-in">
-    <div><img src="{logo}" alt="LX Pantos"><span class="sb-foot-sino">× SINOTRANS</span><p>선사 공개 스케줄 기준이며 변경될 수 있습니다. 부킹 전 선사에 확인해 주세요.</p></div>
+    <div><p>선사 공개 스케줄 기준이며 변경될 수 있습니다. 부킹 전 선사에 확인해 주세요.</p></div>
   </div>
 </footer>
 </div>
