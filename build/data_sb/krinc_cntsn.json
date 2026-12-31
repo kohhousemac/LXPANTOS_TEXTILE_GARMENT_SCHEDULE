@@ -1,5 +1,7 @@
 [
  {
+  "closedCarriers": "PANCON",
+  "bookingClosed": true,
   "carrier": "PANCON",
   "vessel": "XIN HE DA",
   "voyage": "2785W",
@@ -15,6 +17,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "XIN HE DA",
   "voyage": "2787W",
@@ -30,6 +34,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "XIN HE DA",
   "voyage": "2788W",
@@ -45,6 +51,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "XIN HE DA",
   "voyage": "2789W",
@@ -60,6 +68,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "XIN HE DA",
   "voyage": "2790W",
@@ -75,6 +85,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "XIN HE DA",
   "voyage": "2791W",
@@ -90,6 +102,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "XIN HE DA",
   "voyage": "2792W",
@@ -105,6 +119,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "XIN HE DA",
   "voyage": "2793W",
@@ -120,6 +136,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "XIN HE DA",
   "voyage": "2794W",
@@ -135,6 +153,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "XIN HE DA",
   "voyage": "2795W",

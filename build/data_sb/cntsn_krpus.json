@@ -1,5 +1,7 @@
 [
  {
+  "closedCarriers": "KMTC",
+  "bookingClosed": false,
   "carrier": "KMTC / NAMSUNG",
   "vessel": "PEGASUS GRACE",
   "voyage": "2647E",
@@ -15,6 +17,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "MSK",
   "vessel": "SYNERGY BUSAN",
   "voyage": "652E",
@@ -30,6 +34,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "SAWASDEE SIRIUS",
   "voyage": "2636E",
@@ -45,6 +51,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "SAWASDEE RIGEL",
   "voyage": "2617E",
@@ -60,6 +68,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": "KMTC",
+  "bookingClosed": false,
   "carrier": "KMTC / NAMSUNG",
   "vessel": "SUNNY CANNA",
   "voyage": "2616E",
@@ -75,6 +85,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": "KMTC",
+  "bookingClosed": false,
   "carrier": "KMTC / NAMSUNG",
   "vessel": "STAR CLIPPER",
   "voyage": "2701E",
@@ -90,21 +102,8 @@
   "altDates": null
  },
  {
-  "carrier": "KMTC",
-  "vessel": "SKY FLOWER",
-  "voyage": "2624E",
-  "service": "CKJ",
-  "etd": "01-06 (Wed)",
-  "eta": "01-10 (Sun)",
-  "tt": 4,
-  "prevEtd": "01-06 (Wed)",
-  "prevEta": "01-10 (Sun)",
-  "prevTt": 4,
-  "status": "unchanged",
-  "changedFields": [],
-  "altDates": null
- },
- {
+  "closedCarriers": "KMTC",
+  "bookingClosed": true,
   "carrier": "KMTC",
   "vessel": "PEGASUS GRACE",
   "voyage": "2701E",
@@ -120,6 +119,25 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "carrier": "KMTC",
+  "vessel": "SKY FLOWER",
+  "voyage": "2624E",
+  "service": "CKJ",
+  "etd": "01-07 (Thu)",
+  "eta": "01-11 (Mon)",
+  "tt": 4,
+  "prevEtd": "01-07 (Thu)",
+  "prevEta": "01-11 (Mon)",
+  "prevTt": 4,
+  "status": "unchanged",
+  "changedFields": [],
+  "altDates": null
+ },
+ {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "NAMSUNG",
   "vessel": "PEGASUS GRACE",
   "voyage": "2701E",
@@ -135,6 +153,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "KMTC",
   "vessel": "SUNNY CLOVER",
   "voyage": "2624E",
@@ -150,6 +170,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "MSK",
   "vessel": "SEASPAN LINGUE",
   "voyage": "653E",
@@ -165,6 +187,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "SAWASDEE SIRIUS",
   "voyage": "2701E",
@@ -180,6 +204,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "SAWASDEE RIGEL",
   "voyage": "2701E",
@@ -195,6 +221,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "MSK",
   "vessel": "UTE",
   "voyage": "701E",
@@ -210,6 +238,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": "KMTC",
+  "bookingClosed": true,
   "carrier": "KMTC",
   "vessel": "ONE PRESENCE",
   "voyage": "701W",
@@ -225,6 +255,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": "KMTC",
+  "bookingClosed": true,
   "carrier": "KMTC",
   "vessel": "SUNNY CAMELLIA",
   "voyage": "2701E",
@@ -240,6 +272,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "NAMSUNG",
   "vessel": "SUNNY CAMELLIA",
   "voyage": "2701E",
@@ -255,6 +289,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": "KMTC",
+  "bookingClosed": true,
   "carrier": "KMTC",
   "vessel": "PEGASUS GRACE",
   "voyage": "2702E",
@@ -270,6 +306,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "NAMSUNG",
   "vessel": "PEGASUS GRACE",
   "voyage": "2702E",
@@ -285,6 +323,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "SAWASDEE SIRIUS",
   "voyage": "2702E",
@@ -300,6 +340,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "KMTC",
   "vessel": "X-PRESS CASSIOPEIA",
   "voyage": "26050E",
@@ -315,21 +357,8 @@
   "altDates": null
  },
  {
-  "carrier": "KMTC",
-  "vessel": "SKY FLOWER",
-  "voyage": "2701E",
-  "service": "CKJ",
-  "etd": "01-19 (Tue)",
-  "eta": "01-23 (Sat)",
-  "tt": 4,
-  "prevEtd": "01-19 (Tue)",
-  "prevEta": "01-23 (Sat)",
-  "prevTt": 4,
-  "status": "unchanged",
-  "changedFields": [],
-  "altDates": null
- },
- {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "SAWASDEE RIGEL",
   "voyage": "2702E",
@@ -345,6 +374,25 @@
   "altDates": null
  },
  {
+  "closedCarriers": "KMTC",
+  "bookingClosed": true,
+  "carrier": "KMTC",
+  "vessel": "SKY FLOWER",
+  "voyage": "2701E",
+  "service": "CKJ",
+  "etd": "01-20 (Wed)",
+  "eta": "01-24 (Sun)",
+  "tt": 4,
+  "prevEtd": "01-20 (Wed)",
+  "prevEta": "01-24 (Sun)",
+  "prevTt": 4,
+  "status": "unchanged",
+  "changedFields": [],
+  "altDates": null
+ },
+ {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "KMTC / NAMSUNG",
   "vessel": "PEGASUS GRACE",
   "voyage": "2703E",
@@ -360,6 +408,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": "KMTC",
+  "bookingClosed": true,
   "carrier": "KMTC",
   "vessel": "SUNNY CLOVER",
   "voyage": "2701E",
@@ -375,6 +425,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "MSK",
   "vessel": "REN JIAN 25",
   "voyage": "703S",
@@ -390,6 +442,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "SAWASDEE SIRIUS",
   "voyage": "2703E",
@@ -405,6 +459,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "NAMSUNG",
   "vessel": "STAR CLIPPER",
   "voyage": "2702E",
@@ -420,6 +476,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "KMTC",
   "vessel": "SUNNY CANNA",
   "voyage": "2701E",
@@ -435,6 +493,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "NAMSUNG",
   "vessel": "SUNNY CANNA",
   "voyage": "2701E",
@@ -450,6 +510,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "KMTC",
   "vessel": "STAR CLIPPER",
   "voyage": "2702E",
@@ -465,6 +527,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "SAWASDEE RIGEL",
   "voyage": "2703E",
@@ -480,6 +544,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "KMTC / NAMSUNG",
   "vessel": "PEGASUS GRACE",
   "voyage": "2704E",
@@ -495,6 +561,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "MSK",
   "vessel": "UTE",
   "voyage": "704S",
@@ -510,6 +578,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "SAWASDEE SIRIUS",
   "voyage": "2704E",
@@ -525,6 +595,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "KMTC",
   "vessel": "SUNNY CAMELLIA",
   "voyage": "2702E",
@@ -540,21 +612,8 @@
   "altDates": null
  },
  {
-  "carrier": "KMTC",
-  "vessel": "SKY FLOWER",
-  "voyage": "2702E",
-  "service": "CKJ",
-  "etd": "02-02 (Tue)",
-  "eta": "02-05 (Fri)",
-  "tt": 3,
-  "prevEtd": "02-02 (Tue)",
-  "prevEta": "02-05 (Fri)",
-  "prevTt": 3,
-  "status": "unchanged",
-  "changedFields": [],
-  "altDates": null
- },
- {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "KMTC",
   "vessel": "JPO LIBRA",
   "voyage": "653E",
@@ -570,6 +629,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "SAWASDEE RIGEL",
   "voyage": "2704E",
@@ -585,6 +646,25 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "carrier": "KMTC",
+  "vessel": "SKY FLOWER",
+  "voyage": "2702E",
+  "service": "CKJ",
+  "etd": "02-03 (Wed)",
+  "eta": "02-06 (Sat)",
+  "tt": 3,
+  "prevEtd": "02-03 (Wed)",
+  "prevEta": "02-06 (Sat)",
+  "prevTt": 3,
+  "status": "unchanged",
+  "changedFields": [],
+  "altDates": null
+ },
+ {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "NAMSUNG",
   "vessel": "SUNNY CAMELLIA",
   "voyage": "2702E",
@@ -600,6 +680,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "KMTC / NAMSUNG",
   "vessel": "PEGASUS GRACE",
   "voyage": "2705E",
@@ -615,6 +697,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "KMTC",
   "vessel": "SUNNY CLOVER",
   "voyage": "2702E",
@@ -630,6 +714,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "MSK",
   "vessel": "REN JIAN 25",
   "voyage": "705S",
@@ -645,6 +731,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "SAWASDEE SIRIUS",
   "voyage": "2705E",
@@ -660,6 +748,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "SAWASDEE RIGEL",
   "voyage": "2705E",
@@ -675,6 +765,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "KMTC / NAMSUNG",
   "vessel": "PEGASUS GRACE",
   "voyage": "2706E",
@@ -690,6 +782,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "MSK",
   "vessel": "UTE",
   "voyage": "706S",
@@ -705,6 +799,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "KMTC",
   "vessel": "STAR CLIPPER",
   "voyage": "2703E",
@@ -720,6 +816,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "KMTC",
   "vessel": "SUNNY CANNA",
   "voyage": "2702E",
@@ -735,6 +833,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "SAWASDEE SIRIUS",
   "voyage": "2706E",
@@ -750,6 +850,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "NAMSUNG",
   "vessel": "STAR CLIPPER",
   "voyage": "2703E",
@@ -765,6 +867,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "NAMSUNG",
   "vessel": "SUNNY CANNA",
   "voyage": "2702E",
@@ -780,21 +884,25 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "KMTC",
   "vessel": "SKY FLOWER",
   "voyage": "2703E",
   "service": "CKJ",
-  "etd": "02-15 (Mon)",
-  "eta": "02-19 (Fri)",
+  "etd": "02-16 (Tue)",
+  "eta": "02-20 (Sat)",
   "tt": 4,
-  "prevEtd": "02-15 (Mon)",
-  "prevEta": "02-19 (Fri)",
+  "prevEtd": "02-16 (Tue)",
+  "prevEta": "02-20 (Sat)",
   "prevTt": 4,
   "status": "unchanged",
   "changedFields": [],
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "KMTC",
   "vessel": "X-PRESS CARINA",
   "voyage": "27003E",
@@ -810,6 +918,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "SAWASDEE RIGEL",
   "voyage": "2706E",
@@ -825,6 +935,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "KMTC / NAMSUNG",
   "vessel": "PEGASUS GRACE",
   "voyage": "2707E",
@@ -840,6 +952,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "KMTC",
   "vessel": "SUNNY CLOVER",
   "voyage": "2703E",
@@ -855,6 +969,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "MSK",
   "vessel": "REN JIAN 25",
   "voyage": "707S",
@@ -870,6 +986,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "SAWASDEE SIRIUS",
   "voyage": "2707E",
@@ -885,6 +1003,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "KMTC",
   "vessel": "SUNNY CAMELLIA",
   "voyage": "2703E",
@@ -900,6 +1020,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "SAWASDEE RIGEL",
   "voyage": "2707E",
@@ -915,6 +1037,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "NAMSUNG",
   "vessel": "SUNNY CAMELLIA",
   "voyage": "2703E",
@@ -930,6 +1054,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "KMTC / NAMSUNG",
   "vessel": "PEGASUS GRACE",
   "voyage": "2708E",
@@ -945,6 +1071,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "MSK",
   "vessel": "UTE",
   "voyage": "708S",
@@ -960,6 +1088,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "SAWASDEE SIRIUS",
   "voyage": "2708E",

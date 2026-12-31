@@ -606,7 +606,7 @@ def sb_page(logo):
 </div>
 <footer class="lx-footer">
   <div class="lx-footer-in">
-    <div><p>선사 공개 스케줄 기준이며 변경될 수 있습니다. 부킹 전 선사에 확인해 주세요.</p></div>
+    <div><p>⛔ = 선사 화면에서 부킹 마감으로 표시된 항차</p><p>선사 공개 스케줄 기준이며 변경될 수 있습니다. 부킹 전 선사에 확인해 주세요.</p></div>
   </div>
 </footer>
 </div>

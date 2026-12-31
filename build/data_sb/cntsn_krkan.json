@@ -1,5 +1,7 @@
 [
  {
+  "closedCarriers": "KMTC",
+  "bookingClosed": false,
   "carrier": "KMTC / NAMSUNG",
   "vessel": "PEGASUS GRACE",
   "voyage": "2647E",
@@ -15,6 +17,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "SAWASDEE SIRIUS",
   "voyage": "2636E",
@@ -30,6 +34,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "SAWASDEE RIGEL",
   "voyage": "2617E",
@@ -45,6 +51,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": "KMTC",
+  "bookingClosed": true,
   "carrier": "KMTC",
   "vessel": "PEGASUS GRACE",
   "voyage": "2701E",
@@ -60,6 +68,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "NAMSUNG",
   "vessel": "PEGASUS GRACE",
   "voyage": "2701E",
@@ -75,6 +85,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "SAWASDEE SIRIUS",
   "voyage": "2701E",
@@ -90,6 +102,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "SAWASDEE RIGEL",
   "voyage": "2701E",
@@ -105,6 +119,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": "KMTC",
+  "bookingClosed": true,
   "carrier": "KMTC",
   "vessel": "PEGASUS GRACE",
   "voyage": "2702E",
@@ -120,6 +136,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "NAMSUNG",
   "vessel": "PEGASUS GRACE",
   "voyage": "2702E",
@@ -135,6 +153,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "SAWASDEE SIRIUS",
   "voyage": "2702E",
@@ -150,6 +170,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "SAWASDEE RIGEL",
   "voyage": "2702E",
@@ -165,6 +187,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "KMTC / NAMSUNG",
   "vessel": "PEGASUS GRACE",
   "voyage": "2703E",
@@ -180,6 +204,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "SAWASDEE SIRIUS",
   "voyage": "2703E",
@@ -195,6 +221,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "SAWASDEE RIGEL",
   "voyage": "2703E",
@@ -210,6 +238,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "KMTC / NAMSUNG",
   "vessel": "PEGASUS GRACE",
   "voyage": "2704E",
@@ -225,6 +255,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "SAWASDEE SIRIUS",
   "voyage": "2704E",
@@ -240,6 +272,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "SAWASDEE RIGEL",
   "voyage": "2704E",
@@ -255,6 +289,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "KMTC / NAMSUNG",
   "vessel": "PEGASUS GRACE",
   "voyage": "2705E",
@@ -270,6 +306,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "SAWASDEE SIRIUS",
   "voyage": "2705E",
@@ -285,6 +323,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "SAWASDEE RIGEL",
   "voyage": "2705E",
@@ -300,6 +340,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "KMTC / NAMSUNG",
   "vessel": "PEGASUS GRACE",
   "voyage": "2706E",
@@ -315,6 +357,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "SAWASDEE SIRIUS",
   "voyage": "2706E",
@@ -330,6 +374,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "SAWASDEE RIGEL",
   "voyage": "2706E",
@@ -345,6 +391,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "KMTC / NAMSUNG",
   "vessel": "PEGASUS GRACE",
   "voyage": "2707E",
@@ -360,6 +408,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "SAWASDEE SIRIUS",
   "voyage": "2707E",
@@ -375,6 +425,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "SAWASDEE RIGEL",
   "voyage": "2707E",
@@ -390,6 +442,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "NAMSUNG",
   "vessel": "PEGASUS GRACE",
   "voyage": "2708E",
@@ -405,6 +459,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "SAWASDEE SIRIUS",
   "voyage": "2708E",

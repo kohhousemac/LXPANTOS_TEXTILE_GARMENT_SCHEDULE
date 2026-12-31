@@ -1,5 +1,7 @@
 [
  {
+  "closedCarriers": "PANCON",
+  "bookingClosed": true,
   "carrier": "PANCON",
   "vessel": "XIN MING ZHOU 20",
   "voyage": "2702W",
@@ -15,7 +17,9 @@
   "altDates": null
  },
  {
-  "carrier": "PANCON",
+  "closedCarriers": "PANOCEAN",
+  "bookingClosed": false,
+  "carrier": "PANCON / PANOCEAN",
   "vessel": "PEGASUS TERA",
   "voyage": "2628W",
   "service": "CI2",
@@ -30,6 +34,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "PANCON GLORY",
   "voyage": "2639W",
@@ -45,6 +51,25 @@
   "altDates": null
  },
  {
+  "closedCarriers": "PANOCEAN",
+  "bookingClosed": true,
+  "carrier": "PANOCEAN",
+  "vessel": "PANCON GLORY",
+  "voyage": "2639W",
+  "service": "INS",
+  "etd": "01-05 (Tue)",
+  "eta": "01-09 (Sat)",
+  "tt": 4,
+  "prevEtd": "01-05 (Tue)",
+  "prevEta": "01-09 (Sat)",
+  "prevTt": 4,
+  "status": "unchanged",
+  "changedFields": [],
+  "altDates": null
+ },
+ {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "XIN MING ZHOU 20",
   "voyage": "2703W",
@@ -60,6 +85,25 @@
   "altDates": null
  },
  {
+  "closedCarriers": "PANOCEAN",
+  "bookingClosed": true,
+  "carrier": "PANOCEAN",
+  "vessel": "PEGASUS TERA",
+  "voyage": "2701W",
+  "service": "IS1",
+  "etd": "01-09 (Sat)",
+  "eta": "01-12 (Tue)",
+  "tt": 3,
+  "prevEtd": "01-09 (Sat)",
+  "prevEta": "01-12 (Tue)",
+  "prevTt": 3,
+  "status": "unchanged",
+  "changedFields": [],
+  "altDates": null
+ },
+ {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "PEGASUS TERA",
   "voyage": "2701W",
@@ -75,6 +119,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "PANCON GLORY",
   "voyage": "2640W",
@@ -90,6 +136,25 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "carrier": "PANOCEAN",
+  "vessel": "PANCON GLORY",
+  "voyage": "2640W",
+  "service": "INS",
+  "etd": "01-12 (Tue)",
+  "eta": "01-16 (Sat)",
+  "tt": 4,
+  "prevEtd": "01-12 (Tue)",
+  "prevEta": "01-16 (Sat)",
+  "prevTt": 4,
+  "status": "unchanged",
+  "changedFields": [],
+  "altDates": null
+ },
+ {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "XIN MING ZHOU 20",
   "voyage": "2704W",
@@ -105,6 +170,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "PANCON GLORY",
   "voyage": "2641W",
@@ -120,6 +187,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "PEGASUS TERA",
   "voyage": "2702W",
@@ -135,6 +204,25 @@
   "altDates": null
  },
  {
+  "closedCarriers": "PANOCEAN",
+  "bookingClosed": true,
+  "carrier": "PANOCEAN",
+  "vessel": "PEGASUS TERA",
+  "voyage": "2702W",
+  "service": "IS1",
+  "etd": "01-16 (Sat)",
+  "eta": "01-20 (Wed)",
+  "tt": 4,
+  "prevEtd": "01-16 (Sat)",
+  "prevEta": "01-20 (Wed)",
+  "prevTt": 4,
+  "status": "unchanged",
+  "changedFields": [],
+  "altDates": null
+ },
+ {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "XIN MING ZHOU 20",
   "voyage": "2705W",
@@ -150,6 +238,25 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "carrier": "PANOCEAN",
+  "vessel": "PANCON GLORY",
+  "voyage": "2701W",
+  "service": "INS",
+  "etd": "01-19 (Tue)",
+  "eta": "01-23 (Sat)",
+  "tt": 4,
+  "prevEtd": "01-19 (Tue)",
+  "prevEta": "01-23 (Sat)",
+  "prevTt": 4,
+  "status": "unchanged",
+  "changedFields": [],
+  "altDates": null
+ },
+ {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "PANCON GLORY",
   "voyage": "2701W",
@@ -165,6 +272,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "PEGASUS TERA",
   "voyage": "2703W",
@@ -180,6 +289,25 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "carrier": "PANOCEAN",
+  "vessel": "PEGASUS TERA",
+  "voyage": "2703W",
+  "service": "IS1",
+  "etd": "01-23 (Sat)",
+  "eta": "01-27 (Wed)",
+  "tt": 4,
+  "prevEtd": "01-23 (Sat)",
+  "prevEta": "01-27 (Wed)",
+  "prevTt": 4,
+  "status": "unchanged",
+  "changedFields": [],
+  "altDates": null
+ },
+ {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "XIN MING ZHOU 20",
   "voyage": "2706W",
@@ -195,6 +323,25 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "carrier": "PANOCEAN",
+  "vessel": "PANCON GLORY",
+  "voyage": "2702W",
+  "service": "INS",
+  "etd": "01-26 (Tue)",
+  "eta": "01-30 (Sat)",
+  "tt": 4,
+  "prevEtd": "01-26 (Tue)",
+  "prevEta": "01-30 (Sat)",
+  "prevTt": 4,
+  "status": "unchanged",
+  "changedFields": [],
+  "altDates": null
+ },
+ {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "PANCON GLORY",
   "voyage": "2702W",
@@ -210,6 +357,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "PEGASUS TERA",
   "voyage": "2704W",
@@ -225,6 +374,25 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "carrier": "PANOCEAN",
+  "vessel": "PEGASUS TERA",
+  "voyage": "2704W",
+  "service": "IS1",
+  "etd": "01-30 (Sat)",
+  "eta": "02-03 (Wed)",
+  "tt": 4,
+  "prevEtd": "01-30 (Sat)",
+  "prevEta": "02-03 (Wed)",
+  "prevTt": 4,
+  "status": "unchanged",
+  "changedFields": [],
+  "altDates": null
+ },
+ {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "XIN MING ZHOU 20",
   "voyage": "2707W",
@@ -240,6 +408,25 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "carrier": "PANOCEAN",
+  "vessel": "PANCON GLORY",
+  "voyage": "2703W",
+  "service": "INS",
+  "etd": "02-02 (Tue)",
+  "eta": "02-06 (Sat)",
+  "tt": 4,
+  "prevEtd": "02-02 (Tue)",
+  "prevEta": "02-06 (Sat)",
+  "prevTt": 4,
+  "status": "unchanged",
+  "changedFields": [],
+  "altDates": null
+ },
+ {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "PANCON GLORY",
   "voyage": "2703W",
@@ -255,6 +442,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "PEGASUS TERA",
   "voyage": "2705W",
@@ -270,6 +459,25 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "carrier": "PANOCEAN",
+  "vessel": "PEGASUS TERA",
+  "voyage": "2705W",
+  "service": "IS1",
+  "etd": "02-06 (Sat)",
+  "eta": "02-10 (Wed)",
+  "tt": 4,
+  "prevEtd": "02-06 (Sat)",
+  "prevEta": "02-10 (Wed)",
+  "prevTt": 4,
+  "status": "unchanged",
+  "changedFields": [],
+  "altDates": null
+ },
+ {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "XIN MING ZHOU 20",
   "voyage": "2708W",
@@ -285,6 +493,25 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "carrier": "PANOCEAN",
+  "vessel": "PANCON GLORY",
+  "voyage": "2704W",
+  "service": "INS",
+  "etd": "02-08 (Mon)",
+  "eta": "02-12 (Fri)",
+  "tt": 4,
+  "prevEtd": "02-08 (Mon)",
+  "prevEta": "02-12 (Fri)",
+  "prevTt": 4,
+  "status": "unchanged",
+  "changedFields": [],
+  "altDates": null
+ },
+ {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "PANCON GLORY",
   "voyage": "2704W",
@@ -300,6 +527,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "PEGASUS TERA",
   "voyage": "2706W",
@@ -315,6 +544,25 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "carrier": "PANOCEAN",
+  "vessel": "PEGASUS TERA",
+  "voyage": "2706W",
+  "service": "IS1",
+  "etd": "02-13 (Sat)",
+  "eta": "02-17 (Wed)",
+  "tt": 4,
+  "prevEtd": "02-13 (Sat)",
+  "prevEta": "02-17 (Wed)",
+  "prevTt": 4,
+  "status": "unchanged",
+  "changedFields": [],
+  "altDates": null
+ },
+ {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "XIN MING ZHOU 20",
   "voyage": "2709W",
@@ -330,6 +578,25 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "carrier": "PANOCEAN",
+  "vessel": "PANCON GLORY",
+  "voyage": "2705W",
+  "service": "INS",
+  "etd": "02-15 (Mon)",
+  "eta": "02-19 (Fri)",
+  "tt": 4,
+  "prevEtd": "02-15 (Mon)",
+  "prevEta": "02-19 (Fri)",
+  "prevTt": 4,
+  "status": "unchanged",
+  "changedFields": [],
+  "altDates": null
+ },
+ {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "PANCON GLORY",
   "voyage": "2705W",
@@ -345,6 +612,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "PEGASUS TERA",
   "voyage": "2707W",
@@ -360,6 +629,25 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "carrier": "PANOCEAN",
+  "vessel": "PEGASUS TERA",
+  "voyage": "2707W",
+  "service": "IS1",
+  "etd": "02-20 (Sat)",
+  "eta": "02-24 (Wed)",
+  "tt": 4,
+  "prevEtd": "02-20 (Sat)",
+  "prevEta": "02-24 (Wed)",
+  "prevTt": 4,
+  "status": "unchanged",
+  "changedFields": [],
+  "altDates": null
+ },
+ {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "XIN MING ZHOU 20",
   "voyage": "2710W",
@@ -375,6 +663,25 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "carrier": "PANOCEAN",
+  "vessel": "PANCON GLORY",
+  "voyage": "2706W",
+  "service": "INS",
+  "etd": "02-22 (Mon)",
+  "eta": "02-26 (Fri)",
+  "tt": 4,
+  "prevEtd": "02-22 (Mon)",
+  "prevEta": "02-26 (Fri)",
+  "prevTt": 4,
+  "status": "unchanged",
+  "changedFields": [],
+  "altDates": null
+ },
+ {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "PANCON GLORY",
   "voyage": "2706W",
@@ -390,6 +697,8 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "PEGASUS TERA",
   "voyage": "2708W",
@@ -405,6 +714,25 @@
   "altDates": null
  },
  {
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "carrier": "PANOCEAN",
+  "vessel": "PEGASUS TERA",
+  "voyage": "2708W",
+  "service": "IS1",
+  "etd": "02-27 (Sat)",
+  "eta": "03-03 (Wed)",
+  "tt": 4,
+  "prevEtd": "02-27 (Sat)",
+  "prevEta": "03-03 (Wed)",
+  "prevTt": 4,
+  "status": "unchanged",
+  "changedFields": [],
+  "altDates": null
+ },
+ {
+  "closedCarriers": null,
+  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "XIN MING ZHOU 20",
   "voyage": "2711W",
