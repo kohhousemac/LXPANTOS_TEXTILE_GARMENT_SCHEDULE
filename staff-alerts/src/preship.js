@@ -15,6 +15,8 @@ import { esc, sendMail } from './mail.js';
 import { CARRIERS, json, tokenOk, kstDate, dayDiff, frame, section, f, gap, RED, INK, KEEP_DONE_DAYS } from './mbl.js';
 
 const UPLOAD_MAX = 5 * 1024 * 1024;
+// KT&G only: not in CARRIERS, which is also the homepage's MBL dropdown and has no tracking method for these.
+const KTG_CARRIERS = [...Object.keys(CARRIERS), 'TS LINE', 'INTERASIA', 'ESL', 'COSCO', '두우'];
 const NOT_FOUND_STOP = 5;
 const BLOCKED_WARN = 3;   // days in a row without a readable schedule before people are told
 const MAX_DAYS = 120;
@@ -109,7 +111,7 @@ export async function handleKtg(request, env, url, { user, cleanEmails }) {
         if (Date.now() - Date.parse(t.createdAt) > MAX_DAYS * 864e5) { t.state = 'expired'; await put(env, t); continue; }
         items.push({ id: t.id, vessel: t.vessel, voyage: t.good?.voyage || t.voyage, carrier: t.carrier, pol: t.pol, pod: t.pod, etd: t.good?.etd || t.fileEtd, eta: t.good?.eta || t.fileEta, last: t.last, reportedToday: t.lastDate === kstDate() });
       }
-      return json({ today: kstDate(), uploads: await listKv(env, 'kup:'), items, sheet: sheetRows(all), carriers: Object.keys(CARRIERS) });
+      return json({ today: kstDate(), uploads: await listKv(env, 'kup:'), items, sheet: sheetRows(all), carriers: KTG_CARRIERS });
     }
     // Rows staff typed straight into the Google Sheet, sent on every run. Bad rows are only returned (the task
     // writes the reason next to the row), or the same error would be mailed twice a day.
@@ -210,7 +212,7 @@ export function mergeRows(all, rows, by, errors, now = Date.now()) {
     const err = (reason) => errors.push({ row: Number(x.row) || 0, vessel: clip(x.vessel, 40), reason });
     const n = { vessel: up(x.vessel, 40), voyage: up(x.voyage, 20).replace(/\s+/g, ''), pol: clip(x.pol, 60) || 'Busan', pod: clip(x.pod, 60) };
     if (!/^[A-Z0-9][A-Z0-9 .'\-]{1,39}$/.test(n.vessel) || !/[A-Z]/.test(n.vessel)) { err('모선명을 확인해 주세요'); continue; }
-    if (!Object.hasOwn(CARRIERS, x.carrier)) { err('선사를 확인해 주세요'); continue; }
+    if (!KTG_CARRIERS.includes(x.carrier)) { err('선사를 확인해 주세요'); continue; }
     const ref = { bookingNo: clip(x.bookingNo, 40), bl: clip(x.bl, 40), memo: clip(x.memo, 80), cntr: clip(x.cntr, 80), cutoff: clip(x.cutoff, 40), yard: clip(x.yard, 60), bonded: clip(x.bonded, 40) };
     const id = flat(ref.bookingNo), old = id && known.get(id);
     if (old) {

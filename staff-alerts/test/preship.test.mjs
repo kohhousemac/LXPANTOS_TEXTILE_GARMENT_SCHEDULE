@@ -65,3 +65,9 @@ test('re-uploading the list: known bookings stay, new ones are added, a changed 
   mergeRows(all, [row({ bookingNo: 'B9', etd: '2026-11-01' })], 'a@x', e, now);
   assert.equal(e.length, 1);
 });
+
+test('KT&G-only carriers are accepted, unknown ones are not', () => {
+  const e = [], rows = ['TS LINE', 'INTERASIA', 'ESL', 'COSCO', '두우', 'toString'].map((carrier, i) => ({ row: i, vessel: 'WAN HAI 372', carrier, bookingNo: 'K' + i, etd: '2027-01-05' }));
+  assert.equal(mergeRows([], rows, '', e, now).added, 5);
+  assert.deepEqual(e.map((x) => x.row), [5]);
+});
