@@ -131,8 +131,8 @@
   "voyage": "NCX0E0S89",
   "service": "NCX",
   "etd": "01-01 (Fri)",
-  "eta": "01-03 (Sun)",
-  "tt": 2,
+  "eta": "01-04 (Mon)",
+  "tt": 3,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
@@ -140,8 +140,11 @@
   "prevEtd": "01-01 (Fri)",
   "prevEta": "01-03 (Sun)",
   "prevTt": 2,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "WHL",
@@ -408,6 +411,24 @@
   "prevEta": "01-29 (Fri)",
   "prevTt": 3,
   "status": "same",
+  "changedFields": []
+ },
+ {
+  "carrier": "CNC",
+  "vessel": "CNC PUMA",
+  "voyage": "NCX0L0N89",
+  "service": "NCX",
+  "etd": "01-26 (Tue)",
+  "eta": "02-11 (Thu)",
+  "tt": 16,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "rotation": "",
+  "prevEtd": null,
+  "prevEta": null,
+  "prevTt": null,
+  "status": "new",
   "changedFields": []
  },
  {

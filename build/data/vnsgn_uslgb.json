@@ -233,15 +233,19 @@
   "vessel": "MSC ARINA",
   "voyage": "FV701N",
   "service": "SENTOSA",
-  "etd": "01-19 (Tue)",
-  "eta": "02-09 (Tue)",
-  "tt": 21,
+  "etd": "01-21 (Thu)",
+  "eta": "02-10 (Wed)",
+  "tt": 20,
   "rotation": "Vung Tau → Yantian → Xiamen → Long Beach",
   "prevEtd": "01-19 (Tue)",
   "prevEta": "02-09 (Tue)",
   "prevTt": 21,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "MSC",

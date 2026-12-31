@@ -215,15 +215,18 @@
   "vessel": "SITC QINGDAO",
   "voyage": "2703N",
   "service": "CJV7",
-  "etd": "01-26 (Tue)",
+  "etd": "01-27 (Wed)",
   "eta": "01-30 (Sat)",
-  "tt": 4,
+  "tt": 3,
   "rotation": "",
   "prevEtd": "01-26 (Tue)",
   "prevEta": "01-30 (Sat)",
   "prevTt": 4,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "carrier": "SITC",

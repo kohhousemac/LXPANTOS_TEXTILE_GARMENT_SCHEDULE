@@ -200,14 +200,17 @@
   "voyage": "GU652W",
   "service": "AMERICA SERVICE",
   "etd": "01-07 (Thu)",
-  "eta": "02-07 (Sun)",
-  "tt": 31,
+  "eta": "02-08 (Mon)",
+  "tt": 32,
   "rotation": "Haiphong → Vung Tau → Singapore → New York",
   "prevEtd": "01-07 (Thu)",
   "prevEta": "02-07 (Sun)",
   "prevTt": 31,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "CMA CGM",
@@ -251,21 +254,6 @@
   "prevEtd": "01-21 (Thu)",
   "prevEta": "03-05 (Fri)",
   "prevTt": 43,
-  "status": "same",
-  "changedFields": []
- },
- {
-  "carrier": "MSC",
-  "vessel": "MSC COTE D'IVOIRE",
-  "voyage": "GU702W",
-  "service": "AMERICA SERVICE",
-  "etd": "01-27 (Wed)",
-  "eta": "02-27 (Sat)",
-  "tt": 31,
-  "rotation": "Haiphong → Vung Tau → Singapore → New York",
-  "prevEtd": "01-27 (Wed)",
-  "prevEta": "02-27 (Sat)",
-  "prevTt": 31,
   "status": "same",
   "changedFields": []
  }

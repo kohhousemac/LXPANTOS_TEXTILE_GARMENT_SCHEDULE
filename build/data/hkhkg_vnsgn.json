@@ -141,18 +141,18 @@
   "voyage": "2613S",
   "service": "KTS",
   "etd": "01-02 (Sat)",
-  "eta": "01-04 (Mon)",
-  "tt": 2,
+  "eta": "01-03 (Sun)",
+  "tt": 1,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "01-01 (Fri)",
-  "prevEta": "01-03 (Sun)",
+  "prevEtd": "01-02 (Sat)",
+  "prevEta": "01-04 (Mon)",
   "prevTt": 2,
   "status": "changed",
   "changedFields": [
-   "etd",
-   "eta"
+   "eta",
+   "tt"
   ]
  },
  {
@@ -212,16 +212,19 @@
   "voyage": "2618S",
   "service": "KTS",
   "etd": "01-09 (Sat)",
-  "eta": "01-11 (Mon)",
-  "tt": 2,
+  "eta": "01-12 (Tue)",
+  "tt": 3,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
   "prevEtd": "01-09 (Sat)",
   "prevEta": "01-11 (Mon)",
   "prevTt": 2,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "KMTC",
@@ -262,8 +265,8 @@
   "vessel": "SYMEON P",
   "voyage": "040S",
   "service": "CT2",
-  "etd": "01-12 (Tue)",
-  "eta": "01-15 (Fri)",
+  "etd": "01-11 (Mon)",
+  "eta": "01-14 (Thu)",
   "tt": 3,
   "closedCarriers": "KMTC",
   "bookingClosed": true,
@@ -271,8 +274,11 @@
   "prevEtd": "01-12 (Tue)",
   "prevEta": "01-15 (Fri)",
   "prevTt": 3,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "KMTC",
@@ -280,14 +286,14 @@
   "voyage": "2701S",
   "service": "VTS",
   "etd": "01-14 (Thu)",
-  "eta": "01-16 (Sat)",
-  "tt": 2,
+  "eta": "01-17 (Sun)",
+  "tt": 3,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
   "prevEtd": "01-14 (Thu)",
-  "prevEta": "01-17 (Sun)",
-  "prevTt": 3,
+  "prevEta": "01-16 (Sat)",
+  "prevTt": 2,
   "status": "changed",
   "changedFields": [
    "eta",
@@ -333,19 +339,20 @@
   "vessel": "SAWASDEE ATLANTIC",
   "voyage": "2701S",
   "service": "KTS",
-  "etd": "01-23 (Sat)",
-  "eta": "01-25 (Mon)",
-  "tt": 2,
+  "etd": "01-21 (Thu)",
+  "eta": "01-24 (Sun)",
+  "tt": 3,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "01-22 (Fri)",
-  "prevEta": "01-24 (Sun)",
+  "prevEtd": "01-23 (Sat)",
+  "prevEta": "01-25 (Mon)",
   "prevTt": 2,
   "status": "changed",
   "changedFields": [
    "etd",
-   "eta"
+   "eta",
+   "tt"
   ]
  },
  {
@@ -370,18 +377,18 @@
   "vessel": "SAWASDEE VEGA",
   "voyage": "2701S",
   "service": "VTS",
-  "etd": "01-27 (Wed)",
+  "etd": "01-28 (Thu)",
   "eta": "01-30 (Sat)",
-  "tt": 3,
+  "tt": 2,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
   "prevEtd": "01-27 (Wed)",
-  "prevEta": "01-29 (Fri)",
-  "prevTt": 2,
+  "prevEta": "01-30 (Sat)",
+  "prevTt": 3,
   "status": "changed",
   "changedFields": [
-   "eta",
+   "etd",
    "tt"
   ]
  }

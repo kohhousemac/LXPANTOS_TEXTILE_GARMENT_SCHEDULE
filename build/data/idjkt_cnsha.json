@@ -221,23 +221,6 @@
   "changedFields": []
  },
  {
-  "carrier": "HEUNG-A / SINOKOR",
-  "vessel": "HOCHIMINH VOYAGER",
-  "voyage": "2611N",
-  "service": "PCI",
-  "etd": "01-04 (Mon)",
-  "eta": "01-14 (Thu)",
-  "tt": 10,
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": null,
-  "prevEtd": "01-04 (Mon)",
-  "prevEta": "01-14 (Thu)",
-  "prevTt": 10,
-  "status": "same",
-  "changedFields": []
- },
- {
   "carrier": "HEUNG-A / NAMSUNG / SINOKOR",
   "vessel": "KMTC XIAMEN",
   "voyage": "2610N",
@@ -253,6 +236,26 @@
   "prevTt": 15,
   "status": "same",
   "changedFields": []
+ },
+ {
+  "carrier": "HEUNG-A / SINOKOR",
+  "vessel": "HOCHIMINH VOYAGER",
+  "voyage": "2611N",
+  "service": "PCI",
+  "etd": "01-05 (Tue)",
+  "eta": "01-15 (Fri)",
+  "tt": 10,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "prevEtd": "01-04 (Mon)",
+  "prevEta": "01-14 (Thu)",
+  "prevTt": 10,
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "HEUNG-A / SINOKOR",
@@ -437,24 +440,27 @@
   "voyage": "2610N",
   "service": "ANX",
   "etd": "01-20 (Wed)",
-  "eta": "02-04 (Thu)",
-  "tt": 15,
+  "eta": "02-18 (Thu)",
+  "tt": 29,
   "closedCarriers": null,
   "bookingClosed": false,
-  "altDates": null,
+  "altDates": "HEUNG-A/SINOKOR 01-22→02-06",
   "prevEtd": "01-20 (Wed)",
   "prevEta": "02-04 (Thu)",
   "prevTt": 15,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "HEUNG-A / SINOKOR",
   "vessel": "SURABAYA VOYAGER",
   "voyage": "2703N",
   "service": "PCI",
-  "etd": "01-22 (Fri)",
-  "eta": "02-03 (Wed)",
+  "etd": "01-23 (Sat)",
+  "eta": "02-04 (Thu)",
   "tt": 12,
   "closedCarriers": null,
   "bookingClosed": false,
@@ -462,8 +468,11 @@
   "prevEtd": "01-22 (Fri)",
   "prevEta": "02-03 (Wed)",
   "prevTt": 12,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "NAMSUNG",

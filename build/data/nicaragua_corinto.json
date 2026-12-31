@@ -4,11 +4,11 @@
   "carrier": "MSK",
   "vessel": "MAERSK EL ALTO",
   "voyage": "652E",
-  "etd": "01-02 (Sat)",
+  "etd": "01-03 (Sun)",
   "eta": "02-18 (Thu)",
-  "tt": "46d 7h",
+  "tt": "46d 5h",
   "ts": "Lazaro Cardenas",
-  "legs": "[{\"from\": \"Busan\", \"dep\": \"01-02 23:00\", \"to\": \"Lazaro Cardenas\", \"arr\": \"01-21 16:00\", \"vessel\": \"MAERSK EL ALTO / 652E\"}, {\"from\": \"Lazaro Cardenas\", \"dep\": \"02-02 05:00\", \"to\": \"Corinto\", \"arr\": \"02-18 06:00\", \"vessel\": \"MAERSK NEWHAVEN / 705S\"}]"
+  "legs": "[{\"from\": \"Busan\", \"dep\": \"01-03 01:00\", \"to\": \"Lazaro Cardenas\", \"arr\": \"01-21 16:00\", \"vessel\": \"MAERSK EL ALTO / 652E\"}, {\"from\": \"Lazaro Cardenas\", \"dep\": \"02-02 05:00\", \"to\": \"Corinto\", \"arr\": \"02-18 06:00\", \"vessel\": \"MAERSK NEWHAVEN / 705S\"}]"
  },
  {
   "pol": "Busan",
@@ -180,11 +180,11 @@
   "carrier": "MSK",
   "vessel": "SEASPAN GLORY",
   "voyage": "652E",
-  "etd": "01-02 (Sat)",
+  "etd": "01-03 (Sun)",
   "eta": "02-11 (Thu)",
-  "tt": "40d 15h",
+  "tt": "39d 11h",
   "ts": "Busan → Lazaro Cardenas",
-  "legs": "[{\"from\": \"Shanghai\", \"dep\": \"01-02 08:00\", \"to\": \"Busan\", \"arr\": \"01-04 10:00\", \"vessel\": \"SEASPAN GLORY / 652E\"}, {\"from\": \"Busan\", \"dep\": \"01-09 14:30\", \"to\": \"Lazaro Cardenas\", \"arr\": \"01-28 16:00\", \"vessel\": \"MAERSK EVORA / 653E\"}, {\"from\": \"Lazaro Cardenas\", \"dep\": \"02-09 05:00\", \"to\": \"Corinto\", \"arr\": \"02-11 23:00\", \"vessel\": \"TBN (WCCA) / -\"}]"
+  "legs": "[{\"from\": \"Shanghai\", \"dep\": \"01-03 12:30\", \"to\": \"Busan\", \"arr\": \"01-05 04:00\", \"vessel\": \"SEASPAN GLORY / 652E\"}, {\"from\": \"Busan\", \"dep\": \"01-09 14:30\", \"to\": \"Lazaro Cardenas\", \"arr\": \"01-28 16:00\", \"vessel\": \"MAERSK EVORA / 653E\"}, {\"from\": \"Lazaro Cardenas\", \"dep\": \"02-09 05:00\", \"to\": \"Corinto\", \"arr\": \"02-11 23:00\", \"vessel\": \"TBN (WCCA) / -\"}]"
  },
  {
   "pol": "Shanghai",
@@ -358,9 +358,9 @@
   "voyage": "653E",
   "etd": "01-08 (Fri)",
   "eta": "03-04 (Thu)",
-  "tt": "54d 13h",
+  "tt": "54d 8h",
   "ts": "Busan → Lazaro Cardenas",
-  "legs": "[{\"from\": \"Yantian\", \"dep\": \"01-08 17:00\", \"to\": \"Busan\", \"arr\": \"01-16 00:01\", \"vessel\": \"MAERSK YUKON / 653E\"}, {\"from\": \"Busan\", \"dep\": \"01-25 06:30\", \"to\": \"Lazaro Cardenas\", \"arr\": \"02-10 04:00\", \"vessel\": \"SEASPAN PRIDE / 702E\"}, {\"from\": \"Lazaro Cardenas\", \"dep\": \"02-16 05:00\", \"to\": \"Corinto\", \"arr\": \"03-04 06:00\", \"vessel\": \"MAERSK NEWCASTLE / 707S\"}]"
+  "legs": "[{\"from\": \"Yantian\", \"dep\": \"01-08 22:00\", \"to\": \"Busan\", \"arr\": \"01-16 00:01\", \"vessel\": \"MAERSK YUKON / 653E\"}, {\"from\": \"Busan\", \"dep\": \"01-25 06:30\", \"to\": \"Lazaro Cardenas\", \"arr\": \"02-10 04:00\", \"vessel\": \"SEASPAN PRIDE / 702E\"}, {\"from\": \"Lazaro Cardenas\", \"dep\": \"02-16 05:00\", \"to\": \"Corinto\", \"arr\": \"03-04 06:00\", \"vessel\": \"MAERSK NEWCASTLE / 707S\"}]"
  },
  {
   "pol": "Yantian",

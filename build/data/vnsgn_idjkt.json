@@ -245,8 +245,8 @@
   "vessel": "KMTC SURABAYA",
   "voyage": "2610S",
   "service": "ANX",
-  "etd": "01-12 (Tue)",
-  "eta": "01-18 (Mon)",
+  "etd": "01-14 (Thu)",
+  "eta": "01-20 (Wed)",
   "tt": 6,
   "closedCarriers": "SINOKOR",
   "bookingClosed": true,
@@ -254,8 +254,11 @@
   "prevEtd": "01-12 (Tue)",
   "prevEta": "01-18 (Mon)",
   "prevTt": 6,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "GSL",
@@ -355,23 +358,6 @@
   "altDates": null,
   "prevEtd": "01-29 (Fri)",
   "prevEta": "02-03 (Wed)",
-  "prevTt": 5,
-  "status": "same",
-  "changedFields": []
- },
- {
-  "carrier": "SINOKOR",
-  "vessel": "YEOSU VOYAGER",
-  "voyage": "2701S",
-  "service": "ANX",
-  "etd": "01-30 (Sat)",
-  "eta": "02-04 (Thu)",
-  "tt": 5,
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": null,
-  "prevEtd": "01-30 (Sat)",
-  "prevEta": "02-04 (Thu)",
   "prevTt": 5,
   "status": "same",
   "changedFields": []

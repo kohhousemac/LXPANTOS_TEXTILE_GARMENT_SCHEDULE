@@ -243,16 +243,19 @@
   "voyage": "2701N",
   "service": "VTX2",
   "etd": "01-05 (Tue)",
-  "eta": "01-12 (Tue)",
-  "tt": 7,
+  "eta": "01-11 (Mon)",
+  "tt": 6,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
   "prevEtd": "01-05 (Tue)",
   "prevEta": "01-12 (Tue)",
   "prevTt": 7,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "KMTC",
@@ -419,17 +422,20 @@
   "vessel": "SAWASDEE MIMOSA",
   "voyage": "2613N",
   "service": "BTS",
-  "etd": "01-24 (Sun)",
+  "etd": "01-25 (Mon)",
   "eta": "02-03 (Wed)",
-  "tt": 10,
+  "tt": 9,
   "closedCarriers": "HEUNG-A / SINOKOR",
   "bookingClosed": true,
   "altDates": null,
   "prevEtd": "01-24 (Sun)",
   "prevEta": "02-03 (Wed)",
   "prevTt": 10,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "carrier": "HEUNG-A / SINOKOR",

@@ -102,7 +102,7 @@
   "changedFields": []
  },
  {
-  "carrier": "HEUNG-A / KMTC / NAMSUNG / SINOKOR",
+  "carrier": "HEUNG-A / NAMSUNG / SINOKOR",
   "vessel": "KMTC XIAMEN",
   "voyage": "2610N",
   "service": "ANX",
@@ -120,20 +120,23 @@
  },
  {
   "carrier": "KMTC",
-  "vessel": "YEOSU VOYAGER",
+  "vessel": "KMTC XIAMEN",
   "voyage": "2610N",
   "service": "ANX",
-  "etd": "01-08 (Fri)",
-  "eta": "01-18 (Mon)",
-  "tt": 10,
+  "etd": "01-05 (Tue)",
+  "eta": "01-16 (Sat)",
+  "tt": 11,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "01-08 (Fri)",
-  "prevEta": "01-18 (Mon)",
-  "prevTt": 10,
-  "status": "same",
-  "changedFields": []
+  "prevEtd": "01-04 (Mon)",
+  "prevEta": "01-15 (Fri)",
+  "prevTt": 11,
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "HEUNG-A / NAMSUNG / SINOKOR",
@@ -151,6 +154,26 @@
   "prevTt": 11,
   "status": "same",
   "changedFields": []
+ },
+ {
+  "carrier": "KMTC",
+  "vessel": "YEOSU VOYAGER",
+  "voyage": "2610N",
+  "service": "ANX",
+  "etd": "01-09 (Sat)",
+  "eta": "01-21 (Thu)",
+  "tt": 12,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "prevEtd": "01-09 (Sat)",
+  "prevEta": "01-20 (Wed)",
+  "prevTt": 11,
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "NAMSUNG",
@@ -225,21 +248,24 @@
   "changedFields": []
  },
  {
-  "carrier": "HEUNG-A / KMTC / NAMSUNG / SINOKOR",
+  "carrier": "HEUNG-A / NAMSUNG / SINOKOR",
   "vessel": "KMTC SURABAYA",
   "voyage": "2610N",
   "service": "ANX",
   "etd": "01-20 (Wed)",
-  "eta": "01-30 (Sat)",
-  "tt": 10,
+  "eta": "02-14 (Sun)",
+  "tt": 25,
   "closedCarriers": null,
   "bookingClosed": false,
-  "altDates": null,
+  "altDates": "HEUNG-A/SINOKOR 01-22→02-01",
   "prevEtd": "01-20 (Wed)",
   "prevEta": "01-30 (Sat)",
   "prevTt": 10,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "NAMSUNG",

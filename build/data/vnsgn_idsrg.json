@@ -46,14 +46,17 @@
   "vessel": "EVER CHASTE",
   "voyage": "0570-100S",
   "service": "VMI",
-  "etd": "01-08 (Fri)",
-  "eta": "01-16 (Sat)",
+  "etd": "01-09 (Sat)",
+  "eta": "01-17 (Sun)",
   "tt": 8,
   "prevEtd": "01-08 (Fri)",
   "prevEta": "01-16 (Sat)",
   "prevTt": 8,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "EMC",

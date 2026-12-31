@@ -60,15 +60,15 @@
   "vessel": "SITC LIANYUNGANG",
   "voyage": "2636S",
   "service": "JTH",
-  "etd": "01-01 (Fri)",
+  "etd": "01-02 (Sat)",
   "eta": "01-10 (Sun)",
-  "tt": 9,
+  "tt": 8,
   "prevEtd": "01-01 (Fri)",
-  "prevEta": "01-09 (Sat)",
-  "prevTt": 8,
+  "prevEta": "01-10 (Sun)",
+  "prevTt": 9,
   "status": "changed",
   "changedFields": [
-   "eta",
+   "etd",
    "tt"
   ]
  },
@@ -106,13 +106,16 @@
   "voyage": "2702S",
   "service": "JTH",
   "etd": "01-21 (Thu)",
-  "eta": "01-29 (Fri)",
-  "tt": 8,
+  "eta": "01-30 (Sat)",
+  "tt": 9,
   "prevEtd": "01-21 (Thu)",
   "prevEta": "01-29 (Fri)",
   "prevTt": 8,
-  "status": "same",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "SITC",
