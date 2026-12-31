@@ -3,7 +3,7 @@
 
 Usage: python3 build/sb_update.py diff.txt [msk.json ...] [--today YYYY-MM-DD] [--force]
 
-Give all files of a day in ONE run (New/Changed marks are per run).
+Files may be given in one run or in separate runs on the same day; run each carrier only once a day (New/Changed compare with its last run).
 diff.txt  = the lines sbDiff() in build/sb_collect.js returned (ok|..., +|..., -|...); count and checksum are verified.
 msk.json  = hand-read carriers (MSK, EAS):
 {"<lane>": {"<CARRIER>": [{"vessel","voyage","etd":"YYYY-MM-DD","eta":"YYYY-MM-DD","service","closed":bool}]}}
@@ -95,7 +95,7 @@ def main():
         m = {}
         for c, v in raw[lane].items():
             v['rows'] = [r for r in v['rows'] if iso(r['eta']) + D.timedelta(days=KEEP) >= today]
-            if (lane, c) not in done:
+            if (lane, c) not in done and v['checked'] != today.isoformat():
                 for r in v['rows']:
                     r['status'] = 'unchanged'; r.pop('prevEtd', None); r.pop('prevEta', None)
             for r in v['rows']: m.setdefault((r['etd'], r['eta'], r['vessel'], r['voyage']), []).append((c, r))
