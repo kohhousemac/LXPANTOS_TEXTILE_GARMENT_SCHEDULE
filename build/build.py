@@ -580,12 +580,15 @@ def sb_page(logo):
     <button type="button" class="lx-dl-link" id="lx-download-xlsx" title="전체 스케쥴 엑셀 다운로드">다운로드</button>
   </div>
 </header>
-<section class="lx-hero">
+<section class="lx-hero sb-hero">
   <div class="lx-hero-in">
-    <p class="lx-hero-eyebrow">Xingang · Incheon · Direct only</p>
-    <h1>이성범 <span class="thin">스케쥴</span></h1>
-    <p class="lx-hero-sub">한국–중국 직항 선박 스케줄을 선사별로 모았습니다.</p>
-    <span class="lx-updated-pill">Update {upd}</span>
+    <div class="sb-hero-txt">
+      <p class="sb-duo"><span class="sb-duo-lx">LX PANTOS</span><span class="sb-duo-x" aria-label="and">×</span><span class="sb-duo-sino">SINOTRANS</span></p>
+      <h1>이성범 <span class="thin">스케쥴</span></h1>
+      <p class="lx-hero-sub">신강 · 인천 출발 한국–중국 직항 스케줄</p>
+      <span class="lx-updated-pill">Update {upd}</span>
+    </div>
+    {rd('sungbum_ship.svg')}
   </div>
 </section>
 <div class="lx-dash">
