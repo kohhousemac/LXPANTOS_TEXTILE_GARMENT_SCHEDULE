@@ -1,7 +1,5 @@
 [
  {
-  "closedCarriers": null,
-  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "NAGOYA TRADER",
   "voyage": "2673E",
@@ -9,16 +7,16 @@
   "etd": "01-03 (Sun)",
   "eta": "01-05 (Tue)",
   "tt": 2,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": "01-03 (Sun)",
   "prevEta": "01-05 (Tue)",
   "prevTt": 2,
   "status": "unchanged",
-  "changedFields": [],
-  "altDates": null
+  "changedFields": []
  },
  {
-  "closedCarriers": null,
-  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "NAGOYA TRADER",
   "voyage": "2674E",
@@ -26,16 +24,16 @@
   "etd": "01-08 (Fri)",
   "eta": "01-09 (Sat)",
   "tt": 1,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": "01-08 (Fri)",
   "prevEta": "01-09 (Sat)",
   "prevTt": 1,
   "status": "unchanged",
-  "changedFields": [],
-  "altDates": null
+  "changedFields": []
  },
  {
-  "closedCarriers": null,
-  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "NAGOYA TRADER",
   "voyage": "2701E",
@@ -43,16 +41,16 @@
   "etd": "01-12 (Tue)",
   "eta": "01-13 (Wed)",
   "tt": 1,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": "01-12 (Tue)",
   "prevEta": "01-13 (Wed)",
   "prevTt": 1,
   "status": "unchanged",
-  "changedFields": [],
-  "altDates": null
+  "changedFields": []
  },
  {
-  "closedCarriers": null,
-  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "NAGOYA TRADER",
   "voyage": "2702E",
@@ -60,16 +58,16 @@
   "etd": "01-16 (Sat)",
   "eta": "01-17 (Sun)",
   "tt": 1,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": "01-16 (Sat)",
   "prevEta": "01-17 (Sun)",
   "prevTt": 1,
   "status": "unchanged",
-  "changedFields": [],
-  "altDates": null
+  "changedFields": []
  },
  {
-  "closedCarriers": null,
-  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "NAGOYA TRADER",
   "voyage": "2703E",
@@ -77,16 +75,16 @@
   "etd": "01-20 (Wed)",
   "eta": "01-21 (Thu)",
   "tt": 1,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": "01-20 (Wed)",
   "prevEta": "01-21 (Thu)",
   "prevTt": 1,
   "status": "unchanged",
-  "changedFields": [],
-  "altDates": null
+  "changedFields": []
  },
  {
-  "closedCarriers": null,
-  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "NAGOYA TRADER",
   "voyage": "2704E",
@@ -94,16 +92,16 @@
   "etd": "01-24 (Sun)",
   "eta": "01-26 (Tue)",
   "tt": 2,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": "01-24 (Sun)",
   "prevEta": "01-26 (Tue)",
   "prevTt": 2,
   "status": "unchanged",
-  "changedFields": [],
-  "altDates": null
+  "changedFields": []
  },
  {
-  "closedCarriers": null,
-  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "NAGOYA TRADER",
   "voyage": "2706E",
@@ -111,16 +109,16 @@
   "etd": "01-30 (Sat)",
   "eta": "02-01 (Mon)",
   "tt": 2,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": "01-30 (Sat)",
   "prevEta": "02-01 (Mon)",
   "prevTt": 2,
   "status": "unchanged",
-  "changedFields": [],
-  "altDates": null
+  "changedFields": []
  },
  {
-  "closedCarriers": null,
-  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "NAGOYA TRADER",
   "voyage": "2707E",
@@ -128,16 +126,16 @@
   "etd": "02-03 (Wed)",
   "eta": "02-05 (Fri)",
   "tt": 2,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": "02-03 (Wed)",
   "prevEta": "02-05 (Fri)",
   "prevTt": 2,
   "status": "unchanged",
-  "changedFields": [],
-  "altDates": null
+  "changedFields": []
  },
  {
-  "closedCarriers": null,
-  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "NAGOYA TRADER",
   "voyage": "2708E",
@@ -145,16 +143,16 @@
   "etd": "02-08 (Mon)",
   "eta": "02-09 (Tue)",
   "tt": 1,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": "02-08 (Mon)",
   "prevEta": "02-09 (Tue)",
   "prevTt": 1,
   "status": "unchanged",
-  "changedFields": [],
-  "altDates": null
+  "changedFields": []
  },
  {
-  "closedCarriers": null,
-  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "NAGOYA TRADER",
   "voyage": "2709E",
@@ -162,16 +160,16 @@
   "etd": "02-11 (Thu)",
   "eta": "02-13 (Sat)",
   "tt": 2,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": "02-11 (Thu)",
   "prevEta": "02-13 (Sat)",
   "prevTt": 2,
   "status": "unchanged",
-  "changedFields": [],
-  "altDates": null
+  "changedFields": []
  },
  {
-  "closedCarriers": null,
-  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "NAGOYA TRADER",
   "voyage": "2710E",
@@ -179,16 +177,16 @@
   "etd": "02-15 (Mon)",
   "eta": "02-16 (Tue)",
   "tt": 1,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": "02-15 (Mon)",
   "prevEta": "02-16 (Tue)",
   "prevTt": 1,
   "status": "unchanged",
-  "changedFields": [],
-  "altDates": null
+  "changedFields": []
  },
  {
-  "closedCarriers": null,
-  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "NAGOYA TRADER",
   "voyage": "2712E",
@@ -196,16 +194,16 @@
   "etd": "02-19 (Fri)",
   "eta": "02-20 (Sat)",
   "tt": 1,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": "02-19 (Fri)",
   "prevEta": "02-20 (Sat)",
   "prevTt": 1,
   "status": "unchanged",
-  "changedFields": [],
-  "altDates": null
+  "changedFields": []
  },
  {
-  "closedCarriers": null,
-  "bookingClosed": false,
   "carrier": "SINOKOR",
   "vessel": "NAGOYA TRADER",
   "voyage": "2714E",
@@ -213,11 +211,13 @@
   "etd": "02-26 (Fri)",
   "eta": "02-27 (Sat)",
   "tt": 1,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": "02-26 (Fri)",
   "prevEta": "02-27 (Sat)",
   "prevTt": 1,
   "status": "unchanged",
-  "changedFields": [],
-  "altDates": null
+  "changedFields": []
  }
 ]

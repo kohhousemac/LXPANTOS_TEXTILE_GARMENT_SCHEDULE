@@ -1,7 +1,5 @@
 [
  {
-  "closedCarriers": "PANCON",
-  "bookingClosed": true,
   "carrier": "PANCON",
   "vessel": "XIN HE DA",
   "voyage": "2785W",
@@ -9,16 +7,16 @@
   "etd": "12-31 (Thu)",
   "eta": "01-02 (Sat)",
   "tt": 2,
+  "closedCarriers": "PANCON",
+  "bookingClosed": true,
+  "altDates": null,
   "prevEtd": "12-31 (Thu)",
   "prevEta": "01-02 (Sat)",
   "prevTt": 2,
   "status": "unchanged",
-  "changedFields": [],
-  "altDates": null
+  "changedFields": []
  },
  {
-  "closedCarriers": null,
-  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "XIN HE DA",
   "voyage": "2787W",
@@ -26,16 +24,16 @@
   "etd": "01-06 (Wed)",
   "eta": "01-08 (Fri)",
   "tt": 2,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": "01-06 (Wed)",
   "prevEta": "01-08 (Fri)",
   "prevTt": 2,
   "status": "unchanged",
-  "changedFields": [],
-  "altDates": null
+  "changedFields": []
  },
  {
-  "closedCarriers": null,
-  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "XIN HE DA",
   "voyage": "2788W",
@@ -43,16 +41,16 @@
   "etd": "01-11 (Mon)",
   "eta": "01-13 (Wed)",
   "tt": 2,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": "01-11 (Mon)",
   "prevEta": "01-13 (Wed)",
   "prevTt": 2,
   "status": "unchanged",
-  "changedFields": [],
-  "altDates": null
+  "changedFields": []
  },
  {
-  "closedCarriers": null,
-  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "XIN HE DA",
   "voyage": "2789W",
@@ -60,16 +58,16 @@
   "etd": "01-17 (Sun)",
   "eta": "01-19 (Tue)",
   "tt": 2,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": "01-17 (Sun)",
   "prevEta": "01-19 (Tue)",
   "prevTt": 2,
   "status": "unchanged",
-  "changedFields": [],
-  "altDates": null
+  "changedFields": []
  },
  {
-  "closedCarriers": null,
-  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "XIN HE DA",
   "voyage": "2790W",
@@ -77,16 +75,16 @@
   "etd": "01-24 (Sun)",
   "eta": "01-26 (Tue)",
   "tt": 2,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": "01-24 (Sun)",
   "prevEta": "01-26 (Tue)",
   "prevTt": 2,
   "status": "unchanged",
-  "changedFields": [],
-  "altDates": null
+  "changedFields": []
  },
  {
-  "closedCarriers": null,
-  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "XIN HE DA",
   "voyage": "2791W",
@@ -94,16 +92,16 @@
   "etd": "01-31 (Sun)",
   "eta": "02-02 (Tue)",
   "tt": 2,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": "01-31 (Sun)",
   "prevEta": "02-02 (Tue)",
   "prevTt": 2,
   "status": "unchanged",
-  "changedFields": [],
-  "altDates": null
+  "changedFields": []
  },
  {
-  "closedCarriers": null,
-  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "XIN HE DA",
   "voyage": "2792W",
@@ -111,16 +109,16 @@
   "etd": "02-07 (Sun)",
   "eta": "02-09 (Tue)",
   "tt": 2,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": "02-07 (Sun)",
   "prevEta": "02-09 (Tue)",
   "prevTt": 2,
   "status": "unchanged",
-  "changedFields": [],
-  "altDates": null
+  "changedFields": []
  },
  {
-  "closedCarriers": null,
-  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "XIN HE DA",
   "voyage": "2793W",
@@ -128,16 +126,16 @@
   "etd": "02-14 (Sun)",
   "eta": "02-16 (Tue)",
   "tt": 2,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": "02-14 (Sun)",
   "prevEta": "02-16 (Tue)",
   "prevTt": 2,
   "status": "unchanged",
-  "changedFields": [],
-  "altDates": null
+  "changedFields": []
  },
  {
-  "closedCarriers": null,
-  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "XIN HE DA",
   "voyage": "2794W",
@@ -145,16 +143,16 @@
   "etd": "02-21 (Sun)",
   "eta": "02-23 (Tue)",
   "tt": 2,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": "02-21 (Sun)",
   "prevEta": "02-23 (Tue)",
   "prevTt": 2,
   "status": "unchanged",
-  "changedFields": [],
-  "altDates": null
+  "changedFields": []
  },
  {
-  "closedCarriers": null,
-  "bookingClosed": false,
   "carrier": "PANCON",
   "vessel": "XIN HE DA",
   "voyage": "2795W",
@@ -162,11 +160,13 @@
   "etd": "02-28 (Sun)",
   "eta": "03-02 (Tue)",
   "tt": 2,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
   "prevEtd": "02-28 (Sun)",
   "prevEta": "03-02 (Tue)",
   "prevTt": 2,
   "status": "unchanged",
-  "changedFields": [],
-  "altDates": null
+  "changedFields": []
  }
 ]
