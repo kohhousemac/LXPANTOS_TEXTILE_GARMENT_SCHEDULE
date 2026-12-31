@@ -1,5 +1,5 @@
 <style>
-/* 이성범스케쥴 page: LX Pantos red mixed with Sinotrans blue, on the same layout as the homepage */
+/* TIGER SCHEDULE page: LX Pantos red mixed with Sinotrans blue, on the same layout as the homepage */
 :root { --sb-blue: #0b4ea2; }
 .sb-banner { position: relative; display: flex; align-items: stretch; height: 7rem; overflow: hidden; background: linear-gradient(100deg, #b8123a 0%, #b8123a 30%, #4b2358 58%, #0b4ea2 88%); }
 .sb-logos { position: relative; z-index: 2; display: flex; align-items: center; gap: 1.5rem; padding: 0 4.5rem 0 max(1.25rem, calc((100vw - 1480px) / 2 + 1.25rem)); background: #fff; clip-path: polygon(0 0, 100% 0, calc(100% - 2.75rem) 100%, 0 100%); }

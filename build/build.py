@@ -531,7 +531,7 @@ SB_LANES = [('txg', [('pus', 'cntsn_krpus'), ('kan', 'cntsn_krkan'), ('ptk', 'cn
             ('inc', [('txg', 'krinc_cntsn'), ('sha', 'krinc_cnsha')])]
 
 def sb_page(logo):
-    """이성범스케쥴 (sungbum.html), linked from the footer: same lane layout as the homepage, direct sailings only.
+    """TIGER SCHEDULE (sungbum.html), linked from the footer: same lane layout as the homepage, direct sailings only.
     Its rows live in build/data_sb, not build/data, because the data sync mirrors build/data from the dashboard and
     commits only build/data and index.html. For the same reason nothing here may depend on the build time."""
     data = {p.stem: json.loads(p.read_text(encoding='utf-8')) for p in sorted(SB_DATA.glob('*.json'))}
@@ -564,7 +564,7 @@ def sb_page(logo):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>이성범스케쥴 | LX Pantos × SINOTRANS</title>
+<title>TIGER SCHEDULE | LX Pantos × SINOTRANS</title>
 <link rel="icon" href="{logo}">
 {rd('base.css')}
 {rd('page.css')}
@@ -581,7 +581,7 @@ def sb_page(logo):
     <img class="sb-logo-sino" src="{rd('sinotrans_logo.txt').strip()}" alt="SINOTRANS 中国外运">
   </div>
   <div class="sb-title">
-    <h1>이성범 <span>스케쥴</span></h1>
+    <h1>TIGER <span>SCHEDULE</span></h1>
     <p>한국–중국 직항 · Update {upd}</p>
   </div>
   {rd('sungbum_ship.svg')}
@@ -788,7 +788,7 @@ def main():
 </div>
 <footer class="lx-footer">
   <div class="lx-footer-in">
-    <div><img src="{logo}" alt="LX Pantos"><p>Textile / Garment Schedule <a class="lx-foot-sb" href="./sungbum.html">이성범스케쥴</a></p><p>사이트 생성 {built}</p></div>
+    <div><img src="{logo}" alt="LX Pantos"><p>Textile / Garment Schedule <a class="lx-foot-sb" href="./sungbum.html">TIGER SCHEDULE</a></p><p>사이트 생성 {built}</p></div>
   </div>
 </footer>
 </div>
