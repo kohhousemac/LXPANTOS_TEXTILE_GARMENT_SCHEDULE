@@ -1,5 +1,5 @@
 // TIGER SCHEDULE collectors. Paste the whole file into a tab of the carrier's site, then run  sbRun('KMTC') etc.
-// It works in the background (one request at a time); poll  sbState()  until done is true, then read sbOut(0), sbOut(1) ...
+// It works in the background (one request at a time); poll  sbState()  until done is true, then read  await sbDiff(0), sbDiff(1) ...  (sbOut(i) = all rows)
 // Row: vessel|voyage|YYYY-MM-DD etd|YYYY-MM-DD eta|service|closed(1/0). Direct sailings only.
 (() => {
   const wait = ms => new Promise(r => setTimeout(r, ms));
@@ -29,5 +29,24 @@
     (async s => { try { for (const l in j.lanes) { const u = new Set(); for (const m of months) { if (s.requests) await wait(j.gap); s.requests++; (await j.get(j.lanes[l], m)).forEach(x => u.add(x)); } s.rows[l] = [...u]; } } catch (e) { s.error = String(e); } s.done = true; })(S); return 'started ' + c + ' ' + months; };
   window.sbState = () => S && JSON.stringify({ carrier: S.carrier, done: S.done, error: S.error, requests: S.requests, counts: Object.fromEntries(Object.entries(S.rows).map(([k, v]) => [k, v.length])), parts: Math.ceil(Object.values(S.rows).flat().length / 10) });
   window.sbOut = i => Object.entries(S.rows).flatMap(([l, v]) => v.map(x => l + '|' + S.carrier + '|' + x)).slice(i * 10, i * 10 + 10).join('\n');
+  window.sbUse = text => { S = { carrier: '', done: true, error: '', requests: 0, rows: {} }; for (const x of text.split('\n').filter(Boolean)) { const a = x.split('|'); S.carrier = a[1]; (S.rows[a[0]] ||= []).push(a.slice(2).join('|')); } return sbState(); };
+  // Compare with the published build/sb_raw.json: "ok" lines (count, excluded, checksum of upcoming sailings), "+" new or changed, "-" gone.
+  window.sbDiff = async (part = 0) => {
+    if (!S || !S.done || S.error) return 'NOT READY ' + (S ? S.error : '');
+    const raw = await (await fetch('https://lxpantosfashion.co.kr/build/sb_raw.json?' + Date.now())).json(), out = [];
+    const today = kst.toISOString().slice(0, 10), end = new Date(Date.parse(today) + 60 * 864e5).toISOString().slice(0, 10);
+    for (const [lane, v] of Object.entries(S.rows)) {
+      const old = {}, got = {}; let ex = 0;
+      ((raw[lane][S.carrier] || {}).rows || []).forEach(r => old[r.vessel + '|' + r.voyage] = r);
+      for (const x of v) { let [vs, vy, etd, eta, svc, c] = x.split('|'); vs = vs.toUpperCase().replace(/\s+/g, ' ').trim(); vy = vy.toUpperCase(); const k = vs + '|' + vy, tt = (Date.parse(eta) - Date.parse(etd)) / 864e5;
+        if (etd > end || etd < today && !old[k]) continue; if (!(tt >= 1 && tt <= 10)) { ex++; continue; } got[k] = { etd, eta, svc, c }; }
+      const up = Object.entries(got).filter(([, r]) => r.etd >= today).map(([k, r]) => [k, r.etd, r.eta, r.c].join('|')).sort(); let h = 0;
+      for (const ch of up.join('\n')) h = (h * 31 + ch.charCodeAt(0)) % 1000000007;
+      out.push(['ok', lane, S.carrier, up.length, ex, h].join('|'));
+      for (const [k, r] of Object.entries(got)) { const o = old[k]; if (!o || o.etd != r.etd || o.eta != r.eta || +o.closed != +r.c) out.push(['+', lane, S.carrier, k, r.etd, r.eta, r.svc, r.c].join('|')); }
+      for (const k in old) if (!got[k] && old[k].etd >= today) out.push(['-', lane, S.carrier, k].join('|'));
+    }
+    return out.slice(part * 11, part * 11 + 11).join('\n') + '\n(part ' + (part + 1) + ' of ' + Math.ceil(out.length / 11) + ')';
+  };
   return 'ready';
 })();

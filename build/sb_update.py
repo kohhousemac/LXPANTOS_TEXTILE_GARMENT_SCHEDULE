@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """TIGER SCHEDULE (sungbum.html) data update.
 
-Usage: python3 build/sb_update.py input.json [--today YYYY-MM-DD] [--force]
+Usage: python3 build/sb_update.py input.txt|input.json [--today YYYY-MM-DD] [--force]
 
-input.json = {"<lane>": {"<CARRIER>": [{"vessel","voyage","etd":"YYYY-MM-DD","eta":"YYYY-MM-DD","service","closed":bool}]}}
+input.txt  = the lines sbDiff() in build/sb_collect.js returned (ok|..., +|..., -|...); count and checksum are verified.
+input.json = hand-read carriers (MSK, EAS):
+{"<lane>": {"<CARRIER>": [{"vessel","voyage","etd":"YYYY-MM-DD","eta":"YYYY-MM-DD","service","closed":bool}]}}
 Only put a lane/carrier in when its site was really read (an empty list means the site shows no direct sailing).
 A lane/carrier that is missing keeps its previous rows. Per-carrier rows live in build/sb_raw.json; the page's
 rows are written to build/data_sb. A carrier whose future sailings drop below 40% of last time is refused (--force to accept).
@@ -29,18 +31,41 @@ def clean(r):
     assert r['vessel'] and r['voyage'], r
     return r
 
+def from_diff(text, raw, today):
+    new, ok = {}, {}
+    lines = [x.strip().split('|') for x in text.splitlines() if x.strip() and not x.startswith('(')]
+    for a in lines:
+        if a[0] == 'ok':
+            ok[(a[1], a[2])] = a
+            new.setdefault(a[1], {})[a[2]] = {key(r): r for r in raw[a[1]].get(a[2], {'rows': []})['rows']}
+    for a in lines:
+        if a[0] == 'ok': continue
+        d = new[a[1]][a[2]]
+        if a[0] == '-': del d[(a[3], a[4])]
+        elif a[0] == '+': d[(a[3], a[4])] = {'vessel': a[3], 'voyage': a[4], 'etd': a[5], 'eta': a[6], 'service': a[7], 'closed': a[8] == '1'}
+        else: sys.exit(f'bad line {a}')
+    ex = {}
+    for (lane, c), a in ok.items():
+        up = sorted('|'.join([*k, r['etd'], r['eta'], str(int(r['closed']))]) for k, r in new[lane][c].items() if r['etd'] >= today.isoformat())
+        h = 0
+        for ch in '\n'.join(up): h = (h * 31 + ord(ch)) % 1000000007
+        if (len(up), h) != (int(a[3]), int(a[5])): sys.exit(f'CHECK FAILED {lane} {c}: rows {len(up)}/{a[3]} checksum {h}/{a[5]} - read sbDiff again; nothing written')
+        new[lane][c] = list(new[lane][c].values()); ex[(lane, c)] = int(a[4])
+    return new, ex
+
 def main():
     a = sys.argv[1:]; force = '--force' in a
     today = iso(a[a.index('--today') + 1]) if '--today' in a else D.datetime.now(D.timezone(D.timedelta(hours=9))).date()
-    new = json.loads(Path(a[0]).read_text(encoding='utf-8'))
     raw = json.loads(RAW.read_text(encoding='utf-8'))
+    text = Path(a[0]).read_text(encoding='utf-8')
+    new, exc = (json.loads(text), {}) if text.lstrip().startswith('{') else from_diff(text, raw, today)
     end, refused, done = today + D.timedelta(days=WINDOW), [], []
     for lane, cs in new.items():
         for c, rows in cs.items():
             if lane not in LANES or c not in ALLOWED[lane]:
                 sys.exit(f'not allowed: {lane} {c}')
             old = raw[lane].get(c, {'rows': [], 'excluded': 0}); om = {key(r): r for r in old['rows']}
-            got, ex = {}, 0
+            got, ex = {}, exc.get((lane, c), 0)
             for r in map(clean, rows):
                 if iso(r['etd']) > end: continue
                 if iso(r['etd']) < today and key(r) not in om: continue
