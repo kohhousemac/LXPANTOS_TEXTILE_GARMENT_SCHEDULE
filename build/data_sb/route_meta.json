@@ -5,9 +5,9 @@
   "pol": "Xingang",
   "pod": "Busan",
   "group": "sb",
-  "updateDate": "12/31",
-  "newCount": 1,
-  "changedCount": 1,
+  "updateDate": "01/01",
+  "newCount": 0,
+  "changedCount": 6,
   "excludedCount": 0,
   "vesselCount": 67
  },
@@ -17,11 +17,11 @@
   "pol": "Xingang",
   "pod": "Gwangyang",
   "group": "sb",
-  "updateDate": "12/31",
+  "updateDate": "01/01",
   "newCount": 0,
-  "changedCount": 3,
+  "changedCount": 4,
   "excludedCount": 9,
-  "vesselCount": 29
+  "vesselCount": 27
  },
  {
   "routeId": "cntsn_krptk",
@@ -29,10 +29,10 @@
   "pol": "Xingang",
   "pod": "Pyeongtaek",
   "group": "sb",
-  "updateDate": "12/31",
+  "updateDate": "01/01",
   "newCount": 0,
   "changedCount": 0,
-  "excludedCount": 3,
+  "excludedCount": 4,
   "vesselCount": 13
  },
  {
@@ -41,7 +41,7 @@
   "pol": "Incheon",
   "pod": "Xingang",
   "group": "sb",
-  "updateDate": "12/31",
+  "updateDate": "01/01",
   "newCount": 0,
   "changedCount": 0,
   "excludedCount": 0,
@@ -53,9 +53,9 @@
   "pol": "Incheon",
   "pod": "Shanghai",
   "group": "sb",
-  "updateDate": "12/31",
-  "newCount": 1,
-  "changedCount": 4,
+  "updateDate": "01/01",
+  "newCount": 0,
+  "changedCount": 0,
   "excludedCount": 0,
   "vesselCount": 43
  }

@@ -28,13 +28,10 @@
   "bookingClosed": true,
   "altDates": null,
   "prevEtd": "01-03 (Sun)",
-  "prevEta": "01-04 (Mon)",
-  "prevTt": 1,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
+  "prevEta": "01-06 (Wed)",
+  "prevTt": 3,
+  "status": "unchanged",
+  "changedFields": []
  },
  {
   "carrier": "PANCON",
@@ -82,13 +79,10 @@
   "bookingClosed": false,
   "altDates": null,
   "prevEtd": "01-09 (Sat)",
-  "prevEta": "01-13 (Wed)",
-  "prevTt": 4,
-  "status": "changed",
-  "changedFields": [
-   "eta",
-   "tt"
-  ]
+  "prevEta": "01-12 (Tue)",
+  "prevTt": 3,
+  "status": "unchanged",
+  "changedFields": []
  },
  {
   "carrier": "PANCON",
@@ -101,15 +95,11 @@
   "closedCarriers": "PANCON",
   "bookingClosed": true,
   "altDates": null,
-  "prevEtd": "01-07 (Thu)",
-  "prevEta": "01-10 (Sun)",
-  "prevTt": 3,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "eta",
-   "tt"
-  ]
+  "prevEtd": "01-09 (Sat)",
+  "prevEta": "01-13 (Wed)",
+  "prevTt": 4,
+  "status": "unchanged",
+  "changedFields": []
  },
  {
   "carrier": "PANCON",
@@ -207,14 +197,11 @@
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "01-18 (Mon)",
+  "prevEtd": "01-17 (Sun)",
   "prevEta": "01-21 (Thu)",
-  "prevTt": 3,
-  "status": "changed",
-  "changedFields": [
-   "etd",
-   "tt"
-  ]
+  "prevTt": 4,
+  "status": "unchanged",
+  "changedFields": []
  },
  {
   "carrier": "PANOCEAN",
@@ -740,7 +727,7 @@
   "prevEtd": "03-01 (Mon)",
   "prevEta": "03-05 (Fri)",
   "prevTt": 4,
-  "status": "new",
+  "status": "unchanged",
   "changedFields": []
  }
 ]

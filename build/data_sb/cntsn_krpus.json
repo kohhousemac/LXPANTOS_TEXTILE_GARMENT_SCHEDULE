@@ -17,23 +17,6 @@
   "changedFields": []
  },
  {
-  "carrier": "MSK",
-  "vessel": "SYNERGY BUSAN",
-  "voyage": "652E",
-  "service": "Asia Shuttle 14",
-  "etd": "01-01 (Fri)",
-  "eta": "01-04 (Mon)",
-  "tt": 3,
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": null,
-  "prevEtd": "01-01 (Fri)",
-  "prevEta": "01-04 (Mon)",
-  "prevTt": 3,
-  "status": "unchanged",
-  "changedFields": []
- },
- {
   "carrier": "NAMSUNG",
   "vessel": "PEGASUS GRACE",
   "voyage": "2647E",
@@ -44,9 +27,26 @@
   "closedCarriers": "NAMSUNG",
   "bookingClosed": true,
   "altDates": null,
-  "prevEtd": "01-01 (Fri)",
-  "prevEta": "01-03 (Sun)",
+  "prevEtd": "01-02 (Sat)",
+  "prevEta": "01-04 (Mon)",
   "prevTt": 2,
+  "status": "unchanged",
+  "changedFields": []
+ },
+ {
+  "carrier": "MSK",
+  "vessel": "SYNERGY BUSAN",
+  "voyage": "652E",
+  "service": "Asia Shuttle 14",
+  "etd": "01-02 (Sat)",
+  "eta": "01-05 (Tue)",
+  "tt": 3,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "prevEtd": "01-01 (Fri)",
+  "prevEta": "01-04 (Mon)",
+  "prevTt": 3,
   "status": "changed",
   "changedFields": [
    "etd",
@@ -58,17 +58,20 @@
   "vessel": "SAWASDEE SIRIUS",
   "voyage": "2636E",
   "service": "KXS1",
-  "etd": "01-04 (Mon)",
+  "etd": "01-03 (Sun)",
   "eta": "01-06 (Wed)",
-  "tt": 2,
+  "tt": 3,
   "closedCarriers": null,
   "bookingClosed": false,
   "altDates": null,
   "prevEtd": "01-04 (Mon)",
   "prevEta": "01-06 (Wed)",
   "prevTt": 2,
-  "status": "unchanged",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "carrier": "SINOKOR",
@@ -95,8 +98,8 @@
   "etd": "01-04 (Mon)",
   "eta": "01-08 (Fri)",
   "tt": 4,
-  "closedCarriers": "KMTC",
-  "bookingClosed": false,
+  "closedCarriers": "KMTC / NAMSUNG",
+  "bookingClosed": true,
   "altDates": null,
   "prevEtd": "01-04 (Mon)",
   "prevEta": "01-08 (Fri)",
@@ -105,7 +108,7 @@
   "changedFields": []
  },
  {
-  "carrier": "KMTC / NAMSUNG",
+  "carrier": "KMTC",
   "vessel": "STAR CLIPPER",
   "voyage": "2701E",
   "service": "NCJ",
@@ -113,7 +116,7 @@
   "eta": "01-09 (Sat)",
   "tt": 3,
   "closedCarriers": "KMTC",
-  "bookingClosed": false,
+  "bookingClosed": true,
   "altDates": null,
   "prevEtd": "01-06 (Wed)",
   "prevEta": "01-09 (Sat)",
@@ -122,21 +125,24 @@
   "changedFields": []
  },
  {
-  "carrier": "KMTC",
-  "vessel": "PEGASUS GRACE",
+  "carrier": "NAMSUNG",
+  "vessel": "STAR CLIPPER",
   "voyage": "2701E",
-  "service": "CNS1",
+  "service": "NCJ",
   "etd": "01-07 (Thu)",
   "eta": "01-10 (Sun)",
   "tt": 3,
-  "closedCarriers": "KMTC",
-  "bookingClosed": true,
+  "closedCarriers": null,
+  "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "01-07 (Thu)",
-  "prevEta": "01-10 (Sun)",
+  "prevEtd": "01-06 (Wed)",
+  "prevEta": "01-09 (Sat)",
   "prevTt": 3,
-  "status": "unchanged",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "eta"
+  ]
  },
  {
   "carrier": "KMTC",
@@ -146,8 +152,8 @@
   "etd": "01-07 (Thu)",
   "eta": "01-11 (Mon)",
   "tt": 4,
-  "closedCarriers": null,
-  "bookingClosed": false,
+  "closedCarriers": "KMTC",
+  "bookingClosed": true,
   "altDates": null,
   "prevEtd": "01-07 (Thu)",
   "prevEta": "01-11 (Mon)",
@@ -156,21 +162,24 @@
   "changedFields": []
  },
  {
-  "carrier": "NAMSUNG",
+  "carrier": "KMTC / NAMSUNG",
   "vessel": "PEGASUS GRACE",
   "voyage": "2701E",
-  "service": "BXQ",
+  "service": "CNS1",
   "etd": "01-08 (Fri)",
   "eta": "01-10 (Sun)",
   "tt": 2,
-  "closedCarriers": null,
+  "closedCarriers": "KMTC",
   "bookingClosed": false,
   "altDates": null,
-  "prevEtd": "01-08 (Fri)",
+  "prevEtd": "01-07 (Thu)",
   "prevEta": "01-10 (Sun)",
-  "prevTt": 2,
-  "status": "unchanged",
-  "changedFields": []
+  "prevTt": 3,
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "carrier": "KMTC",
@@ -309,38 +318,24 @@
   "changedFields": []
  },
  {
-  "carrier": "KMTC",
+  "carrier": "KMTC / NAMSUNG",
   "vessel": "PEGASUS GRACE",
   "voyage": "2702E",
   "service": "CNS1",
-  "etd": "01-14 (Thu)",
+  "etd": "01-15 (Fri)",
   "eta": "01-17 (Sun)",
-  "tt": 3,
+  "tt": 2,
   "closedCarriers": "KMTC",
-  "bookingClosed": true,
+  "bookingClosed": false,
   "altDates": null,
   "prevEtd": "01-14 (Thu)",
   "prevEta": "01-17 (Sun)",
   "prevTt": 3,
-  "status": "unchanged",
-  "changedFields": []
- },
- {
-  "carrier": "NAMSUNG",
-  "vessel": "PEGASUS GRACE",
-  "voyage": "2702E",
-  "service": "BXQ",
-  "etd": "01-15 (Fri)",
-  "eta": "01-17 (Sun)",
-  "tt": 2,
-  "closedCarriers": null,
-  "bookingClosed": false,
-  "altDates": null,
-  "prevEtd": "01-15 (Fri)",
-  "prevEta": "01-17 (Sun)",
-  "prevTt": 2,
-  "status": "unchanged",
-  "changedFields": []
+  "status": "changed",
+  "changedFields": [
+   "etd",
+   "tt"
+  ]
  },
  {
   "carrier": "SINOKOR",
@@ -411,10 +406,10 @@
   "changedFields": []
  },
  {
-  "carrier": "KMTC / NAMSUNG",
+  "carrier": "NAMSUNG",
   "vessel": "PEGASUS GRACE",
   "voyage": "2703E",
-  "service": "CNS1",
+  "service": "BXQ",
   "etd": "01-21 (Thu)",
   "eta": "01-23 (Sat)",
   "tt": 2,
@@ -426,6 +421,26 @@
   "prevTt": 2,
   "status": "unchanged",
   "changedFields": []
+ },
+ {
+  "carrier": "KMTC",
+  "vessel": "PEGASUS GRACE",
+  "voyage": "2703E",
+  "service": "CNS1",
+  "etd": "01-21 (Thu)",
+  "eta": "01-24 (Sun)",
+  "tt": 3,
+  "closedCarriers": null,
+  "bookingClosed": false,
+  "altDates": null,
+  "prevEtd": "01-21 (Thu)",
+  "prevEta": "01-23 (Sat)",
+  "prevTt": 2,
+  "status": "changed",
+  "changedFields": [
+   "eta",
+   "tt"
+  ]
  },
  {
   "carrier": "KMTC",
@@ -1138,7 +1153,7 @@
   "prevEtd": "03-01 (Mon)",
   "prevEta": "03-05 (Fri)",
   "prevTt": 4,
-  "status": "new",
+  "status": "unchanged",
   "changedFields": []
  }
 ]
